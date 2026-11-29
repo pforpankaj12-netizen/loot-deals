@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T16:21:18+05:30",
+  "updated_at": "2026-11-29T16:36:08+05:30",
   "deals": [
+    {
+      "title": "Arduino UNO R4 WiFi - Renesas RA4M1 / ESP32-S3 - Wi-Fi, Bluetooth, USB-C, CAN, DAC, OP AMP, Qwiic Connector, 12x8 LED Matrix",
+      "price": 1999,
+      "mrp": 199900,
+      "discount_pct": 99.0,
+      "saving": 197901,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0C8V88Z9D?tag=lootkabhandar-21",
+      "image": "img/2825.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2825,
+      "posted_at": "2026-11-29T16:36:08+05:30"
+    },
     {
       "title": "Philips HL7759/00 Mixer Grinder, 750W, 4 Jars",
       "price": 2799,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 2770,
       "posted_at": "2026-11-28T23:56:00+05:30"
-    },
-    {
-      "title": "French Connection Sunray Blue Round Dial Watch",
-      "price": 1159,
-      "mrp": 6000,
-      "discount_pct": 81.0,
-      "saving": 4841,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FHWPXLKX?tag=lootkabhandar-21",
-      "image": "img/2768.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 2768,
-      "posted_at": "2026-11-28T23:36:44+05:30"
     },
     {
       "kind": "coupon",
