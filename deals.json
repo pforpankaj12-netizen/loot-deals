@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T18:43:15+05:30",
+  "updated_at": "2026-11-29T19:03:27+05:30",
   "deals": [
+    {
+      "title": "Grab this deal before it's gone!PUMA Sneakers Deal 🔥😍💥 Now only",
+      "price": 2099,
+      "mrp": 5999,
+      "discount_pct": 65.0,
+      "saving": 3900,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FK2WG8LD?tag=lootkabhandar-21",
+      "image": "img/2833.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 2833,
+      "posted_at": "2026-11-29T19:03:27+05:30"
+    },
     {
       "title": "Hisense (43 Inches) 4K Ultra HD Smart Hi-QLED TV + ▪ Hisense 55 Inch Hi-QLED MiniLED Smart TV /",
       "price": 24740,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2782,
       "posted_at": "2026-11-29T09:03:01+05:30"
-    },
-    {
-      "title": "Solimo Mens Kurta ://www.amazon.in/dp/B08Q4PW5T2?tag=lootkabhandar-21Solimo Clothing From : : :",
-      "price": 359,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B08Q4PW5T2?tag=lootkabhandar-21",
-      "image": "img/2777.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 2777,
-      "posted_at": "2026-11-29T08:10:22+05:30"
     },
     {
       "kind": "coupon",
