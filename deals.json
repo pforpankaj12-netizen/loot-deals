@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T11:38:36+05:30",
+  "updated_at": "2026-11-29T12:04:37+05:30",
   "deals": [
+    {
+      "title": "Saffola Millet Muesli with Crunchy Flavour Pops 650g",
+      "price": 225,
+      "mrp": 470,
+      "discount_pct": 52.0,
+      "saving": 245,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/s?hidden-keywords=B0GGHLBJL3+%7C+B09KV1R96H+%7C+B0H1JMCXHF+%7C+B0GGJ2TH8Z+%7C+B0HGQQL5S8+%7C+B0G1SKX4CM&ascsubtag=20261129cltdw6wyw44m&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 2792,
+      "posted_at": "2026-11-29T12:04:37+05:30"
+    },
     {
       "title": "Get ready to level up your style!Safari Forge 34L Laptop Backpack Deal 🔥😍💥 Now only",
       "price": 1419,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 2744,
       "posted_at": "2026-11-28T19:36:07+05:30"
-    },
-    {
-      "title": "This Deal is 🔥!Noise Headphones Deal 🔥😍💥 Now just",
-      "price": 1599,
-      "mrp": 4999,
-      "discount_pct": 68.0,
-      "saving": 3400,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FPCZ6Q8Y?tag=lootkabhandar-21",
-      "image": "img/2743.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 2743,
-      "posted_at": "2026-11-28T19:23:28+05:30"
     },
     {
       "kind": "coupon",
