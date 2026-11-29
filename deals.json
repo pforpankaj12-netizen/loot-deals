@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T10:32:48+05:30",
+  "updated_at": "2026-11-29T11:38:36+05:30",
   "deals": [
+    {
+      "title": "Get ready to level up your style!Safari Forge 34L Laptop Backpack Deal 🔥😍💥 Now only",
+      "price": 1419,
+      "mrp": 4499,
+      "discount_pct": 68.0,
+      "saving": 3080,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B097B4J3WD?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Electronics",
+      "telegram_msg_id": 2791,
+      "posted_at": "2026-11-29T11:38:36+05:30"
+    },
     {
       "title": "CUMIN CO. Enamel Cast Iron Kadai with Lid | 3L, 26 cm |10 Years Warranty | Non Toxic Heavy Bottom Kadhai for Frying | Induction & Gas Compatible | Toxin Free Coating | Green",
       "price": 3299,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 2743,
       "posted_at": "2026-11-28T19:23:28+05:30"
-    },
-    {
-      "title": "Philips 30W LED Light Bulb at .",
-      "price": 174,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B07P2J21V5?tag=lootkabhandar-21",
-      "image": "img/2742.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2742,
-      "posted_at": "2026-11-28T19:00:49+05:30"
     },
     {
       "kind": "coupon",
