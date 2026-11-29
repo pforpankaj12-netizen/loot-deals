@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T12:33:49+05:30",
+  "updated_at": "2026-11-29T12:35:49+05:30",
   "deals": [
+    {
+      "title": "GRAB : Fytika Sea Buckthorn Juice, 300ml .Apply Coupon : https://www.amazon.in/dp/B0FBKCFSKY?tag=lootkabhandar-21",
+      "price": 549,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FBKCFSKY?tag=lootkabhandar-21",
+      "image": "img/2796.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2796,
+      "posted_at": "2026-11-29T12:35:49+05:30"
+    },
     {
       "title": "Spectrum Books A Brief History of Modern India, Latest 2026 Edition, for UPSC and Competitive Exams",
       "price": 309,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 2747,
       "posted_at": "2026-11-28T19:46:07+05:30"
-    },
-    {
-      "title": "This deal is too hot to miss!Red Tape Women Mesh Walking Shoes Deal 🔥😍💥 Now only",
-      "price": 900,
-      "mrp": 5299,
-      "discount_pct": 83.0,
-      "saving": 4399,
-      "store": "Myntra",
-      "link": "https://myntr.it/TgxCaNi",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 2746,
-      "posted_at": "2026-11-28T19:46:03+05:30"
     },
     {
       "kind": "coupon",
