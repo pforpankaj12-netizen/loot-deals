@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T19:54:39+05:30",
+  "updated_at": "2026-11-29T20:03:07+05:30",
   "deals": [
+    {
+      "title": "Royal Series Coffee Mug Set of 2 (280ml)",
+      "price": 99,
+      "mrp": 595,
+      "discount_pct": 83.0,
+      "saving": 496,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B089T8128K?tag=lootkabhandar-21",
+      "image": "img/2842.jpg",
+      "category": "Grocery & Food",
+      "telegram_msg_id": 2842,
+      "posted_at": "2026-11-29T20:03:07+05:30"
+    },
     {
       "title": "Upgrade your space with this amazing light!Brightstar Recessed Ceiling Light Deal 🔥😍💥 Now only",
       "price": 433,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2789,
       "posted_at": "2026-11-29T10:32:37+05:30"
-    },
-    {
-      "title": "Microfiber Cloth 360 GSM Thick Lint-Free",
-      "price": 179,
-      "mrp": 499,
-      "discount_pct": 64.0,
-      "saving": 320,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H664V4DS?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 2788,
-      "posted_at": "2026-11-29T10:24:16+05:30"
     },
     {
       "kind": "coupon",
