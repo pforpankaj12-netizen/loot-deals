@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T14:37:20+05:30",
+  "updated_at": "2026-11-29T16:10:00+05:30",
   "deals": [
+    {
+      "title": "Redmi Watch Strap Candy Pink",
+      "price": 99,
+      "mrp": 999,
+      "discount_pct": 90.0,
+      "saving": 900,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DG5Y5KZ1?tag=lootkabhandar-21",
+      "image": "img/2823.jpg",
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 2823,
+      "posted_at": "2026-11-29T16:10:00+05:30"
+    },
+    {
+      "title": "CLARKS Genuine Leather Lace-Up Sports Shoes💰 ₹1615 ₹8499 · 81% offCLARKS Textured Derby Formal Shoes💰 ₹1800 ₹5999 · 70% off🛒 AJIO🔗",
+      "price": 1615,
+      "mrp": 8499,
+      "discount_pct": 81.0,
+      "saving": 6884,
+      "store": "Ajio",
+      "link": "https://ajiio.in/dJ9Rpkg",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 2821,
+      "posted_at": "2026-11-29T16:09:30+05:30"
+    },
     {
       "title": "Secret Temptation Te Amo Aqua Body Spray 150ml",
       "price": 100,
@@ -495,32 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 2766,
       "posted_at": "2026-11-28T23:22:28+05:30"
-    },
-    {
-      "title": "Quick Wipes Shoe Wipes - 80 Counts",
-      "price": 299,
-      "mrp": 499,
-      "discount_pct": 40.0,
-      "saving": 200,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DNMZ3VMF?tag=lootkabhandar-21",
-      "image": "img/2765.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2765,
-      "posted_at": "2026-11-28T23:07:09+05:30"
-    },
-    {
-      "title": "ASUS TUF A14 (2026),AMD Ryzen AI MAX+ 392 ://www.amazon.in/dp/B0GVNKM5GB?tag=lootkabhandar-219000 off Using Card",
-      "price": 249990,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GVNKM5GB?tag=lootkabhandar-21",
-      "image": "img/2764.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2764,
-      "posted_at": "2026-11-28T22:59:46+05:30"
     },
     {
       "kind": "coupon",
