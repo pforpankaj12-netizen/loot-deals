@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T20:37:59+05:30",
+  "updated_at": "2026-11-29T20:41:27+05:30",
   "deals": [
+    {
+      "title": "Don't miss this stylish companion!Wesley Premium Water-resistant Laptop Backpack Deal 🔥😍💥 Now only",
+      "price": 719,
+      "mrp": 2999,
+      "discount_pct": 76.0,
+      "saving": 2280,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0G1BSZR9D?tag=lootkabhandar-21",
+      "image": "img/2845.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 2845,
+      "posted_at": "2026-11-29T20:41:27+05:30"
+    },
+    {
+      "title": "Evaporative Air Cooler Dual Mist Fan",
+      "price": 799,
+      "mrp": 1999,
+      "discount_pct": 60.0,
+      "saving": 1200,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HJ2WLG46?tag=lootkabhandar-21",
+      "image": "img/2844.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 2844,
+      "posted_at": "2026-11-29T20:38:03+05:30"
+    },
     {
       "title": "STHIRA Guardian Bell for Bike, Classic Metal Cycle Charm, 1 Piece",
       "price": 888,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2792,
       "posted_at": "2026-11-29T12:04:37+05:30"
-    },
-    {
-      "title": "Get ready to level up your style!Safari Forge 34L Laptop Backpack Deal 🔥😍💥 Now only",
-      "price": 1419,
-      "mrp": 4499,
-      "discount_pct": 68.0,
-      "saving": 3080,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B097B4J3WD?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Electronics",
-      "telegram_msg_id": 2791,
-      "posted_at": "2026-11-29T11:38:36+05:30"
-    },
-    {
-      "title": "CUMIN CO. Enamel Cast Iron Kadai with Lid | 3L, 26 cm |10 Years Warranty | Non Toxic Heavy Bottom Kadhai for Frying | Induction & Gas Compatible | Toxin Free Coating | Green",
-      "price": 3299,
-      "mrp": 9221,
-      "discount_pct": 64.0,
-      "saving": 5922,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0G64VZZ48?tag=lootkabhandar-21",
-      "image": "img/2790.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 2790,
-      "posted_at": "2026-11-29T10:32:48+05:30"
     },
     {
       "kind": "coupon",
