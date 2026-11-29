@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T18:04:45+05:30",
+  "updated_at": "2026-11-29T18:37:06+05:30",
   "deals": [
+    {
+      "title": "Jockey IC27 Men Tactel Microfiber Elastane Stretch Solid Brief",
+      "price": 347,
+      "mrp": 599,
+      "discount_pct": 42.0,
+      "saving": 252,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0G1BBX9CW?tag=lootkabhandar-21",
+      "image": "img/2830.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2830,
+      "posted_at": "2026-11-29T18:37:06+05:30"
+    },
+    {
+      "title": "Yellow Chimes Women's Traditional White American Diamond Jewellery Set Rhodium Plated AD Necklace Set",
+      "price": 484,
+      "mrp": 4680,
+      "discount_pct": 89.0,
+      "saving": 4196,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09M3Q9G6R?tag=lootkabhandar-21",
+      "image": "img/2829.jpg",
+      "category": "Jewellery",
+      "telegram_msg_id": 2829,
+      "posted_at": "2026-11-29T18:37:01+05:30"
+    },
+    {
+      "title": "MyFitFuel Daily Protein Shake, Whey & Casein, 5 Proteins, Calcium, Ashwagandha, Vitamins, 750g, Chocolate",
+      "price": 399,
+      "mrp": 1289,
+      "discount_pct": 69.0,
+      "saving": 890,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CNR5NN69?tag=lootkabhandar-21",
+      "image": "img/2828.jpg",
+      "category": "Grocery & Food",
+      "telegram_msg_id": 2828,
+      "posted_at": "2026-11-29T18:36:56+05:30"
+    },
     {
       "title": "Dollar Bigboss Men's Solid Cotton Brief 2XL",
       "price": 277,
@@ -482,45 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 2775,
       "posted_at": "2026-11-29T08:08:10+05:30"
-    },
-    {
-      "title": "Pigeon Zoom Electric Chopper 250 ml, 30 Watt",
-      "price": 450,
-      "mrp": 1195,
-      "discount_pct": 62.0,
-      "saving": 745,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0B21P5H1R?tag=lootkabhandar-21",
-      "image": "img/2774.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2774,
-      "posted_at": "2026-11-29T08:07:37+05:30"
-    },
-    {
-      "title": "Larah by Borosil Diana Opalware Dinner Set, 33-Pieces",
-      "price": 1662,
-      "mrp": 4780,
-      "discount_pct": 65.0,
-      "saving": 3118,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B07G4F6ZHY?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Kitchen",
-      "telegram_msg_id": 2773,
-      "posted_at": "2026-11-29T08:07:14+05:30"
-    },
-    {
-      "title": "Beardo Stronghold Hair Wax | Glossy Finish | 100 gm",
-      "price": 120,
-      "mrp": 400,
-      "discount_pct": 70.0,
-      "saving": 280,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B098XR65MP?tag=lootkabhandar-21",
-      "image": "img/2772.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 2772,
-      "posted_at": "2026-11-29T08:06:59+05:30"
     },
     {
       "kind": "coupon",
