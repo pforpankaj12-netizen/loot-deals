@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T09:27:21+05:30",
+  "updated_at": "2026-11-29T09:35:22+05:30",
   "deals": [
+    {
+      "title": "Toyshine Bot Robot Pioneer | Colorful Lights & Music",
+      "price": 499,
+      "mrp": 899,
+      "discount_pct": 44.0,
+      "saving": 400,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B082BCYZTD?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 2785,
+      "posted_at": "2026-11-29T09:35:22+05:30"
+    },
     {
       "title": "Everyuth Naturals Body Lotion 500ml at .",
       "price": 156,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2736,
       "posted_at": "2026-11-28T18:03:28+05:30"
-    },
-    {
-      "title": "STRIFF 2-in-1 Laptop and Mobile Stand, Ergonomic",
-      "price": 229,
-      "mrp": 999,
-      "discount_pct": 77.0,
-      "saving": 770,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B08PFSZ7FH?tag=lootkabhandar-21",
-      "image": "img/2735.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 2735,
-      "posted_at": "2026-11-28T18:02:51+05:30"
     },
     {
       "kind": "coupon",
