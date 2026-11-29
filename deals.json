@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T12:35:49+05:30",
+  "updated_at": "2026-11-29T13:09:22+05:30",
   "deals": [
+    {
+      "title": "Biotique Herbcolor Conditioning Hair Colour l Ammonia Free Hair Color l 9 Organic Herbal Extracts l Natural and Healthy Shine l 50g + 110ml| Darkest Brown 3N (Pack of 1)",
+      "price": 143,
+      "mrp": null,
+      "discount_pct": 62.0,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B07X6MKT5N?tag=lootkabhandar-21",
+      "image": "img/2797.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 2797,
+      "posted_at": "2026-11-29T13:09:22+05:30"
+    },
     {
       "title": "GRAB : Fytika Sea Buckthorn Juice, 300ml .Apply Coupon : https://www.amazon.in/dp/B0FBKCFSKY?tag=lootkabhandar-21",
       "price": 549,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 2748,
       "posted_at": "2026-11-28T19:46:10+05:30"
-    },
-    {
-      "title": "Grab these before they slip away!Roadster Comfort Sandals Deal 🔥😍💥 Now only",
-      "price": 539,
-      "mrp": 4499,
-      "discount_pct": 88.0,
-      "saving": 3960,
-      "store": "Myntra",
-      "link": "https://myntr.it/sFHo0dq",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 2747,
-      "posted_at": "2026-11-28T19:46:07+05:30"
     },
     {
       "kind": "coupon",
