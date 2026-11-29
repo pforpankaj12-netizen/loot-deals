@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-11-29T14:35:54+05:30",
+ "updated_at": "2026-11-29T19:36:40+05:30",
  "shorts": [
   {
    "number": 207,
@@ -49,6 +49,16 @@
  ],
  "reels": [
   {
+   "product": "The ₹360 Kurta Set You Have to See",
+   "price_text": "",
+   "youtube_id": "YzpvskWckhw",
+   "youtube_url": "https://www.youtube.com/shorts/YzpvskWckhw",
+   "instagram_url": "https://www.instagram.com/reel/DgU9lnxTvKY/",
+   "facebook_url": "https://www.facebook.com/reel/2366731193898933/",
+   "shop_url": "https://www.meesho.com/s/p/90faxe",
+   "date": "2026-11-29"
+  },
+  {
    "product": "Inside the Meesho Find: ₹396 Navy Blue Botanical Print Jumpsuit",
    "price_text": "",
    "youtube_id": "84JxAo-Oco0",
@@ -77,16 +87,6 @@
    "facebook_url": "https://www.facebook.com/reel/3738925386246757/",
    "shop_url": "https://www.meesho.com/s/p/7j8w0b",
    "date": "2026-11-28"
-  },
-  {
-   "product": "Three Kamarbands Under Rs. 260",
-   "price_text": "",
-   "youtube_id": "poOqcEnNgvM",
-   "youtube_url": "https://www.youtube.com/shorts/poOqcEnNgvM",
-   "instagram_url": "https://www.instagram.com/reel/DgPz-R3ER1S/",
-   "facebook_url": "https://www.facebook.com/reel/1520486443263169/",
-   "shop_url": "https://www.meesho.com/s/p/j1qh2w",
-   "date": "2026-11-27"
   }
  ]
 }
