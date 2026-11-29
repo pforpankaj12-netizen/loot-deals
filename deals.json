@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T09:51:37+05:30",
+  "updated_at": "2026-11-29T10:24:16+05:30",
   "deals": [
+    {
+      "title": "Microfiber Cloth 360 GSM Thick Lint-Free",
+      "price": 179,
+      "mrp": 499,
+      "discount_pct": 64.0,
+      "saving": 320,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H664V4DS?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 2788,
+      "posted_at": "2026-11-29T10:24:16+05:30"
+    },
+    {
+      "title": "Angle Gold A2 Desi Buffalo Ghee 1000ml",
+      "price": 978,
+      "mrp": 3999,
+      "discount_pct": 76.0,
+      "saving": 3021,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HSCM5FYH?tag=lootkabhandar-21",
+      "image": "img/2787.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2787,
+      "posted_at": "2026-11-29T10:24:01+05:30"
+    },
     {
       "title": "SignoraWare Shake N Shaker 600ml",
       "price": 82,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2740,
       "posted_at": "2026-11-28T18:32:12+05:30"
-    },
-    {
-      "title": "White Swan Air Fryer 4.2L | 1200W High Power Air Crisp Technology | Oil-Free Healthy Cooking | Compact Black Air Fryer for Home | Fast Cooking, Auto Shut-Off, Easy Clean Basket",
-      "price": 3399,
-      "mrp": 339900,
-      "discount_pct": 99.0,
-      "saving": 336501,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GWQQKJ46?tag=lootkabhandar-21",
-      "image": "img/2739.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2739,
-      "posted_at": "2026-11-28T18:30:21+05:30"
-    },
-    {
-      "title": "Lab Grown Diamond Earrings | 14KT Gold Plated 925 Sterling Silver | SI Clarity F-G Color | SGL Certified | Fine Jewellery | Gifts for Women & Girls",
-      "price": 3212,
-      "mrp": 6999,
-      "discount_pct": 54.0,
-      "saving": 3787,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GWGXY594?tag=lootkabhandar-21",
-      "image": "img/2738.jpg",
-      "category": "Jewellery",
-      "telegram_msg_id": 2738,
-      "posted_at": "2026-11-28T18:30:14+05:30"
     },
     {
       "kind": "coupon",
