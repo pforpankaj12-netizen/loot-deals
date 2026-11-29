@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T14:35:02+05:30",
+  "updated_at": "2026-11-29T14:37:20+05:30",
   "deals": [
+    {
+      "title": "Secret Temptation Te Amo Aqua Body Spray 150ml",
+      "price": 100,
+      "mrp": 250,
+      "discount_pct": 60.0,
+      "saving": 150,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B071ZQ2MZ1?tag=lootkabhandar-21",
+      "image": "img/2816.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2816,
+      "posted_at": "2026-11-29T14:37:20+05:30"
+    },
     {
       "title": "DLALA Tactical Bike Riding Gloves for Men Half Finger, Hard Knuckle Protection, Breathable Anti Slip Motorcycle Gloves for Boys with Adjustable Wrist Strap for Cycling, Gym & Outdoor Sports",
       "price": 349,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2764,
       "posted_at": "2026-11-28T22:59:46+05:30"
-    },
-    {
-      "title": "Microfiber Cleaning Cloth Roll 20 Pcs, Reusable & 4000 Times Washable - 10X Cheaper Than Paper, Ultra Absorbent Lint Free, Tearable Dusting Wipes for Kitchen, Glass, Car & Home Cleaning,",
-      "price": 499,
-      "mrp": 1199,
-      "discount_pct": 58.0,
-      "saving": 700,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HJNV4PTC?tag=lootkabhandar-21",
-      "image": "img/2762.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 2762,
-      "posted_at": "2026-11-28T22:51:21+05:30"
     },
     {
       "kind": "coupon",
