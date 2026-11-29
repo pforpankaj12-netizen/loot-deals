@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T20:41:27+05:30",
+  "updated_at": "2026-11-29T20:50:46+05:30",
   "deals": [
+    {
+      "title": "Loot For Needy | TCL (32 inches) Smart QLED Google TV + With ICICI/SBI CC🤩TCL (43 inches) 4K Ultra HD Smart QLED Google TV",
+      "price": 14990,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DZHNQJQW?tag=lootkabhandar-21",
+      "image": "img/2847.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 2847,
+      "posted_at": "2026-11-29T20:50:46+05:30"
+    },
+    {
+      "title": "Boldfit Walking Pad for Home Treadmill 3.5 HP",
+      "price": 7999,
+      "mrp": 32999,
+      "discount_pct": 76.0,
+      "saving": 25000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HJZVN6ZP?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 2846,
+      "posted_at": "2026-11-29T20:50:07+05:30"
+    },
     {
       "title": "Don't miss this stylish companion!Wesley Premium Water-resistant Laptop Backpack Deal 🔥😍💥 Now only",
       "price": 719,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2795,
       "posted_at": "2026-11-29T12:33:49+05:30"
-    },
-    {
-      "title": "SUPERTET PRIMARY MASTER BOOK | 3200+ One Liners | 14 Subjects, 15 Model Papers & 26 Grand Tests | Complete Theory | Adhyayan Mantra",
-      "price": 399,
-      "mrp": 999,
-      "discount_pct": 60.0,
-      "saving": 600,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/9373580272?tag=lootkabhandar-21",
-      "image": "img/2794.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2794,
-      "posted_at": "2026-11-29T12:33:44+05:30"
-    },
-    {
-      "title": "Saffola Millet Muesli with Crunchy Flavour Pops 650g",
-      "price": 225,
-      "mrp": 470,
-      "discount_pct": 52.0,
-      "saving": 245,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/s?hidden-keywords=B0GGHLBJL3+%7C+B09KV1R96H+%7C+B0H1JMCXHF+%7C+B0GGJ2TH8Z+%7C+B0HGQQL5S8+%7C+B0G1SKX4CM&ascsubtag=20261129cltdw6wyw44m&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 2792,
-      "posted_at": "2026-11-29T12:04:37+05:30"
     },
     {
       "kind": "coupon",
