@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T20:50:46+05:30",
+  "updated_at": "2026-11-29T21:14:05+05:30",
   "deals": [
+    {
+      "title": "IFB 197L 5 Star Advanced Inverter Refrigerator • Code at Checkout ➡ BFCMIFB1250• With HDFC / ICICI CC",
+      "price": 14115,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GW2YHFCX?tag=lootkabhandar-21",
+      "image": "img/2848.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 2848,
+      "posted_at": "2026-11-29T21:14:05+05:30"
+    },
     {
       "title": "Loot For Needy | TCL (32 inches) Smart QLED Google TV + With ICICI/SBI CC🤩TCL (43 inches) 4K Ultra HD Smart QLED Google TV",
       "price": 14990,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2796,
       "posted_at": "2026-11-29T12:35:49+05:30"
-    },
-    {
-      "title": "Spectrum Books A Brief History of Modern India, Latest 2026 Edition, for UPSC and Competitive Exams",
-      "price": 309,
-      "mrp": 665,
-      "discount_pct": 53.0,
-      "saving": 356,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GYNTYXMQ?tag=lootkabhandar-21",
-      "image": "img/2795.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2795,
-      "posted_at": "2026-11-29T12:33:49+05:30"
     },
     {
       "kind": "coupon",
