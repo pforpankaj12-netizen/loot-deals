@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T13:09:22+05:30",
+  "updated_at": "2026-11-29T13:16:40+05:30",
   "deals": [
+    {
+      "title": "Rat Repellent for Car Home Mouse Repellent Peppermint Oil to Protect Wires in Car, Bike & Truck Engine No Kill Only Repels Home Indoor-Outdoor Garage Rat Controller Rodents Out of Car (10)",
+      "price": 199,
+      "mrp": 699,
+      "discount_pct": 72.0,
+      "saving": 500,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/clp/B0HN4XPTMR?lv=shuf&social_share=cm_sw_r_cso_wa_apin_dp_QC99R2TEMKEB8ZJDR74Y&channelId=704&ascsubtag=20261129cluhgkzrsf16&tag=lootkabhandar-21",
+      "image": "img/2798.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 2798,
+      "posted_at": "2026-11-29T13:16:40+05:30"
+    },
     {
       "title": "Biotique Herbcolor Conditioning Hair Colour l Ammonia Free Hair Color l 9 Organic Herbal Extracts l Natural and Healthy Shine l 50g + 110ml| Darkest Brown 3N (Pack of 1)",
       "price": 143,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2749,
       "posted_at": "2026-11-28T20:27:57+05:30"
-    },
-    {
-      "title": "Don't miss out on this hair miracle!QLERIX Rosemary Water Hair Growth Spray Deal 🔥😍💥 Now only",
-      "price": 469,
-      "mrp": 3999,
-      "discount_pct": 88.0,
-      "saving": 3530,
-      "store": "Myntra",
-      "link": "https://myntr.it/DulvolL",
-      "image": null,
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 2748,
-      "posted_at": "2026-11-28T19:46:10+05:30"
     },
     {
       "kind": "coupon",
