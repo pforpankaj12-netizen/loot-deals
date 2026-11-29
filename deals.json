@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T22:24:14+05:30",
+  "updated_at": "2026-11-29T22:48:39+05:30",
   "deals": [
+    {
+      "title": "Loot : Bosch 302L, MaxFlex Convert Triple Door Refrigerator Code at Checkout ➡ BOSCH3000",
+      "price": 31066,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H9T73HJ7?tag=lootkabhandar-21",
+      "image": "img/2855.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 2855,
+      "posted_at": "2026-11-29T22:48:39+05:30"
+    },
+    {
+      "title": "Oral B Pro Health CrissCross Toothbrush Medium",
+      "price": 135,
+      "mrp": 299,
+      "discount_pct": 55.0,
+      "saving": 164,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B00U7EE7LC?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 2854,
+      "posted_at": "2026-11-29T22:48:08+05:30"
+    },
     {
       "title": "VYAKOM Microfiber Hair Towel 500 GSM Extra Thick",
       "price": 94,
@@ -495,32 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 2802,
       "posted_at": "2026-11-29T13:39:52+05:30"
-    },
-    {
-      "title": "Himalaya Dark Spot Clearing Turmeric Skin Care Combo",
-      "price": 352,
-      "mrp": 1008,
-      "discount_pct": 65.0,
-      "saving": 656,
-      "store": "Myntra",
-      "link": "https://myntr.it/XOvCIIs",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 2799,
-      "posted_at": "2026-11-29T13:38:42+05:30"
-    },
-    {
-      "title": "Rat Repellent for Car Home Mouse Repellent Peppermint Oil to Protect Wires in Car, Bike & Truck Engine No Kill Only Repels Home Indoor-Outdoor Garage Rat Controller Rodents Out of Car (10)",
-      "price": 199,
-      "mrp": 699,
-      "discount_pct": 72.0,
-      "saving": 500,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/clp/B0HN4XPTMR?lv=shuf&social_share=cm_sw_r_cso_wa_apin_dp_QC99R2TEMKEB8ZJDR74Y&channelId=704&ascsubtag=20261129cluhgkzrsf16&tag=lootkabhandar-21",
-      "image": "img/2798.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 2798,
-      "posted_at": "2026-11-29T13:16:40+05:30"
     },
     {
       "kind": "coupon",
