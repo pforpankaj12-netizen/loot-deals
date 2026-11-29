@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T20:03:07+05:30",
+  "updated_at": "2026-11-29T20:37:59+05:30",
   "deals": [
+    {
+      "title": "STHIRA Guardian Bell for Bike, Classic Metal Cycle Charm, 1 Piece",
+      "price": 888,
+      "mrp": 2699,
+      "discount_pct": 67.0,
+      "saving": 1811,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FFT7QQ2D?tag=lootkabhandar-21",
+      "image": "img/2843.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2843,
+      "posted_at": "2026-11-29T20:37:59+05:30"
+    },
     {
       "title": "Royal Series Coffee Mug Set of 2 (280ml)",
       "price": 99,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 2790,
       "posted_at": "2026-11-29T10:32:48+05:30"
-    },
-    {
-      "title": "Amazon Brand - Solimo Plastic Cloth Hanger for Wardrobe, Set of 24, Black",
-      "price": 300,
-      "mrp": 700,
-      "discount_pct": 57.0,
-      "saving": 400,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B084MS9WST?tag=lootkabhandar-21",
-      "image": "img/2789.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2789,
-      "posted_at": "2026-11-29T10:32:37+05:30"
     },
     {
       "kind": "coupon",
