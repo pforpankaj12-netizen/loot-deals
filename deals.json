@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T18:37:06+05:30",
+  "updated_at": "2026-11-29T18:43:15+05:30",
   "deals": [
+    {
+      "title": "Hisense (43 Inches) 4K Ultra HD Smart Hi-QLED TV + ▪ Hisense 55 Inch Hi-QLED MiniLED Smart TV /",
+      "price": 24740,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FJLR7CHW?tag=lootkabhandar-21",
+      "image": "img/2832.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 2832,
+      "posted_at": "2026-11-29T18:43:15+05:30"
+    },
+    {
+      "title": "Redmi Watch 5 Active, 2\" Display, Metal Body, 18 Day Battery, Bluetooth Calling, Advanced AI Noise Cancellation, Alexa, Matte Silver",
+      "price": 2899,
+      "mrp": 5999,
+      "discount_pct": 52.0,
+      "saving": 3100,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DCZWDF1S?tag=lootkabhandar-21",
+      "image": "img/2831.jpg",
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 2831,
+      "posted_at": "2026-11-29T18:40:44+05:30"
+    },
     {
       "title": "Jockey IC27 Men Tactel Microfiber Elastane Stretch Solid Brief",
       "price": 347,
@@ -495,32 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 2777,
       "posted_at": "2026-11-29T08:10:22+05:30"
-    },
-    {
-      "title": "Apply 500 coupon @ 137 https://www.amazon.in/dp/B09YYQRM39?tag=lootkabhandar-21",
-      "price": 637,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B09YYQRM39?tag=lootkabhandar-21",
-      "image": "img/2776.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2776,
-      "posted_at": "2026-11-29T08:08:42+05:30"
-    },
-    {
-      "title": "CLINIC PLUS Strength & Shine Shampoo, 650 ml",
-      "price": 388,
-      "mrp": 950,
-      "discount_pct": 59.0,
-      "saving": 562,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FXST3BBD?tag=lootkabhandar-21",
-      "image": "img/2775.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 2775,
-      "posted_at": "2026-11-29T08:08:10+05:30"
     },
     {
       "kind": "coupon",
