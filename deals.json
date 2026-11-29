@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T19:03:27+05:30",
+  "updated_at": "2026-11-29T19:12:40+05:30",
   "deals": [
+    {
+      "title": "Dollar Bigboss Men's Solid Cotton Trunk",
+      "price": 400,
+      "mrp": 1199,
+      "discount_pct": 67.0,
+      "saving": 799,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CTH4KJWL?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 2834,
+      "posted_at": "2026-11-29T19:12:40+05:30"
+    },
     {
       "title": "Grab this deal before it's gone!PUMA Sneakers Deal 🔥😍💥 Now only",
       "price": 2099,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2783,
       "posted_at": "2026-11-29T09:03:13+05:30"
-    },
-    {
-      "title": "Sugar Free Gold, 100 Sachets Pack Of 2",
-      "price": 132,
-      "mrp": 300,
-      "discount_pct": 56.0,
-      "saving": 168,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B08BD7BZBG?tag=lootkabhandar-21",
-      "image": "img/2782.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2782,
-      "posted_at": "2026-11-29T09:03:01+05:30"
     },
     {
       "kind": "coupon",
