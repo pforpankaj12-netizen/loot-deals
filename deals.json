@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T09:35:22+05:30",
+  "updated_at": "2026-11-29T09:51:37+05:30",
   "deals": [
+    {
+      "title": "SignoraWare Shake N Shaker 600ml",
+      "price": 82,
+      "mrp": 199,
+      "discount_pct": 59.0,
+      "saving": 117,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B00NFE2LIW?tag=lootkabhandar-21",
+      "image": "img/2786.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2786,
+      "posted_at": "2026-11-29T09:51:37+05:30"
+    },
     {
       "title": "Toyshine Bot Robot Pioneer | Colorful Lights & Music",
       "price": 499,
@@ -508,19 +521,6 @@
       "category": "Jewellery",
       "telegram_msg_id": 2738,
       "posted_at": "2026-11-28T18:30:14+05:30"
-    },
-    {
-      "title": "GRAB : Nippo Thor AA Long Lasting Batteries (Pack Of 10) + Coupon. (Pack of 10) : Anti-Mosquito Racquet .",
-      "price": 189,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0C73Q76TF?tag=lootkabhandar-21",
-      "image": "img/2736.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2736,
-      "posted_at": "2026-11-28T18:03:28+05:30"
     },
     {
       "kind": "coupon",
