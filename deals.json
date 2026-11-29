@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T09:03:13+05:30",
+  "updated_at": "2026-11-29T09:27:21+05:30",
   "deals": [
+    {
+      "title": "Everyuth Naturals Body Lotion 500ml at .",
+      "price": 156,
+      "mrp": null,
+      "discount_pct": 75.0,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09DD4WD7W?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 2784,
+      "posted_at": "2026-11-29T09:27:21+05:30"
+    },
     {
       "title": "CELLO Modulock Pet Storage Container Set of 6 Pcs",
       "price": 398,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 2735,
       "posted_at": "2026-11-28T18:02:51+05:30"
-    },
-    {
-      "title": "Manforce Dots 1740 Litchi Flavoured Condoms 40 pcs",
-      "price": 244,
-      "mrp": 480,
-      "discount_pct": 49.0,
-      "saving": 236,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B06Y6D59DF?tag=lootkabhandar-21",
-      "image": "img/2734.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2734,
-      "posted_at": "2026-11-28T18:02:43+05:30"
     },
     {
       "kind": "coupon",
