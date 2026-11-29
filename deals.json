@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T21:14:05+05:30",
+  "updated_at": "2026-11-29T21:25:21+05:30",
   "deals": [
+    {
+      "title": "Kids Sweatshirt for Boys and Girls",
+      "price": 99,
+      "mrp": 599,
+      "discount_pct": 83.0,
+      "saving": 500,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HT3BLST1?tag=lootkabhandar-21",
+      "image": "img/2851.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 2851,
+      "posted_at": "2026-11-29T21:25:21+05:30"
+    },
     {
       "title": "IFB 197L 5 Star Advanced Inverter Refrigerator • Code at Checkout ➡ BFCMIFB1250• With HDFC / ICICI CC",
       "price": 14115,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 2797,
       "posted_at": "2026-11-29T13:09:22+05:30"
-    },
-    {
-      "title": "GRAB : Fytika Sea Buckthorn Juice, 300ml .Apply Coupon : https://www.amazon.in/dp/B0FBKCFSKY?tag=lootkabhandar-21",
-      "price": 549,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FBKCFSKY?tag=lootkabhandar-21",
-      "image": "img/2796.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2796,
-      "posted_at": "2026-11-29T12:35:49+05:30"
     },
     {
       "kind": "coupon",
