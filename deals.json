@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T21:25:21+05:30",
+  "updated_at": "2026-11-29T22:24:14+05:30",
   "deals": [
+    {
+      "title": "VYAKOM Microfiber Hair Towel 500 GSM Extra Thick",
+      "price": 94,
+      "mrp": 299,
+      "discount_pct": 68.0,
+      "saving": 205,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09ZTX65DF?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 2853,
+      "posted_at": "2026-11-29T22:24:14+05:30"
+    },
     {
       "title": "Kids Sweatshirt for Boys and Girls",
       "price": 99,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 2798,
       "posted_at": "2026-11-29T13:16:40+05:30"
-    },
-    {
-      "title": "Biotique Herbcolor Conditioning Hair Colour l Ammonia Free Hair Color l 9 Organic Herbal Extracts l Natural and Healthy Shine l 50g + 110ml| Darkest Brown 3N (Pack of 1)",
-      "price": 143,
-      "mrp": null,
-      "discount_pct": 62.0,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B07X6MKT5N?tag=lootkabhandar-21",
-      "image": "img/2797.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 2797,
-      "posted_at": "2026-11-29T13:09:22+05:30"
     },
     {
       "kind": "coupon",
