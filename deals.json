@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T22:48:39+05:30",
+  "updated_at": "2026-11-29T23:12:26+05:30",
   "deals": [
+    {
+      "title": "Cortina Ribbed Fur Blanket Double Size",
+      "price": 899,
+      "mrp": 1999,
+      "discount_pct": 55.0,
+      "saving": 1100,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HHJDCSZW?tag=lootkabhandar-21",
+      "image": "img/2857.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2857,
+      "posted_at": "2026-11-29T23:12:26+05:30"
+    },
     {
       "title": "Loot : Bosch 302L, MaxFlex Convert Triple Door Refrigerator Code at Checkout ➡ BOSCH3000",
       "price": 31066,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2803,
       "posted_at": "2026-11-29T13:39:55+05:30"
-    },
-    {
-      "title": "Don't miss out on this incredible deal!Red Tape Women Mesh Walking Shoes Deal 🔥😍💥 Now only",
-      "price": 911,
-      "mrp": 5699,
-      "discount_pct": 84.0,
-      "saving": 4788,
-      "store": "Myntra",
-      "link": "https://myntr.it/54oi66n",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 2802,
-      "posted_at": "2026-11-29T13:39:52+05:30"
     },
     {
       "kind": "coupon",
