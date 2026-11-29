@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T16:10:00+05:30",
+  "updated_at": "2026-11-29T16:21:18+05:30",
   "deals": [
+    {
+      "title": "Philips HL7759/00 Mixer Grinder, 750W, 4 Jars",
+      "price": 2799,
+      "mrp": 6295,
+      "discount_pct": 56.0,
+      "saving": 3496,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0BSV42486?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Kitchen",
+      "telegram_msg_id": 2824,
+      "posted_at": "2026-11-29T16:21:18+05:30"
+    },
     {
       "title": "Redmi Watch Strap Candy Pink",
       "price": 99,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 2768,
       "posted_at": "2026-11-28T23:36:44+05:30"
-    },
-    {
-      "title": "Grab this deal now!Samsung Galaxy Book4 15.6\" Laptop Deal 🔥😍💥 Now only",
-      "price": 66000,
-      "mrp": 113090,
-      "discount_pct": 42.0,
-      "saving": 47090,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FMS373M7?tag=lootkabhandar-21",
-      "image": "img/2766.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 2766,
-      "posted_at": "2026-11-28T23:22:28+05:30"
     },
     {
       "kind": "coupon",
