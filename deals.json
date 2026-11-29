@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T16:36:08+05:30",
+  "updated_at": "2026-11-29T18:04:45+05:30",
   "deals": [
+    {
+      "title": "Dollar Bigboss Men's Solid Cotton Brief 2XL",
+      "price": 277,
+      "mrp": 1690,
+      "discount_pct": 84.0,
+      "saving": 1413,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CSYKLNF3?tag=lootkabhandar-21",
+      "image": "img/2827.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2827,
+      "posted_at": "2026-11-29T18:04:45+05:30"
+    },
     {
       "title": "Arduino UNO R4 WiFi - Renesas RA4M1 / ESP32-S3 - Wi-Fi, Bluetooth, USB-C, CAN, DAC, OP AMP, Qwiic Connector, 12x8 LED Matrix",
       "price": 1999,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 2772,
       "posted_at": "2026-11-29T08:06:59+05:30"
-    },
-    {
-      "title": "Men's Ethnic Kurta - Light Blue",
-      "price": 399,
-      "mrp": 2500,
-      "discount_pct": 84.0,
-      "saving": 2101,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BDFWQ6L3?tag=lootkabhandar-21",
-      "image": "img/2770.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 2770,
-      "posted_at": "2026-11-28T23:56:00+05:30"
     },
     {
       "kind": "coupon",
