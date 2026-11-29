@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T13:40:11+05:30",
+  "updated_at": "2026-11-29T13:46:55+05:30",
   "deals": [
+    {
+      "title": "Grab it before it's gone!SUPERDRY Women Athletic Relaxed Fit Crop Hoodie Deal 🔥😍💥 Now only",
+      "price": 2528,
+      "mrp": 6320,
+      "discount_pct": 60.0,
+      "saving": 3792,
+      "store": "Ajio",
+      "link": "https://ajiio.in/Mjue0Jj",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 2809,
+      "posted_at": "2026-11-29T13:46:55+05:30"
+    },
     {
       "title": "This deal is on fire!QLERIX Rosemary & Rice Water Hair Growth Spray Deal 🔥😍💥 Now just",
       "price": 404,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 2757,
       "posted_at": "2026-11-28T21:06:50+05:30"
-    },
-    {
-      "title": "boAt Airdopes Plus 311, Glass Design, ENx Tech, Fast Charge, 50 Hrs Battery, App Support, Bluetooth Earbuds, TWS Ear Buds Wireless Earphones with mic (Midnight Blue)",
-      "price": 799,
-      "mrp": 3990,
-      "discount_pct": 80.0,
-      "saving": 3191,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DZXQVXMZ?tag=lootkabhandar-21",
-      "image": "img/2756.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 2756,
-      "posted_at": "2026-11-28T20:59:44+05:30"
     },
     {
       "kind": "coupon",
