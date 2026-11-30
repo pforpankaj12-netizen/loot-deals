@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T16:43:19+05:30",
+  "updated_at": "2026-11-30T16:47:25+05:30",
   "deals": [
+    {
+      "title": "Aqua Red Talc Powder 300g x 2 - Fresh & Cool💰 ₹64 ₹398 · 83% offAqua Red Talc Powder 300g x 2 - Fresh Cologne💰 ₹70 ₹398 · 82% off🛒 Myntra🔗",
+      "price": 64,
+      "mrp": 398,
+      "discount_pct": 83.0,
+      "saving": 334,
+      "store": "Myntra",
+      "link": "https://myntr.it/2pOlrsN",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 2923,
+      "posted_at": "2026-11-30T16:47:25+05:30"
+    },
     {
       "title": "Nilkamal SLEEP Matrix Smart Remote Control King Bed, Electronic Bed Designed to Provide Customized Comfort, Anti-Snore & Zero Gravity Mode (Black & Grey, 78x72)",
       "price": 29990,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2877,
       "posted_at": "2026-11-30T08:52:20+05:30"
-    },
-    {
-      "title": "Drumstone (10 Years Warranty) Wireless Presenter R400 Remote Control Laser Pointer Pen with USB Receiver for PC Laptops Latest PowerPoint Presentation PPT Slide Changer Controller Clip Clicker",
-      "price": 999,
-      "mrp": 2999,
-      "discount_pct": 66.0,
-      "saving": 2000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CCM7XQJV?tag=lootkabhandar-21",
-      "image": "img/2873.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 2873,
-      "posted_at": "2026-11-30T08:39:24+05:30"
     },
     {
       "kind": "coupon",
