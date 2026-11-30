@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T10:07:12+05:30",
+  "updated_at": "2026-11-30T10:47:10+05:30",
   "deals": [
+    {
+      "title": "Transform your space today!Habere Minimalist Jute Pouffes Deal 🔥😍💥 Now only",
+      "price": 1866,
+      "mrp": 6663,
+      "discount_pct": 72.0,
+      "saving": 4797,
+      "store": "Ajio",
+      "link": "https://ajiio.in/LzXmM2U",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 2887,
+      "posted_at": "2026-11-30T10:47:10+05:30"
+    },
     {
       "title": "Don't miss out on this stylish backpack!Gear Quantum 3 18\" Antitheft Backpack Deal 🔥😍💥 Now only",
       "price": 1659,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 2832,
       "posted_at": "2026-11-29T18:43:15+05:30"
-    },
-    {
-      "title": "Redmi Watch 5 Active, 2\" Display, Metal Body, 18 Day Battery, Bluetooth Calling, Advanced AI Noise Cancellation, Alexa, Matte Silver",
-      "price": 2899,
-      "mrp": 5999,
-      "discount_pct": 52.0,
-      "saving": 3100,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DCZWDF1S?tag=lootkabhandar-21",
-      "image": "img/2831.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 2831,
-      "posted_at": "2026-11-29T18:40:44+05:30"
     },
     {
       "kind": "coupon",
