@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T17:14:36+05:30",
+  "updated_at": "2026-11-30T17:31:07+05:30",
   "deals": [
+    {
+      "title": "Sonata Pink Dial Analog watch For Women-NR8992PP03/NS79... ₹",
+      "price": 369,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B00F4SHC1I?tag=lootkabhandar-21",
+      "image": "img/2928.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 2928,
+      "posted_at": "2026-11-30T17:31:07+05:30"
+    },
     {
       "title": "Check for Hyderabad",
       "price": 127,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2883,
       "posted_at": "2026-11-30T10:07:12+05:30"
-    },
-    {
-      "title": "Drawer Organizers for Underwear, Socks, Bras, Ties, Undergarments, and Scarves - Closet Storage Dividers for Household Use Wardrobe Storage Box Set of 4 (Multicolor), Plastic",
-      "price": 499,
-      "mrp": 1199,
-      "discount_pct": 58.0,
-      "saving": 700,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DBVV3FYQ?tag=lootkabhandar-21",
-      "image": "img/2882.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2882,
-      "posted_at": "2026-11-30T10:05:01+05:30"
     },
     {
       "kind": "coupon",
