@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T12:41:25+05:30",
+  "updated_at": "2026-11-30T12:48:25+05:30",
   "deals": [
+    {
+      "title": "Transform your home workouts today!Boldfit Walking Pad for Home💥 Now only",
+      "price": 8999,
+      "mrp": 38999,
+      "discount_pct": 77.0,
+      "saving": 30000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HJZHYJ88?tag=lootkabhandar-21",
+      "image": "img/2900.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2900,
+      "posted_at": "2026-11-30T12:48:25+05:30"
+    },
     {
       "title": "Ching’s Secret Schezwan Instant Noodles, Desi Chinese Noodles, Vegetarian, 240g",
       "price": 37,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 2847,
       "posted_at": "2026-11-29T20:50:46+05:30"
-    },
-    {
-      "title": "Boldfit Walking Pad for Home Treadmill 3.5 HP",
-      "price": 7999,
-      "mrp": 32999,
-      "discount_pct": 76.0,
-      "saving": 25000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HJZVN6ZP?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 2846,
-      "posted_at": "2026-11-29T20:50:07+05:30"
     },
     {
       "kind": "coupon",
