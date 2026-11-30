@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T13:05:47+05:30",
+  "updated_at": "2026-11-30T13:20:14+05:30",
   "deals": [
+    {
+      "title": "Milton Sports Steel Halo 900 | DC Official Drinkware Pa... ₹",
+      "price": 224,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GTY9C2ZY?tag=lootkabhandar-21",
+      "image": "img/2902.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2902,
+      "posted_at": "2026-11-30T13:20:14+05:30"
+    },
     {
       "title": "Bethlehem Poultry 150 wats and Pig Heat Lamp, Red Infrared Bulb for Livestock and Farm Animals. 150 Watts Red Heat Lamp Bulb 1 Pack,220 v",
       "price": 50,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 2851,
       "posted_at": "2026-11-29T21:25:21+05:30"
-    },
-    {
-      "title": "IFB 197L 5 Star Advanced Inverter Refrigerator • Code at Checkout ➡ BFCMIFB1250• With HDFC / ICICI CC",
-      "price": 14115,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GW2YHFCX?tag=lootkabhandar-21",
-      "image": "img/2848.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 2848,
-      "posted_at": "2026-11-29T21:14:05+05:30"
     },
     {
       "kind": "coupon",
