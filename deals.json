@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T20:06:55+05:30",
+  "updated_at": "2026-11-30T20:17:04+05:30",
   "deals": [
+    {
+      "title": "Antina Worldwide Adjustable Skipping Rope",
+      "price": 82,
+      "mrp": 299,
+      "discount_pct": 72.0,
+      "saving": 217,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H6ZLLZLC?tag=lootkabhandar-21",
+      "image": "img/2944.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2944,
+      "posted_at": "2026-11-30T20:17:04+05:30"
+    },
+    {
+      "title": "Caprese Solid Structured Sling Bag · Caprese PU Structured Sling Bag",
+      "price": 355,
+      "mrp": 2999,
+      "discount_pct": 88.0,
+      "saving": 2644,
+      "store": "Myntra",
+      "link": "https://myntr.it/2fs6jam",
+      "image": "img/2943.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2943,
+      "posted_at": "2026-11-30T20:16:38+05:30"
+    },
     {
       "title": "Story 180GSM Single Bed AC Comforter · Story 600 GSM Single Bed Blanket",
       "price": 725,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2901,
       "posted_at": "2026-11-30T13:05:47+05:30"
-    },
-    {
-      "title": "Transform your home workouts today!Boldfit Walking Pad for Home💥 Now only",
-      "price": 8999,
-      "mrp": 38999,
-      "discount_pct": 77.0,
-      "saving": 30000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HJZHYJ88?tag=lootkabhandar-21",
-      "image": "img/2900.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2900,
-      "posted_at": "2026-11-30T12:48:25+05:30"
-    },
-    {
-      "title": "Ching’s Secret Schezwan Instant Noodles, Desi Chinese Noodles, Vegetarian, 240g",
-      "price": 37,
-      "mrp": 80,
-      "discount_pct": 53.0,
-      "saving": 43,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B00345SZ00?tag=lootkabhandar-21",
-      "image": "img/2899.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2899,
-      "posted_at": "2026-11-30T12:41:25+05:30"
     },
     {
       "kind": "coupon",
