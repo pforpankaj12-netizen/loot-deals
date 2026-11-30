@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T08:31:33+05:30",
+  "updated_at": "2026-11-30T08:39:24+05:30",
   "deals": [
+    {
+      "title": "Drumstone (10 Years Warranty) Wireless Presenter R400 Remote Control Laser Pointer Pen with USB Receiver for PC Laptops Latest PowerPoint Presentation PPT Slide Changer Controller Clip Clicker",
+      "price": 999,
+      "mrp": 2999,
+      "discount_pct": 66.0,
+      "saving": 2000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CCM7XQJV?tag=lootkabhandar-21",
+      "image": "img/2873.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 2873,
+      "posted_at": "2026-11-30T08:39:24+05:30"
+    },
+    {
+      "title": "Wisely Premium Case Cover Compatible for Garmin Forerunner 965",
+      "price": 499,
+      "mrp": 1599,
+      "discount_pct": 68.0,
+      "saving": 1100,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H8DWPQKL?tag=lootkabhandar-21",
+      "image": "img/2872.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2872,
+      "posted_at": "2026-11-30T08:38:50+05:30"
+    },
     {
       "title": "Libas Printed Cotton Night Suit",
       "price": 739,
@@ -495,32 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 2824,
       "posted_at": "2026-11-29T16:21:18+05:30"
-    },
-    {
-      "title": "Redmi Watch Strap Candy Pink",
-      "price": 99,
-      "mrp": 999,
-      "discount_pct": 90.0,
-      "saving": 900,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DG5Y5KZ1?tag=lootkabhandar-21",
-      "image": "img/2823.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 2823,
-      "posted_at": "2026-11-29T16:10:00+05:30"
-    },
-    {
-      "title": "CLARKS Genuine Leather Lace-Up Sports Shoes💰 ₹1615 ₹8499 · 81% offCLARKS Textured Derby Formal Shoes💰 ₹1800 ₹5999 · 70% off🛒 AJIO🔗",
-      "price": 1615,
-      "mrp": 8499,
-      "discount_pct": 81.0,
-      "saving": 6884,
-      "store": "Ajio",
-      "link": "https://ajiio.in/dJ9Rpkg",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 2821,
-      "posted_at": "2026-11-29T16:09:30+05:30"
     },
     {
       "kind": "coupon",
