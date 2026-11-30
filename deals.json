@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T20:46:00+05:30",
+  "updated_at": "2026-11-30T21:04:57+05:30",
   "deals": [
+    {
+      "title": "iFFALCON 75 Inches 4K UHD Smart LED Google TV",
+      "price": 69999,
+      "mrp": 139990,
+      "discount_pct": 50.0,
+      "saving": 69991,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GYD6YC2N?tag=lootkabhandar-21",
+      "image": "img/2950.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 2950,
+      "posted_at": "2026-11-30T21:04:57+05:30"
+    },
     {
       "title": "Razer Cobra Wired Gaming Mouse: 58g Lightweight - Gen-3 Switches - Chroma RGB Lighting Underglow - 8500 DPI Optical Sensor - 100% PTFE Mouse Feet - Speedflex Cable - Zenless Zone Zero Edition",
       "price": 4999,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 2907,
       "posted_at": "2026-11-30T13:48:58+05:30"
-    },
-    {
-      "title": "Grab this gorgeous bedsheet before it's gone!Raymond Home Cotton Super King Floral Bedsheet Deal 🔥😍💥 Now only",
-      "price": 998,
-      "mrp": 3299,
-      "discount_pct": 70.0,
-      "saving": 2301,
-      "store": "Flipkart",
-      "link": "https://fktr.in/lAgQE0N",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 2906,
-      "posted_at": "2026-11-30T13:48:54+05:30"
     },
     {
       "kind": "coupon",
