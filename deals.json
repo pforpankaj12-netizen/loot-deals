@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T11:53:56+05:30",
+  "updated_at": "2026-11-30T12:21:36+05:30",
   "deals": [
+    {
+      "title": "Nord 6 8/256 With Sbi 6M No Cost Emi Discount",
+      "price": 42096,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GRB3FBBB?tag=lootkabhandar-21",
+      "image": "img/2895.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2895,
+      "posted_at": "2026-11-30T12:21:36+05:30"
+    },
+    {
+      "title": "Spotzero By Milton Non-Scratch Wire Dish Cloth (Pack Of 6)",
+      "price": 53,
+      "mrp": 499,
+      "discount_pct": 89.0,
+      "saving": 446,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F9YQF74H?tag=lootkabhandar-21",
+      "image": "img/2894.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2894,
+      "posted_at": "2026-11-30T12:20:20+05:30"
+    },
     {
       "title": "MILTON Micronova Jr. Gift Set Casserole, Set of 3",
       "price": 559,
@@ -495,32 +521,6 @@
       "category": "Grocery & Food",
       "telegram_msg_id": 2842,
       "posted_at": "2026-11-29T20:03:07+05:30"
-    },
-    {
-      "title": "Upgrade your space with this amazing light!Brightstar Recessed Ceiling Light Deal 🔥😍💥 Now only",
-      "price": 433,
-      "mrp": 1500,
-      "discount_pct": 71.0,
-      "saving": 1067,
-      "store": "Flipkart",
-      "link": "https://fktr.in/PjmweUB",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 2840,
-      "posted_at": "2026-11-29T19:54:39+05:30"
-    },
-    {
-      "title": "Get ready for a stylish upgrade!Jompers Men Embroidered Straight Kurta Deal 🔥😍💥 Now only",
-      "price": 657,
-      "mrp": 3299,
-      "discount_pct": 80.0,
-      "saving": 2642,
-      "store": "Flipkart",
-      "link": "https://fktr.in/WzO6wUU",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 2839,
-      "posted_at": "2026-11-29T19:54:21+05:30"
     },
     {
       "kind": "coupon",
