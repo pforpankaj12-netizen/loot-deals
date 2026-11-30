@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T08:52:20+05:30",
+  "updated_at": "2026-11-30T09:03:21+05:30",
   "deals": [
+    {
+      "title": "Biotique Morning Nectar Lotion 120ml (Pack of 2)",
+      "price": 204,
+      "mrp": 520,
+      "discount_pct": 61.0,
+      "saving": 316,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B078LH5DWT?tag=lootkabhandar-21",
+      "image": "img/2879.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2879,
+      "posted_at": "2026-11-30T09:03:21+05:30"
+    },
+    {
+      "title": "ATTRO Oxy Motivational 1000ml Water Bottle - Time Markers & Inspirational Slogans Mentioned Encourages More Water Intake, Easy-to-Carry Handle- Set of 2 Wine, Plastic",
+      "price": 137,
+      "mrp": 399,
+      "discount_pct": 66.0,
+      "saving": 262,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DBZZDBZF?tag=lootkabhandar-21",
+      "image": "img/2878.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2878,
+      "posted_at": "2026-11-30T09:03:12+05:30"
+    },
     {
       "title": "Homerz 'Bliss Series' Net Fabric Sofa Cover",
       "price": 66,
@@ -495,32 +521,6 @@
       "category": "Grocery & Food",
       "telegram_msg_id": 2828,
       "posted_at": "2026-11-29T18:36:56+05:30"
-    },
-    {
-      "title": "Dollar Bigboss Men's Solid Cotton Brief 2XL",
-      "price": 277,
-      "mrp": 1690,
-      "discount_pct": 84.0,
-      "saving": 1413,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CSYKLNF3?tag=lootkabhandar-21",
-      "image": "img/2827.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2827,
-      "posted_at": "2026-11-29T18:04:45+05:30"
-    },
-    {
-      "title": "Arduino UNO R4 WiFi - Renesas RA4M1 / ESP32-S3 - Wi-Fi, Bluetooth, USB-C, CAN, DAC, OP AMP, Qwiic Connector, 12x8 LED Matrix",
-      "price": 1999,
-      "mrp": 199900,
-      "discount_pct": 99.0,
-      "saving": 197901,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0C8V88Z9D?tag=lootkabhandar-21",
-      "image": "img/2825.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2825,
-      "posted_at": "2026-11-29T16:36:08+05:30"
     },
     {
       "kind": "coupon",
