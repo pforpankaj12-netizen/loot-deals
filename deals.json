@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T18:18:08+05:30",
+  "updated_at": "2026-11-30T18:37:46+05:30",
   "deals": [
+    {
+      "title": "Havells Glaze 1250 Watts Steam Iron with Self Cleaning... ₹",
+      "price": 949,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FG7JPPVY?tag=lootkabhandar-21",
+      "image": "img/2932.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2932,
+      "posted_at": "2026-11-30T18:37:46+05:30"
+    },
     {
       "title": "Havells 500W Juicer Mixer Grinder 3 Stainless Steel Jars (Effective) couponRs365 off with SBI ccCollect Prime cashback",
       "price": 2701,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 2890,
       "posted_at": "2026-11-30T11:25:13+05:30"
-    },
-    {
-      "title": "Milton Felice 1000 Thermosteel Water Bottle 880 ml, 24... ₹",
-      "price": 450,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F1KKJJKR?tag=lootkabhandar-21",
-      "image": "img/2889.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2889,
-      "posted_at": "2026-11-30T11:24:38+05:30"
     },
     {
       "kind": "coupon",
