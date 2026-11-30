@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T15:01:53+05:30",
+  "updated_at": "2026-11-30T15:10:33+05:30",
   "deals": [
+    {
+      "title": "Acer 108 cm (43 inches) Ultra I Series 4K Ultra HD Smart LED Google TV (Effective) couponRs1250 off with Indian ccCollect Prime cashback",
+      "price": 20449,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FDW1R3WG?tag=lootkabhandar-21",
+      "image": "img/2915.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 2915,
+      "posted_at": "2026-11-30T15:10:33+05:30"
+    },
     {
       "title": "Power up your gadgets like never before!Zebronics EnergiSafe 10R8 Power Bank Deal 🔥😍💥 Now only",
       "price": 1499,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2866,
       "posted_at": "2026-11-30T08:02:36+05:30"
-    },
-    {
-      "title": "Puma Men's Regular Fit Polo & more from",
-      "price": 299,
-      "mrp": 525,
-      "discount_pct": 43.0,
-      "saving": 226,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/s?k=puma+clothing&i=apparel&rh=n%3A1968024031%2Cp_6%3AA1WYWER0W24N8S%2Cp_123%3A256097%2Cp_n_pct-off-with-tax%3A27060456031&s=price-asc-rank&xpid=T19N1lLSxBy01&btn_type=ss&btn_ref=srctok-23121cebc3eaaefd&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 2865,
-      "posted_at": "2026-11-30T08:02:26+05:30"
     },
     {
       "kind": "coupon",
