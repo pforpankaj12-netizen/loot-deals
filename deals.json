@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T14:52:19+05:30",
+  "updated_at": "2026-11-30T15:01:53+05:30",
   "deals": [
+    {
+      "title": "Power up your gadgets like never before!Zebronics EnergiSafe 10R8 Power Bank Deal 🔥😍💥 Now only",
+      "price": 1499,
+      "mrp": 4999,
+      "discount_pct": 70.0,
+      "saving": 3500,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HKWPZGLM?tag=lootkabhandar-21",
+      "image": "img/2914.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 2914,
+      "posted_at": "2026-11-30T15:01:53+05:30"
+    },
     {
       "title": "SignoraWare Products Starts @88.Surf All Pages : https://www.amazon.in/s?k=Signoraware&i=kitchen&rh=n%3A976442031%2Cp_123%3A340288%2Cp_6%3AAXOGFIT0PZZ7G%2Cp_n_pct-off-with-tax%3A40-&s=relevancerank&dc=&ds=v1%3Az0V2tRsjXhHuUykr4ugfi3%2BFCaJZog3y7wsn1eIFNFQ&crid=2037JN7A1MN12&qid=1784953993&rnid=2665398031&sprefix=signoraware%2Ckitchen%2C259&xpid=mX8zpl_xQFf99&btn_type=ss&btn_ref=srctok-7c67602e49a02680&tag=lootkabhandar-21",
       "price": 550,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2865,
       "posted_at": "2026-11-30T08:02:26+05:30"
-    },
-    {
-      "title": "Sony ULT Field 1 Wireless 30W Bluetooth Speaker, 12hrs... ₹",
-      "price": 6900,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CXL4FQBK?tag=lootkabhandar-21",
-      "image": "img/2864.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 2864,
-      "posted_at": "2026-11-30T08:02:15+05:30"
     },
     {
       "kind": "coupon",
