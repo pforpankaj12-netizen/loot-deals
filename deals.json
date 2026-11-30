@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T12:48:25+05:30",
+  "updated_at": "2026-11-30T13:05:47+05:30",
   "deals": [
+    {
+      "title": "Bethlehem Poultry 150 wats and Pig Heat Lamp, Red Infrared Bulb for Livestock and Farm Animals. 150 Watts Red Heat Lamp Bulb 1 Pack,220 v",
+      "price": 50,
+      "mrp": 888,
+      "discount_pct": 94.0,
+      "saving": 838,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0G62H1GQH?tag=lootkabhandar-21",
+      "image": "img/2901.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2901,
+      "posted_at": "2026-11-30T13:05:47+05:30"
+    },
     {
       "title": "Transform your home workouts today!Boldfit Walking Pad for Home💥 Now only",
       "price": 8999,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 2848,
       "posted_at": "2026-11-29T21:14:05+05:30"
-    },
-    {
-      "title": "Loot For Needy | TCL (32 inches) Smart QLED Google TV + With ICICI/SBI CC🤩TCL (43 inches) 4K Ultra HD Smart QLED Google TV",
-      "price": 14990,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DZHNQJQW?tag=lootkabhandar-21",
-      "image": "img/2847.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 2847,
-      "posted_at": "2026-11-29T20:50:46+05:30"
     },
     {
       "kind": "coupon",
