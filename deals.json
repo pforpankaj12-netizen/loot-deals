@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T11:27:13+05:30",
+  "updated_at": "2026-11-30T11:35:34+05:30",
   "deals": [
+    {
+      "title": "MILTON Prime 500 Water Bottle, 470 ml, Brown",
+      "price": 30,
+      "mrp": 799,
+      "discount_pct": 96.0,
+      "saving": 769,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0D73PGL4Q?tag=lootkabhandar-21",
+      "image": "img/2892.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2892,
+      "posted_at": "2026-11-30T11:35:34+05:30"
+    },
     {
       "title": "Milton Marvel Kool Elite 400 Insulated Water Bottle for School Kids I Food Grade, Leak Proof Flip Top Lid, Easy to Carry Loop, Insulated Thermo Sipper Bottle for Kids, 426 ml, Dark Green (Hulk Print)",
       "price": 86,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 2838,
       "posted_at": "2026-11-29T19:54:03+05:30"
-    },
-    {
-      "title": "Grab this before it's gone!Blutech Men Textured Straps Digital Watch Deal 🔥😍💥 Now only",
-      "price": 299,
-      "mrp": 2999,
-      "discount_pct": 90.0,
-      "saving": 2700,
-      "store": "Myntra",
-      "link": "https://myntr.it/ljW8K6W",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 2837,
-      "posted_at": "2026-11-29T19:54:00+05:30"
     },
     {
       "kind": "coupon",
