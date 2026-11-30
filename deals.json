@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T08:39:24+05:30",
+  "updated_at": "2026-11-30T08:52:20+05:30",
   "deals": [
+    {
+      "title": "Homerz 'Bliss Series' Net Fabric Sofa Cover",
+      "price": 66,
+      "mrp": 499,
+      "discount_pct": 87.0,
+      "saving": 433,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/clp/B0H2H2TFZR?lv=shuf&btn_type=ss&btn_ref=srctok-78e3b61097a7adc0&channelId=704&ascsubtag=20261130clqkzasb77z8&tag=lootkabhandar-21",
+      "image": "img/2877.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2877,
+      "posted_at": "2026-11-30T08:52:20+05:30"
+    },
     {
       "title": "Drumstone (10 Years Warranty) Wireless Presenter R400 Remote Control Laser Pointer Pen with USB Receiver for PC Laptops Latest PowerPoint Presentation PPT Slide Changer Controller Clip Clicker",
       "price": 999,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2825,
       "posted_at": "2026-11-29T16:36:08+05:30"
-    },
-    {
-      "title": "Philips HL7759/00 Mixer Grinder, 750W, 4 Jars",
-      "price": 2799,
-      "mrp": 6295,
-      "discount_pct": 56.0,
-      "saving": 3496,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BSV42486?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Kitchen",
-      "telegram_msg_id": 2824,
-      "posted_at": "2026-11-29T16:21:18+05:30"
     },
     {
       "kind": "coupon",
