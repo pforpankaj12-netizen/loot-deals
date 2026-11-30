@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T15:25:00+05:30",
+  "updated_at": "2026-11-30T16:07:09+05:30",
   "deals": [
+    {
+      "title": "Kenstar Jacuzzi Neo 5.5L Instant Water Heater | 3000W | White",
+      "price": 3099,
+      "mrp": 7900,
+      "discount_pct": 61.0,
+      "saving": 4801,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B07TPWV4ZZ?tag=lootkabhandar-21",
+      "image": "img/2918.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 2918,
+      "posted_at": "2026-11-30T16:07:09+05:30"
+    },
     {
       "title": "MILTON Snack Box Small Inner Steel, PU Insulated 350 ml",
       "price": 135,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2868,
       "posted_at": "2026-11-30T08:05:07+05:30"
-    },
-    {
-      "title": "Body Wash Starts : : : :",
-      "price": 355,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/s?k=Fiama+Shower+Gel&rh=n%3A1355016031&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 2867,
-      "posted_at": "2026-11-30T08:03:01+05:30"
     },
     {
       "kind": "coupon",
