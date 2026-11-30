@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T21:15:38+05:30",
+  "updated_at": "2026-11-30T22:14:26+05:30",
   "deals": [
+    {
+      "title": "Livon Keratin Shampoo at .",
+      "price": 223,
+      "mrp": null,
+      "discount_pct": 72.0,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FNN4954M?tag=lootkabhandar-21",
+      "image": "img/2954.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 2954,
+      "posted_at": "2026-11-30T22:14:26+05:30"
+    },
     {
       "title": "L'Oreal Paris Extraordinary Oil Hair Serum (100ml) @ ₹559",
       "price": 559,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 2910,
       "posted_at": "2026-11-30T14:42:25+05:30"
-    },
-    {
-      "title": "Don't miss this amazing deal!Red Tape Women Mesh Running Shoes Deal 🔥😍💥 Now only",
-      "price": 1349,
-      "mrp": 7499,
-      "discount_pct": 82.0,
-      "saving": 6150,
-      "store": "Myntra",
-      "link": "https://myntr.it/9w00bhp",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 2908,
-      "posted_at": "2026-11-30T13:49:02+05:30"
     },
     {
       "kind": "coupon",
