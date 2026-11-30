@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T16:47:25+05:30",
+  "updated_at": "2026-11-30T17:04:30+05:30",
   "deals": [
+    {
+      "title": "R3SET Natural Pain Relief Spray 30ml",
+      "price": 199,
+      "mrp": 369,
+      "discount_pct": 46.0,
+      "saving": 170,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DSKHG8F9?tag=lootkabhandar-21",
+      "image": "img/2926.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2926,
+      "posted_at": "2026-11-30T17:04:30+05:30"
+    },
+    {
+      "title": "boAt Airdopes 219, 4 Mics ENx, 40H Battery",
+      "price": 899,
+      "mrp": 3990,
+      "discount_pct": 77.0,
+      "saving": 3091,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FC2YFSN4?tag=lootkabhandar-21",
+      "image": "img/2925.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2925,
+      "posted_at": "2026-11-30T17:04:11+05:30"
+    },
+    {
+      "title": "Dennis Lingo Men's Cotton Slim Fit Casual Shirt",
+      "price": 308,
+      "mrp": 2299,
+      "discount_pct": 87.0,
+      "saving": 1991,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/s?rh=n%3A1968024031%2Cp_6%3AA1WYWER0W24N8S%2Cp_89%3ADennis_Lingo%2Cp_n_pct-off-with-tax%3A27060457031&s=price-asc-rank&i=apparel&srs=1968024031&ascsubtag=20261130clkn8e8bxq18&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 2924,
+      "posted_at": "2026-11-30T17:03:53+05:30"
+    },
     {
       "title": "Aqua Red Talc Powder 300g x 2 - Fresh & Cool💰 ₹64 ₹398 · 83% offAqua Red Talc Powder 300g x 2 - Fresh Cologne💰 ₹70 ₹398 · 82% off🛒 Myntra🔗",
       "price": 64,
@@ -482,45 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 2880,
       "posted_at": "2026-11-30T09:23:53+05:30"
-    },
-    {
-      "title": "Biotique Morning Nectar Lotion 120ml (Pack of 2)",
-      "price": 204,
-      "mrp": 520,
-      "discount_pct": 61.0,
-      "saving": 316,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B078LH5DWT?tag=lootkabhandar-21",
-      "image": "img/2879.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2879,
-      "posted_at": "2026-11-30T09:03:21+05:30"
-    },
-    {
-      "title": "ATTRO Oxy Motivational 1000ml Water Bottle - Time Markers & Inspirational Slogans Mentioned Encourages More Water Intake, Easy-to-Carry Handle- Set of 2 Wine, Plastic",
-      "price": 137,
-      "mrp": 399,
-      "discount_pct": 66.0,
-      "saving": 262,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DBZZDBZF?tag=lootkabhandar-21",
-      "image": "img/2878.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2878,
-      "posted_at": "2026-11-30T09:03:12+05:30"
-    },
-    {
-      "title": "Homerz 'Bliss Series' Net Fabric Sofa Cover",
-      "price": 66,
-      "mrp": 499,
-      "discount_pct": 87.0,
-      "saving": 433,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/clp/B0H2H2TFZR?lv=shuf&btn_type=ss&btn_ref=srctok-78e3b61097a7adc0&channelId=704&ascsubtag=20261130clqkzasb77z8&tag=lootkabhandar-21",
-      "image": "img/2877.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2877,
-      "posted_at": "2026-11-30T08:52:20+05:30"
     },
     {
       "kind": "coupon",
