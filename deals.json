@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T16:25:28+05:30",
+  "updated_at": "2026-11-30T16:43:19+05:30",
   "deals": [
+    {
+      "title": "Nilkamal SLEEP Matrix Smart Remote Control King Bed, Electronic Bed Designed to Provide Customized Comfort, Anti-Snore & Zero Gravity Mode (Black & Grey, 78x72)",
+      "price": 29990,
+      "mrp": 115000,
+      "discount_pct": 73.0,
+      "saving": 85010,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0BJKST31Z?tag=lootkabhandar-21",
+      "image": "img/2922.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2922,
+      "posted_at": "2026-11-30T16:43:19+05:30"
+    },
+    {
+      "title": "Zojirushi SM-VH95-XZ Stainless Steel Mug, 32-Ounce (.95 liter)",
+      "price": 5126,
+      "mrp": 11861,
+      "discount_pct": 56.0,
+      "saving": 6735,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FGJC3HD7?tag=lootkabhandar-21",
+      "image": "img/2921.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2921,
+      "posted_at": "2026-11-30T16:43:14+05:30"
+    },
     {
       "title": "CELLO Crystal Water Bottles Set of 6, 1000 ml Each, Blue | Food Grade, Unbreakable & Reusable Set of Bottles | Air Tight Leakproof Easy to Carry Set of Fridge PET Bottles For Kitchen, Office, Travel",
       "price": 179,
@@ -495,32 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 2873,
       "posted_at": "2026-11-30T08:39:24+05:30"
-    },
-    {
-      "title": "Wisely Premium Case Cover Compatible for Garmin Forerunner 965",
-      "price": 499,
-      "mrp": 1599,
-      "discount_pct": 68.0,
-      "saving": 1100,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H8DWPQKL?tag=lootkabhandar-21",
-      "image": "img/2872.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2872,
-      "posted_at": "2026-11-30T08:38:50+05:30"
-    },
-    {
-      "title": "Libas Printed Cotton Night Suit",
-      "price": 739,
-      "mrp": 3500,
-      "discount_pct": 79.0,
-      "saving": 2761,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FLWR7XFK?tag=lootkabhandar-21",
-      "image": "img/2871.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2871,
-      "posted_at": "2026-11-30T08:31:33+05:30"
     },
     {
       "kind": "coupon",
