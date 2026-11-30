@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T08:05:12+05:30",
+  "updated_at": "2026-11-30T08:31:33+05:30",
   "deals": [
+    {
+      "title": "Libas Printed Cotton Night Suit",
+      "price": 739,
+      "mrp": 3500,
+      "discount_pct": 79.0,
+      "saving": 2761,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FLWR7XFK?tag=lootkabhandar-21",
+      "image": "img/2871.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2871,
+      "posted_at": "2026-11-30T08:31:33+05:30"
+    },
     {
       "title": "Mobile Case Cover Starts @40.https://www.amazon.in/s?k=amazon+basics+Back+Case+Cover&s=price-asc-rank&i=electronics&ascsubtag=20261130clmzdho97rvh&tag=lootkabhandar-21",
       "price": 1399,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 2821,
       "posted_at": "2026-11-29T16:09:30+05:30"
-    },
-    {
-      "title": "Secret Temptation Te Amo Aqua Body Spray 150ml",
-      "price": 100,
-      "mrp": 250,
-      "discount_pct": 60.0,
-      "saving": 150,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B071ZQ2MZ1?tag=lootkabhandar-21",
-      "image": "img/2816.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2816,
-      "posted_at": "2026-11-29T14:37:20+05:30"
     },
     {
       "kind": "coupon",
