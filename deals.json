@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T17:31:07+05:30",
+  "updated_at": "2026-11-30T17:41:27+05:30",
   "deals": [
+    {
+      "title": "Grab this before it's gone!Safari Omega Spacious Laptop Backpack Deal 🔥😍💥 Now just",
+      "price": 709,
+      "mrp": 3396,
+      "discount_pct": 79.0,
+      "saving": 2687,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B097JH4V5G?tag=lootkabhandar-21",
+      "image": "img/2929.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 2929,
+      "posted_at": "2026-11-30T17:41:27+05:30"
+    },
     {
       "title": "Sonata Pink Dial Analog watch For Women-NR8992PP03/NS79... ₹",
       "price": 369,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2887,
       "posted_at": "2026-11-30T10:47:10+05:30"
-    },
-    {
-      "title": "Don't miss out on this stylish backpack!Gear Quantum 3 18\" Antitheft Backpack Deal 🔥😍💥 Now only",
-      "price": 1659,
-      "mrp": 5499,
-      "discount_pct": 70.0,
-      "saving": 3840,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FFB8ZBDM?tag=lootkabhandar-21",
-      "image": "img/2883.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2883,
-      "posted_at": "2026-11-30T10:07:12+05:30"
     },
     {
       "kind": "coupon",
