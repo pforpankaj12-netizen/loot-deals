@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T19:57:11+05:30",
+  "updated_at": "2026-11-30T20:06:55+05:30",
   "deals": [
+    {
+      "title": "Story 180GSM Single Bed AC Comforter · Story 600 GSM Single Bed Blanket",
+      "price": 725,
+      "mrp": 2999,
+      "discount_pct": 76.0,
+      "saving": 2274,
+      "store": "Myntra",
+      "link": "https://myntr.it/Hc6FW3c",
+      "image": "img/2942.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2942,
+      "posted_at": "2026-11-30T20:06:55+05:30"
+    },
     {
       "title": "Baby Boys' Rompers Starting @",
       "price": 189,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2899,
       "posted_at": "2026-11-30T12:41:25+05:30"
-    },
-    {
-      "title": "White Oud Luxury Attar for Unisex, Long Lasting & Non-Alcoholic, Pure Natural Roll-on Attar, Perfume for Men & Women, Suitable for Every Occasion, 12 ml",
-      "price": 120,
-      "mrp": 600,
-      "discount_pct": 80.0,
-      "saving": 480,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FXB3FDZQ?tag=lootkabhandar-21",
-      "image": "img/2898.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 2898,
-      "posted_at": "2026-11-30T12:41:10+05:30"
     },
     {
       "kind": "coupon",
