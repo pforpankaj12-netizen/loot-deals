@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T17:04:30+05:30",
+  "updated_at": "2026-11-30T17:14:36+05:30",
   "deals": [
+    {
+      "title": "Check for Hyderabad",
+      "price": 127,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0BGNXG9NW?tag=lootkabhandar-21",
+      "image": "img/2927.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2927,
+      "posted_at": "2026-11-30T17:14:36+05:30"
+    },
     {
       "title": "R3SET Natural Pain Relief Spray 30ml",
       "price": 199,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2882,
       "posted_at": "2026-11-30T10:05:01+05:30"
-    },
-    {
-      "title": "Havells Prisma 750 W 3 Jar Mixer Grinder",
-      "price": 2490,
-      "mrp": 6290,
-      "discount_pct": 60.0,
-      "saving": 3800,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FNM7XWFD?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Kitchen",
-      "telegram_msg_id": 2880,
-      "posted_at": "2026-11-30T09:23:53+05:30"
     },
     {
       "kind": "coupon",
