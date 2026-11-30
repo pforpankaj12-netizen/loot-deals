@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T22:14:26+05:30",
+  "updated_at": "2026-11-30T22:52:45+05:30",
   "deals": [
+    {
+      "title": "Puma Men's Solid Esial Outline Graphic Tee",
+      "price": 456,
+      "mrp": 1599,
+      "discount_pct": 71.0,
+      "saving": 1143,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DNNQRN2N?tag=lootkabhandar-21",
+      "image": "img/2956.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2956,
+      "posted_at": "2026-11-30T22:52:45+05:30"
+    },
     {
       "title": "Livon Keratin Shampoo at .",
       "price": 223,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2912,
       "posted_at": "2026-11-30T14:52:03+05:30"
-    },
-    {
-      "title": "Bata Men's Slip-on Fisherman Sandal",
-      "price": 279,
-      "mrp": 799,
-      "discount_pct": 65.0,
-      "saving": 520,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B07X1RNZ8C?tag=lootkabhandar-21",
-      "image": "img/2910.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 2910,
-      "posted_at": "2026-11-30T14:42:25+05:30"
     },
     {
       "kind": "coupon",
