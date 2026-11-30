@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T18:44:17+05:30",
+  "updated_at": "2026-11-30T18:53:08+05:30",
   "deals": [
+    {
+      "title": "MILTON Steel Seal 750 Airtight Container Set of 2",
+      "price": 126,
+      "mrp": 750,
+      "discount_pct": 83.0,
+      "saving": 624,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0G34Z8ZP2?tag=lootkabhandar-21",
+      "image": "img/2934.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2934,
+      "posted_at": "2026-11-30T18:53:08+05:30"
+    },
     {
       "title": "Beast Life Performance Protein Powder | 4 Kg | Chocolate | High Absorption for Muscle Growth |Smooth & Light, Easy to Digest with Ultrasorb Tech|NABL Lab Certified | 25g Protein, 5.64g BCAA | Best For Gut | Beta Glucan | Improves Immune Function",
       "price": 5090,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2892,
       "posted_at": "2026-11-30T11:35:34+05:30"
-    },
-    {
-      "title": "Milton Marvel Kool Elite 400 Insulated Water Bottle for School Kids I Food Grade, Leak Proof Flip Top Lid, Easy to Carry Loop, Insulated Thermo Sipper Bottle for Kids, 426 ml, Dark Green (Hulk Print)",
-      "price": 86,
-      "mrp": 196,
-      "discount_pct": 56.1,
-      "saving": 110,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FKY5MFPS?tag=lootkabhandar-21",
-      "image": "img/2891.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2891,
-      "posted_at": "2026-11-30T11:27:13+05:30"
     },
     {
       "kind": "coupon",
