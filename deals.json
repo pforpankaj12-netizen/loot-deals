@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T23:12:26+05:30",
+  "updated_at": "2026-11-30T06:01:10+05:30",
   "deals": [
     {
       "title": "Cortina Ribbed Fur Blanket Double Size",
@@ -844,46 +844,6 @@
     },
     {
       "kind": "coupon",
-      "title": "TataCliq — 12.5% Discount on Kotak Bank Credit Cards",
-      "discount_text": "12.5% Discount on Kotak Bank Credit Cards",
-      "coupon_code": "TCFKOTAK",
-      "store": "TataCliq",
-      "link": "https://track.vcommission.com/click?campaign_id=10240&pub_id=133699",
-      "price": null,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "image": null,
-      "category": "Coupons",
-      "telegram_msg_id": null,
-      "marked_over": false,
-      "posted_at": "2026-11-18T17:11:10Z",
-      "dedup_key": "10240:coupons:TCFKOTAK",
-      "valid_till": "2026-11-30T00:00:00.000Z",
-      "campaign_id": 10240
-    },
-    {
-      "kind": "coupon",
-      "title": "TataCliq — Get Extra 12% OFF Minimum Purchase: ₹1,699",
-      "discount_text": "Get Extra 12% OFF Minimum Purchase: ₹1,699",
-      "coupon_code": "STEPUP12",
-      "store": "TataCliq",
-      "link": "https://track.vcommission.com/click?campaign_id=10240&pub_id=133699",
-      "price": null,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "image": null,
-      "category": "Coupons",
-      "telegram_msg_id": null,
-      "marked_over": false,
-      "posted_at": "2026-11-18T17:11:10Z",
-      "dedup_key": "10240:coupons:STEPUP12",
-      "valid_till": "2026-11-30T00:00:00.000Z",
-      "campaign_id": 10240
-    },
-    {
-      "kind": "coupon",
       "title": "TataCliq — RBL Bank Credit Card — 12.5% Off",
       "discount_text": "RBL Bank Credit Card — 12.5% Off",
       "coupon_code": "RBLTCF",
@@ -1060,26 +1020,6 @@
       "posted_at": "2026-11-18T17:11:10Z",
       "dedup_key": "10240:coupons:AUTCF",
       "valid_till": "2026-12-31T00:00:00.000Z",
-      "campaign_id": 10240
-    },
-    {
-      "kind": "coupon",
-      "title": "TataCliq — Get 12.5% Instant Discount on American Express Credit Cards",
-      "discount_text": "Get 12.5% Instant Discount on American Express Credit Cards",
-      "coupon_code": "AMEXTCF1010",
-      "store": "TataCliq",
-      "link": "https://track.vcommission.com/click?campaign_id=10240&pub_id=133699",
-      "price": null,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "image": null,
-      "category": "Coupons",
-      "telegram_msg_id": null,
-      "marked_over": false,
-      "posted_at": "2026-11-18T17:11:10Z",
-      "dedup_key": "10240:coupons:AMEXTCF1010",
-      "valid_till": "2026-11-30T00:00:00.000Z",
       "campaign_id": 10240
     }
   ]
