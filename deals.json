@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T11:35:34+05:30",
+  "updated_at": "2026-11-30T11:53:56+05:30",
   "deals": [
+    {
+      "title": "MILTON Micronova Jr. Gift Set Casserole, Set of 3",
+      "price": 559,
+      "mrp": 2999,
+      "discount_pct": 81.0,
+      "saving": 2440,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GMHGT7H3?tag=lootkabhandar-21",
+      "image": "img/2893.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2893,
+      "posted_at": "2026-11-30T11:53:56+05:30"
+    },
     {
       "title": "MILTON Prime 500 Water Bottle, 470 ml, Brown",
       "price": 30,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 2839,
       "posted_at": "2026-11-29T19:54:21+05:30"
-    },
-    {
-      "title": "Grab it before it’s gone!GUESS Women Analogue Watch with Metallic Strap Deal 🔥😍💥 Now only",
-      "price": 10447,
-      "mrp": 18995,
-      "discount_pct": 45.0,
-      "saving": 8548,
-      "store": "Ajio",
-      "link": "https://ajiio.in/35wlqwn",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 2838,
-      "posted_at": "2026-11-29T19:54:03+05:30"
     },
     {
       "kind": "coupon",
