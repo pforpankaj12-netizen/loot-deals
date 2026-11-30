@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T22:52:45+05:30",
+  "updated_at": "2026-11-30T23:02:54+05:30",
   "deals": [
+    {
+      "title": "PATPAT Pop Up Tent House for Kids, Foldable Blue",
+      "price": 299,
+      "mrp": 2299,
+      "discount_pct": 87.0,
+      "saving": 2000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FPCZHNVW?tag=lootkabhandar-21",
+      "image": "img/2957.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2957,
+      "posted_at": "2026-11-30T23:02:54+05:30"
+    },
     {
       "title": "Puma Men's Solid Esial Outline Graphic Tee",
       "price": 456,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 2913,
       "posted_at": "2026-11-30T14:52:19+05:30"
-    },
-    {
-      "title": "Baby Jumpsuit Starts ://www.amazon.in/s?rh=n%3A1953159031%2Cp_6%3AA1WYWER0W24N8S%2Cp_4%3ABABYGO%2Cp_n_pct-off-with-tax%3A75-&s=price-asc-rank&btn_type=ss&btn_ref=srctok-184741d8cfd50fc1&ascsubtag=20261130cljb2dy6hemr&tag=lootkabhandar-21",
-      "price": 396,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/s?rh=n%3A1953159031%2Cp_6%3AA1WYWER0W24N8S%2Cp_4%3ABABYGO%2Cp_n_pct-off-with-tax%3A75-&s=price-asc-rank&btn_type=ss&btn_ref=srctok-184741d8cfd50fc1&ascsubtag=20261130cljb2dy6hemr&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 2912,
-      "posted_at": "2026-11-30T14:52:03+05:30"
     },
     {
       "kind": "coupon",
