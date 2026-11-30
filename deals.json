@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T16:16:58+05:30",
+  "updated_at": "2026-11-30T16:25:28+05:30",
   "deals": [
+    {
+      "title": "CELLO Crystal Water Bottles Set of 6, 1000 ml Each, Blue | Food Grade, Unbreakable & Reusable Set of Bottles | Air Tight Leakproof Easy to Carry Set of Fridge PET Bottles For Kitchen, Office, Travel",
+      "price": 179,
+      "mrp": 499,
+      "discount_pct": 64.0,
+      "saving": 320,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B01BYBTRAM?tag=lootkabhandar-21",
+      "image": "img/2920.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 2920,
+      "posted_at": "2026-11-30T16:25:28+05:30"
+    },
     {
       "title": "Grab this deal before it's gone!Round Toe Slip-On Formal Loafers Deal 🔥😍💥 Now just",
       "price": 617,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2871,
       "posted_at": "2026-11-30T08:31:33+05:30"
-    },
-    {
-      "title": "Mobile Case Cover Starts @40.https://www.amazon.in/s?k=amazon+basics+Back+Case+Cover&s=price-asc-rank&i=electronics&ascsubtag=20261130clmzdho97rvh&tag=lootkabhandar-21",
-      "price": 1399,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/s?k=amazon+basics+Back+Case+Cover&s=price-asc-rank&i=electronics&ascsubtag=20261130clmzdho97rvh&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 2869,
-      "posted_at": "2026-11-30T08:05:12+05:30"
     },
     {
       "kind": "coupon",
