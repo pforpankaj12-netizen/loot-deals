@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T15:10:33+05:30",
+  "updated_at": "2026-11-30T15:25:00+05:30",
   "deals": [
+    {
+      "title": "MILTON Snack Box Small Inner Steel, PU Insulated 350 ml",
+      "price": 135,
+      "mrp": 385,
+      "discount_pct": 65.0,
+      "saving": 250,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F6V8VQQN?tag=lootkabhandar-21",
+      "image": "img/2916.jpg",
+      "category": "Grocery & Food",
+      "telegram_msg_id": 2916,
+      "posted_at": "2026-11-30T15:25:00+05:30"
+    },
     {
       "title": "Acer 108 cm (43 inches) Ultra I Series 4K Ultra HD Smart LED Google TV (Effective) couponRs1250 off with Indian ccCollect Prime cashback",
       "price": 20449,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 2867,
       "posted_at": "2026-11-30T08:03:01+05:30"
-    },
-    {
-      "title": "POPWINGS Casual Printed Puff Sleeves Round Neck Top for... & more from",
-      "price": 103,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/s?k=POPWINGS+clothing&rh=p_123%3A465846%2Cp_6%3AA1WYWER0W24N8S&s=price-asc-rank&btn_type=ss&btn_ref=srctok-0c2eab4ce1ba2389&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 2866,
-      "posted_at": "2026-11-30T08:02:36+05:30"
     },
     {
       "kind": "coupon",
