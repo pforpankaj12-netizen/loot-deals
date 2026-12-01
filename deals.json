@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T14:23:55+05:30",
+  "updated_at": "2026-12-01T14:43:04+05:30",
   "deals": [
+    {
+      "title": "Grab it before it's gone!Red Tape Colourblocked Ergonomic Backpack Deal 🔥😍💥 Now only",
+      "price": 769,
+      "mrp": 6999,
+      "discount_pct": 89.0,
+      "saving": 6230,
+      "store": "Myntra",
+      "link": "https://myntr.it/zjqQbc0",
+      "image": "img/3021.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3021,
+      "posted_at": "2026-12-01T14:43:04+05:30"
+    },
+    {
+      "title": "GEONIX Wired USB Mouse for Windows",
+      "price": 89,
+      "mrp": 499,
+      "discount_pct": 82.0,
+      "saving": 410,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CQTJLC78?tag=lootkabhandar-21",
+      "image": "img/3020.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 3020,
+      "posted_at": "2026-12-01T14:40:24+05:30"
+    },
     {
       "title": "HRX by Hrithik Roshan Men Printed Air Max Trunks💰 ₹179 ₹999 · 82% off🛒 Myntra🔗",
       "price": 179,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2968,
       "posted_at": "2026-12-01T08:12:10+05:30"
-    },
-    {
-      "title": "LuvLap Milky Soft Baby Shampoo - 400ml, Tear Free Formu... ₹",
-      "price": 39,
-      "mrp": 157,
-      "discount_pct": 75.0,
-      "saving": 117,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FGJS4MCR?tag=lootkabhandar-21",
-      "image": "img/2967.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 2967,
-      "posted_at": "2026-12-01T08:08:48+05:30"
-    },
-    {
-      "title": "Dabur Dant Rakshak Ayurvedic Toothpaste - 700g (175g x 4) for",
-      "price": 109,
-      "mrp": 156,
-      "discount_pct": 30.1,
-      "saving": 47,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F8Q5GVPK?tag=lootkabhandar-21",
-      "image": "img/2966.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 2966,
-      "posted_at": "2026-12-01T08:06:48+05:30"
     },
     {
       "kind": "coupon",
