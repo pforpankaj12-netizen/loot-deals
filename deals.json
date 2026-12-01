@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T14:51:01+05:30",
+  "updated_at": "2026-12-01T15:43:25+05:30",
   "deals": [
+    {
+      "title": "Pink Non-Slip Socks (Pack of 2)",
+      "price": 199,
+      "mrp": 497,
+      "discount_pct": 60.0,
+      "saving": 298,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/clp/B0HQNX14WJ?lv=shuf&social_share=cm_sw_r_cso_cp_apan_dp_ss_FB2MMPT78MVGM1YRNPP9&channelId=704&ascsubtag=20261201cl3d8pzxvrao&tag=lootkabhandar-21",
+      "image": "img/3027.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3027,
+      "posted_at": "2026-12-01T15:43:25+05:30"
+    },
+    {
+      "title": "WildHorn Sling Crossbody Bag for Men",
+      "price": 699,
+      "mrp": 2999,
+      "discount_pct": 77.0,
+      "saving": 2300,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CSDVP4HW?tag=lootkabhandar-21",
+      "image": "img/3026.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3026,
+      "posted_at": "2026-12-01T15:43:15+05:30"
+    },
     {
       "title": "Durex Condoms, Extra Time - 10 Count",
       "price": 171,
@@ -495,32 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 2976,
       "posted_at": "2026-12-01T08:47:14+05:30"
-    },
-    {
-      "title": "Hamilton Beach Commercial Deluxe 1-Cup Coffee Maker, Black/Stainless Steel, 3 Minute Brew Time, Auto Shut-Off, Coffee Pod Coffee Maker, cUL Certified, HDC200S-CA",
-      "price": 8244,
-      "mrp": 103055,
-      "discount_pct": 92.0,
-      "saving": 94811,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DHT1PPX7?tag=lootkabhandar-21",
-      "image": "img/2975.jpg",
-      "category": "Grocery & Food",
-      "telegram_msg_id": 2975,
-      "posted_at": "2026-12-01T08:47:06+05:30"
-    },
-    {
-      "title": "Olay Regenerist Retinol 24 Night Cream 50g",
-      "price": 704,
-      "mrp": 1999,
-      "discount_pct": 65.0,
-      "saving": 1295,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B08698TW6X?tag=lootkabhandar-21",
-      "image": "img/2974.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 2974,
-      "posted_at": "2026-12-01T08:46:54+05:30"
     },
     {
       "kind": "coupon",
