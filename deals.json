@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T11:57:31+05:30",
+  "updated_at": "2026-12-01T12:17:22+05:30",
   "deals": [
+    {
+      "title": "WildHorn Genuine Leather Laptop Backpack",
+      "price": 2969,
+      "mrp": 15999,
+      "discount_pct": 81.0,
+      "saving": 13030,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FHKRVSSG?tag=lootkabhandar-21",
+      "image": "img/2997.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 2997,
+      "posted_at": "2026-12-01T12:17:22+05:30"
+    },
     {
       "title": "WildHorn Genuine Leather Office Bag for Men at .",
       "price": 362,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2945,
       "posted_at": "2026-11-30T20:45:17+05:30"
-    },
-    {
-      "title": "Antina Worldwide Adjustable Skipping Rope",
-      "price": 82,
-      "mrp": 299,
-      "discount_pct": 72.0,
-      "saving": 217,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H6ZLLZLC?tag=lootkabhandar-21",
-      "image": "img/2944.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2944,
-      "posted_at": "2026-11-30T20:17:04+05:30"
     },
     {
       "kind": "coupon",
