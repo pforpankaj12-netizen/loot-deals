@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T19:03:24+05:30",
+  "updated_at": "2026-12-01T19:20:50+05:30",
   "deals": [
+    {
+      "title": "Amazon Now Loot :Chennai :₹133 : : : : ₹84 : : :₹49 :",
+      "price": 84,
+      "mrp": 133,
+      "discount_pct": 36.8,
+      "saving": 49,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B00VHSU69O?tag=lootkabhandar-21",
+      "image": "img/3051.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3051,
+      "posted_at": "2026-12-01T19:20:50+05:30"
+    },
+    {
+      "title": "Rupa Jon Half Sleeves Vest for Men, Pack of 3",
+      "price": 225,
+      "mrp": 1250,
+      "discount_pct": 82.0,
+      "saving": 1025,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B01N286YMM?tag=lootkabhandar-21",
+      "image": "img/3050.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3050,
+      "posted_at": "2026-12-01T19:17:48+05:30"
+    },
     {
       "title": "Engage Brazilian Maracuja Wine Eau De Parfum 50ml",
       "price": 157,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2999,
       "posted_at": "2026-12-01T12:49:31+05:30"
-    },
-    {
-      "title": "Wild Stone Hydra Energy Perfume 50ml",
-      "price": 199,
-      "mrp": 499,
-      "discount_pct": 60.0,
-      "saving": 300,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B08TGZX73K?tag=lootkabhandar-21",
-      "image": "img/2998.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 2998,
-      "posted_at": "2026-12-01T12:35:26+05:30"
-    },
-    {
-      "title": "WildHorn Genuine Leather Laptop Backpack",
-      "price": 2969,
-      "mrp": 15999,
-      "discount_pct": 81.0,
-      "saving": 13030,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FHKRVSSG?tag=lootkabhandar-21",
-      "image": "img/2997.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 2997,
-      "posted_at": "2026-12-01T12:17:22+05:30"
     },
     {
       "kind": "coupon",
