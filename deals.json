@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T21:16:48+05:30",
+  "updated_at": "2026-12-01T21:29:48+05:30",
   "deals": [
+    {
+      "title": "7 Running Horses Wooden Key Holder with Om Symbol, 8.5x5.5 in",
+      "price": 94,
+      "mrp": 499,
+      "discount_pct": 81.0,
+      "saving": 405,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HSY717HF?tag=lootkabhandar-21",
+      "image": "img/3067.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3067,
+      "posted_at": "2026-12-01T21:29:48+05:30"
+    },
     {
       "title": "MarwarBites Mixed Dry Fruits 1000 gm",
       "price": 429,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 3020,
       "posted_at": "2026-12-01T14:40:24+05:30"
-    },
-    {
-      "title": "HRX by Hrithik Roshan Men Printed Air Max Trunks💰 ₹179 ₹999 · 82% off🛒 Myntra🔗",
-      "price": 179,
-      "mrp": null,
-      "discount_pct": 82.0,
-      "saving": null,
-      "store": "Myntra",
-      "link": "https://myntr.it/4uCUpnf",
-      "image": "img/3019.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3019,
-      "posted_at": "2026-12-01T14:23:55+05:30"
     },
     {
       "kind": "coupon",
