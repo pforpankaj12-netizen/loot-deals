@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T20:56:22+05:30",
+  "updated_at": "2026-12-01T21:04:29+05:30",
   "deals": [
+    {
+      "title": "MILTON Oscar 1000 Pet Water Bottle, Set of 6, 1 Litre, Red",
+      "price": 199,
+      "mrp": 540,
+      "discount_pct": 63.0,
+      "saving": 341,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B077SPF7WC?tag=lootkabhandar-21",
+      "image": "img/3065.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3065,
+      "posted_at": "2026-12-01T21:04:29+05:30"
+    },
     {
       "title": "Symbol Premium Women's Collared Top | Regular Fit | Desk-to-Dinner (Available in Plus Sizes)",
       "price": 469,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3018,
       "posted_at": "2026-12-01T14:09:42+05:30"
-    },
-    {
-      "title": "Tupperware SS Bowl 1L (Set of 1) Stackable",
-      "price": 199,
-      "mrp": 499,
-      "discount_pct": 60.0,
-      "saving": 300,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HLPF8QZX?tag=lootkabhandar-21",
-      "image": "img/3017.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3017,
-      "posted_at": "2026-12-01T14:07:55+05:30"
     },
     {
       "kind": "coupon",
