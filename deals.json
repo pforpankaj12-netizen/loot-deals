@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T15:43:25+05:30",
+  "updated_at": "2026-12-01T16:17:13+05:30",
   "deals": [
+    {
+      "title": "New smartwatch alert!Noise ColorFit Pulse Air Smartwatch Deal 🔥😍💥 Now only",
+      "price": 1399,
+      "mrp": 4999,
+      "discount_pct": 72.0,
+      "saving": 3600,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H3BNC2YB?tag=lootkabhandar-21",
+      "image": "img/3028.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 3028,
+      "posted_at": "2026-12-01T16:17:13+05:30"
+    },
     {
       "title": "Pink Non-Slip Socks (Pack of 2)",
       "price": 199,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 2980,
       "posted_at": "2026-12-01T08:52:32+05:30"
-    },
-    {
-      "title": "Type C Wired Earphones MFi Certified | Chrompods | Electoplated Silver Chrome Wired Headphones Earbuds",
-      "price": 699,
-      "mrp": 1999,
-      "discount_pct": 65.0,
-      "saving": 1300,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HDL1SG4V?tag=lootkabhandar-21",
-      "image": "img/2976.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 2976,
-      "posted_at": "2026-12-01T08:47:14+05:30"
     },
     {
       "kind": "coupon",
