@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T22:21:30+05:30",
+  "updated_at": "2026-12-01T22:44:44+05:30",
   "deals": [
+    {
+      "title": "Brand - Symbol Men's Polyester Color Block Activ... & more from",
+      "price": 329,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/s?i=fashion&srs=91813315031&rh=n%3A6648217031%2Cn%3A91813315031%2Cn%3A7459781031%2Cp_85%3A10440599031&s=price-asc-rank&btn_ref=srctok-2fe4e534a419234a&btn_type=ss&ref_=btn_assoc_p-other_o-1_srctok-2fe4e534a419234a_ht-t&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 3070,
+      "posted_at": "2026-12-01T22:44:44+05:30"
+    },
     {
       "title": "Comforter Double Bed 180 GSM 220x250 CM, Ocean Green",
       "price": 699,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3023,
       "posted_at": "2026-12-01T14:50:51+05:30"
-    },
-    {
-      "title": "Google 45W USB-C Power Charger",
-      "price": 999,
-      "mrp": 3499,
-      "discount_pct": 71.0,
-      "saving": 2500,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DTJ9JMN8?tag=lootkabhandar-21",
-      "image": "img/3022.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3022,
-      "posted_at": "2026-12-01T14:50:42+05:30"
     },
     {
       "kind": "coupon",
