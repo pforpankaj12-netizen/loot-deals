@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T13:54:23+05:30",
+  "updated_at": "2026-12-01T14:09:42+05:30",
   "deals": [
+    {
+      "title": "Karachi Bakery Fruit Cake 200gm at .",
+      "price": 112,
+      "mrp": null,
+      "discount_pct": 53.0,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CCS5L9NZ?tag=lootkabhandar-21",
+      "image": "img/3018.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3018,
+      "posted_at": "2026-12-01T14:09:42+05:30"
+    },
+    {
+      "title": "Tupperware SS Bowl 1L (Set of 1) Stackable",
+      "price": 199,
+      "mrp": 499,
+      "discount_pct": 60.0,
+      "saving": 300,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HLPF8QZX?tag=lootkabhandar-21",
+      "image": "img/3017.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3017,
+      "posted_at": "2026-12-01T14:07:55+05:30"
+    },
     {
       "title": "Limited-time deal you can't miss!AfroJack Women Comfort Sandals Deal 🔥😍💥 Now only",
       "price": 634,
@@ -495,32 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 2965,
       "posted_at": "2026-12-01T08:05:28+05:30"
-    },
-    {
-      "title": "RENEE Fearless Eyeshadow Palettes – Metallic 12gm, Vibrant Shades, Long Lasting, Non Creasing, Easy-to-blend & Build Up For Eye-catching Transition From An Office To Glamorous Smoky Eye",
-      "price": 134,
-      "mrp": 425,
-      "discount_pct": 68.5,
-      "saving": 291,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0C7VN456P?tag=lootkabhandar-21",
-      "image": "img/2964.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2964,
-      "posted_at": "2026-12-01T08:02:22+05:30"
-    },
-    {
-      "title": "Himalaya Healthy PET Food Adult Dogs 10Kg",
-      "price": 138,
-      "mrp": 450,
-      "discount_pct": 69.0,
-      "saving": 312,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B08QG18GGV?tag=lootkabhandar-21",
-      "image": "img/2963.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2963,
-      "posted_at": "2026-12-01T08:00:52+05:30"
     },
     {
       "kind": "coupon",
