@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T23:06:25+05:30",
+  "updated_at": "2026-12-01T23:18:40+05:30",
   "deals": [
+    {
+      "title": "Brand - Solimo Glass Bottle 500 ml (Pack of 4)",
+      "price": 211,
+      "mrp": 699,
+      "discount_pct": 70.0,
+      "saving": 488,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0B74XRPT4?tag=lootkabhandar-21",
+      "image": "img/3073.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3073,
+      "posted_at": "2026-12-01T23:18:40+05:30"
+    },
+    {
+      "title": "boAt Rockerz 113, 40 Hours Battery, Dual Pair, Fast Charge, ENx Technology, App Support, Magnetic Buds, Bluetooth Neckband, Wireless in Ear Earphones with Mic (Active Black)",
+      "price": 899,
+      "mrp": 2490,
+      "discount_pct": 64.0,
+      "saving": 1591,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F7Y54PJX?tag=lootkabhandar-21",
+      "image": "img/3072.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3072,
+      "posted_at": "2026-12-01T23:18:26+05:30"
+    },
     {
       "title": "CADLEC HeatPrime 2000W Electric Room Heater",
       "price": 899,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3027,
       "posted_at": "2026-12-01T15:43:25+05:30"
-    },
-    {
-      "title": "WildHorn Sling Crossbody Bag for Men",
-      "price": 699,
-      "mrp": 2999,
-      "discount_pct": 77.0,
-      "saving": 2300,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CSDVP4HW?tag=lootkabhandar-21",
-      "image": "img/3026.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3026,
-      "posted_at": "2026-12-01T15:43:15+05:30"
-    },
-    {
-      "title": "Durex Condoms, Extra Time - 10 Count",
-      "price": 171,
-      "mrp": 324,
-      "discount_pct": 47.0,
-      "saving": 153,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B07BTZMLDS?tag=lootkabhandar-21",
-      "image": "img/3024.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3024,
-      "posted_at": "2026-12-01T14:51:01+05:30"
     },
     {
       "kind": "coupon",
