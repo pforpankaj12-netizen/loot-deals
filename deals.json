@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T21:04:29+05:30",
+  "updated_at": "2026-12-01T21:16:48+05:30",
   "deals": [
+    {
+      "title": "MarwarBites Mixed Dry Fruits 1000 gm",
+      "price": 429,
+      "mrp": 999,
+      "discount_pct": 57.0,
+      "saving": 570,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DNMHTSVR?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Grocery & Food",
+      "telegram_msg_id": 3066,
+      "posted_at": "2026-12-01T21:16:48+05:30"
+    },
     {
       "title": "MILTON Oscar 1000 Pet Water Bottle, Set of 6, 1 Litre, Red",
       "price": 199,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3019,
       "posted_at": "2026-12-01T14:23:55+05:30"
-    },
-    {
-      "title": "Karachi Bakery Fruit Cake 200gm at .",
-      "price": 112,
-      "mrp": null,
-      "discount_pct": 53.0,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CCS5L9NZ?tag=lootkabhandar-21",
-      "image": "img/3018.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3018,
-      "posted_at": "2026-12-01T14:09:42+05:30"
     },
     {
       "kind": "coupon",
