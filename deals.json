@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T08:17:01+05:30",
+  "updated_at": "2026-12-01T08:28:22+05:30",
   "deals": [
+    {
+      "title": "Streax Rose Water Face Mist 200ml",
+      "price": 154,
+      "mrp": 350,
+      "discount_pct": 56.0,
+      "saving": 196,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H4RWWT6W?tag=lootkabhandar-21",
+      "image": "img/2972.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 2972,
+      "posted_at": "2026-12-01T08:28:22+05:30"
+    },
     {
       "title": "Unmissable deal on headphones!Noise Headphones Deal 🔥😍💥 Now only",
       "price": 1599,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 2924,
       "posted_at": "2026-11-30T17:03:53+05:30"
-    },
-    {
-      "title": "Aqua Red Talc Powder 300g x 2 - Fresh & Cool💰 ₹64 ₹398 · 83% offAqua Red Talc Powder 300g x 2 - Fresh Cologne💰 ₹70 ₹398 · 82% off🛒 Myntra🔗",
-      "price": 64,
-      "mrp": 398,
-      "discount_pct": 83.0,
-      "saving": 334,
-      "store": "Myntra",
-      "link": "https://myntr.it/2pOlrsN",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 2923,
-      "posted_at": "2026-11-30T16:47:25+05:30"
     },
     {
       "kind": "coupon",
