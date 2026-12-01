@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T17:56:14+05:30",
+  "updated_at": "2026-12-01T18:19:02+05:30",
   "deals": [
+    {
+      "title": "Milton Felice 1000 Thermosteel Water Bottle 880 ml ://www.amazon.in/dp/B0F1KKJJKR?tag=lootkabhandar-21",
+      "price": 1295,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F1KKJJKR?tag=lootkabhandar-21",
+      "image": "img/3042.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3042,
+      "posted_at": "2026-12-01T18:19:02+05:30"
+    },
+    {
+      "title": "Brand - Solimo Stainless Steel Insulated Cola Bottle (1000ml)",
+      "price": 511,
+      "mrp": 1699,
+      "discount_pct": 70.0,
+      "saving": 1188,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/s?k=Solimo&rh=n%3A976442031%2Cp_n_pct-off-with-tax%3A27060457031&i=kitchen&ascsubtag=20261201cld7e83frvx4&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Kitchen",
+      "telegram_msg_id": 3041,
+      "posted_at": "2026-12-01T18:16:49+05:30"
+    },
+    {
+      "title": "bsb home Solid Double Bed Blanket",
+      "price": 499,
+      "mrp": 1499,
+      "discount_pct": 67.0,
+      "saving": 1000,
+      "store": "Myntra",
+      "link": "https://myntr.it/iCzrFeI",
+      "image": "img/3040.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3040,
+      "posted_at": "2026-12-01T18:16:08+05:30"
+    },
     {
       "title": "Bewakoof Men's Cotton Typography Oversized Fit Half Sle... & more from",
       "price": 335,
@@ -482,45 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 2991,
       "posted_at": "2026-12-01T10:48:30+05:30"
-    },
-    {
-      "title": "MCDODO CC-7492 CAR Charger, USB-C, 30W + USB-C to Lightning Cable Black",
-      "price": 899,
-      "mrp": 2499,
-      "discount_pct": 64.0,
-      "saving": 1600,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CNWP8ZFR?tag=lootkabhandar-21",
-      "image": "img/2990.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 2990,
-      "posted_at": "2026-12-01T10:48:21+05:30"
-    },
-    {
-      "title": "Imou K1 Smart Door Lock, 5-Way Unlocking, Fingerprint, OTP Remote Unlocking, PIN Code, RFID Card, Mobile App Control, Mechanical Key, 2-Year Brand Warranty",
-      "price": 8016,
-      "mrp": 29999,
-      "discount_pct": 73.0,
-      "saving": 21983,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GCZSRWQN?tag=lootkabhandar-21",
-      "image": "img/2989.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2989,
-      "posted_at": "2026-12-01T10:48:13+05:30"
-    },
-    {
-      "title": "Wonderchef Crescent Electric Kettle 1.5 Litres",
-      "price": 449,
-      "mrp": 1199,
-      "discount_pct": 63.0,
-      "saving": 750,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BM9VP9J5?tag=lootkabhandar-21",
-      "image": "img/2988.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 2988,
-      "posted_at": "2026-12-01T10:40:47+05:30"
     },
     {
       "kind": "coupon",
