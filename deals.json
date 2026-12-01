@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T20:28:06+05:30",
+  "updated_at": "2026-12-01T20:40:27+05:30",
   "deals": [
+    {
+      "title": "Aqua Red Set Of 2 Fresh & Cool Talc Powder💰 ₹39 ₹178 · 68% offGlamFam Waterproof Matte Liquid Sindoor - 5 ml💰 ₹43 ₹171 · 65% off🛒 Myntra🔗",
+      "price": 39,
+      "mrp": 178,
+      "discount_pct": 68.0,
+      "saving": 139,
+      "store": "Myntra",
+      "link": "https://myntr.it/hl4tr5X",
+      "image": "img/3060.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3060,
+      "posted_at": "2026-12-01T20:40:27+05:30"
+    },
     {
       "title": "The Indian Garage Co Checked Shirt with Patch Pocket💰 ₹420 ₹1,749 · 76% offThe Indian Garage Co Men Checked Slim Fit Shirt with Patch Pocket💰 ₹420 ₹1,749 · 76% off🛒 AJIO🔗",
       "price": 420,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3009,
       "posted_at": "2026-12-01T13:45:54+05:30"
-    },
-    {
-      "title": "Grab this fashion steal before it's gone!Valles365 Women Jacket & Pyjamas Loungewear Set Deal 🔥😍💥 Now just",
-      "price": 870,
-      "mrp": 2999,
-      "discount_pct": 71.0,
-      "saving": 2129,
-      "store": "Ajio",
-      "link": "https://ajiio.in/ugQ19RN",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3006,
-      "posted_at": "2026-12-01T13:45:43+05:30"
     },
     {
       "kind": "coupon",
