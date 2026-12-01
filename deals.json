@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T19:20:50+05:30",
+  "updated_at": "2026-12-01T19:34:56+05:30",
   "deals": [
+    {
+      "title": "Grab this before it's gone!Noise Deal 🔥😍💥 Now only",
+      "price": 1499,
+      "mrp": 6999,
+      "discount_pct": 79.0,
+      "saving": 5500,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CQRRNNS4?tag=lootkabhandar-21",
+      "image": "img/3052.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3052,
+      "posted_at": "2026-12-01T19:34:56+05:30"
+    },
     {
       "title": "Amazon Now Loot :Chennai :₹133 : : : : ₹84 : : :₹49 :",
       "price": 84,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3000,
       "posted_at": "2026-12-01T12:49:39+05:30"
-    },
-    {
-      "title": "Smart Tyre Pressure Gauge | Set of 4 Pcs | Compatible Android Auto & Carplay | Bluetooth | TPMS for Car",
-      "price": 1999,
-      "mrp": 7196,
-      "discount_pct": 72.0,
-      "saving": 5197,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HH8Z4MNG?tag=lootkabhandar-21",
-      "image": "img/2999.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2999,
-      "posted_at": "2026-12-01T12:49:31+05:30"
     },
     {
       "kind": "coupon",
