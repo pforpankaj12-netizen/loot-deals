@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T12:35:26+05:30",
+  "updated_at": "2026-12-01T12:49:39+05:30",
   "deals": [
+    {
+      "title": "CRIYALE 2-in-1 Galaxy Projector Night Light, USB Portable Starry Sky Night Light Projector for Bedroom, Mini LED Nightlight Wall Lamp for Kids & Adults, Dreamy Ceiling Decor (6-Slide)",
+      "price": 1699,
+      "mrp": 9899,
+      "discount_pct": 82.0,
+      "saving": 8200,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HHZ2PV52?tag=lootkabhandar-21",
+      "image": "img/3000.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3000,
+      "posted_at": "2026-12-01T12:49:39+05:30"
+    },
+    {
+      "title": "Smart Tyre Pressure Gauge | Set of 4 Pcs | Compatible Android Auto & Carplay | Bluetooth | TPMS for Car",
+      "price": 1999,
+      "mrp": 7196,
+      "discount_pct": 72.0,
+      "saving": 5197,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HH8Z4MNG?tag=lootkabhandar-21",
+      "image": "img/2999.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2999,
+      "posted_at": "2026-12-01T12:49:31+05:30"
+    },
     {
       "title": "Wild Stone Hydra Energy Perfume 50ml",
       "price": 199,
@@ -495,32 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 2948,
       "posted_at": "2026-11-30T20:45:43+05:30"
-    },
-    {
-      "title": "Kapa Soft Full Fabric Protective Back Case Cover for Poco X8 PRO 5G | Shockproof Slim Hard Anti Slip Back Case (Black)",
-      "price": 299,
-      "mrp": 990,
-      "discount_pct": 69.0,
-      "saving": 691,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H1M3NV7H?tag=lootkabhandar-21",
-      "image": "img/2947.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2947,
-      "posted_at": "2026-11-30T20:45:34+05:30"
-    },
-    {
-      "title": "Infinix XG03+X6873 GT Pro Gaming Kit (Black, Red Color For Android)",
-      "price": 999,
-      "mrp": 2999,
-      "discount_pct": 66.0,
-      "saving": 2000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H2B187MN?tag=lootkabhandar-21",
-      "image": "img/2946.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 2946,
-      "posted_at": "2026-11-30T20:45:26+05:30"
     },
     {
       "kind": "coupon",
