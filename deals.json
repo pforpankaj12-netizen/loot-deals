@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T23:18:40+05:30",
+  "updated_at": "2026-12-01T23:53:32+05:30",
   "deals": [
+    {
+      "title": "Everyuth Nourishing Aloe Vera & Cucumber Gel Pack of 3",
+      "price": 202,
+      "mrp": 450,
+      "discount_pct": 55.0,
+      "saving": 248,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CCJC1YNL?tag=lootkabhandar-21",
+      "image": "img/3074.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 3074,
+      "posted_at": "2026-12-01T23:53:32+05:30"
+    },
     {
       "title": "Brand - Solimo Glass Bottle 500 ml (Pack of 4)",
       "price": 211,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 3028,
       "posted_at": "2026-12-01T16:17:13+05:30"
-    },
-    {
-      "title": "Pink Non-Slip Socks (Pack of 2)",
-      "price": 199,
-      "mrp": 497,
-      "discount_pct": 60.0,
-      "saving": 298,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/clp/B0HQNX14WJ?lv=shuf&social_share=cm_sw_r_cso_cp_apan_dp_ss_FB2MMPT78MVGM1YRNPP9&channelId=704&ascsubtag=20261201cl3d8pzxvrao&tag=lootkabhandar-21",
-      "image": "img/3027.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3027,
-      "posted_at": "2026-12-01T15:43:25+05:30"
     },
     {
       "kind": "coupon",
