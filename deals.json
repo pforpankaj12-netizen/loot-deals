@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T20:14:13+05:30",
+  "updated_at": "2026-12-01T20:28:06+05:30",
   "deals": [
+    {
+      "title": "The Indian Garage Co Checked Shirt with Patch Pocket💰 ₹420 ₹1,749 · 76% offThe Indian Garage Co Men Checked Slim Fit Shirt with Patch Pocket💰 ₹420 ₹1,749 · 76% off🛒 AJIO🔗",
+      "price": 420,
+      "mrp": 1749,
+      "discount_pct": 76.0,
+      "saving": 1329,
+      "store": "Ajio",
+      "link": "https://ajiio.in/xp3ge4b",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 3059,
+      "posted_at": "2026-12-01T20:28:06+05:30"
+    },
     {
       "title": "Silicone Scar Sheets Tape Roll 1.5M | Reusable Silicone Strips for Scar Care | Surgical, C-Section, Tummy Tuck, Keloid & Acne Scars | Skin-Friendly (A1) (SKIN TONE)",
       "price": 199,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 3006,
       "posted_at": "2026-12-01T13:45:43+05:30"
-    },
-    {
-      "title": "Grab this stylish look before it's gone!HIGHLANDER Men Printed Casual Shirt Deal 🔥😍💥 Now just",
-      "price": 787,
-      "mrp": 2249,
-      "discount_pct": 65.0,
-      "saving": 1462,
-      "store": "Myntra",
-      "link": "https://myntr.it/CUqk7GM",
-      "image": "img/3005.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 3005,
-      "posted_at": "2026-12-01T13:45:40+05:30"
     },
     {
       "kind": "coupon",
