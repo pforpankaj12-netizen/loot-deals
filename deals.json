@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T10:59:30+05:30",
+  "updated_at": "2026-12-01T11:18:28+05:30",
   "deals": [
+    {
+      "title": "Set Wet Perfume for Men ICE & FIRE 100ml X 2 Packs",
+      "price": 359,
+      "mrp": 1199,
+      "discount_pct": 70.0,
+      "saving": 840,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F6D57KHJ?tag=lootkabhandar-21",
+      "image": "img/2993.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 2993,
+      "posted_at": "2026-12-01T11:18:28+05:30"
+    },
     {
       "title": "ZEBRONICS TA210U 4 in 1 Type-C to USB Hub",
       "price": 149,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2941,
       "posted_at": "2026-11-30T19:57:11+05:30"
-    },
-    {
-      "title": "Kratos Selfie Stick Tripod, 70 Inch/1.78M Extendable",
-      "price": 1999,
-      "mrp": 10999,
-      "discount_pct": 82.0,
-      "saving": 9000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/s?rh=p_78%3AB0GKY7TWXJ%257CB0GKYDX2MN%257CB0GG4FRZZZ%257CB0FWQBTQ52%257CB0F48VP7LN%257CB0GKXZQVV3%257CB0GKY568NC%257CB0FWQT2SCG%257CB0FNDKLBPL%257CB0DNN6DNMC&s=exact-aware-popularity-rank&btn_type=ss&btn_ref=srctok-5bde41a308e0b45c&ascsubtag=20261130clzf4hpbn6we&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 2940,
-      "posted_at": "2026-11-30T19:57:07+05:30"
     },
     {
       "kind": "coupon",
