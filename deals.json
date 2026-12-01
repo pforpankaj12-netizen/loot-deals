@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T22:44:44+05:30",
+  "updated_at": "2026-12-01T23:06:25+05:30",
   "deals": [
+    {
+      "title": "CADLEC HeatPrime 2000W Electric Room Heater",
+      "price": 899,
+      "mrp": 2999,
+      "discount_pct": 70.0,
+      "saving": 2100,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HPN7GZWM?tag=lootkabhandar-21",
+      "image": "img/3071.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 3071,
+      "posted_at": "2026-12-01T23:06:25+05:30"
+    },
     {
       "title": "Brand - Symbol Men's Polyester Color Block Activ... & more from",
       "price": 329,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3024,
       "posted_at": "2026-12-01T14:51:01+05:30"
-    },
-    {
-      "title": "7 Colour Changing Solar Mandala Light Outdoor Night Garden Projector",
-      "price": 399,
-      "mrp": 1499,
-      "discount_pct": 73.0,
-      "saving": 1100,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HJZL4135?tag=lootkabhandar-21",
-      "image": "img/3023.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3023,
-      "posted_at": "2026-12-01T14:50:51+05:30"
     },
     {
       "kind": "coupon",
