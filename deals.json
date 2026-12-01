@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T14:43:04+05:30",
+  "updated_at": "2026-12-01T14:51:01+05:30",
   "deals": [
+    {
+      "title": "Durex Condoms, Extra Time - 10 Count",
+      "price": 171,
+      "mrp": 324,
+      "discount_pct": 47.0,
+      "saving": 153,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B07BTZMLDS?tag=lootkabhandar-21",
+      "image": "img/3024.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3024,
+      "posted_at": "2026-12-01T14:51:01+05:30"
+    },
+    {
+      "title": "7 Colour Changing Solar Mandala Light Outdoor Night Garden Projector",
+      "price": 399,
+      "mrp": 1499,
+      "discount_pct": 73.0,
+      "saving": 1100,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HJZL4135?tag=lootkabhandar-21",
+      "image": "img/3023.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3023,
+      "posted_at": "2026-12-01T14:50:51+05:30"
+    },
+    {
+      "title": "Google 45W USB-C Power Charger",
+      "price": 999,
+      "mrp": 3499,
+      "discount_pct": 71.0,
+      "saving": 2500,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DTJ9JMN8?tag=lootkabhandar-21",
+      "image": "img/3022.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 3022,
+      "posted_at": "2026-12-01T14:50:42+05:30"
+    },
     {
       "title": "Grab it before it's gone!Red Tape Colourblocked Ergonomic Backpack Deal 🔥😍💥 Now only",
       "price": 769,
@@ -482,45 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 2974,
       "posted_at": "2026-12-01T08:46:54+05:30"
-    },
-    {
-      "title": "Streax Rose Water Face Mist 200ml",
-      "price": 154,
-      "mrp": 350,
-      "discount_pct": 56.0,
-      "saving": 196,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H4RWWT6W?tag=lootkabhandar-21",
-      "image": "img/2972.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 2972,
-      "posted_at": "2026-12-01T08:28:22+05:30"
-    },
-    {
-      "title": "Unmissable deal on headphones!Noise Headphones Deal 🔥😍💥 Now only",
-      "price": 1599,
-      "mrp": 4999,
-      "discount_pct": 68.0,
-      "saving": 3400,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FCMC8T4F?tag=lootkabhandar-21",
-      "image": "img/2970.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 2970,
-      "posted_at": "2026-12-01T08:17:01+05:30"
-    },
-    {
-      "title": "Loot : Odonil Bathroom & Toilet Air Freshener (48g x Pack of 8) at .",
-      "price": 110,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F4RHPBYK?tag=lootkabhandar-21",
-      "image": "img/2968.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2968,
-      "posted_at": "2026-12-01T08:12:10+05:30"
     },
     {
       "kind": "coupon",
