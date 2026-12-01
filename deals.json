@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T19:49:40+05:30",
+  "updated_at": "2026-12-01T20:14:13+05:30",
   "deals": [
+    {
+      "title": "Silicone Scar Sheets Tape Roll 1.5M | Reusable Silicone Strips for Scar Care | Surgical, C-Section, Tummy Tuck, Keloid & Acne Scars | Skin-Friendly (A1) (SKIN TONE)",
+      "price": 199,
+      "mrp": 499,
+      "discount_pct": 60.0,
+      "saving": 300,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H3SZH66P?tag=lootkabhandar-21",
+      "image": "img/3058.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3058,
+      "posted_at": "2026-12-01T20:14:13+05:30"
+    },
     {
       "title": "Unmissable fashion alert!HAUTE SAUCE Handheld Bag Deal 🔥😍💥 Now only",
       "price": 369,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 3005,
       "posted_at": "2026-12-01T13:45:40+05:30"
-    },
-    {
-      "title": "This stylish shirt won't last long!HIGHLANDER Men Band Collar Casual Shirt Deal 🔥😍💥 Now just",
-      "price": 674,
-      "mrp": 2499,
-      "discount_pct": 73.0,
-      "saving": 1825,
-      "store": "Myntra",
-      "link": "https://myntr.it/W5fLfi9",
-      "image": "img/3004.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 3004,
-      "posted_at": "2026-12-01T13:45:35+05:30"
     },
     {
       "kind": "coupon",
