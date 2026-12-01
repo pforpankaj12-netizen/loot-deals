@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T08:47:14+05:30",
+  "updated_at": "2026-12-01T08:52:32+05:30",
   "deals": [
+    {
+      "title": "boAt Lunar Discovery Neo, 1.39\" (3.5 cm) Round HD Display, Premium Metallic Finish, Animated Watchfaces, 100+ Sports Mode, Bluetooth Calling, Smart Watch for Men & Women (Ocean Blue)",
+      "price": 1499,
+      "mrp": 6999,
+      "discount_pct": 79.0,
+      "saving": 5500,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0G1T1WBXN?tag=lootkabhandar-21",
+      "image": "img/2980.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 2980,
+      "posted_at": "2026-12-01T08:52:32+05:30"
+    },
     {
       "title": "Type C Wired Earphones MFi Certified | Chrompods | Electoplated Silver Chrome Wired Headphones Earbuds",
       "price": 699,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 2928,
       "posted_at": "2026-11-30T17:31:07+05:30"
-    },
-    {
-      "title": "Check for Hyderabad",
-      "price": 127,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BGNXG9NW?tag=lootkabhandar-21",
-      "image": "img/2927.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2927,
-      "posted_at": "2026-11-30T17:14:36+05:30"
     },
     {
       "kind": "coupon",
