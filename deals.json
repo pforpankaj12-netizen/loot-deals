@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T16:52:41+05:30",
+  "updated_at": "2026-12-01T17:37:52+05:30",
   "deals": [
+    {
+      "title": "Gear Elevate Faux Leather 20L Anti-Theft Backpack",
+      "price": 789,
+      "mrp": 3999,
+      "discount_pct": 80.0,
+      "saving": 3210,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CHYMQN9Y?tag=lootkabhandar-21",
+      "image": "img/3037.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3037,
+      "posted_at": "2026-12-01T17:37:52+05:30"
+    },
     {
       "title": "Lee Cooper Multifunction Black Square Dial Men's Watch - LC08012.050",
       "price": 2670,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 2986,
       "posted_at": "2026-12-01T10:21:32+05:30"
-    },
-    {
-      "title": "MILTON Mini Fun Treat Super Hero Plastic Tiffin Box for Kids, 650 ml, with Inner Container, 125 ml, Light Yellow | School Lunch Box | Leak Proof | Food Grade | Easy to Carry | Easy to Clean",
-      "price": 81,
-      "mrp": 230,
-      "discount_pct": 65.0,
-      "saving": 149,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B09ZBDX3PG?tag=lootkabhandar-21",
-      "image": "img/2985.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 2985,
-      "posted_at": "2026-12-01T10:21:10+05:30"
     },
     {
       "kind": "coupon",
