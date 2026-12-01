@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T10:48:30+05:30",
+  "updated_at": "2026-12-01T10:59:30+05:30",
   "deals": [
+    {
+      "title": "ZEBRONICS TA210U 4 in 1 Type-C to USB Hub",
+      "price": 149,
+      "mrp": 899,
+      "discount_pct": 83.0,
+      "saving": 750,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F8J9K5H3?tag=lootkabhandar-21",
+      "image": "img/2992.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2992,
+      "posted_at": "2026-12-01T10:59:30+05:30"
+    },
     {
       "title": "ComfyHug Reusable Cold and Hot Gel Pack (Pack of 2) – Flexible Ice Pack for Pain Relief, Swelling, Sprains & Injuries – Freezer Cooling/Hot Water Heating Pad for Muscle Relief (4&#34; x 7&#34;)",
       "price": 110,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2940,
       "posted_at": "2026-11-30T19:57:07+05:30"
-    },
-    {
-      "title": "Don’t miss out on this trendy look!Limdo Women Embroidered Straight Kurta Suit Set with Dupatta💥 Now only",
-      "price": 1105,
-      "mrp": 4804,
-      "discount_pct": 77.0,
-      "saving": 3699,
-      "store": "Ajio",
-      "link": "https://ajiio.in/Tdlo2gd",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 2939,
-      "posted_at": "2026-11-30T19:48:22+05:30"
     },
     {
       "kind": "coupon",
