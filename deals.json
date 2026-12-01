@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T12:49:39+05:30",
+  "updated_at": "2026-12-01T13:10:31+05:30",
   "deals": [
+    {
+      "title": "Biotique Eggplex & Keratin Shampoo 25ml",
+      "price": 40,
+      "mrp": 92,
+      "discount_pct": 56.0,
+      "saving": 52,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0C5DK49NR?tag=lootkabhandar-21",
+      "image": "img/3002.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 3002,
+      "posted_at": "2026-12-01T13:10:31+05:30"
+    },
     {
       "title": "CRIYALE 2-in-1 Galaxy Projector Night Light, USB Portable Starry Sky Night Light Projector for Bedroom, Mini LED Nightlight Wall Lamp for Kids & Adults, Dreamy Ceiling Decor (6-Slide)",
       "price": 1699,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 2949,
       "posted_at": "2026-11-30T20:46:00+05:30"
-    },
-    {
-      "title": "Descale Compatiable For IFB,LG,Samsung,Whirlpool Bosh & Haier Washing Machines Front Load and Top Load, Cleaning Powder, Descaling Powder, Drum Cleaner 100g (Pack of10)",
-      "price": 690,
-      "mrp": 2300,
-      "discount_pct": 70.0,
-      "saving": 1610,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DDHTZHM6?tag=lootkabhandar-21",
-      "image": "img/2948.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 2948,
-      "posted_at": "2026-11-30T20:45:43+05:30"
     },
     {
       "kind": "coupon",
