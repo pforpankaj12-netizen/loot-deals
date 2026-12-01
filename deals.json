@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T21:29:48+05:30",
+  "updated_at": "2026-12-01T22:09:42+05:30",
   "deals": [
+    {
+      "title": "Tokyo Talkies Women's Long Sleeves High Neck Top",
+      "price": 209,
+      "mrp": 1149,
+      "discount_pct": 82.0,
+      "saving": 940,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F4G2VVKN?tag=lootkabhandar-21",
+      "image": "img/3068.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3068,
+      "posted_at": "2026-12-01T22:09:42+05:30"
+    },
     {
       "title": "7 Running Horses Wooden Key Holder with Om Symbol, 8.5x5.5 in",
       "price": 94,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3021,
       "posted_at": "2026-12-01T14:43:04+05:30"
-    },
-    {
-      "title": "GEONIX Wired USB Mouse for Windows",
-      "price": 89,
-      "mrp": 499,
-      "discount_pct": 82.0,
-      "saving": 410,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CQTJLC78?tag=lootkabhandar-21",
-      "image": "img/3020.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3020,
-      "posted_at": "2026-12-01T14:40:24+05:30"
     },
     {
       "kind": "coupon",
