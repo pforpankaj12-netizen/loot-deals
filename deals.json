@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T08:28:22+05:30",
+  "updated_at": "2026-12-01T08:47:14+05:30",
   "deals": [
+    {
+      "title": "Type C Wired Earphones MFi Certified | Chrompods | Electoplated Silver Chrome Wired Headphones Earbuds",
+      "price": 699,
+      "mrp": 1999,
+      "discount_pct": 65.0,
+      "saving": 1300,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HDL1SG4V?tag=lootkabhandar-21",
+      "image": "img/2976.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 2976,
+      "posted_at": "2026-12-01T08:47:14+05:30"
+    },
+    {
+      "title": "Hamilton Beach Commercial Deluxe 1-Cup Coffee Maker, Black/Stainless Steel, 3 Minute Brew Time, Auto Shut-Off, Coffee Pod Coffee Maker, cUL Certified, HDC200S-CA",
+      "price": 8244,
+      "mrp": 103055,
+      "discount_pct": 92.0,
+      "saving": 94811,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DHT1PPX7?tag=lootkabhandar-21",
+      "image": "img/2975.jpg",
+      "category": "Grocery & Food",
+      "telegram_msg_id": 2975,
+      "posted_at": "2026-12-01T08:47:06+05:30"
+    },
+    {
+      "title": "Olay Regenerist Retinol 24 Night Cream 50g",
+      "price": 704,
+      "mrp": 1999,
+      "discount_pct": 65.0,
+      "saving": 1295,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B08698TW6X?tag=lootkabhandar-21",
+      "image": "img/2974.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 2974,
+      "posted_at": "2026-12-01T08:46:54+05:30"
+    },
     {
       "title": "Streax Rose Water Face Mist 200ml",
       "price": 154,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2927,
       "posted_at": "2026-11-30T17:14:36+05:30"
-    },
-    {
-      "title": "R3SET Natural Pain Relief Spray 30ml",
-      "price": 199,
-      "mrp": 369,
-      "discount_pct": 46.0,
-      "saving": 170,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DSKHG8F9?tag=lootkabhandar-21",
-      "image": "img/2926.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2926,
-      "posted_at": "2026-11-30T17:04:30+05:30"
-    },
-    {
-      "title": "boAt Airdopes 219, 4 Mics ENx, 40H Battery",
-      "price": 899,
-      "mrp": 3990,
-      "discount_pct": 77.0,
-      "saving": 3091,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FC2YFSN4?tag=lootkabhandar-21",
-      "image": "img/2925.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2925,
-      "posted_at": "2026-11-30T17:04:11+05:30"
-    },
-    {
-      "title": "Dennis Lingo Men's Cotton Slim Fit Casual Shirt",
-      "price": 308,
-      "mrp": 2299,
-      "discount_pct": 87.0,
-      "saving": 1991,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/s?rh=n%3A1968024031%2Cp_6%3AA1WYWER0W24N8S%2Cp_89%3ADennis_Lingo%2Cp_n_pct-off-with-tax%3A27060457031&s=price-asc-rank&i=apparel&srs=1968024031&ascsubtag=20261130clkn8e8bxq18&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 2924,
-      "posted_at": "2026-11-30T17:03:53+05:30"
     },
     {
       "kind": "coupon",
