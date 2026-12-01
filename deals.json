@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T22:09:42+05:30",
+  "updated_at": "2026-12-01T22:21:30+05:30",
   "deals": [
+    {
+      "title": "Comforter Double Bed 180 GSM 220x250 CM, Ocean Green",
+      "price": 699,
+      "mrp": 3999,
+      "discount_pct": 83.0,
+      "saving": 3300,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HF7TC11F?tag=lootkabhandar-21",
+      "image": "img/3069.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3069,
+      "posted_at": "2026-12-01T22:21:30+05:30"
+    },
     {
       "title": "Tokyo Talkies Women's Long Sleeves High Neck Top",
       "price": 209,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 3022,
       "posted_at": "2026-12-01T14:50:42+05:30"
-    },
-    {
-      "title": "Grab it before it's gone!Red Tape Colourblocked Ergonomic Backpack Deal 🔥😍💥 Now only",
-      "price": 769,
-      "mrp": 6999,
-      "discount_pct": 89.0,
-      "saving": 6230,
-      "store": "Myntra",
-      "link": "https://myntr.it/zjqQbc0",
-      "image": "img/3021.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3021,
-      "posted_at": "2026-12-01T14:43:04+05:30"
     },
     {
       "kind": "coupon",
