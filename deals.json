@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T11:36:19+05:30",
+  "updated_at": "2026-12-01T11:57:31+05:30",
   "deals": [
+    {
+      "title": "WildHorn Genuine Leather Office Bag for Men at .",
+      "price": 362,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09Q88MV3D?tag=lootkabhandar-21",
+      "image": "img/2996.jpg",
+      "category": "Other",
+      "telegram_msg_id": 2996,
+      "posted_at": "2026-12-01T11:57:31+05:30"
+    },
+    {
+      "title": "WildHorn Genuine Leather Laptop Bag for Men | Office & Messenger Bag with Trolley Strap | Fits Up to 15.6-Inch Laptop/MacBook | Features 6 Front Pockets, Side Pockets & Spacious Compartments",
+      "price": 362,
+      "mrp": 3586,
+      "discount_pct": 89.9,
+      "saving": 3224,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09RSV7CRX?tag=lootkabhandar-21",
+      "image": "img/2995.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 2995,
+      "posted_at": "2026-12-01T11:57:06+05:30"
+    },
     {
       "title": "Yardley London Morning Dew Daily Wear Perfume 100ml",
       "price": 194,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2944,
       "posted_at": "2026-11-30T20:17:04+05:30"
-    },
-    {
-      "title": "Caprese Solid Structured Sling Bag · Caprese PU Structured Sling Bag",
-      "price": 355,
-      "mrp": 2999,
-      "discount_pct": 88.0,
-      "saving": 2644,
-      "store": "Myntra",
-      "link": "https://myntr.it/2fs6jam",
-      "image": "img/2943.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2943,
-      "posted_at": "2026-11-30T20:16:38+05:30"
-    },
-    {
-      "title": "Story 180GSM Single Bed AC Comforter · Story 600 GSM Single Bed Blanket",
-      "price": 725,
-      "mrp": 2999,
-      "discount_pct": 76.0,
-      "saving": 2274,
-      "store": "Myntra",
-      "link": "https://myntr.it/Hc6FW3c",
-      "image": "img/2942.jpg",
-      "category": "Other",
-      "telegram_msg_id": 2942,
-      "posted_at": "2026-11-30T20:06:55+05:30"
     },
     {
       "kind": "coupon",
