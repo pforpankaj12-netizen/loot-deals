@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T18:19:02+05:30",
+  "updated_at": "2026-12-01T18:32:33+05:30",
   "deals": [
+    {
+      "title": "PLANT STOREY California Almonds 500g",
+      "price": 499,
+      "mrp": 899,
+      "discount_pct": 44.0,
+      "saving": 400,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H8DBDVR9?tag=lootkabhandar-21",
+      "image": "img/3043.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3043,
+      "posted_at": "2026-12-01T18:32:33+05:30"
+    },
     {
       "title": "Milton Felice 1000 Thermosteel Water Bottle 880 ml ://www.amazon.in/dp/B0F1KKJJKR?tag=lootkabhandar-21",
       "price": 1295,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 2992,
       "posted_at": "2026-12-01T10:59:30+05:30"
-    },
-    {
-      "title": "ComfyHug Reusable Cold and Hot Gel Pack (Pack of 2) – Flexible Ice Pack for Pain Relief, Swelling, Sprains & Injuries – Freezer Cooling/Hot Water Heating Pad for Muscle Relief (4&#34; x 7&#34;)",
-      "price": 110,
-      "mrp": 599,
-      "discount_pct": 81.0,
-      "saving": 489,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GC64WL65?tag=lootkabhandar-21",
-      "image": "img/2991.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 2991,
-      "posted_at": "2026-12-01T10:48:30+05:30"
     },
     {
       "kind": "coupon",
