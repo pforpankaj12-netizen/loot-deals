@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T11:41:02+05:30",
+  "updated_at": "2026-12-02T12:01:22+05:30",
   "deals": [
+    {
+      "title": "Lifelong Mizu Stainless Steel Water Bottle 900ml",
+      "price": 249,
+      "mrp": 999,
+      "discount_pct": 75.0,
+      "saving": 750,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DM6D8JFW?tag=lootkabhandar-21",
+      "image": "img/3108.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3108,
+      "posted_at": "2026-12-02T12:01:22+05:30"
+    },
     {
       "title": "Manna Millet Bites Multigrain Shotz, Sour Cream & Onion",
       "price": 99,
@@ -508,19 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 3062,
       "posted_at": "2026-12-01T20:56:03+05:30"
-    },
-    {
-      "title": "MILTON Sherry Tiffin (Bheem) Lunch Box for Kids Boys & Girls with Leak-Proof Inner Container| Food Grade,BPA Free,Compact & Durable Snacks Box for Kids I Plastic Spoon & Fork, 520 ml, Blue",
-      "price": 88,
-      "mrp": 250,
-      "discount_pct": 64.0,
-      "saving": 162,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FH6RY241?tag=lootkabhandar-21",
-      "image": "img/3061.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 3061,
-      "posted_at": "2026-12-01T20:55:55+05:30"
     },
     {
       "kind": "coupon",
