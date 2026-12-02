@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T17:09:16+05:30",
+  "updated_at": "2026-12-02T17:40:25+05:30",
   "deals": [
+    {
+      "title": "This deal is too hot to miss!Noise Pulse 4 Max Smart Watch Deal 🔥😍💥 Now only",
+      "price": 2499,
+      "mrp": 6999,
+      "discount_pct": 64.0,
+      "saving": 4500,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0D6GJH129?tag=lootkabhandar-21",
+      "image": "img/3142.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 3142,
+      "posted_at": "2026-12-02T17:40:25+05:30"
+    },
     {
       "title": "WISHKEY Wooden 3D Capital Alphabets, Numbers, Shapes",
       "price": 499,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 3094,
       "posted_at": "2026-12-02T08:57:58+05:30"
-    },
-    {
-      "title": "INTERNATIONAL GIFT Golden Blue Pen with Business Card Holder and Golden Peacock Shape Jesus Idol Car Dashboard and Home Temple",
-      "price": 410,
-      "mrp": 1800,
-      "discount_pct": 77.0,
-      "saving": 1390,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B07QQRSTKX?tag=lootkabhandar-21",
-      "image": "img/3093.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3093,
-      "posted_at": "2026-12-02T08:57:42+05:30"
     },
     {
       "kind": "coupon",
