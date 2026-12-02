@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T11:29:41+05:30",
+  "updated_at": "2026-12-02T11:41:02+05:30",
   "deals": [
+    {
+      "title": "Manna Millet Bites Multigrain Shotz, Sour Cream & Onion",
+      "price": 99,
+      "mrp": 199,
+      "discount_pct": 50.0,
+      "saving": 100,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DKF8VQ1K?tag=lootkabhandar-21",
+      "image": "img/3107.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 3107,
+      "posted_at": "2026-12-02T11:41:02+05:30"
+    },
     {
       "title": "Don't miss out on this unbeatable deal!Safari Forge Laptop Backpack Deal 🔥😍💥 Now only",
       "price": 1299,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 3061,
       "posted_at": "2026-12-01T20:55:55+05:30"
-    },
-    {
-      "title": "Aqua Red Set Of 2 Fresh & Cool Talc Powder💰 ₹39 ₹178 · 68% offGlamFam Waterproof Matte Liquid Sindoor - 5 ml💰 ₹43 ₹171 · 65% off🛒 Myntra🔗",
-      "price": 39,
-      "mrp": 178,
-      "discount_pct": 68.0,
-      "saving": 139,
-      "store": "Myntra",
-      "link": "https://myntr.it/hl4tr5X",
-      "image": "img/3060.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3060,
-      "posted_at": "2026-12-01T20:40:27+05:30"
     },
     {
       "kind": "coupon",
