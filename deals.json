@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T17:05:27+05:30",
+  "updated_at": "2026-12-02T17:09:16+05:30",
   "deals": [
+    {
+      "title": "WISHKEY Wooden 3D Capital Alphabets, Numbers, Shapes",
+      "price": 499,
+      "mrp": 1199,
+      "discount_pct": 58.0,
+      "saving": 700,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CSWMP4XP?tag=lootkabhandar-21",
+      "image": "img/3141.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3141,
+      "posted_at": "2026-12-02T17:09:16+05:30"
+    },
     {
       "title": "CraftVatika Metal Lotus Tealight Candle Holder for Diwali Decoration Items with Base of Urli Bowl -Diwali Gift Items-Urli Bowl for Home Decor",
       "price": 416,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3093,
       "posted_at": "2026-12-02T08:57:42+05:30"
-    },
-    {
-      "title": "Dabur Gulabari Shower Gel - 250 ml | 99% Pure Glycerine | Gentle Bodywash | Himalayan Rose Extract to Nourish and Revitalise the Skin | 0% Parabens & Soap | No Silicones | with Oudh Fragrance",
-      "price": 89,
-      "mrp": 216,
-      "discount_pct": 59.0,
-      "saving": 127,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CJLY8XS3?tag=lootkabhandar-21",
-      "image": "img/3088.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 3088,
-      "posted_at": "2026-12-02T08:40:37+05:30"
     },
     {
       "kind": "coupon",
