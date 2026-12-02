@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T17:40:25+05:30",
+  "updated_at": "2026-12-02T17:57:17+05:30",
   "deals": [
+    {
+      "title": "PUMA Quarter Socks Pack of 3",
+      "price": 329,
+      "mrp": 599,
+      "discount_pct": 45.0,
+      "saving": 270,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/s?i=fashion&bbn=1968024031&rh=n%3A6648217031&ascsubtag=20261202clsem3bpi4p7&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 3143,
+      "posted_at": "2026-12-02T17:57:17+05:30"
+    },
     {
       "title": "This deal is too hot to miss!Noise Pulse 4 Max Smart Watch Deal 🔥😍💥 Now only",
       "price": 2499,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 3095,
       "posted_at": "2026-12-02T08:58:14+05:30"
-    },
-    {
-      "title": "TRIDEO Electric Citrus Juicer Machine | Automatic Orange & Lemon Juicer with Digital Control | Fresh Juice Extractor with Pulp Filter | Easy Clean | BPA-Free | For Home & Kitchen (Blue)_02",
-      "price": 1369,
-      "mrp": 5999,
-      "discount_pct": 77.0,
-      "saving": 4630,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GKQ2TZND?tag=lootkabhandar-21",
-      "image": "img/3094.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 3094,
-      "posted_at": "2026-12-02T08:57:58+05:30"
     },
     {
       "kind": "coupon",
