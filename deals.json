@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T21:09:48+05:30",
+  "updated_at": "2026-12-02T21:15:32+05:30",
   "deals": [
+    {
+      "title": "Set Wet Perfume for Men ICE & FIRE 100ml X 2 Packs | Long Lasting Perfume for Men|Gift for Men",
+      "price": 359,
+      "mrp": 359,
+      "discount_pct": 70.0,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F6D57KHJ?tag=lootkabhandar-21",
+      "image": "img/3170.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 3170,
+      "posted_at": "2026-12-02T21:15:32+05:30"
+    },
     {
       "title": "Astonish Toilet Bowl Fizz & Fresh Deep Cleaning Foam Action Tabs | 8 Toilet Block Tablets, Pink Peony Fresh",
       "price": 274,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3121,
       "posted_at": "2026-12-02T14:00:33+05:30"
-    },
-    {
-      "title": "Mega Deals Under ₹999 🔥Fashion & Lifestyle -",
-      "price": 999,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Ajio",
-      "link": "https://ajiio.in/wuF0iMP",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3119,
-      "posted_at": "2026-12-02T13:59:57+05:30"
     },
     {
       "kind": "coupon",
