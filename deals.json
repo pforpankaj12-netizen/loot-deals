@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T19:20:21+05:30",
+  "updated_at": "2026-12-02T19:59:20+05:30",
   "deals": [
+    {
+      "title": "Don't miss this incredible deal!ARISTOCRAT Unisex Harbor Cabin Trolley Bag Deal 🔥😍💥 Now only",
+      "price": 1849,
+      "mrp": 7615,
+      "discount_pct": 76.0,
+      "saving": 5766,
+      "store": "Ajio",
+      "link": "https://ajiio.in/JKfXq9R",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 3154,
+      "posted_at": "2026-12-02T19:59:20+05:30"
+    },
+    {
+      "title": "Fashion & Lifestyle Loot Deals 🔥Under ₹999Fashion & Lifestyle -",
+      "price": 999,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Myntra",
+      "link": "https://myntr.it/eO7kSel",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 3151,
+      "posted_at": "2026-12-02T19:58:04+05:30"
+    },
+    {
+      "title": "Cortina Ribbed Fur Blanket Single Size",
+      "price": 699,
+      "mrp": 1999,
+      "discount_pct": 65.0,
+      "saving": 1300,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HHJJM97Z?tag=lootkabhandar-21",
+      "image": "img/3149.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3149,
+      "posted_at": "2026-12-02T19:46:32+05:30"
+    },
     {
       "title": "Cortina Solid Blanket Single Size 150x200 CM",
       "price": 699,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3102,
       "posted_at": "2026-12-02T10:16:11+05:30"
-    },
-    {
-      "title": "Nike Air Max 270 React",
-      "price": 8999,
-      "mrp": 17999,
-      "discount_pct": 50.0,
-      "saving": 9000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/s?k=nike+shoes&rh=p_6%3AA1WYWER0W24N8S%257CA2O5KR0Y95DC4B%2Cp_n_pct-off-with-tax%3A2665402031%2Cp_123%3A234394%2Cp_n_g-101015233022111%3A207199036031&ds=v1%3AjmR3jRFVVZvROk3ySQvhNkvc6ppOB4s1O0Tzf%2BGYlzA&qid=1784358147&rnid=207199033031&btn_type=ss&btn_ref=srctok-4676609f0685c252&ascsubtag=20261202cllqhgesiyah&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3101,
-      "posted_at": "2026-12-02T10:01:27+05:30"
-    },
-    {
-      "title": "Asian Running Shoes",
-      "price": 498,
-      "mrp": 1299,
-      "discount_pct": 62.0,
-      "saving": 801,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/s?k=Asian+Running+shoes&s=price-asc-rank&ds=v1%3AbujahxZuSkV9hoJcDngAQnMXRMe5OD4HTrPD7xy1Xqw&btn_ref=srctok-6b6ec9f0d029c547&btn_type=ss&qid=1795196071&sid=yyJ5eD&ascsubtag=20261202cleol254qumn&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3100,
-      "posted_at": "2026-12-02T09:48:27+05:30"
-    },
-    {
-      "title": "Solimo Stainless Steel Insulated Bottle 1000 ml",
-      "price": 503,
-      "mrp": 1500,
-      "discount_pct": 66.0,
-      "saving": 997,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B08FXNP7CH?tag=lootkabhandar-21",
-      "image": "img/3099.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3099,
-      "posted_at": "2026-12-02T09:33:36+05:30"
     },
     {
       "kind": "coupon",
