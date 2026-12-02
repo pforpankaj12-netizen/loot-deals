@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T14:49:02+05:30",
+  "updated_at": "2026-12-02T15:02:38+05:30",
   "deals": [
+    {
+      "title": "BABY GO 100% Pure Cotton Full Sleeves T-Shirt and Pant for Baby Boys 3-6M, Navy2",
+      "price": 249,
+      "mrp": 1699,
+      "discount_pct": 85.0,
+      "saving": 1450,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0B8YQMPSS?tag=lootkabhandar-21",
+      "image": "img/3135.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 3135,
+      "posted_at": "2026-12-02T15:02:38+05:30"
+    },
+    {
+      "title": "Bumpers Anti-Piling Quick Dry & Absorbent Sheet",
+      "price": 345,
+      "mrp": 585,
+      "discount_pct": 41.0,
+      "saving": 240,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CYM1CTPK?tag=lootkabhandar-21",
+      "image": "img/3134.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3134,
+      "posted_at": "2026-12-02T15:01:16+05:30"
+    },
     {
       "title": "Brighten up your space!Brightstar Recessed Ceiling Light Deal 🔥😍💥 Now only",
       "price": 436,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3084,
       "posted_at": "2026-12-02T08:09:33+05:30"
-    },
-    {
-      "title": "Grab this amazing deal now!FABBMATE Boys Sneakers Deal 🔥😍💥 Now just",
-      "price": 260,
-      "mrp": 1999,
-      "discount_pct": 87.0,
-      "saving": 1739,
-      "store": "Myntra",
-      "link": "https://myntr.it/06gd7Zo",
-      "image": "img/3083.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 3083,
-      "posted_at": "2026-12-02T08:09:15+05:30"
-    },
-    {
-      "title": "▪️Timex Marlin Automatic Watch ://www.amazon.in/dp/B0GCD7H8QL?tag=lootkabhandar-21▪️Timex Automatic Watch ://www.amazon.in/dp/B07B99HLLJ?tag=lootkabhandar-21",
-      "price": 9897,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GCD7H8QL?tag=lootkabhandar-21",
-      "image": "img/3082.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 3082,
-      "posted_at": "2026-12-02T08:08:28+05:30"
     },
     {
       "kind": "coupon",
