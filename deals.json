@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T09:22:20+05:30",
+  "updated_at": "2026-12-02T09:33:36+05:30",
   "deals": [
+    {
+      "title": "Solimo Stainless Steel Insulated Bottle 1000 ml",
+      "price": 503,
+      "mrp": 1500,
+      "discount_pct": 66.0,
+      "saving": 997,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B08FXNP7CH?tag=lootkabhandar-21",
+      "image": "img/3099.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3099,
+      "posted_at": "2026-12-02T09:33:36+05:30"
+    },
     {
       "title": "Toyzone Barbie Kitchen Set-45977|My Little Girls Toy|Kitchen Set for Kids|Barbie Kids Kitchen Chef|Role Play Set| Cooking Toy|Pretend Play Kitchen Accessories Set|Household Set",
       "price": 105,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3051,
       "posted_at": "2026-12-01T19:20:50+05:30"
-    },
-    {
-      "title": "Rupa Jon Half Sleeves Vest for Men, Pack of 3",
-      "price": 225,
-      "mrp": 1250,
-      "discount_pct": 82.0,
-      "saving": 1025,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B01N286YMM?tag=lootkabhandar-21",
-      "image": "img/3050.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3050,
-      "posted_at": "2026-12-01T19:17:48+05:30"
     },
     {
       "kind": "coupon",
