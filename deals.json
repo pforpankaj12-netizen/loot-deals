@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T15:02:38+05:30",
+  "updated_at": "2026-12-02T15:35:25+05:30",
   "deals": [
+    {
+      "title": "Crompton Laser Ray Smile 2 Feet 10W LED Batten",
+      "price": 235,
+      "mrp": 1000,
+      "discount_pct": 77.0,
+      "saving": 765,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09J4L91SB?tag=lootkabhandar-21",
+      "image": "img/3137.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3137,
+      "posted_at": "2026-12-02T15:35:25+05:30"
+    },
     {
       "title": "BABY GO 100% Pure Cotton Full Sleeves T-Shirt and Pant for Baby Boys 3-6M, Navy2",
       "price": 249,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3085,
       "posted_at": "2026-12-02T08:19:06+05:30"
-    },
-    {
-      "title": "Upgrade your grooming game now!Morphy Richards Kingsman Elite | 3-in-1 Grooming Kit 🔥💥 Now just",
-      "price": 764,
-      "mrp": 1999,
-      "discount_pct": 62.0,
-      "saving": 1234,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0D9WB7JSC?tag=lootkabhandar-21",
-      "image": "img/3084.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3084,
-      "posted_at": "2026-12-02T08:09:33+05:30"
     },
     {
       "kind": "coupon",
