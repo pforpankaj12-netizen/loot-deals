@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T19:07:35+05:30",
+  "updated_at": "2026-12-02T19:20:21+05:30",
   "deals": [
+    {
+      "title": "Cortina Solid Blanket Single Size 150x200 CM",
+      "price": 699,
+      "mrp": 2098,
+      "discount_pct": 67.0,
+      "saving": 1399,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HHJDH1QC?tag=lootkabhandar-21",
+      "image": "img/3147.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3147,
+      "posted_at": "2026-12-02T19:20:21+05:30"
+    },
     {
       "title": "Beco Matic Natural Laundry Liquid | Front Load, 5L Super Value Jerry Can| Natural Formula for Tough Stain Removal & Fabric Care",
       "price": 134,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3099,
       "posted_at": "2026-12-02T09:33:36+05:30"
-    },
-    {
-      "title": "Toyzone Barbie Kitchen Set-45977|My Little Girls Toy|Kitchen Set for Kids|Barbie Kids Kitchen Chef|Role Play Set| Cooking Toy|Pretend Play Kitchen Accessories Set|Household Set",
-      "price": 105,
-      "mrp": 599,
-      "discount_pct": 82.0,
-      "saving": 494,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B09CPN8QZZ?tag=lootkabhandar-21",
-      "image": "img/3098.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 3098,
-      "posted_at": "2026-12-02T09:22:20+05:30"
     },
     {
       "kind": "coupon",
