@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T16:51:11+05:30",
+  "updated_at": "2026-12-02T17:05:27+05:30",
   "deals": [
+    {
+      "title": "CraftVatika Metal Lotus Tealight Candle Holder for Diwali Decoration Items with Base of Urli Bowl -Diwali Gift Items-Urli Bowl for Home Decor",
+      "price": 416,
+      "mrp": 999,
+      "discount_pct": 58.0,
+      "saving": 583,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0C394YRRL?tag=lootkabhandar-21",
+      "image": "img/3140.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3140,
+      "posted_at": "2026-12-02T17:05:27+05:30"
+    },
+    {
+      "title": "THE GRANDEUR Floor Lamp, Home Decor, 125 cm, Red",
+      "price": 1499,
+      "mrp": 9999,
+      "discount_pct": 85.0,
+      "saving": 8500,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H7Z5QWYP?tag=lootkabhandar-21",
+      "image": "img/3139.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3139,
+      "posted_at": "2026-12-02T17:05:18+05:30"
+    },
     {
       "title": "Pigeon Aluminium Non Stick Tawa-Fry Pan Gift Set",
       "price": 481,
@@ -495,32 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 3088,
       "posted_at": "2026-12-02T08:40:37+05:30"
-    },
-    {
-      "title": "Gear Classic 4 19\"/31L Medium Faux Leather Backpack",
-      "price": 229,
-      "mrp": 1199,
-      "discount_pct": 81.0,
-      "saving": 970,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/b?node=2917430031&ascsubtag=20261202clorzbn3j3gh&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3087,
-      "posted_at": "2026-12-02T08:29:55+05:30"
-    },
-    {
-      "title": "Gear & F-Gear Backpacks Starts",
-      "price": 229,
-      "mrp": 699,
-      "discount_pct": 67.2,
-      "saving": 470,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/s?i=luggage&rh=n%3A2917430031%2Cp_89%3AF%2BGear%257CF_Gear%257CGear%2Cp_6%3AAXOGFIT0PZZ7G%2Cp_n_pct-off-with-tax%3A27060456031&s=price-asc-rank&dc=&btn_ref=srctok-2e0e59c0fe9cba8e&btn_type=ss&psc=1&qid=1794163754&rnid=2665398031&sid=fTXqU0&xpid=o42lpuAhN_fkY&ds=v1%3A1RTVUUttKYjUflLSxnhI4paLw2mPcVeEEofGTPD7HjE&ref_=btn_assoc_p-other_o-2_srctok-2e0e59c0fe9cba8e_ht-t%3Bend&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3086,
-      "posted_at": "2026-12-02T08:19:28+05:30"
     },
     {
       "kind": "coupon",
