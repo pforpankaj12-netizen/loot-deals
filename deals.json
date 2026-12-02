@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T21:15:32+05:30",
+  "updated_at": "2026-12-02T21:35:01+05:30",
   "deals": [
+    {
+      "title": "QNIM Lightweight Bomber Jacket for Men",
+      "price": 749,
+      "mrp": 4999,
+      "discount_pct": 85.0,
+      "saving": 4250,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HHMP17HL?tag=lootkabhandar-21",
+      "image": "img/3173.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 3173,
+      "posted_at": "2026-12-02T21:35:01+05:30"
+    },
+    {
+      "title": "CLARKS Knitted Slip-On Casual Shoes💰 ₹1,100 ₹5,499 · 80% offCLARKS Panelled Lace-Up Casual Shoes💰 ₹1,200 ₹5,999 · 80% offCLARKS Slip-On Casual Shoes💰 ₹1,100 ₹5,499 · 80% off🛒 AJIO🔗",
+      "price": 1100,
+      "mrp": 5499,
+      "discount_pct": 80.0,
+      "saving": 4399,
+      "store": "Ajio",
+      "link": "https://ajiio.in/BQphb40",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 3172,
+      "posted_at": "2026-12-02T21:34:43+05:30"
+    },
+    {
+      "title": "Kids Sweatshirt for Boys and Girls | Stylish Full Sleeve",
+      "price": 99,
+      "mrp": 499,
+      "discount_pct": 80.0,
+      "saving": 400,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HT3DLKZC?tag=lootkabhandar-21",
+      "image": "img/3171.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 3171,
+      "posted_at": "2026-12-02T21:34:21+05:30"
+    },
     {
       "title": "Set Wet Perfume for Men ICE & FIRE 100ml X 2 Packs | Long Lasting Perfume for Men|Gift for Men",
       "price": 359,
@@ -482,45 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 3124,
       "posted_at": "2026-12-02T14:17:35+05:30"
-    },
-    {
-      "title": "Grab this stylish combo before it's gone!Valles365 Women Jacket & Pyjamas Loungewear Set Deal 🔥😍💥 Now only",
-      "price": 900,
-      "mrp": 2999,
-      "discount_pct": 70.0,
-      "saving": 2099,
-      "store": "Ajio",
-      "link": "https://ajiio.in/s8Q9yle",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3123,
-      "posted_at": "2026-12-02T14:01:31+05:30"
-    },
-    {
-      "title": "Grab this before it’s gone!Puma Women Relaxed Fit Fleece Sweat Suit Deal 🔥😍💥 Now only",
-      "price": 2528,
-      "mrp": 6320,
-      "discount_pct": 60.0,
-      "saving": 3792,
-      "store": "Ajio",
-      "link": "https://ajiio.in/e8Nvp3A",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3122,
-      "posted_at": "2026-12-02T14:00:52+05:30"
-    },
-    {
-      "title": "Grab these comfy pyjamas before they're gone!INDIWEAVES Pack of 2 Printed Pyjamas💥 Now just",
-      "price": 549,
-      "mrp": 1831,
-      "discount_pct": 70.0,
-      "saving": 1282,
-      "store": "Ajio",
-      "link": "https://ajiio.in/THj1f1u",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3121,
-      "posted_at": "2026-12-02T14:00:33+05:30"
     },
     {
       "kind": "coupon",
