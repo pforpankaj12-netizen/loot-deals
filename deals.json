@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T21:35:01+05:30",
+  "updated_at": "2026-12-02T22:06:56+05:30",
   "deals": [
+    {
+      "title": "Mega Deals Under ₹999 🔥Fashion & Lifestyle -",
+      "price": 999,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Myntra",
+      "link": "https://myntr.it/8wa0U3s",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 3176,
+      "posted_at": "2026-12-02T22:06:56+05:30"
+    },
+    {
+      "title": "Everyuth Naturals Body Lotion 500ml",
+      "price": 31,
+      "mrp": 156,
+      "discount_pct": 75.0,
+      "saving": 124,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09DD4WD7W?tag=lootkabhandar-21",
+      "image": "img/3175.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3175,
+      "posted_at": "2026-12-02T22:04:42+05:30"
+    },
+    {
+      "title": "Consistent Orbit Controller Charging & Storage Stand",
+      "price": 579,
+      "mrp": 1299,
+      "discount_pct": 55.0,
+      "saving": 720,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HD11BXGP?tag=lootkabhandar-21",
+      "image": "img/3174.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 3174,
+      "posted_at": "2026-12-02T21:58:59+05:30"
+    },
     {
       "title": "QNIM Lightweight Bomber Jacket for Men",
       "price": 749,
@@ -482,45 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 3128,
       "posted_at": "2026-12-02T14:43:06+05:30"
-    },
-    {
-      "title": "Afflatus Men's Shirt",
-      "price": 399,
-      "mrp": 1999,
-      "discount_pct": 80.0,
-      "saving": 1600,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/s?rh=p_78%3AB0H4LBFK5G%257CB0F3CY8G9V%257CB0GV3BRQL5%257CB0GV3LQN9L%257CB0HM3MNXY5%257CB0HLZF68DY%257CB0H4L5W3DK%257CB0HMKZXD8D%257CB0HML658KN%257CB0GDQ7XN79%257CB0GDQBLGZ6%257CB0GGBC7XLN%257CB0GRN83J6B%257CB0HJCMKL7R%257CB0HJCRT1VP%257CB0H49RB3ZZ%257CB0GTM1XZNQ%257CB0GTLVHQYB%257CB0GWQY5CPK%257CB0HB46TZ3Y%257CB0HG1DC3KH%257CB0H2LKZ9PC%257CB0H2LVFBP4%257CB0HMRS6SLY&s=exact-aware-popularity-rank&btn_type=ss&btn_ref=srctok-4c40c7dcadc0db93&ascsubtag=20261202cl18k6zqnbwz&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3127,
-      "posted_at": "2026-12-02T14:39:36+05:30"
-    },
-    {
-      "title": "Havells Florence 1200mm Ceiling Fan (Antique Nickel)",
-      "price": 6079,
-      "mrp": 13520,
-      "discount_pct": 55.0,
-      "saving": 7441,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B00LTKL1ZS?tag=lootkabhandar-21",
-      "image": "img/3126.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 3126,
-      "posted_at": "2026-12-02T14:37:32+05:30"
-    },
-    {
-      "title": "Best deal Buy Fast : Upto On Afflatus & IndoPrimo Men's Shirts Starting",
-      "price": 399,
-      "mrp": null,
-      "discount_pct": 80.0,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/s?rh=p_78%3AB0H4LBFK5G%257CB0F3CY8G9V%257CB0GV3BRQL5%257CB0GV3LQN9L%257CB0HM3MNXY5%257CB0HLZF68DY%257CB0H4L5W3DK%257CB0HMKZXD8D%257CB0HML658KN%257CB0GDQ7XN79%257CB0GDQBLGZ6%257CB0GGBC7XLN%257CB0GRN83J6B%257CB0HJCMKL7R%257CB0HJCRT1VP%257CB0H49RB3ZZ%257CB0GTM1XZNQ%257CB0GTLVHQYB%257CB0GWQY5CPK%257CB0HB46TZ3Y%257CB0HG1DC3KH%257CB0H2LKZ9PC%257CB0H2LVFBP4%257CB0HMRS6SLY&s=exact-aware-popularity-rank&btn_type=ss&btn_ref=srctok-5077fb3488f26064&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3124,
-      "posted_at": "2026-12-02T14:17:35+05:30"
     },
     {
       "kind": "coupon",
