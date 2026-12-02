@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T10:59:47+05:30",
+  "updated_at": "2026-12-02T11:29:41+05:30",
   "deals": [
+    {
+      "title": "Don't miss out on this unbeatable deal!Safari Forge Laptop Backpack Deal 🔥😍💥 Now only",
+      "price": 1299,
+      "mrp": 4499,
+      "discount_pct": 71.0,
+      "saving": 3200,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B097B3HR97?tag=lootkabhandar-21",
+      "image": "img/3106.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 3106,
+      "posted_at": "2026-12-02T11:29:41+05:30"
+    },
     {
       "title": "Influencing the Masses: The Psychological Techniques a Handful of People Use to Steer Billions of Minds",
       "price": 800,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3060,
       "posted_at": "2026-12-01T20:40:27+05:30"
-    },
-    {
-      "title": "The Indian Garage Co Checked Shirt with Patch Pocket💰 ₹420 ₹1,749 · 76% offThe Indian Garage Co Men Checked Slim Fit Shirt with Patch Pocket💰 ₹420 ₹1,749 · 76% off🛒 AJIO🔗",
-      "price": 420,
-      "mrp": 1749,
-      "discount_pct": 76.0,
-      "saving": 1329,
-      "store": "Ajio",
-      "link": "https://ajiio.in/xp3ge4b",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3059,
-      "posted_at": "2026-12-01T20:28:06+05:30"
     },
     {
       "kind": "coupon",
