@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T22:06:56+05:30",
+  "updated_at": "2026-12-02T22:50:36+05:30",
   "deals": [
+    {
+      "title": "Ankit International Set of 3 Organisers💰 ₹271 ₹1,699 · 84% offAnkit International Set of 9 Swab Storage💰 ₹459 ₹1,999 · 77% off🛒 Myntra🔗",
+      "price": 271,
+      "mrp": 1699,
+      "discount_pct": 84.0,
+      "saving": 1428,
+      "store": "Myntra",
+      "link": "https://myntr.it/iCzrFeI",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 3177,
+      "posted_at": "2026-12-02T22:50:36+05:30"
+    },
     {
       "title": "Mega Deals Under ₹999 🔥Fashion & Lifestyle -",
       "price": 999,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3131,
       "posted_at": "2026-12-02T14:48:35+05:30"
-    },
-    {
-      "title": "SignoraWare Fliptop BPA Free Plastic Water Bottle Set (500ml, Pack of 3, Multicolor)",
-      "price": 89,
-      "mrp": 249,
-      "discount_pct": 64.3,
-      "saving": 160,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B06XBXHCCY?tag=lootkabhandar-21",
-      "image": "img/3128.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 3128,
-      "posted_at": "2026-12-02T14:43:06+05:30"
     },
     {
       "kind": "coupon",
