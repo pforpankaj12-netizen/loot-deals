@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T15:35:25+05:30",
+  "updated_at": "2026-12-02T16:51:11+05:30",
   "deals": [
+    {
+      "title": "Pigeon Aluminium Non Stick Tawa-Fry Pan Gift Set",
+      "price": 481,
+      "mrp": 1199,
+      "discount_pct": 60.0,
+      "saving": 718,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B07KYPZHJ9?tag=lootkabhandar-21",
+      "image": "img/3138.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 3138,
+      "posted_at": "2026-12-02T16:51:11+05:30"
+    },
     {
       "title": "Crompton Laser Ray Smile 2 Feet 10W LED Batten",
       "price": 235,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3086,
       "posted_at": "2026-12-02T08:19:28+05:30"
-    },
-    {
-      "title": "Vaseline Cocoa Glow Serum In Lotion, 600 ml",
-      "price": 419,
-      "mrp": 729,
-      "discount_pct": 43.0,
-      "saving": 310,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B09DC9B71T?tag=lootkabhandar-21",
-      "image": "img/3085.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3085,
-      "posted_at": "2026-12-02T08:19:06+05:30"
     },
     {
       "kind": "coupon",
