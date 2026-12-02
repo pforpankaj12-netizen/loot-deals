@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T17:57:17+05:30",
+  "updated_at": "2026-12-02T18:25:20+05:30",
   "deals": [
+    {
+      "title": "Basics Pop-Up Toaster 2 Slice 600W",
+      "price": 921,
+      "mrp": 3000,
+      "discount_pct": 69.0,
+      "saving": 2079,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GV44K8KS?tag=lootkabhandar-21",
+      "image": "img/3144.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3144,
+      "posted_at": "2026-12-02T18:25:20+05:30"
+    },
     {
       "title": "PUMA Quarter Socks Pack of 3",
       "price": 329,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 3096,
       "posted_at": "2026-12-02T08:58:22+05:30"
-    },
-    {
-      "title": "MFi Certified Type C Wired Earphones | Noise Isolatin, Built-in Mic and Remote | Silver Chrome Electoplated Wired Headphones Earbuds (USB Type C)",
-      "price": 699,
-      "mrp": 2999,
-      "discount_pct": 76.0,
-      "saving": 2300,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HD6SRJ13?tag=lootkabhandar-21",
-      "image": "img/3095.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3095,
-      "posted_at": "2026-12-02T08:58:14+05:30"
     },
     {
       "kind": "coupon",
