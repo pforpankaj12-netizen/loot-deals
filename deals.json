@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T10:16:11+05:30",
+  "updated_at": "2026-12-02T10:45:19+05:30",
   "deals": [
+    {
+      "title": "Dabur Honey - 750g Refill Pouch | Pure | World's No.1 Honey Brand with No Sugar Adulteration | For Fitness & Health | Natural Immunity Booster |Rich in Antioxidants & Minerals",
+      "price": 178,
+      "mrp": 258,
+      "discount_pct": 31.0,
+      "saving": 80,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CJ4VSDLJ?tag=lootkabhandar-21",
+      "image": "img/3103.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3103,
+      "posted_at": "2026-12-02T10:45:19+05:30"
+    },
     {
       "title": "Grab Fast (875 ml) : https://www.amazon.in/dp/B0HM87GFP5?tag=lootkabhandar-21Buy Max Qty | 200 ml .",
       "price": 164,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3057,
       "posted_at": "2026-12-01T19:49:40+05:30"
-    },
-    {
-      "title": "Epic Deals Under ₹800 🤑Fashion & Lifestyle -",
-      "price": 800,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Flipkart",
-      "link": "https://fktr.in/qLxhn7C",
-      "image": "img/3055.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3055,
-      "posted_at": "2026-12-01T19:49:32+05:30"
     },
     {
       "kind": "coupon",
