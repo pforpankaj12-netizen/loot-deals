@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T12:48:27+05:30",
+  "updated_at": "2026-12-02T13:01:05+05:30",
   "deals": [
+    {
+      "title": "MILTON Candy Tiffin (Bheem) Lunch Box for Kids Boys & Girls with Leak-Proof Inner Container| Food Grade,BPA Free,Compact & Durable Snacks Box for Kids I Plastic Spoon & Fork, 520 ml, Mint Green",
+      "price": 88,
+      "mrp": 250,
+      "discount_pct": 64.0,
+      "saving": 162,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FKMKKD9T?tag=lootkabhandar-21",
+      "image": "img/3114.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 3114,
+      "posted_at": "2026-12-02T13:01:05+05:30"
+    },
+    {
+      "title": "Stainless Steel Electric Lighter for Kitchen, Stove, and Candle Use with USB Charging, 400 Uses per Charge, 1 Year Warranty",
+      "price": 99,
+      "mrp": 500,
+      "discount_pct": 80.0,
+      "saving": 401,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FDL7DFSY?tag=lootkabhandar-21",
+      "image": "img/3113.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 3113,
+      "posted_at": "2026-12-02T13:00:56+05:30"
+    },
+    {
+      "title": "Cosmic Byte Arcturus 98 Tri-Mode Wired/2.4G/BT Gasket Mechanical Keyboard, 3/5PIN, Pre-Lubed Outemu Yellow Switches, Per Key RGB, PBT, Knob, 4000mAh, Orbit Software for Win/Mac/Linux (Black Red)",
+      "price": 3199,
+      "mrp": 7999,
+      "discount_pct": 60.0,
+      "saving": 4800,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HC6FWYT8?tag=lootkabhandar-21",
+      "image": "img/3111.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 3111,
+      "posted_at": "2026-12-02T13:00:47+05:30"
+    },
     {
       "title": "F Gear Backpack – Up to , from",
       "price": 450,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3067,
       "posted_at": "2026-12-01T21:29:48+05:30"
-    },
-    {
-      "title": "MarwarBites Mixed Dry Fruits 1000 gm",
-      "price": 429,
-      "mrp": 999,
-      "discount_pct": 57.0,
-      "saving": 570,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DNMHTSVR?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Grocery & Food",
-      "telegram_msg_id": 3066,
-      "posted_at": "2026-12-01T21:16:48+05:30"
-    },
-    {
-      "title": "MILTON Oscar 1000 Pet Water Bottle, Set of 6, 1 Litre, Red",
-      "price": 199,
-      "mrp": 540,
-      "discount_pct": 63.0,
-      "saving": 341,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B077SPF7WC?tag=lootkabhandar-21",
-      "image": "img/3065.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3065,
-      "posted_at": "2026-12-01T21:04:29+05:30"
-    },
-    {
-      "title": "Symbol Premium Women's Collared Top | Regular Fit | Desk-to-Dinner (Available in Plus Sizes)",
-      "price": 469,
-      "mrp": 1999,
-      "discount_pct": 76.0,
-      "saving": 1530,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FWCHV7KL?tag=lootkabhandar-21",
-      "image": "img/3064.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3064,
-      "posted_at": "2026-12-01T20:56:22+05:30"
     },
     {
       "kind": "coupon",
