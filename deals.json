@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T22:50:36+05:30",
+  "updated_at": "2026-12-02T23:20:30+05:30",
   "deals": [
+    {
+      "title": "Tokyo Talkies Women Regular Fit TTTP010164 Green S",
+      "price": 199,
+      "mrp": 849,
+      "discount_pct": 77.0,
+      "saving": 650,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F9B2N9JH?tag=lootkabhandar-21",
+      "image": "img/3178.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3178,
+      "posted_at": "2026-12-02T23:20:30+05:30"
+    },
     {
       "title": "Ankit International Set of 3 Organisers💰 ₹271 ₹1,699 · 84% offAnkit International Set of 9 Swab Storage💰 ₹459 ₹1,999 · 77% off🛒 Myntra🔗",
       "price": 271,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 3132,
       "posted_at": "2026-12-02T14:48:50+05:30"
-    },
-    {
-      "title": "Don't miss this AMAZING deal!HAUTE SAUCE Contrast Quilted Colourblocked Sling Bag Deal 🔥😍💥 Grab yours for just",
-      "price": 449,
-      "mrp": 4498,
-      "discount_pct": 90.0,
-      "saving": 4049,
-      "store": "Myntra",
-      "link": "https://myntr.it/Cr9dMqc",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3131,
-      "posted_at": "2026-12-02T14:48:35+05:30"
     },
     {
       "kind": "coupon",
