@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T08:09:33+05:30",
+  "updated_at": "2026-12-02T08:19:28+05:30",
   "deals": [
+    {
+      "title": "Gear & F-Gear Backpacks Starts",
+      "price": 229,
+      "mrp": 699,
+      "discount_pct": 67.2,
+      "saving": 470,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/s?i=luggage&rh=n%3A2917430031%2Cp_89%3AF%2BGear%257CF_Gear%257CGear%2Cp_6%3AAXOGFIT0PZZ7G%2Cp_n_pct-off-with-tax%3A27060456031&s=price-asc-rank&dc=&btn_ref=srctok-2e0e59c0fe9cba8e&btn_type=ss&psc=1&qid=1794163754&rnid=2665398031&sid=fTXqU0&xpid=o42lpuAhN_fkY&ds=v1%3A1RTVUUttKYjUflLSxnhI4paLw2mPcVeEEofGTPD7HjE&ref_=btn_assoc_p-other_o-2_srctok-2e0e59c0fe9cba8e_ht-t%3Bend&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 3086,
+      "posted_at": "2026-12-02T08:19:28+05:30"
+    },
+    {
+      "title": "Vaseline Cocoa Glow Serum In Lotion, 600 ml",
+      "price": 419,
+      "mrp": 729,
+      "discount_pct": 43.0,
+      "saving": 310,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09DC9B71T?tag=lootkabhandar-21",
+      "image": "img/3085.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3085,
+      "posted_at": "2026-12-02T08:19:06+05:30"
+    },
     {
       "title": "Upgrade your grooming game now!Morphy Richards Kingsman Elite | 3-in-1 Grooming Kit 🔥💥 Now just",
       "price": 764,
@@ -495,32 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 3041,
       "posted_at": "2026-12-01T18:16:49+05:30"
-    },
-    {
-      "title": "bsb home Solid Double Bed Blanket",
-      "price": 499,
-      "mrp": 1499,
-      "discount_pct": 67.0,
-      "saving": 1000,
-      "store": "Myntra",
-      "link": "https://myntr.it/iCzrFeI",
-      "image": "img/3040.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3040,
-      "posted_at": "2026-12-01T18:16:08+05:30"
-    },
-    {
-      "title": "Bewakoof Men's Cotton Typography Oversized Fit Half Sle... & more from",
-      "price": 335,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/s?k=Bewakoof&i=apparel&rh=n%3A1571271031%2Cn%3A1968024031%2Cp_6%3AA1WYWER0W24N8S%2Cp_123%3A156780%2Cp_n_pct-off-with-tax%3A27060457031&btn_type=ss&btn_ref=srctok-6bfdaa9c946ec0f5&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3039,
-      "posted_at": "2026-12-01T17:56:14+05:30"
     },
     {
       "kind": "coupon",
