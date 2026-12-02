@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T18:25:20+05:30",
+  "updated_at": "2026-12-02T19:07:35+05:30",
   "deals": [
+    {
+      "title": "Beco Matic Natural Laundry Liquid | Front Load, 5L Super Value Jerry Can| Natural Formula for Tough Stain Removal & Fabric Care",
+      "price": 134,
+      "mrp": 1100,
+      "discount_pct": 87.0,
+      "saving": 966,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CST7M6HS?tag=lootkabhandar-21",
+      "image": "img/3146.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3146,
+      "posted_at": "2026-12-02T19:07:35+05:30"
+    },
+    {
+      "title": "TEAL BY CHUMBAK Round Dial Analog Watch for Women",
+      "price": 699,
+      "mrp": 2795,
+      "discount_pct": 75.0,
+      "saving": 2096,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0B749CCHF?tag=lootkabhandar-21",
+      "image": "img/3145.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 3145,
+      "posted_at": "2026-12-02T18:52:46+05:30"
+    },
     {
       "title": "Basics Pop-Up Toaster 2 Slice 600W",
       "price": 921,
@@ -495,32 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 3098,
       "posted_at": "2026-12-02T09:22:20+05:30"
-    },
-    {
-      "title": "FOVERA Ankle Compression Sleeve, Ankle protector for Men & Women, for Heel Pain Relief, Ankle Support & Plantar Fasciitis (Size - M, 1 Pair)",
-      "price": 199,
-      "mrp": 580,
-      "discount_pct": 65.0,
-      "saving": 381,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CHNZ58JJ?tag=lootkabhandar-21",
-      "image": "img/3097.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3097,
-      "posted_at": "2026-12-02T08:58:32+05:30"
-    },
-    {
-      "title": "CableCreation VESA Certified DisplayPort 2.1/80Gbps Cable 1.2m/4ft, DP 2.1 Cable Support 16K@60Hz 8K@240Hz 4K@240Hz,PVC Display Port Cable Cord Compatible FreeSync G-Sync and HDR for Gaming Monitor",
-      "price": 1139,
-      "mrp": 4499,
-      "discount_pct": 74.0,
-      "saving": 3360,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0D459Y3JT?tag=lootkabhandar-21",
-      "image": "img/3096.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3096,
-      "posted_at": "2026-12-02T08:58:22+05:30"
     },
     {
       "kind": "coupon",
