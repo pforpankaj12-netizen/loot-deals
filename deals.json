@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T14:01:31+05:30",
+  "updated_at": "2026-12-02T14:17:35+05:30",
   "deals": [
+    {
+      "title": "Best deal Buy Fast : Upto On Afflatus & IndoPrimo Men's Shirts Starting",
+      "price": 399,
+      "mrp": null,
+      "discount_pct": 80.0,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/s?rh=p_78%3AB0H4LBFK5G%257CB0F3CY8G9V%257CB0GV3BRQL5%257CB0GV3LQN9L%257CB0HM3MNXY5%257CB0HLZF68DY%257CB0H4L5W3DK%257CB0HMKZXD8D%257CB0HML658KN%257CB0GDQ7XN79%257CB0GDQBLGZ6%257CB0GGBC7XLN%257CB0GRN83J6B%257CB0HJCMKL7R%257CB0HJCRT1VP%257CB0H49RB3ZZ%257CB0GTM1XZNQ%257CB0GTLVHQYB%257CB0GWQY5CPK%257CB0HB46TZ3Y%257CB0HG1DC3KH%257CB0H2LKZ9PC%257CB0H2LVFBP4%257CB0HMRS6SLY&s=exact-aware-popularity-rank&btn_type=ss&btn_ref=srctok-5077fb3488f26064&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 3124,
+      "posted_at": "2026-12-02T14:17:35+05:30"
+    },
     {
       "title": "Grab this stylish combo before it's gone!Valles365 Women Jacket & Pyjamas Loungewear Set Deal 🔥😍💥 Now only",
       "price": 900,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3073,
       "posted_at": "2026-12-01T23:18:40+05:30"
-    },
-    {
-      "title": "boAt Rockerz 113, 40 Hours Battery, Dual Pair, Fast Charge, ENx Technology, App Support, Magnetic Buds, Bluetooth Neckband, Wireless in Ear Earphones with Mic (Active Black)",
-      "price": 899,
-      "mrp": 2490,
-      "discount_pct": 64.0,
-      "saving": 1591,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F7Y54PJX?tag=lootkabhandar-21",
-      "image": "img/3072.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3072,
-      "posted_at": "2026-12-01T23:18:26+05:30"
     },
     {
       "kind": "coupon",
