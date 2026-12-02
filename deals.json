@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T10:01:27+05:30",
+  "updated_at": "2026-12-02T10:16:11+05:30",
   "deals": [
+    {
+      "title": "Grab Fast (875 ml) : https://www.amazon.in/dp/B0HM87GFP5?tag=lootkabhandar-21Buy Max Qty | 200 ml .",
+      "price": 164,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HM87GFP5?tag=lootkabhandar-21",
+      "image": "img/3102.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3102,
+      "posted_at": "2026-12-02T10:16:11+05:30"
+    },
     {
       "title": "Nike Air Max 270 React",
       "price": 8999,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3055,
       "posted_at": "2026-12-01T19:49:32+05:30"
-    },
-    {
-      "title": "Don't miss out on this insane deal!SZN Men Card Holder with SIM Card Holder Deal 🔥😍💥 Now only",
-      "price": 204,
-      "mrp": 1999,
-      "discount_pct": 90.0,
-      "saving": 1795,
-      "store": "Myntra",
-      "link": "https://myntr.it/bAkABQn",
-      "image": "img/3054.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3054,
-      "posted_at": "2026-12-01T19:49:11+05:30"
     },
     {
       "kind": "coupon",
