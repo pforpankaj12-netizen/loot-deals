@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T08:58:32+05:30",
+  "updated_at": "2026-12-02T09:22:20+05:30",
   "deals": [
+    {
+      "title": "Toyzone Barbie Kitchen Set-45977|My Little Girls Toy|Kitchen Set for Kids|Barbie Kids Kitchen Chef|Role Play Set| Cooking Toy|Pretend Play Kitchen Accessories Set|Household Set",
+      "price": 105,
+      "mrp": 599,
+      "discount_pct": 82.0,
+      "saving": 494,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09CPN8QZZ?tag=lootkabhandar-21",
+      "image": "img/3098.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 3098,
+      "posted_at": "2026-12-02T09:22:20+05:30"
+    },
     {
       "title": "FOVERA Ankle Compression Sleeve, Ankle protector for Men & Women, for Heel Pain Relief, Ankle Support & Plantar Fasciitis (Size - M, 1 Pair)",
       "price": 199,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3050,
       "posted_at": "2026-12-01T19:17:48+05:30"
-    },
-    {
-      "title": "Engage Brazilian Maracuja Wine Eau De Parfum 50ml",
-      "price": 157,
-      "mrp": 525,
-      "discount_pct": 70.0,
-      "saving": 368,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0G25MTZD3?tag=lootkabhandar-21",
-      "image": "img/3048.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3048,
-      "posted_at": "2026-12-01T19:03:24+05:30"
     },
     {
       "kind": "coupon",
