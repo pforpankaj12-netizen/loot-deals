@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T09:33:36+05:30",
+  "updated_at": "2026-12-02T09:48:27+05:30",
   "deals": [
+    {
+      "title": "Asian Running Shoes",
+      "price": 498,
+      "mrp": 1299,
+      "discount_pct": 62.0,
+      "saving": 801,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/s?k=Asian+Running+shoes&s=price-asc-rank&ds=v1%3AbujahxZuSkV9hoJcDngAQnMXRMe5OD4HTrPD7xy1Xqw&btn_ref=srctok-6b6ec9f0d029c547&btn_type=ss&qid=1795196071&sid=yyJ5eD&ascsubtag=20261202cleol254qumn&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 3100,
+      "posted_at": "2026-12-02T09:48:27+05:30"
+    },
     {
       "title": "Solimo Stainless Steel Insulated Bottle 1000 ml",
       "price": 503,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3052,
       "posted_at": "2026-12-01T19:34:56+05:30"
-    },
-    {
-      "title": "Amazon Now Loot :Chennai :₹133 : : : : ₹84 : : :₹49 :",
-      "price": 84,
-      "mrp": 133,
-      "discount_pct": 36.8,
-      "saving": 49,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B00VHSU69O?tag=lootkabhandar-21",
-      "image": "img/3051.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3051,
-      "posted_at": "2026-12-01T19:20:50+05:30"
     },
     {
       "kind": "coupon",
