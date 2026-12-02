@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T08:19:28+05:30",
+  "updated_at": "2026-12-02T08:29:55+05:30",
   "deals": [
+    {
+      "title": "Gear Classic 4 19\"/31L Medium Faux Leather Backpack",
+      "price": 229,
+      "mrp": 1199,
+      "discount_pct": 81.0,
+      "saving": 970,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/b?node=2917430031&ascsubtag=20261202clorzbn3j3gh&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 3087,
+      "posted_at": "2026-12-02T08:29:55+05:30"
+    },
     {
       "title": "Gear & F-Gear Backpacks Starts",
       "price": 229,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3042,
       "posted_at": "2026-12-01T18:19:02+05:30"
-    },
-    {
-      "title": "Brand - Solimo Stainless Steel Insulated Cola Bottle (1000ml)",
-      "price": 511,
-      "mrp": 1699,
-      "discount_pct": 70.0,
-      "saving": 1188,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/s?k=Solimo&rh=n%3A976442031%2Cp_n_pct-off-with-tax%3A27060457031&i=kitchen&ascsubtag=20261201cld7e83frvx4&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Kitchen",
-      "telegram_msg_id": 3041,
-      "posted_at": "2026-12-01T18:16:49+05:30"
     },
     {
       "kind": "coupon",
