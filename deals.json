@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T10:49:24+05:30",
+  "updated_at": "2026-12-03T11:09:54+05:30",
   "deals": [
+    {
+      "title": "Brand - Jam & Honey Boys Co-ord set",
+      "price": 191,
+      "mrp": 1299,
+      "discount_pct": 85.0,
+      "saving": 1108,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H2PW7WKN?tag=lootkabhandar-21",
+      "image": "img/3204.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3204,
+      "posted_at": "2026-12-03T11:09:54+05:30"
+    },
     {
       "title": "Renee Lip Balm . https://www.amazon.in/dp/B0F2Z4Z4NX?tag=lootkabhandar-21",
       "price": 559,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 3155,
       "posted_at": "2026-12-02T20:15:02+05:30"
-    },
-    {
-      "title": "Don't miss this incredible deal!ARISTOCRAT Unisex Harbor Cabin Trolley Bag Deal 🔥😍💥 Now only",
-      "price": 1849,
-      "mrp": 7615,
-      "discount_pct": 76.0,
-      "saving": 5766,
-      "store": "Ajio",
-      "link": "https://ajiio.in/JKfXq9R",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3154,
-      "posted_at": "2026-12-02T19:59:20+05:30"
     },
     {
       "kind": "coupon",
