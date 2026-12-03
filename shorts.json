@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-03T13:09:14+05:30",
+ "updated_at": "2026-12-03T19:37:21+05:30",
  "shorts": [
   {
    "number": 221,
@@ -49,6 +49,16 @@
  ],
  "reels": [
   {
+   "product": "The ₹375 Sweater That Started on Meesho",
+   "price_text": "",
+   "youtube_id": "yA1AfBq4G58",
+   "youtube_url": "https://www.youtube.com/shorts/yA1AfBq4G58",
+   "instagram_url": "https://www.instagram.com/reel/DgfQv4MSfK0/",
+   "facebook_url": "https://www.facebook.com/reel/2198240007466574/",
+   "shop_url": "https://www.meesho.com/s/p/5pabti",
+   "date": "2026-12-03"
+  },
+  {
    "product": "V26 — Jumpsuit",
    "price_text": "Rs. 355",
    "youtube_id": "GYcwgDQ_JJ4",
@@ -77,16 +87,6 @@
    "facebook_url": "https://www.facebook.com/reel/4505951279720679/",
    "shop_url": "https://www.meesho.com/s/p/8a8ik",
    "date": "2026-12-02"
-  },
-  {
-   "product": "Why Is Everyone Buying This ₹237 Nightwear?",
-   "price_text": "",
-   "youtube_id": "mvjqHDVq43s",
-   "youtube_url": "https://www.youtube.com/shorts/mvjqHDVq43s",
-   "instagram_url": "https://www.instagram.com/reel/DgaHIqit68Q/",
-   "facebook_url": "https://www.facebook.com/reel/1694490262022511/",
-   "shop_url": "https://www.meesho.com/s/p/i3nzq1",
-   "date": "2026-12-01"
   }
  ]
 }
