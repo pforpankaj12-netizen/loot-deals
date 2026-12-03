@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T16:38:17+05:30",
+  "updated_at": "2026-12-03T17:21:37+05:30",
   "deals": [
+    {
+      "title": "Faucet Clean Purifier Filters Kitchen Faucets Purification for Home Bathroom with 2 Filter Cotton",
+      "price": 291,
+      "mrp": 499,
+      "discount_pct": 41.0,
+      "saving": 208,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HRJ1TLGW?tag=lootkabhandar-21",
+      "image": "img/3244.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 3244,
+      "posted_at": "2026-12-03T17:21:37+05:30"
+    },
     {
       "title": "Lakme Beauty Buy 1 Get 1 FREE – Up to , from",
       "price": 90,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3195,
       "posted_at": "2026-12-03T09:36:01+05:30"
-    },
-    {
-      "title": "iBELL Ibleo25Lgnew 25L Electric Oven Toaster Grill",
-      "price": 4450,
-      "mrp": 7999,
-      "discount_pct": 44.0,
-      "saving": 3549,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B08MVZN9XN?tag=lootkabhandar-21",
-      "image": "img/3194.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3194,
-      "posted_at": "2026-12-03T09:35:27+05:30"
     },
     {
       "kind": "coupon",
