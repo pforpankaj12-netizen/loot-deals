@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T12:23:32+05:30",
+  "updated_at": "2026-12-03T12:58:52+05:30",
   "deals": [
+    {
+      "title": "Fresh Cashback Offer : / cashbackCollect the offer : : Now",
+      "price": 100,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/fmc/learn-more?sid=C5dAp8&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 3214,
+      "posted_at": "2026-12-03T12:58:52+05:30"
+    },
     {
       "title": "Halonix Motion Sensor Light",
       "price": 99,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 3162,
       "posted_at": "2026-12-02T20:48:28+05:30"
-    },
-    {
-      "title": "Ice Scoop Set of 3, Multi-Purpose Plastic Kitchen Scoops Bar Scooper for Canisters, Flour, Atta, Rice, Powders, Dry Foods, Candy, Pop Corn, Coffee Beans and Pet Food Shovels Spatulas",
-      "price": 179,
-      "mrp": 509,
-      "discount_pct": 65.0,
-      "saving": 330,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0G6ZTCTNJ?tag=lootkabhandar-21",
-      "image": "img/3161.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 3161,
-      "posted_at": "2026-12-02T20:42:10+05:30"
     },
     {
       "kind": "coupon",
