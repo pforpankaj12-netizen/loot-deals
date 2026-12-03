@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T19:10:17+05:30",
+  "updated_at": "2026-12-03T19:23:36+05:30",
   "deals": [
+    {
+      "title": "Baby Orajel Orajel Baby Daytime and Nighttime Non-Medicated Cooling Gels for Teething",
+      "price": 549,
+      "mrp": 1500,
+      "discount_pct": 63.0,
+      "saving": 951,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B07DKMCDY5?tag=lootkabhandar-21",
+      "image": "img/3252.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 3252,
+      "posted_at": "2026-12-03T19:23:36+05:30"
+    },
     {
       "title": "Mikram Women's Cable Knit Palazzo Trousers",
       "price": 99,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3204,
       "posted_at": "2026-12-03T11:09:54+05:30"
-    },
-    {
-      "title": "Renee Lip Balm . https://www.amazon.in/dp/B0F2Z4Z4NX?tag=lootkabhandar-21",
-      "price": 559,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F2Z4Z4NX?tag=lootkabhandar-21",
-      "image": "img/3203.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3203,
-      "posted_at": "2026-12-03T10:49:24+05:30"
     },
     {
       "kind": "coupon",
