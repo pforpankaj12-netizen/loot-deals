@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T13:29:07+05:30",
+  "updated_at": "2026-12-03T13:53:31+05:30",
   "deals": [
+    {
+      "title": "Don't miss out on this stylish combo!Chilins Boys Round-Neck T-Shirt & Shorts Set Deal 🔥😍💥 Now only",
+      "price": 504,
+      "mrp": 1399,
+      "discount_pct": 64.0,
+      "saving": 895,
+      "store": "Ajio",
+      "link": "https://ajiio.in/ThR6CqQ",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 3222,
+      "posted_at": "2026-12-03T13:53:31+05:30"
+    },
+    {
+      "title": "Don’t miss out on this stylish find!French Women Minimalist Analogue Watch Deal 🔥😍💥 Now only",
+      "price": 2259,
+      "mrp": 5999,
+      "discount_pct": 62.0,
+      "saving": 3740,
+      "store": "Ajio",
+      "link": "https://ajiio.in/H4cpmuD",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 3220,
+      "posted_at": "2026-12-03T13:52:26+05:30"
+    },
+    {
+      "title": "Apple Mac mini with Apple M6 Chip - Silver",
+      "price": 84740,
+      "mrp": 92990,
+      "discount_pct": 8.9,
+      "saving": 8250,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HGGMT747?tag=lootkabhandar-21",
+      "image": "img/3219.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3219,
+      "posted_at": "2026-12-03T13:50:47+05:30"
+    },
     {
       "title": "DIGISMART 1150W Dry Iron | Lightweight, Non-Stick",
       "price": 499,
@@ -482,45 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 3166,
       "posted_at": "2026-12-02T21:09:42+05:30"
-    },
-    {
-      "title": "Kids Full Sleeve Tee - Skate Board Design",
-      "price": 499,
-      "mrp": 999,
-      "discount_pct": 50.0,
-      "saving": 500,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HP5RK8R8?tag=lootkabhandar-21",
-      "image": "img/3165.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3165,
-      "posted_at": "2026-12-02T21:08:13+05:30"
-    },
-    {
-      "title": "Brand - Symbol Thermal Wear Set for Men",
-      "price": 699,
-      "mrp": 1999,
-      "discount_pct": 65.0,
-      "saving": 1300,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DC6656W8?tag=lootkabhandar-21",
-      "image": "img/3164.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3164,
-      "posted_at": "2026-12-02T21:07:54+05:30"
-    },
-    {
-      "title": "Don't miss out on this steal!ARISTOCRAT Unisex Atlas Check-in Trolley Bag Deal 🔥😍💥 Now just",
-      "price": 2907,
-      "mrp": 10600,
-      "discount_pct": 73.0,
-      "saving": 7693,
-      "store": "Ajio",
-      "link": "https://ajiio.in/4xKj9YS",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3163,
-      "posted_at": "2026-12-02T20:51:25+05:30"
     },
     {
       "kind": "coupon",
