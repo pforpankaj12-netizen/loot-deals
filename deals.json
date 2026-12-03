@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T11:17:10+05:30",
+  "updated_at": "2026-12-03T11:48:30+05:30",
   "deals": [
+    {
+      "title": "Cuddle Gravy, Wet Dog Food, For Puppy, Rich In Chicken... ₹",
+      "price": 150,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0C5HN2QLV?tag=lootkabhandar-21",
+      "image": "img/3208.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3208,
+      "posted_at": "2026-12-03T11:48:30+05:30"
+    },
+    {
+      "title": "10 Meter Stainless Steel Clothesline Rope with Carabiner",
+      "price": 199,
+      "mrp": 499,
+      "discount_pct": 60.0,
+      "saving": 300,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HC8J82DC?tag=lootkabhandar-21",
+      "image": "img/3207.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3207,
+      "posted_at": "2026-12-03T11:48:11+05:30"
+    },
     {
       "title": "Hot Wheels® Mercedes Benz AMG SLS Black Series F7, Premium Fast & Furious™ 1:64 Scale Die-Cast Car for Collectors Inspired by Fast & Furious™ Movie Franchise​​",
       "price": 999,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3158,
       "posted_at": "2026-12-02T20:15:33+05:30"
-    },
-    {
-      "title": "Indian Garage Co. Men's Shirt💰 ₹499 ~₹2,499~ · 80% offIndian Garage Co. Men's Trouser💰 ₹599 ~₹2,999~ · 80% offIndian Garage Co. Men's T-shirt💰 ₹399 ~₹1,999~ · 80% offIndian Garage Co. Men's Jeans💰 ₹799 ~₹3,999~ · 80% offIndian Garage Co. Men's Jacket💰 ₹1,199 ~₹5,999~ · 80% off🛒 Amazon🔗 https://www.amazon.in/s?i=apparel&rh=n%3A1571271031&ascsubtag=20261202cliztypfq8bh&tag=lootkabhandar-21",
-      "price": 499,
-      "mrp": 2499,
-      "discount_pct": 80.0,
-      "saving": 2000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/s?i=apparel&rh=n%3A1571271031&ascsubtag=20261202cliztypfq8bh&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3157,
-      "posted_at": "2026-12-02T20:15:20+05:30"
-    },
-    {
-      "title": "Yogabar Protein Bar Combo Pack, 21 Pcs",
-      "price": 629,
-      "mrp": 1423,
-      "discount_pct": 56.0,
-      "saving": 794,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B07PT7LQ2S?tag=lootkabhandar-21",
-      "image": "img/3156.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3156,
-      "posted_at": "2026-12-02T20:15:14+05:30"
     },
     {
       "kind": "coupon",
