@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T08:52:43+05:30",
+  "updated_at": "2026-12-03T09:14:47+05:30",
   "deals": [
+    {
+      "title": "ELP Dual Lens USB Camera Module Synchronization Webcam Board for Computer Mini UVC USB 2.0 Lightburn Camera High Speed 960P 60fps Laser Engraver Camera Industrial Binocular PC Camera",
+      "price": 10349,
+      "mrp": 20000,
+      "discount_pct": 48.0,
+      "saving": 9651,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CCXRVV48?tag=lootkabhandar-21",
+      "image": "img/3191.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 3191,
+      "posted_at": "2026-12-03T09:14:47+05:30"
+    },
     {
       "title": "Lexton Combo of 36 Feet LED Decorative String Light",
       "price": 599,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3139,
       "posted_at": "2026-12-02T17:05:18+05:30"
-    },
-    {
-      "title": "Pigeon Aluminium Non Stick Tawa-Fry Pan Gift Set",
-      "price": 481,
-      "mrp": 1199,
-      "discount_pct": 60.0,
-      "saving": 718,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B07KYPZHJ9?tag=lootkabhandar-21",
-      "image": "img/3138.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 3138,
-      "posted_at": "2026-12-02T16:51:11+05:30"
     },
     {
       "kind": "coupon",
