@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T14:53:15+05:30",
+  "updated_at": "2026-12-03T15:19:39+05:30",
   "deals": [
+    {
+      "title": "Ruchoks Spark Symphony Diwali Gift Hamper | 11 Cracker Shaped Choco Bites in Assorted Flavours | Festive Gift Box for Family, Friends & Colleagues (122g)",
+      "price": 164,
+      "mrp": 299,
+      "discount_pct": 45.0,
+      "saving": 135,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HJ8NTNXW?tag=lootkabhandar-21",
+      "image": "img/3234.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3234,
+      "posted_at": "2026-12-03T15:19:39+05:30"
+    },
+    {
+      "title": "Loot - Nike Womens Deo 200ml @99.Apply Coupon : https://www.amazon.in/dp/B07RPZ558K?tag=lootkabhandar-21",
+      "price": 165,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B07RPZ558K?tag=lootkabhandar-21",
+      "image": "img/3233.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3233,
+      "posted_at": "2026-12-03T15:13:25+05:30"
+    },
     {
       "title": "Havells Aquas Pro 3X Water Purifier 7L | RO+ UV+Copper+... ₹",
       "price": 15500,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3178,
       "posted_at": "2026-12-02T23:20:30+05:30"
-    },
-    {
-      "title": "Ankit International Set of 3 Organisers💰 ₹271 ₹1,699 · 84% offAnkit International Set of 9 Swab Storage💰 ₹459 ₹1,999 · 77% off🛒 Myntra🔗",
-      "price": 271,
-      "mrp": 1699,
-      "discount_pct": 84.0,
-      "saving": 1428,
-      "store": "Myntra",
-      "link": "https://myntr.it/iCzrFeI",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3177,
-      "posted_at": "2026-12-02T22:50:36+05:30"
-    },
-    {
-      "title": "Mega Deals Under ₹999 🔥Fashion & Lifestyle -",
-      "price": 999,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Myntra",
-      "link": "https://myntr.it/8wa0U3s",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3176,
-      "posted_at": "2026-12-02T22:06:56+05:30"
     },
     {
       "kind": "coupon",
