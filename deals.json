@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T18:31:56+05:30",
+  "updated_at": "2026-12-03T18:47:29+05:30",
   "deals": [
+    {
+      "title": "Soft Silicone Back Scrubber for Bathing",
+      "price": 99,
+      "mrp": 699,
+      "discount_pct": 86.0,
+      "saving": 600,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HBK3NJ49?tag=lootkabhandar-21",
+      "image": "img/3250.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3250,
+      "posted_at": "2026-12-03T18:47:29+05:30"
+    },
+    {
+      "title": "Amazon Brand - Symbol Quilted Puffer Jacket for Woman | Sleeveless | Regular Fit | Jackets for Women Stylish (Available in Plus Sizes)",
+      "price": 699,
+      "mrp": 3499,
+      "discount_pct": 80.0,
+      "saving": 2800,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B07V28C85R?tag=lootkabhandar-21",
+      "image": "img/3249.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 3249,
+      "posted_at": "2026-12-03T18:47:18+05:30"
+    },
     {
       "title": "MILTON Lunch Box with Insulated Fabric Jacket ://www.amazon.in/dp/B09H357C9M?tag=lootkabhandar-21",
       "price": 999,
@@ -495,32 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 3202,
       "posted_at": "2026-12-03T10:36:10+05:30"
-    },
-    {
-      "title": "Destinio Neck Pillow with Eye Mask",
-      "price": 799,
-      "mrp": 1999,
-      "discount_pct": 60.0,
-      "saving": 1200,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HH3B4J76?tag=lootkabhandar-21",
-      "image": "img/3201.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 3201,
-      "posted_at": "2026-12-03T10:35:57+05:30"
-    },
-    {
-      "title": "2-in-1 Sprout Maker & Yogurt Strainer",
-      "price": 264,
-      "mrp": 999,
-      "discount_pct": 74.0,
-      "saving": 735,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HG9Q5K1J?tag=lootkabhandar-21",
-      "image": "img/3200.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3200,
-      "posted_at": "2026-12-03T10:35:44+05:30"
     },
     {
       "kind": "coupon",
