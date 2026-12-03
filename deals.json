@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T10:36:10+05:30",
+  "updated_at": "2026-12-03T10:49:24+05:30",
   "deals": [
+    {
+      "title": "Renee Lip Balm . https://www.amazon.in/dp/B0F2Z4Z4NX?tag=lootkabhandar-21",
+      "price": 559,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F2Z4Z4NX?tag=lootkabhandar-21",
+      "image": "img/3203.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3203,
+      "posted_at": "2026-12-03T10:49:24+05:30"
+    },
     {
       "title": "Garnier Skin Naturals Face Mask Set",
       "price": 460,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3154,
       "posted_at": "2026-12-02T19:59:20+05:30"
-    },
-    {
-      "title": "Fashion & Lifestyle Loot Deals 🔥Under ₹999Fashion & Lifestyle -",
-      "price": 999,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Myntra",
-      "link": "https://myntr.it/eO7kSel",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3151,
-      "posted_at": "2026-12-02T19:58:04+05:30"
     },
     {
       "kind": "coupon",
