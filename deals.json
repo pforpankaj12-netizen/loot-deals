@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T15:19:39+05:30",
+  "updated_at": "2026-12-03T15:34:00+05:30",
   "deals": [
+    {
+      "title": "Marks & SpencerWomen Fashion Vest",
+      "price": 363,
+      "mrp": null,
+      "discount_pct": 85.0,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FMPBQ8L5?tag=lootkabhandar-21",
+      "image": "img/3235.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3235,
+      "posted_at": "2026-12-03T15:34:00+05:30"
+    },
     {
       "title": "Ruchoks Spark Symphony Diwali Gift Hamper | 11 Cracker Shaped Choco Bites in Assorted Flavours | Festive Gift Box for Family, Friends & Colleagues (122g)",
       "price": 164,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 3182,
       "posted_at": "2026-12-03T08:12:20+05:30"
-    },
-    {
-      "title": "Tokyo Talkies Women Regular Fit TTTP010164 Green S",
-      "price": 199,
-      "mrp": 849,
-      "discount_pct": 77.0,
-      "saving": 650,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F9B2N9JH?tag=lootkabhandar-21",
-      "image": "img/3178.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3178,
-      "posted_at": "2026-12-02T23:20:30+05:30"
     },
     {
       "kind": "coupon",
