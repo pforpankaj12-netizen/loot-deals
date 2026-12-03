@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T22:38:12+05:30",
+  "updated_at": "2026-12-03T22:55:55+05:30",
   "deals": [
+    {
+      "title": "Bosch 302L, MaxFlex Convert Triple Door Refrigerator",
+      "price": 28865,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H9FFQ1ZC?tag=lootkabhandar-21",
+      "image": "img/3273.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 3273,
+      "posted_at": "2026-12-03T22:55:55+05:30"
+    },
+    {
+      "title": "LuvLap Baby Girls Full Sleeve Sweatshirt & Pyjama Set ₹",
+      "price": 190,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FSKVPCSS?tag=lootkabhandar-21",
+      "image": "img/3272.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 3272,
+      "posted_at": "2026-12-03T22:55:05+05:30"
+    },
+    {
+      "title": "Brand - Solimo Borosilicate Glass Container Set",
+      "price": 559,
+      "mrp": 1199,
+      "discount_pct": 53.0,
+      "saving": 640,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CXF4WG2V?tag=lootkabhandar-21",
+      "image": "img/3271.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3271,
+      "posted_at": "2026-12-03T22:53:50+05:30"
+    },
     {
       "title": "Lotto Women Melt Gingham Tee ₹",
       "price": 227,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3233,
       "posted_at": "2026-12-03T15:13:25+05:30"
-    },
-    {
-      "title": "Havells Aquas Pro 3X Water Purifier 7L | RO+ UV+Copper+... ₹",
-      "price": 15500,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GFDSSD14?tag=lootkabhandar-21",
-      "image": "img/3232.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3232,
-      "posted_at": "2026-12-03T14:53:15+05:30"
-    },
-    {
-      "title": "TREND N ART Laxmi Ganesh Saraswati Ji Wall Hanging Painting/Photo, Vibrant and Religious Artwork | Ideal for Prayer Room, Living Rooms, and Offices | Enhance Your Space with Spiritual Elegance",
-      "price": 199,
-      "mrp": 699,
-      "discount_pct": 71.0,
-      "saving": 500,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BJ7LD493?tag=lootkabhandar-21",
-      "image": "img/3231.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3231,
-      "posted_at": "2026-12-03T14:52:25+05:30"
-    },
-    {
-      "title": "This deal won't last long!Panjurli Print Puff Sleeve Georgette A-Line Midi Dress Deal 🔥😍💥 Now just",
-      "price": 618,
-      "mrp": 6490,
-      "discount_pct": 90.0,
-      "saving": 5872,
-      "store": "Myntra",
-      "link": "https://myntr.it/jYBh61Z",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3229,
-      "posted_at": "2026-12-03T14:39:09+05:30"
     },
     {
       "kind": "coupon",
