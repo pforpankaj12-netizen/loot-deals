@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T22:55:55+05:30",
+  "updated_at": "2026-12-03T23:26:54+05:30",
   "deals": [
+    {
+      "title": "Cahoot Men Jeans ₹",
+      "price": 279,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CNCY6BTG?tag=lootkabhandar-21",
+      "image": "img/3275.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 3275,
+      "posted_at": "2026-12-03T23:26:54+05:30"
+    },
+    {
+      "title": "Rexivo Washing Machine Cleaner & Descaler Tablets 15 Tablets",
+      "price": 149,
+      "mrp": 599,
+      "discount_pct": 75.0,
+      "saving": 450,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HG9JSWMJ?tag=lootkabhandar-21",
+      "image": "img/3274.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 3274,
+      "posted_at": "2026-12-03T23:24:55+05:30"
+    },
     {
       "title": "Bosch 302L, MaxFlex Convert Triple Door Refrigerator",
       "price": 28865,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3235,
       "posted_at": "2026-12-03T15:34:00+05:30"
-    },
-    {
-      "title": "Ruchoks Spark Symphony Diwali Gift Hamper | 11 Cracker Shaped Choco Bites in Assorted Flavours | Festive Gift Box for Family, Friends & Colleagues (122g)",
-      "price": 164,
-      "mrp": 299,
-      "discount_pct": 45.0,
-      "saving": 135,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HJ8NTNXW?tag=lootkabhandar-21",
-      "image": "img/3234.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3234,
-      "posted_at": "2026-12-03T15:19:39+05:30"
-    },
-    {
-      "title": "Loot - Nike Womens Deo 200ml @99.Apply Coupon : https://www.amazon.in/dp/B07RPZ558K?tag=lootkabhandar-21",
-      "price": 165,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B07RPZ558K?tag=lootkabhandar-21",
-      "image": "img/3233.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3233,
-      "posted_at": "2026-12-03T15:13:25+05:30"
     },
     {
       "kind": "coupon",
