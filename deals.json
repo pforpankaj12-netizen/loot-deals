@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T17:32:41+05:30",
+  "updated_at": "2026-12-03T18:12:36+05:30",
   "deals": [
+    {
+      "title": "BataWomen Slingback Wedge Heel Sandal - Silver ://www.amazon.in/dp/B0DC4CKR38?tag=lootkabhandar-21",
+      "price": 849,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DC4CKR38?tag=lootkabhandar-21",
+      "image": "img/3246.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 3246,
+      "posted_at": "2026-12-03T18:12:36+05:30"
+    },
     {
       "title": "Extra Long 10 Meter Clothesline",
       "price": 149,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 3197,
       "posted_at": "2026-12-03T10:16:19+05:30"
-    },
-    {
-      "title": "Axe Dark Temptation Deodorant Body Spray 215 ml",
-      "price": 79,
-      "mrp": 385,
-      "discount_pct": 79.0,
-      "saving": 306,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B09268KD7J?tag=lootkabhandar-21",
-      "image": "img/3196.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 3196,
-      "posted_at": "2026-12-03T09:56:24+05:30"
     },
     {
       "kind": "coupon",
