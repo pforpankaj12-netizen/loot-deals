@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T10:16:34+05:30",
+  "updated_at": "2026-12-03T10:36:10+05:30",
   "deals": [
+    {
+      "title": "Garnier Skin Naturals Face Mask Set",
+      "price": 460,
+      "mrp": 1199,
+      "discount_pct": 62.0,
+      "saving": 739,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B08BMSF46R?tag=lootkabhandar-21",
+      "image": "img/3202.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 3202,
+      "posted_at": "2026-12-03T10:36:10+05:30"
+    },
+    {
+      "title": "Destinio Neck Pillow with Eye Mask",
+      "price": 799,
+      "mrp": 1999,
+      "discount_pct": 60.0,
+      "saving": 1200,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HH3B4J76?tag=lootkabhandar-21",
+      "image": "img/3201.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 3201,
+      "posted_at": "2026-12-03T10:35:57+05:30"
+    },
+    {
+      "title": "2-in-1 Sprout Maker & Yogurt Strainer",
+      "price": 264,
+      "mrp": 999,
+      "discount_pct": 74.0,
+      "saving": 735,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HG9Q5K1J?tag=lootkabhandar-21",
+      "image": "img/3200.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3200,
+      "posted_at": "2026-12-03T10:35:44+05:30"
+    },
     {
       "title": "CADLEC HeatCore Quartz Room Heater | 800W",
       "price": 999,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3151,
       "posted_at": "2026-12-02T19:58:04+05:30"
-    },
-    {
-      "title": "Cortina Ribbed Fur Blanket Single Size",
-      "price": 699,
-      "mrp": 1999,
-      "discount_pct": 65.0,
-      "saving": 1300,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HHJJM97Z?tag=lootkabhandar-21",
-      "image": "img/3149.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3149,
-      "posted_at": "2026-12-02T19:46:32+05:30"
-    },
-    {
-      "title": "Cortina Solid Blanket Single Size 150x200 CM",
-      "price": 699,
-      "mrp": 2098,
-      "discount_pct": 67.0,
-      "saving": 1399,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HHJDH1QC?tag=lootkabhandar-21",
-      "image": "img/3147.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3147,
-      "posted_at": "2026-12-02T19:20:21+05:30"
-    },
-    {
-      "title": "Beco Matic Natural Laundry Liquid | Front Load, 5L Super Value Jerry Can| Natural Formula for Tough Stain Removal & Fabric Care",
-      "price": 134,
-      "mrp": 1100,
-      "discount_pct": 87.0,
-      "saving": 966,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CST7M6HS?tag=lootkabhandar-21",
-      "image": "img/3146.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3146,
-      "posted_at": "2026-12-02T19:07:35+05:30"
     },
     {
       "kind": "coupon",
