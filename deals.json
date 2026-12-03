@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T17:21:37+05:30",
+  "updated_at": "2026-12-03T17:32:41+05:30",
   "deals": [
+    {
+      "title": "Extra Long 10 Meter Clothesline",
+      "price": 149,
+      "mrp": 299,
+      "discount_pct": 50.0,
+      "saving": 150,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HTMRSB1Y?tag=lootkabhandar-21",
+      "image": "img/3245.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3245,
+      "posted_at": "2026-12-03T17:32:41+05:30"
+    },
     {
       "title": "Faucet Clean Purifier Filters Kitchen Faucets Purification for Home Bathroom with 2 Filter Cotton",
       "price": 291,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 3196,
       "posted_at": "2026-12-03T09:56:24+05:30"
-    },
-    {
-      "title": "Safari Thrive School Bag For Girls, 36L Capacity",
-      "price": 589,
-      "mrp": 1299,
-      "discount_pct": 55.0,
-      "saving": 710,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B097GCHTM4?tag=lootkabhandar-21",
-      "image": "img/3195.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3195,
-      "posted_at": "2026-12-03T09:36:01+05:30"
     },
     {
       "kind": "coupon",
