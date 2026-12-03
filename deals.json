@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T14:39:09+05:30",
+  "updated_at": "2026-12-03T14:53:15+05:30",
   "deals": [
+    {
+      "title": "Havells Aquas Pro 3X Water Purifier 7L | RO+ UV+Copper+... ₹",
+      "price": 15500,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GFDSSD14?tag=lootkabhandar-21",
+      "image": "img/3232.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3232,
+      "posted_at": "2026-12-03T14:53:15+05:30"
+    },
+    {
+      "title": "TREND N ART Laxmi Ganesh Saraswati Ji Wall Hanging Painting/Photo, Vibrant and Religious Artwork | Ideal for Prayer Room, Living Rooms, and Offices | Enhance Your Space with Spiritual Elegance",
+      "price": 199,
+      "mrp": 699,
+      "discount_pct": 71.0,
+      "saving": 500,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0BJ7LD493?tag=lootkabhandar-21",
+      "image": "img/3231.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3231,
+      "posted_at": "2026-12-03T14:52:25+05:30"
+    },
     {
       "title": "This deal won't last long!Panjurli Print Puff Sleeve Georgette A-Line Midi Dress Deal 🔥😍💥 Now just",
       "price": 618,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3176,
       "posted_at": "2026-12-02T22:06:56+05:30"
-    },
-    {
-      "title": "Everyuth Naturals Body Lotion 500ml",
-      "price": 31,
-      "mrp": 156,
-      "discount_pct": 75.0,
-      "saving": 124,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B09DD4WD7W?tag=lootkabhandar-21",
-      "image": "img/3175.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3175,
-      "posted_at": "2026-12-02T22:04:42+05:30"
-    },
-    {
-      "title": "Consistent Orbit Controller Charging & Storage Stand",
-      "price": 579,
-      "mrp": 1299,
-      "discount_pct": 55.0,
-      "saving": 720,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HD11BXGP?tag=lootkabhandar-21",
-      "image": "img/3174.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3174,
-      "posted_at": "2026-12-02T21:58:59+05:30"
     },
     {
       "kind": "coupon",
