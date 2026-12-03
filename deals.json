@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T12:09:47+05:30",
+  "updated_at": "2026-12-03T12:23:32+05:30",
   "deals": [
+    {
+      "title": "Halonix Motion Sensor Light",
+      "price": 99,
+      "mrp": 830,
+      "discount_pct": 88.0,
+      "saving": 731,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FN47XDZR?tag=lootkabhandar-21",
+      "image": "img/3211.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3211,
+      "posted_at": "2026-12-03T12:23:32+05:30"
+    },
     {
       "title": "Perfect for every runner!Roadster Women’s Black & White Running Shoes Deal 🔥😍💥 Now only",
       "price": 807,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 3161,
       "posted_at": "2026-12-02T20:42:10+05:30"
-    },
-    {
-      "title": "Vacuum Storage Bags for Clothes, Bedding, Pillows",
-      "price": 29,
-      "mrp": 899,
-      "discount_pct": 97.0,
-      "saving": 870,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HTJSW3GD?tag=lootkabhandar-21",
-      "image": "img/3160.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 3160,
-      "posted_at": "2026-12-02T20:41:49+05:30"
     },
     {
       "kind": "coupon",
