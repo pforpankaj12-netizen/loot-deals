@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T19:57:16+05:30",
+  "updated_at": "2026-12-03T20:30:58+05:30",
   "deals": [
+    {
+      "title": "Don't miss this killer deal!Roadster Men Slip-On Comfort Sandals Deal 🔥😍💥 Now only",
+      "price": 431,
+      "mrp": 4299,
+      "discount_pct": 90.0,
+      "saving": 3868,
+      "store": "Myntra",
+      "link": "https://myntr.it/tyB1hu7",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 3263,
+      "posted_at": "2026-12-03T20:30:58+05:30"
+    },
+    {
+      "title": "2PCS Cut Resistant Gloves Level 5 Protection, Apaffa",
+      "price": 193,
+      "mrp": 999,
+      "discount_pct": 81.0,
+      "saving": 806,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B089SZH7G4?tag=lootkabhandar-21",
+      "image": "img/3262.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3262,
+      "posted_at": "2026-12-03T20:26:38+05:30"
+    },
     {
       "title": "Don't miss out on this stylish find!NAUTI Boys Graphic Suit Set Deal 🔥😍💥 Now only",
       "price": 700,
@@ -495,32 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 3222,
       "posted_at": "2026-12-03T13:53:31+05:30"
-    },
-    {
-      "title": "Don’t miss out on this stylish find!French Women Minimalist Analogue Watch Deal 🔥😍💥 Now only",
-      "price": 2259,
-      "mrp": 5999,
-      "discount_pct": 62.0,
-      "saving": 3740,
-      "store": "Ajio",
-      "link": "https://ajiio.in/H4cpmuD",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3220,
-      "posted_at": "2026-12-03T13:52:26+05:30"
-    },
-    {
-      "title": "Apple Mac mini with Apple M6 Chip - Silver",
-      "price": 84740,
-      "mrp": 92990,
-      "discount_pct": 8.9,
-      "saving": 8250,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HGGMT747?tag=lootkabhandar-21",
-      "image": "img/3219.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3219,
-      "posted_at": "2026-12-03T13:50:47+05:30"
     },
     {
       "kind": "coupon",
