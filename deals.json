@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T23:20:30+05:30",
+  "updated_at": "2026-12-03T08:12:20+05:30",
   "deals": [
+    {
+      "title": "TV Media Player Amlogic S905X4 Android 11 4G 64GB Dual WiFi 4G 64G 1000M UK",
+      "price": 10445,
+      "mrp": 22099,
+      "discount_pct": 52.0,
+      "saving": 11654,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HQNLJK7B?tag=lootkabhandar-21",
+      "image": "img/3182.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 3182,
+      "posted_at": "2026-12-03T08:12:20+05:30"
+    },
     {
       "title": "Tokyo Talkies Women Regular Fit TTTP010164 Green S",
       "price": 199,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3133,
       "posted_at": "2026-12-02T14:49:02+05:30"
-    },
-    {
-      "title": "Grab this stunning watch before it's gone!DressBerry Women Brass Dial & Straps Analogue Watch Deal 🔥😍💥 Now only",
-      "price": 716,
-      "mrp": 6999,
-      "discount_pct": 90.0,
-      "saving": 6283,
-      "store": "Myntra",
-      "link": "https://myntr.it/mvQZRgI",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3132,
-      "posted_at": "2026-12-02T14:48:50+05:30"
     },
     {
       "kind": "coupon",
