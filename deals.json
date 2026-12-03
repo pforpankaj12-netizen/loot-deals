@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T21:39:05+05:30",
+  "updated_at": "2026-12-03T22:38:12+05:30",
   "deals": [
+    {
+      "title": "Lotto Women Melt Gingham Tee ₹",
+      "price": 227,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0G6YTV6ZM?tag=lootkabhandar-21",
+      "image": "img/3270.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3270,
+      "posted_at": "2026-12-03T22:38:12+05:30"
+    },
+    {
+      "title": "SWAGR Sports Crew Socks Pack of 3",
+      "price": 109,
+      "mrp": 999,
+      "discount_pct": 89.0,
+      "saving": 890,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DHSG6FGD?tag=lootkabhandar-21",
+      "image": "img/3269.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3269,
+      "posted_at": "2026-12-03T22:36:59+05:30"
+    },
     {
       "title": "Bosch 335L Triple Door Maxflex Refrigerator @28,365https://www.amazon.in/dp/B0GMPXF2SY?tag=lootkabhandar-21Apply Code at Checkout 👉 BOSCH2000Flat With SBI CC",
       "price": 44990,
@@ -495,32 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 3229,
       "posted_at": "2026-12-03T14:39:09+05:30"
-    },
-    {
-      "title": "Don’t miss out on this steal!Azzaro Black Men Leather Formal Slip-Ons Deal 🔥😍💥 Now only",
-      "price": 459,
-      "mrp": 3499,
-      "discount_pct": 87.0,
-      "saving": 3040,
-      "store": "Myntra",
-      "link": "https://myntr.it/fhhyO4q",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3228,
-      "posted_at": "2026-12-03T14:38:49+05:30"
-    },
-    {
-      "title": "Unbelievable deal alert!Roadster Printed Medium Backpack Deal 🔥😍💥 Now only",
-      "price": 588,
-      "mrp": 4999,
-      "discount_pct": 88.0,
-      "saving": 4411,
-      "store": "Myntra",
-      "link": "https://myntr.it/dP8QhB3",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3227,
-      "posted_at": "2026-12-03T14:38:30+05:30"
     },
     {
       "kind": "coupon",
