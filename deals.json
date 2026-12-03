@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T13:53:31+05:30",
+  "updated_at": "2026-12-03T14:07:19+05:30",
   "deals": [
+    {
+      "title": "GUESS Black and Gold-Tone Square Multifunction Watch",
+      "price": 8255,
+      "mrp": 13995,
+      "discount_pct": 41.0,
+      "saving": 5740,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B093KG7Y8Z?tag=lootkabhandar-21",
+      "image": "img/3223.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 3223,
+      "posted_at": "2026-12-03T14:07:19+05:30"
+    },
     {
       "title": "Don't miss out on this stylish combo!Chilins Boys Round-Neck T-Shirt & Shorts Set Deal 🔥😍💥 Now only",
       "price": 504,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 3167,
       "posted_at": "2026-12-02T21:09:48+05:30"
-    },
-    {
-      "title": "Ankoda Wired Original Stereo Earphones with Built-in Microphone Compatible with iPhone 7/8/X/XS/XR/11/12/13/14 Series, Sound, Noise Isolating in-Ear Headphones, White",
-      "price": 60,
-      "mrp": 799,
-      "discount_pct": 92.0,
-      "saving": 739,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H9HTSXJJ?tag=lootkabhandar-21",
-      "image": "img/3166.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 3166,
-      "posted_at": "2026-12-02T21:09:42+05:30"
     },
     {
       "kind": "coupon",
