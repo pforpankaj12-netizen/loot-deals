@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T08:15:51+05:30",
+  "updated_at": "2026-12-03T08:52:43+05:30",
   "deals": [
+    {
+      "title": "Lexton Combo of 36 Feet LED Decorative String Light",
+      "price": 599,
+      "mrp": 2299,
+      "discount_pct": 74.0,
+      "saving": 1700,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0C2J1CQB8?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Home & Appliances",
+      "telegram_msg_id": 3186,
+      "posted_at": "2026-12-03T08:52:43+05:30"
+    },
+    {
+      "title": "Spykar Men's Rover Regular Fit Mid-Rise Casual Jeans",
+      "price": 900,
+      "mrp": 3599,
+      "discount_pct": 75.0,
+      "saving": 2699,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0BG23NGJ5?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 3185,
+      "posted_at": "2026-12-03T08:51:53+05:30"
+    },
+    {
+      "title": "Pigeon by Stovekraft Aluminium Non-Stick Tawa 280, 26 cm",
+      "price": 486,
+      "mrp": 1429,
+      "discount_pct": 66.0,
+      "saving": 943,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B00F2F74V6?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Kitchen",
+      "telegram_msg_id": 3184,
+      "posted_at": "2026-12-03T08:51:10+05:30"
+    },
     {
       "title": "Grab this before it rolls away!ARISTOCRAT Unisex Solana Check-in Trolley Bag Deal 🔥😍💥 Now only",
       "price": 3485,
@@ -482,45 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 3138,
       "posted_at": "2026-12-02T16:51:11+05:30"
-    },
-    {
-      "title": "Crompton Laser Ray Smile 2 Feet 10W LED Batten",
-      "price": 235,
-      "mrp": 1000,
-      "discount_pct": 77.0,
-      "saving": 765,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B09J4L91SB?tag=lootkabhandar-21",
-      "image": "img/3137.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3137,
-      "posted_at": "2026-12-02T15:35:25+05:30"
-    },
-    {
-      "title": "BABY GO 100% Pure Cotton Full Sleeves T-Shirt and Pant for Baby Boys 3-6M, Navy2",
-      "price": 249,
-      "mrp": 1699,
-      "discount_pct": 85.0,
-      "saving": 1450,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0B8YQMPSS?tag=lootkabhandar-21",
-      "image": "img/3135.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 3135,
-      "posted_at": "2026-12-02T15:02:38+05:30"
-    },
-    {
-      "title": "Bumpers Anti-Piling Quick Dry & Absorbent Sheet",
-      "price": 345,
-      "mrp": 585,
-      "discount_pct": 41.0,
-      "saving": 240,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CYM1CTPK?tag=lootkabhandar-21",
-      "image": "img/3134.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3134,
-      "posted_at": "2026-12-02T15:01:16+05:30"
     },
     {
       "kind": "coupon",
