@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T20:30:58+05:30",
+  "updated_at": "2026-12-03T21:03:59+05:30",
   "deals": [
+    {
+      "title": "Brand - Jam & Honey Remote Control Drift Stunt Car Toy | 4x4 RC Car for Kids & Adults | Omni-Directional Wheels | 360° Rotation | RGB Lights | Type-C Rechargeable | Black",
+      "price": 899,
+      "mrp": 2499,
+      "discount_pct": 64.0,
+      "saving": 1600,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FP5KTZ9R?tag=lootkabhandar-21",
+      "image": "img/3265.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 3265,
+      "posted_at": "2026-12-03T21:03:59+05:30"
+    },
+    {
+      "title": "PUMA Mens Milescend Sneaker",
+      "price": 1318,
+      "mrp": 4499,
+      "discount_pct": 71.0,
+      "saving": 3181,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CKYVF8G8?tag=lootkabhandar-21",
+      "image": "img/3264.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3264,
+      "posted_at": "2026-12-03T21:03:25+05:30"
+    },
     {
       "title": "Don't miss this killer deal!Roadster Men Slip-On Comfort Sandals Deal 🔥😍💥 Now only",
       "price": 431,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3225,
       "posted_at": "2026-12-03T14:32:05+05:30"
-    },
-    {
-      "title": "GUESS Black and Gold-Tone Square Multifunction Watch",
-      "price": 8255,
-      "mrp": 13995,
-      "discount_pct": 41.0,
-      "saving": 5740,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B093KG7Y8Z?tag=lootkabhandar-21",
-      "image": "img/3223.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 3223,
-      "posted_at": "2026-12-03T14:07:19+05:30"
-    },
-    {
-      "title": "Don't miss out on this stylish combo!Chilins Boys Round-Neck T-Shirt & Shorts Set Deal 🔥😍💥 Now only",
-      "price": 504,
-      "mrp": 1399,
-      "discount_pct": 64.0,
-      "saving": 895,
-      "store": "Ajio",
-      "link": "https://ajiio.in/ThR6CqQ",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3222,
-      "posted_at": "2026-12-03T13:53:31+05:30"
     },
     {
       "kind": "coupon",
