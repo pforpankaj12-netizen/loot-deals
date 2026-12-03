@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T09:36:01+05:30",
+  "updated_at": "2026-12-03T09:56:24+05:30",
   "deals": [
+    {
+      "title": "Axe Dark Temptation Deodorant Body Spray 215 ml",
+      "price": 79,
+      "mrp": 385,
+      "discount_pct": 79.0,
+      "saving": 306,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09268KD7J?tag=lootkabhandar-21",
+      "image": "img/3196.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 3196,
+      "posted_at": "2026-12-03T09:56:24+05:30"
+    },
     {
       "title": "Safari Thrive School Bag For Girls, 36L Capacity",
       "price": 589,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3144,
       "posted_at": "2026-12-02T18:25:20+05:30"
-    },
-    {
-      "title": "PUMA Quarter Socks Pack of 3",
-      "price": 329,
-      "mrp": 599,
-      "discount_pct": 45.0,
-      "saving": 270,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/s?i=fashion&bbn=1968024031&rh=n%3A6648217031&ascsubtag=20261202clsem3bpi4p7&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3143,
-      "posted_at": "2026-12-02T17:57:17+05:30"
     },
     {
       "kind": "coupon",
