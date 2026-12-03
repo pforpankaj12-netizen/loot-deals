@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T21:03:59+05:30",
+  "updated_at": "2026-12-03T21:39:05+05:30",
   "deals": [
+    {
+      "title": "Bosch 335L Triple Door Maxflex Refrigerator @28,365https://www.amazon.in/dp/B0GMPXF2SY?tag=lootkabhandar-21Apply Code at Checkout 👉 BOSCH2000Flat With SBI CC",
+      "price": 44990,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GMPXF2SY?tag=lootkabhandar-21",
+      "image": "img/3267.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 3267,
+      "posted_at": "2026-12-03T21:39:05+05:30"
+    },
+    {
+      "title": "SUPER ANGEL Shoe Cleaning Wipes Pack of 80",
+      "price": 99,
+      "mrp": 499,
+      "discount_pct": 80.0,
+      "saving": 400,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HTQMD2CT?tag=lootkabhandar-21",
+      "image": "img/3266.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 3266,
+      "posted_at": "2026-12-03T21:35:35+05:30"
+    },
     {
       "title": "Brand - Jam & Honey Remote Control Drift Stunt Car Toy | 4x4 RC Car for Kids & Adults | Omni-Directional Wheels | 360° Rotation | RGB Lights | Type-C Rechargeable | Black",
       "price": 899,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3227,
       "posted_at": "2026-12-03T14:38:30+05:30"
-    },
-    {
-      "title": "Get this before it’s gone!PUMA Sneakers Deal 🔥😍💥 Now only",
-      "price": 2279,
-      "mrp": 5999,
-      "discount_pct": 62.0,
-      "saving": 3720,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CWR844HK?tag=lootkabhandar-21",
-      "image": "img/3226.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 3226,
-      "posted_at": "2026-12-03T14:38:09+05:30"
-    },
-    {
-      "title": "Nivia Visionz Swimming Goggles for Adults, Anti Fog Goggles for Men, Polycarbonate Clear Glass, Silicon Strap, UV Protection, Comfort Fit, Training Swim Goggles for Men & Women - Blue/White",
-      "price": 499,
-      "mrp": 1199,
-      "discount_pct": 58.0,
-      "saving": 700,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F9YQTVH1?tag=lootkabhandar-21",
-      "image": "img/3225.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3225,
-      "posted_at": "2026-12-03T14:32:05+05:30"
     },
     {
       "kind": "coupon",
