@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T11:09:54+05:30",
+  "updated_at": "2026-12-03T11:17:10+05:30",
   "deals": [
+    {
+      "title": "Hot Wheels® Mercedes Benz AMG SLS Black Series F7, Premium Fast & Furious™ 1:64 Scale Die-Cast Car for Collectors Inspired by Fast & Furious™ Movie Franchise​​",
+      "price": 999,
+      "mrp": 1999,
+      "discount_pct": 50.0,
+      "saving": 1000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FKBRYD6C?tag=lootkabhandar-21",
+      "image": "img/3205.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 3205,
+      "posted_at": "2026-12-03T11:17:10+05:30"
+    },
     {
       "title": "Brand - Jam & Honey Boys Co-ord set",
       "price": 191,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3156,
       "posted_at": "2026-12-02T20:15:14+05:30"
-    },
-    {
-      "title": "FUR JADEN 40L Weekender Travel Laptop Backpack",
-      "price": 949,
-      "mrp": 2000,
-      "discount_pct": 53.0,
-      "saving": 1051,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0B34WJK3X?tag=lootkabhandar-21",
-      "image": "img/3155.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3155,
-      "posted_at": "2026-12-02T20:15:02+05:30"
     },
     {
       "kind": "coupon",
