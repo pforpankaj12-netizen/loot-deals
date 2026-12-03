@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T23:26:54+05:30",
+  "updated_at": "2026-12-03T23:44:00+05:30",
   "deals": [
+    {
+      "title": "Van Heusen Women High Rise Ruffle Regular Fit Pants ₹",
+      "price": 389,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09S16RX21?tag=lootkabhandar-21",
+      "image": "img/3277.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3277,
+      "posted_at": "2026-12-03T23:44:00+05:30"
+    },
+    {
+      "title": "Just Herbs Luxe Dream Muse Mousse Liquid Lipstick 3.5ml",
+      "price": 207,
+      "mrp": 1200,
+      "discount_pct": 83.0,
+      "saving": 993,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HC2TSRZ9?tag=lootkabhandar-21",
+      "image": "img/3276.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3276,
+      "posted_at": "2026-12-03T23:42:15+05:30"
+    },
     {
       "title": "Cahoot Men Jeans ₹",
       "price": 279,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3237,
       "posted_at": "2026-12-03T15:54:18+05:30"
-    },
-    {
-      "title": "PUMA Moulded Basketball V1 | Warm Earth-Black | 7",
-      "price": 449,
-      "mrp": 1499,
-      "discount_pct": 70.0,
-      "saving": 1050,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FC6MQ1PV?tag=lootkabhandar-21",
-      "image": "img/3236.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3236,
-      "posted_at": "2026-12-03T15:54:05+05:30"
-    },
-    {
-      "title": "Marks & SpencerWomen Fashion Vest",
-      "price": 363,
-      "mrp": null,
-      "discount_pct": 85.0,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FMPBQ8L5?tag=lootkabhandar-21",
-      "image": "img/3235.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3235,
-      "posted_at": "2026-12-03T15:34:00+05:30"
     },
     {
       "kind": "coupon",
