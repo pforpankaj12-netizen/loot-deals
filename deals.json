@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T16:00:26+05:30",
+  "updated_at": "2026-12-03T16:16:45+05:30",
   "deals": [
+    {
+      "title": "Bosch 368L, 1 Star, Frost Free Double Door Refrigerator with 2.5 L Water Dispenser | 6-in-1 Convertible Storage Modes | Fresh up to 10 Days | 2 Cooling System (CTC39S21AI, Fine Steel, 2026)",
+      "price": 28364,
+      "mrp": 41989,
+      "discount_pct": 32.4,
+      "saving": 13625,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GPQR66B7?tag=lootkabhandar-21",
+      "image": "img/3239.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 3239,
+      "posted_at": "2026-12-03T16:16:45+05:30"
+    },
     {
       "title": "Don’t miss out on this amazing deal!Crompton Mixer Grinder Deal 🔥😍💥 Now only",
       "price": 3099,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 3186,
       "posted_at": "2026-12-03T08:52:43+05:30"
-    },
-    {
-      "title": "Spykar Men's Rover Regular Fit Mid-Rise Casual Jeans",
-      "price": 900,
-      "mrp": 3599,
-      "discount_pct": 75.0,
-      "saving": 2699,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BG23NGJ5?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3185,
-      "posted_at": "2026-12-03T08:51:53+05:30"
     },
     {
       "kind": "coupon",
