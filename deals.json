@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T12:58:52+05:30",
+  "updated_at": "2026-12-03T13:29:07+05:30",
   "deals": [
+    {
+      "title": "DIGISMART 1150W Dry Iron | Lightweight, Non-Stick",
+      "price": 499,
+      "mrp": 1199,
+      "discount_pct": 58.0,
+      "saving": 700,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0D9HDJ2YR?tag=lootkabhandar-21",
+      "image": "img/3216.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3216,
+      "posted_at": "2026-12-03T13:29:07+05:30"
+    },
     {
       "title": "Fresh Cashback Offer : / cashbackCollect the offer : : Now",
       "price": 100,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3163,
       "posted_at": "2026-12-02T20:51:25+05:30"
-    },
-    {
-      "title": "Kenneth Cole Reaction Black Dial Men's Watch - KRWGP0069901",
-      "price": 1930,
-      "mrp": 5998,
-      "discount_pct": 67.8,
-      "saving": 4068,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DR2PPT3G?tag=lootkabhandar-21",
-      "image": "img/3162.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 3162,
-      "posted_at": "2026-12-02T20:48:28+05:30"
     },
     {
       "kind": "coupon",
