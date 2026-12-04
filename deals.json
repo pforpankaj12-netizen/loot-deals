@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T17:51:16+05:30",
+  "updated_at": "2026-12-04T18:04:46+05:30",
   "deals": [
+    {
+      "title": "Baytora Non Scratch Wire Dish Cloth (Pack of 15)",
+      "price": 139,
+      "mrp": 399,
+      "discount_pct": 65.0,
+      "saving": 260,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HD2CQXMK?tag=lootkabhandar-21",
+      "image": "img/3361.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3361,
+      "posted_at": "2026-12-04T18:04:46+05:30"
+    },
     {
       "title": "Essentials alert for your travels!Lunar's 45L Laptop Backpack Deal 🔥😍💥 Now only",
       "price": 949,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 3318,
       "posted_at": "2026-12-04T11:39:20+05:30"
-    },
-    {
-      "title": "AJIO Clothing Under ₹199.Men :",
-      "price": 199,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Ajio",
-      "link": "https://ajiio.in/F7FTz62",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3317,
-      "posted_at": "2026-12-04T11:23:34+05:30"
     },
     {
       "kind": "coupon",
