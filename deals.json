@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T16:48:18+05:30",
+  "updated_at": "2026-12-04T17:13:23+05:30",
   "deals": [
+    {
+      "title": "Lavie Women's Ellen Colourblock Sling Bag",
+      "price": 799,
+      "mrp": 2799,
+      "discount_pct": 71.0,
+      "saving": 2000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F23WNRYP?tag=lootkabhandar-21",
+      "image": "img/3358.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3358,
+      "posted_at": "2026-12-04T17:13:23+05:30"
+    },
+    {
+      "title": "BERGNER Gastro Non Stick Casserole 28Cm, 1L",
+      "price": 2972,
+      "mrp": 6295,
+      "discount_pct": 53.0,
+      "saving": 3323,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0B5LW6SKT?tag=lootkabhandar-21",
+      "image": "img/3357.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3357,
+      "posted_at": "2026-12-04T17:12:59+05:30"
+    },
     {
       "title": "Havells ST8000 Shimmer Plus 5-in-1 Shaver Trimmer",
       "price": 902,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3315,
       "posted_at": "2026-12-04T10:37:59+05:30"
-    },
-    {
-      "title": "American Tourister Polyester Harp Duffle Bag 52 Cm Teal, Duffel Bag for Travel, Gym Bag for Men, Women, Durable with Strong Zips, Overnighter",
-      "price": 719,
-      "mrp": 2950,
-      "discount_pct": 76.0,
-      "saving": 2231,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BTHN2MGH?tag=lootkabhandar-21",
-      "image": "img/3312.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3312,
-      "posted_at": "2026-12-04T09:43:47+05:30"
-    },
-    {
-      "title": "Pepe Jeans Men Track Pants",
-      "price": 557,
-      "mrp": 1799,
-      "discount_pct": 69.0,
-      "saving": 1242,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0D6RL3RHC?tag=lootkabhandar-21",
-      "image": "img/3311.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 3311,
-      "posted_at": "2026-12-04T09:43:08+05:30"
     },
     {
       "kind": "coupon",
