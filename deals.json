@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T15:19:27+05:30",
+  "updated_at": "2026-12-04T16:08:05+05:30",
   "deals": [
+    {
+      "title": "Charge up fast with this amazing deal!boAt New Launch Apex PB332 Fast Charging Powerbank Deal 🔥😍💥 Now only",
+      "price": 1799,
+      "mrp": 5499,
+      "discount_pct": 67.0,
+      "saving": 3700,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HDCNBKW1?tag=lootkabhandar-21",
+      "image": "img/3349.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 3349,
+      "posted_at": "2026-12-04T16:08:05+05:30"
+    },
+    {
+      "title": "Treo By Milton Lyon Glass Set of 6, 265 ml",
+      "price": 174,
+      "mrp": 390,
+      "discount_pct": 55.0,
+      "saving": 216,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B07P8MXV2C?tag=lootkabhandar-21",
+      "image": "img/3348.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3348,
+      "posted_at": "2026-12-04T15:51:35+05:30"
+    },
     {
       "title": "Uttam Mukhwas Regional Special Combo Pack",
       "price": 9,
@@ -495,32 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 3300,
       "posted_at": "2026-12-04T08:58:44+05:30"
-    },
-    {
-      "title": "PUMA Mens Flamecrest Slipon Sneaker",
-      "price": 863,
-      "mrp": 2999,
-      "discount_pct": 71.0,
-      "saving": 2136,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/s?k=puma&rh=n%3A1571283031%2Cn%3A1983396031%2Cn%3A1983518031%2Cp_123%3A256097%2Cp_6%3AA1WYWER0W24N8S%7CA3L1OUG0B9LM6T%2Cp_n_pct-off-with-tax%3A69-&s=price-asc-rank&i=shoes&ascsubtag=20261204clvjqaq4ojnr&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3298,
-      "posted_at": "2026-12-04T08:43:44+05:30"
-    },
-    {
-      "title": "Milton Euroline Go Electro Kettle 1.2L, 1350W",
-      "price": 527,
-      "mrp": 1199,
-      "discount_pct": 56.0,
-      "saving": 672,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B092SX1C6Y?tag=lootkabhandar-21",
-      "image": "img/3297.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 3297,
-      "posted_at": "2026-12-04T08:41:57+05:30"
     },
     {
       "kind": "coupon",
