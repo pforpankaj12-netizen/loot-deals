@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T19:22:43+05:30",
+  "updated_at": "2026-12-04T20:32:44+05:30",
   "deals": [
+    {
+      "title": "Slovic Cycle Pump for Bicycle, Bike & Car [100 PSI]",
+      "price": 299,
+      "mrp": 699,
+      "discount_pct": 57.0,
+      "saving": 400,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HGB23VYT?tag=lootkabhandar-21",
+      "image": "img/3377.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3377,
+      "posted_at": "2026-12-04T20:32:44+05:30"
+    },
+    {
+      "title": "Red Tape ETPU Casual Sneaker Shoes💰 ₹809 ₹6,299 · 87% offRed Tape Lifestyle Casual Shoes for Men💰 ₹772 ₹6,399 · 87% offAdidas CushUp M Walking Shoes💰 ₹826 ₹3,799 · 78% offAdidas CushUp Walking Shoes for Men💰 ₹826 ₹3,799 · 78% off🛒 Flipkart🔗",
+      "price": 809,
+      "mrp": 6299,
+      "discount_pct": 87.0,
+      "saving": 5490,
+      "store": "Flipkart",
+      "link": "https://fktr.in/deD7o2f",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 3375,
+      "posted_at": "2026-12-04T20:21:01+05:30"
+    },
     {
       "title": "LOOT 🔥🔥🔥 Bosch 368L Double Door Refrigerator with 2.5 L Water Dispenser 2000 OFF CODE at CHECKOUT ➡ BOSCH2000➕ FLAT 13,625 OFF EMIs",
       "price": 26364,
@@ -495,32 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 3327,
       "posted_at": "2026-12-04T13:28:11+05:30"
-    },
-    {
-      "title": "IGNITE Z·RO pH 8+ Alkaline Water with Minerals, Pack of... ₹",
-      "price": 100,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HRVQY9WB?tag=lootkabhandar-21",
-      "image": "img/3326.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3326,
-      "posted_at": "2026-12-04T13:22:04+05:30"
-    },
-    {
-      "title": "Tommy Hilfiger Maverick Qtz Men's Watch - NTTH1791904W",
-      "price": 3940,
-      "mrp": 12999,
-      "discount_pct": 70.0,
-      "saving": 9059,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FDQQSJ1Q?tag=lootkabhandar-21",
-      "image": "img/3325.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 3325,
-      "posted_at": "2026-12-04T13:19:59+05:30"
     },
     {
       "kind": "coupon",
