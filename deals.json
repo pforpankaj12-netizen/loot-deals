@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T16:32:44+05:30",
+  "updated_at": "2026-12-04T16:48:18+05:30",
   "deals": [
+    {
+      "title": "Havells ST8000 Shimmer Plus 5-in-1 Shaver Trimmer",
+      "price": 902,
+      "mrp": 2895,
+      "discount_pct": 69.0,
+      "saving": 1993,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CXDNR7WL?tag=lootkabhandar-21",
+      "image": "img/3356.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3356,
+      "posted_at": "2026-12-04T16:48:18+05:30"
+    },
+    {
+      "title": "Loomra Rugs Premium Shaggy Carpet Rug 3X5 FEET",
+      "price": 5,
+      "mrp": 10,
+      "discount_pct": 50.0,
+      "saving": 5,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/clp/B0GBTRB8LY?lv=shuf&btn_type=ss&btn_ref=srctok-476db7afb23fd80b&channelId=704&ascsubtag=20261204cl67rvdv8zmx&tag=lootkabhandar-21",
+      "image": "img/3355.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3355,
+      "posted_at": "2026-12-04T16:47:53+05:30"
+    },
     {
       "title": "Jeans Starts : https://www.amazon.in/s?i=apparel&rh=n%3A1968447031&ascsubtag=20261204cl39lsxkskz2&tag=lootkabhandar-21 Men :",
       "price": 299,
@@ -495,32 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 3311,
       "posted_at": "2026-12-04T09:43:08+05:30"
-    },
-    {
-      "title": "Noise Diva (Smartchoice) Smartwatch with Diamond Cut dial, Glossy Metallic Finish, AMOLED Display, Mesh Metal and Leather Strap Options, Female Cycle Tracker smart Watch for Women (Rose Pink)",
-      "price": 2499,
-      "mrp": 5999,
-      "discount_pct": 58.0,
-      "saving": 3500,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0C5X2JV72?tag=lootkabhandar-21",
-      "image": "img/3310.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3310,
-      "posted_at": "2026-12-04T09:31:47+05:30"
-    },
-    {
-      "title": "Set Wet Luxury Perfume Gift Set | Perfume for Man | 4x18ml | Gifts for Men | Woody, Amber, Musk Premium Fragrance Scent",
-      "price": 97,
-      "mrp": 159,
-      "discount_pct": 39.0,
-      "saving": 62,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GQHV7JJM?tag=lootkabhandar-21",
-      "image": "img/3309.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 3309,
-      "posted_at": "2026-12-04T09:30:38+05:30"
     },
     {
       "kind": "coupon",
