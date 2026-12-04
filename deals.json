@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T13:28:17+05:30",
+  "updated_at": "2026-12-04T13:56:34+05:30",
   "deals": [
+    {
+      "title": "Lenovo Idea Tab (Smartchoice) with Tab Pen | WiFi Only |11\" 2.5K IPS Display |6GB RAM + 128GB ROM (Expandable Upto 2TB)| MediaTek Dimensity 6300|7040mAh|4 Speakers| Grey",
+      "price": 24998,
+      "mrp": 48000,
+      "discount_pct": 48.0,
+      "saving": 23002,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HBBTV4J4?tag=lootkabhandar-21",
+      "image": "img/3331.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 3331,
+      "posted_at": "2026-12-04T13:56:34+05:30"
+    },
+    {
+      "title": "Kraptick Portable Metal Folding Camping Table with Roll... ₹",
+      "price": 220,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GLPQBXCF?tag=lootkabhandar-21",
+      "image": "img/3330.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3330,
+      "posted_at": "2026-12-04T13:48:08+05:30"
+    },
     {
       "title": "Go ScaLe Washing Machine Cleaner Descaler Powder Descaling Appliance Quick Drum Descale Deep Cleaning for Semi and Fully Automatic Front and Top Load Tub Clean Pouches 100 gm (Pack Of 10)",
       "price": 70,
@@ -495,32 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 3272,
       "posted_at": "2026-12-03T22:55:05+05:30"
-    },
-    {
-      "title": "Brand - Solimo Borosilicate Glass Container Set",
-      "price": 559,
-      "mrp": 1199,
-      "discount_pct": 53.0,
-      "saving": 640,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CXF4WG2V?tag=lootkabhandar-21",
-      "image": "img/3271.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3271,
-      "posted_at": "2026-12-03T22:53:50+05:30"
-    },
-    {
-      "title": "Lotto Women Melt Gingham Tee ₹",
-      "price": 227,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0G6YTV6ZM?tag=lootkabhandar-21",
-      "image": "img/3270.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3270,
-      "posted_at": "2026-12-03T22:38:12+05:30"
     },
     {
       "kind": "coupon",
