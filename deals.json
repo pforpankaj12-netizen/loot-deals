@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T18:04:46+05:30",
+  "updated_at": "2026-12-04T18:31:01+05:30",
   "deals": [
+    {
+      "title": "Fevicreate Stick-n-Create Shell-Tastic Ocean Creatures Kit | Shell & Sand Art | Ocean Creatures | Fridge Magnets | Informative Flash Cards | Screen-Free Play | Gifting | Ages 5+",
+      "price": 179,
+      "mrp": 449,
+      "discount_pct": 60.0,
+      "saving": 270,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FLPHW7GY?tag=lootkabhandar-21",
+      "image": "img/3363.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3363,
+      "posted_at": "2026-12-04T18:31:01+05:30"
+    },
+    {
+      "title": "Bosch 302L, 3 Star, MaxFlex Convert Frost Free Triple D... ₹",
+      "price": 37990,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H9T73HJ7?tag=lootkabhandar-21",
+      "image": "img/3362.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3362,
+      "posted_at": "2026-12-04T18:28:59+05:30"
+    },
     {
       "title": "Baytora Non Scratch Wire Dish Cloth (Pack of 15)",
       "price": 139,
@@ -495,32 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 3320,
       "posted_at": "2026-12-04T12:08:27+05:30"
-    },
-    {
-      "title": "Kinsco Aqua Punch 15 Litre Copper + RO + UV + UF + TDS",
-      "price": 4443,
-      "mrp": 9999,
-      "discount_pct": 56.0,
-      "saving": 5556,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B09GLW2F7L?tag=lootkabhandar-21",
-      "image": "img/3319.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3319,
-      "posted_at": "2026-12-04T11:39:40+05:30"
-    },
-    {
-      "title": "DABUR Herb'L Activated Charcoal Toothpaste 480G",
-      "price": 193,
-      "mrp": 642,
-      "discount_pct": 70.0,
-      "saving": 449,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0G1SJ2N1M?tag=lootkabhandar-21",
-      "image": "img/3318.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 3318,
-      "posted_at": "2026-12-04T11:39:20+05:30"
     },
     {
       "kind": "coupon",
