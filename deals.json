@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T23:07:31+05:30",
+  "updated_at": "2026-12-04T23:53:28+05:30",
   "deals": [
+    {
+      "title": "Grab this deal before it’s gone!Liberty Shoes Deal 🔥😍💥 Now only",
+      "price": 819,
+      "mrp": 2499,
+      "discount_pct": 67.0,
+      "saving": 1680,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DK8ZLJDM?tag=lootkabhandar-21",
+      "image": "img/3389.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 3389,
+      "posted_at": "2026-12-04T23:53:28+05:30"
+    },
+    {
+      "title": "Liberty Mens Felix-1me-pu Running Shoe",
+      "price": 715,
+      "mrp": 1599,
+      "discount_pct": 55.0,
+      "saving": 884,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09412ZXQY?tag=lootkabhandar-21",
+      "image": "img/3388.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3388,
+      "posted_at": "2026-12-04T23:35:03+05:30"
+    },
     {
       "title": "Cortina Ribbed Fur Blanket Single Size",
       "price": 699,
@@ -495,32 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 3339,
       "posted_at": "2026-12-04T14:17:54+05:30"
-    },
-    {
-      "title": "Loot: Mi Smart TV Deals | Big Screen 4K & Mini LED Starting @21,999XIAOMI F Series 43\" (108 cm) 4K LED Smart Fire TV (HDR 10 | 30W Dolby Audio) @21,999",
-      "price": 21999,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Flipkart",
-      "link": "https://fktr.in/z2uh7NS",
-      "image": null,
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 3338,
-      "posted_at": "2026-12-04T14:17:44+05:30"
-    },
-    {
-      "title": "LG 50\" (126 cm) 4K LED Smart WebOS TV 2026 Edition (50NU870BPLA | Dolby Atmos) @35,966",
-      "price": 35966,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Flipkart",
-      "link": "https://fktr.in/s8Nov1i",
-      "image": null,
-      "category": "Electronics",
-      "telegram_msg_id": 3337,
-      "posted_at": "2026-12-04T14:16:56+05:30"
     },
     {
       "kind": "coupon",
