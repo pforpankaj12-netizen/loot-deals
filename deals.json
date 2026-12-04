@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T12:08:27+05:30",
+  "updated_at": "2026-12-04T12:32:21+05:30",
   "deals": [
+    {
+      "title": "Brand - Symbol Men's Polyester Color Block Activ... & more from",
+      "price": 299,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/s?i=fashion&srs=91813315031&rh=n%3A6648217031%2Cn%3A91813315031%2Cn%3A7459781031%2Cp_85%3A10440599031&s=price-asc-rank&btn_type=ss&btn_ref=srctok-4578dfa452035972&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 3321,
+      "posted_at": "2026-12-04T12:32:21+05:30"
+    },
     {
       "title": "i-Blason Halo Case for iPhone 13 Pro Max 6.7 inch (2021 Release), Slim Clear Case with TPU Inner Bumper",
       "price": 100,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3261,
       "posted_at": "2026-12-03T19:57:16+05:30"
-    },
-    {
-      "title": "Don't miss out on this stunning top!Nyrika Women Slim Fit Square-Neck Crop Top Deal 🔥😍💥 Now just",
-      "price": 378,
-      "mrp": 1799,
-      "discount_pct": 79.0,
-      "saving": 1421,
-      "store": "Ajio",
-      "link": "https://ajiio.in/ClXijKI",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3260,
-      "posted_at": "2026-12-03T19:56:58+05:30"
     },
     {
       "kind": "coupon",
