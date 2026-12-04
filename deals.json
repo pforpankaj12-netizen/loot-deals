@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T22:01:31+05:30",
+  "updated_at": "2026-12-04T22:50:13+05:30",
   "deals": [
+    {
+      "title": "Ichaa Women's Cotton Nightwear Set",
+      "price": 189,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DWMMH8TH?tag=lootkabhandar-21",
+      "image": "img/3385.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3385,
+      "posted_at": "2026-12-04T22:50:13+05:30"
+    },
     {
       "title": "Arano Magic Eraser Cleaning Sponge Pack of 4, free from chemical",
       "price": 299,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 3335,
       "posted_at": "2026-12-04T14:16:37+05:30"
-    },
-    {
-      "title": "TCL T6D 65\" (164 cm) QLED 4K Smart Google TV 2026 Edition (HDR10+ | Dolby Vision Atmos) @ ₹46,184",
-      "price": 46184,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Flipkart",
-      "link": "https://fktr.in/T3lbbBw",
-      "image": null,
-      "category": "Electronics",
-      "telegram_msg_id": 3334,
-      "posted_at": "2026-12-04T14:16:25+05:30"
     },
     {
       "kind": "coupon",
