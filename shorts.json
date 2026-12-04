@@ -1,13 +1,24 @@
 {
  "version": 1,
- "updated_at": "2026-12-04T09:39:01+05:30",
+ "updated_at": "2026-12-04T10:06:57+05:30",
  "shorts": [
   {
-   "number": 223,
-   "title": null,
-   "top_deal": null,
+   "number": 224,
+   "title": "Nike Sandals at 997 rupees? Amazon Loot!",
+   "top_deal": "Nike Sandals at 997 rupees? Amazon Loot!",
    "discount_pct": null,
    "price": null,
+   "mrp": null,
+   "video_id": "NvbqMYPgvgE",
+   "youtube_url": "https://www.youtube.com/shorts/NvbqMYPgvgE",
+   "posted_at": "2026-12-04T09:47:00.834030+05:30"
+  },
+  {
+   "number": 223,
+   "title": "Save ₹3,783 on Myntra & Amazon Loot Deals 💥",
+   "top_deal": "Save",
+   "discount_pct": null,
+   "price": 3,
    "mrp": null,
    "video_id": "IBIHu6Nk6_0",
    "youtube_url": "https://www.youtube.com/shorts/IBIHu6Nk6_0",
@@ -26,25 +37,14 @@
   },
   {
    "number": 220,
-   "title": null,
-   "top_deal": null,
-   "discount_pct": null,
-   "price": null,
+   "title": "68% OFF 😱 Wisely Cover ₹499, Drumstone Pen ₹999, MILTON Box ₹135 | Loot Ka Bhandara",
+   "top_deal": "Wisely Cover",
+   "discount_pct": 68.0,
+   "price": 499,
    "mrp": null,
    "video_id": "6J7VXNQAvss",
    "youtube_url": "https://www.youtube.com/shorts/6J7VXNQAvss",
    "posted_at": "2026-11-30T17:02:32.360764+05:30"
-  },
-  {
-   "number": 219,
-   "title": null,
-   "top_deal": null,
-   "discount_pct": null,
-   "price": null,
-   "mrp": null,
-   "video_id": "QNZQltQMXZw",
-   "youtube_url": "https://www.youtube.com/shorts/QNZQltQMXZw",
-   "posted_at": "2026-11-30T15:02:47.011953+05:30"
   }
  ],
  "reels": [
