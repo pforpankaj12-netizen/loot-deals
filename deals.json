@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T11:39:40+05:30",
+  "updated_at": "2026-12-04T12:08:27+05:30",
   "deals": [
+    {
+      "title": "i-Blason Halo Case for iPhone 13 Pro Max 6.7 inch (2021 Release), Slim Clear Case with TPU Inner Bumper",
+      "price": 100,
+      "mrp": 2000,
+      "discount_pct": 95.0,
+      "saving": 1900,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09D2ZH5HL?tag=lootkabhandar-21",
+      "image": "img/3320.jpg",
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 3320,
+      "posted_at": "2026-12-04T12:08:27+05:30"
+    },
     {
       "title": "Kinsco Aqua Punch 15 Litre Copper + RO + UV + UF + TDS",
       "price": 4443,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3260,
       "posted_at": "2026-12-03T19:56:58+05:30"
-    },
-    {
-      "title": "acer Wireless Mouse 1600 DPI Optical Sensor",
-      "price": 399,
-      "mrp": 1499,
-      "discount_pct": 73.0,
-      "saving": 1100,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DJBK21X7?tag=lootkabhandar-21",
-      "image": "img/3259.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3259,
-      "posted_at": "2026-12-03T19:52:05+05:30"
     },
     {
       "kind": "coupon",
