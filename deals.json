@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T18:52:06+05:30",
+  "updated_at": "2026-12-04T19:22:43+05:30",
   "deals": [
+    {
+      "title": "LOOT 🔥🔥🔥 Bosch 368L Double Door Refrigerator with 2.5 L Water Dispenser 2000 OFF CODE at CHECKOUT ➡ BOSCH2000➕ FLAT 13,625 OFF EMIs",
+      "price": 26364,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GPQR66B7?tag=lootkabhandar-21",
+      "image": "img/3368.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 3368,
+      "posted_at": "2026-12-04T19:22:43+05:30"
+    },
+    {
+      "title": "Vaseline Daily Brightening Body Lotion 400ml",
+      "price": 198,
+      "mrp": 620,
+      "discount_pct": 68.0,
+      "saving": 422,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09ZL9QY3B?tag=lootkabhandar-21",
+      "image": "img/3367.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3367,
+      "posted_at": "2026-12-04T19:19:45+05:30"
+    },
+    {
+      "title": "BSB HOME 220 GSM Premium Fitted Bedsheet",
+      "price": 799,
+      "mrp": 1999,
+      "discount_pct": 60.0,
+      "saving": 1200,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HKHYVCTV?tag=lootkabhandar-21",
+      "image": "img/3366.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3366,
+      "posted_at": "2026-12-04T19:19:06+05:30"
+    },
     {
       "title": "Ant Esports GP300 Pro V2 Wireless Gaming Controller",
       "price": 999,
@@ -482,45 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 3325,
       "posted_at": "2026-12-04T13:19:59+05:30"
-    },
-    {
-      "title": "Milton Flora Jr Set Insulated Inner Steel Casserole for Roti, 3 Pc (380ml, 630ml & 1.05 L) Hot Box for Kitchen, Hot Pot with Lid, Chapati Box, Serving Box, Light Green",
-      "price": 492,
-      "mrp": 1285,
-      "discount_pct": 62.0,
-      "saving": 793,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DZ219VL4?tag=lootkabhandar-21",
-      "image": "img/3324.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 3324,
-      "posted_at": "2026-12-04T13:19:34+05:30"
-    },
-    {
-      "title": "BEST : Bosch 243L, Double Door Refrigerator",
-      "price": 24740,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GR9VR199?tag=lootkabhandar-21",
-      "image": "img/3323.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 3323,
-      "posted_at": "2026-12-04T12:56:10+05:30"
-    },
-    {
-      "title": "Sony ZX Series MDR-ZX310AP Wired Headphones",
-      "price": 851,
-      "mrp": 1990,
-      "discount_pct": 57.0,
-      "saving": 1139,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B00K0AMYFO?tag=lootkabhandar-21",
-      "image": "img/3322.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3322,
-      "posted_at": "2026-12-04T12:54:06+05:30"
     },
     {
       "kind": "coupon",
