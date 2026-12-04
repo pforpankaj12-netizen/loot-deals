@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T14:21:08+05:30",
+  "updated_at": "2026-12-04T15:03:51+05:30",
   "deals": [
+    {
+      "title": "Grab these stylish sandals before they're gone!Roadster Men Slip-On Comfort Sandals Deal 🔥😍💥 Now only",
+      "price": 439,
+      "mrp": 4299,
+      "discount_pct": 90.0,
+      "saving": 3860,
+      "store": "Myntra",
+      "link": "https://myntr.it/dez76YK",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 3345,
+      "posted_at": "2026-12-04T15:03:51+05:30"
+    },
     {
       "title": "Birkenstock at ₹5,776",
       "price": 5776,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 3295,
       "posted_at": "2026-12-04T08:30:31+05:30"
-    },
-    {
-      "title": "Himalaya Gentle Baby Soap for Newborns",
-      "price": 97,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GXVZF9DL?tag=lootkabhandar-21",
-      "image": "img/3294.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 3294,
-      "posted_at": "2026-12-04T08:28:22+05:30"
     },
     {
       "kind": "coupon",
