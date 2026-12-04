@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T11:23:34+05:30",
+  "updated_at": "2026-12-04T11:39:40+05:30",
   "deals": [
+    {
+      "title": "Kinsco Aqua Punch 15 Litre Copper + RO + UV + UF + TDS",
+      "price": 4443,
+      "mrp": 9999,
+      "discount_pct": 56.0,
+      "saving": 5556,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09GLW2F7L?tag=lootkabhandar-21",
+      "image": "img/3319.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3319,
+      "posted_at": "2026-12-04T11:39:40+05:30"
+    },
+    {
+      "title": "DABUR Herb'L Activated Charcoal Toothpaste 480G",
+      "price": 193,
+      "mrp": 642,
+      "discount_pct": 70.0,
+      "saving": 449,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0G1SJ2N1M?tag=lootkabhandar-21",
+      "image": "img/3318.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 3318,
+      "posted_at": "2026-12-04T11:39:20+05:30"
+    },
     {
       "title": "AJIO Clothing Under ₹199.Men :",
       "price": 199,
@@ -495,32 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 3259,
       "posted_at": "2026-12-03T19:52:05+05:30"
-    },
-    {
-      "title": "Kids Champ Print Sports Shorts, Pack of 2",
-      "price": 99,
-      "mrp": 499,
-      "discount_pct": 80.0,
-      "saving": 400,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HLWZWKCC?tag=lootkabhandar-21",
-      "image": "img/3258.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3258,
-      "posted_at": "2026-12-03T19:51:53+05:30"
-    },
-    {
-      "title": "Redmi 15C 5G Prime Edition (Dusk Purple, 4GB + 128GB)",
-      "price": 15999,
-      "mrp": 26999,
-      "discount_pct": 41.0,
-      "saving": 11000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0G2B1S4YL?tag=lootkabhandar-21",
-      "image": "img/3257.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 3257,
-      "posted_at": "2026-12-03T19:51:42+05:30"
     },
     {
       "kind": "coupon",
