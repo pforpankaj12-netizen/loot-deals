@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T09:31:47+05:30",
+  "updated_at": "2026-12-04T09:43:47+05:30",
   "deals": [
+    {
+      "title": "American Tourister Polyester Harp Duffle Bag 52 Cm Teal, Duffel Bag for Travel, Gym Bag for Men, Women, Durable with Strong Zips, Overnighter",
+      "price": 719,
+      "mrp": 2950,
+      "discount_pct": 76.0,
+      "saving": 2231,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0BTHN2MGH?tag=lootkabhandar-21",
+      "image": "img/3312.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3312,
+      "posted_at": "2026-12-04T09:43:47+05:30"
+    },
+    {
+      "title": "Pepe Jeans Men Track Pants",
+      "price": 557,
+      "mrp": 1799,
+      "discount_pct": 69.0,
+      "saving": 1242,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0D6RL3RHC?tag=lootkabhandar-21",
+      "image": "img/3311.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 3311,
+      "posted_at": "2026-12-04T09:43:08+05:30"
+    },
     {
       "title": "Noise Diva (Smartchoice) Smartwatch with Diamond Cut dial, Glossy Metallic Finish, AMOLED Display, Mesh Metal and Leather Strap Options, Female Cycle Tracker smart Watch for Women (Rose Pink)",
       "price": 2499,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3254,
       "posted_at": "2026-12-03T19:28:36+05:30"
-    },
-    {
-      "title": "ANREE GLOBAL Slimming Tea | Green Tea with Garcinia & 6 Herbs | 100g Pack",
-      "price": 249,
-      "mrp": 599,
-      "discount_pct": 58.0,
-      "saving": 350,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HD7JWTND?tag=lootkabhandar-21",
-      "image": "img/3253.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3253,
-      "posted_at": "2026-12-03T19:28:26+05:30"
-    },
-    {
-      "title": "Baby Orajel Orajel Baby Daytime and Nighttime Non-Medicated Cooling Gels for Teething",
-      "price": 549,
-      "mrp": 1500,
-      "discount_pct": 63.0,
-      "saving": 951,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B07DKMCDY5?tag=lootkabhandar-21",
-      "image": "img/3252.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 3252,
-      "posted_at": "2026-12-03T19:23:36+05:30"
     },
     {
       "kind": "coupon",
