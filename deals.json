@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T15:03:51+05:30",
+  "updated_at": "2026-12-04T15:19:27+05:30",
   "deals": [
+    {
+      "title": "Uttam Mukhwas Regional Special Combo Pack",
+      "price": 9,
+      "mrp": 387,
+      "discount_pct": 98.0,
+      "saving": 378,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HG5G3YZ9?tag=lootkabhandar-21",
+      "image": "img/3347.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3347,
+      "posted_at": "2026-12-04T15:19:27+05:30"
+    },
+    {
+      "title": "IFB 187L 5 Star Advanced Inverter Direct-Cool Single Door Refrigerator with 30 Hrs Cooling Retention, Big Vegetable Box, 4 Year Super Warranty & Base Stand (2026, IFBDC-213EYBNED, Divine Bliss Blue)",
+      "price": 13690,
+      "mrp": 18690,
+      "discount_pct": 26.8,
+      "saving": 5000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GW2JYSDR?tag=lootkabhandar-21",
+      "image": "img/3346.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 3346,
+      "posted_at": "2026-12-04T15:15:09+05:30"
+    },
     {
       "title": "Grab these stylish sandals before they're gone!Roadster Men Slip-On Comfort Sandals Deal 🔥😍💥 Now only",
       "price": 439,
@@ -495,32 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 3297,
       "posted_at": "2026-12-04T08:41:57+05:30"
-    },
-    {
-      "title": "UNITED COLORS OF BENETTON Ming Polyester 25L Non 4 Compartment Laptop Backpack For Unisex - Beige",
-      "price": 988,
-      "mrp": 2199,
-      "discount_pct": 55.0,
-      "saving": 1211,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CHS75QYV?tag=lootkabhandar-21",
-      "image": "img/3296.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3296,
-      "posted_at": "2026-12-04T08:41:33+05:30"
-    },
-    {
-      "title": "55% OFF ADIDAS EVO SL @7222 ONLY (FLASH SALE) + 10% off bank offers (APPLY COUPON  EPIC15)🔴LOWEST EVER _ Adidas Adizero EVO SL EXO Running Shoes For Men for ₹6,881 Apply ₹1,440 off coupon + Supercoins + ₹935 off with HDFC Credit Card",
-      "price": 6881,
-      "mrp": null,
-      "discount_pct": 55.0,
-      "saving": null,
-      "store": "Flipkart",
-      "link": "https://fktr.in/jfs4H5t",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3295,
-      "posted_at": "2026-12-04T08:30:31+05:30"
     },
     {
       "kind": "coupon",
