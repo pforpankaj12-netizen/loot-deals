@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T09:43:47+05:30",
+  "updated_at": "2026-12-04T10:37:59+05:30",
   "deals": [
+    {
+      "title": "Ayuorganix Premium Anjeer 1KG",
+      "price": 589,
+      "mrp": 1200,
+      "discount_pct": 51.0,
+      "saving": 611,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HDG8NGZG?tag=lootkabhandar-21",
+      "image": "img/3315.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3315,
+      "posted_at": "2026-12-04T10:37:59+05:30"
+    },
     {
       "title": "American Tourister Polyester Harp Duffle Bag 52 Cm Teal, Duffel Bag for Travel, Gym Bag for Men, Women, Durable with Strong Zips, Overnighter",
       "price": 719,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 3255,
       "posted_at": "2026-12-03T19:29:20+05:30"
-    },
-    {
-      "title": "Wall Mounted Toothbrush Holder with Drainage, Black",
-      "price": 299,
-      "mrp": 1099,
-      "discount_pct": 73.0,
-      "saving": 800,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HPXQ5J3F?tag=lootkabhandar-21",
-      "image": "img/3254.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3254,
-      "posted_at": "2026-12-03T19:28:36+05:30"
     },
     {
       "kind": "coupon",
