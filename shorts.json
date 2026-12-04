@@ -1,13 +1,13 @@
 {
  "version": 1,
- "updated_at": "2026-12-04T08:06:22+05:30",
+ "updated_at": "2026-12-04T09:39:01+05:30",
  "shorts": [
   {
    "number": 223,
-   "title": "Save ₹3,783 on Myntra & Amazon Loot Deals 💥",
-   "top_deal": "Save",
+   "title": null,
+   "top_deal": null,
    "discount_pct": null,
-   "price": 3,
+   "price": null,
    "mrp": null,
    "video_id": "IBIHu6Nk6_0",
    "youtube_url": "https://www.youtube.com/shorts/IBIHu6Nk6_0",
@@ -26,10 +26,10 @@
   },
   {
    "number": 220,
-   "title": "68% OFF 😱 Wisely Cover ₹499, Drumstone Pen ₹999, MILTON Box ₹135 | Loot Ka Bhandara",
-   "top_deal": "Wisely Cover",
-   "discount_pct": 68.0,
-   "price": 499,
+   "title": null,
+   "top_deal": null,
+   "discount_pct": null,
+   "price": null,
    "mrp": null,
    "video_id": "6J7VXNQAvss",
    "youtube_url": "https://www.youtube.com/shorts/6J7VXNQAvss",
@@ -37,10 +37,10 @@
   },
   {
    "number": 219,
-   "title": "96% OFF 😱 MILTON Bottle ₹30, Bethlehem Poultry wats ₹50, Spotzero By Milton ₹53 | Loot Ka Bhandara",
-   "top_deal": "MILTON Bottle",
-   "discount_pct": 96.0,
-   "price": 30,
+   "title": null,
+   "top_deal": null,
+   "discount_pct": null,
+   "price": null,
    "mrp": null,
    "video_id": "QNZQltQMXZw",
    "youtube_url": "https://www.youtube.com/shorts/QNZQltQMXZw",
@@ -48,6 +48,16 @@
   }
  ],
  "reels": [
+  {
+   "product": "From Meesho to You: ₹566 Maroon Embroidered Kurti Plazo Set",
+   "price_text": "",
+   "youtube_id": "-1Go4u-p8Ak",
+   "youtube_url": "https://www.youtube.com/shorts/-1Go4u-p8Ak",
+   "instagram_url": "https://www.instagram.com/reel/Dggw1jfTIwG/",
+   "facebook_url": "https://www.facebook.com/reel/1127900253571279/",
+   "shop_url": "https://www.meesho.com/s/p/34hfm8",
+   "date": "2026-12-04"
+  },
   {
    "product": "The ₹375 Sweater That Started on Meesho",
    "price_text": "",
@@ -76,16 +86,6 @@
    "instagram_url": "https://www.instagram.com/reel/Dgcr7pCh0qU/",
    "facebook_url": "https://www.facebook.com/reel/1847902099652990/",
    "shop_url": "https://www.meesho.com/s/p/hic3ha",
-   "date": "2026-12-02"
-  },
-  {
-   "product": "Could This ₹540 Mahika Graceful Women Gowns Be Your Next Favourite?",
-   "price_text": "",
-   "youtube_id": "XXhnp3aKyio",
-   "youtube_url": "https://www.youtube.com/shorts/XXhnp3aKyio",
-   "instagram_url": "https://www.instagram.com/reel/DgbnPxcS-Xg/",
-   "facebook_url": "https://www.facebook.com/reel/4505951279720679/",
-   "shop_url": "https://www.meesho.com/s/p/8a8ik",
    "date": "2026-12-02"
   }
  ]
