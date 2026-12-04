@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T18:31:01+05:30",
+  "updated_at": "2026-12-04T18:39:05+05:30",
   "deals": [
+    {
+      "title": "This deal is too good to pass up!Preethi Blue Leaf Diamond Mixer Grinder Deal 🔥😍💥 Now only",
+      "price": 3391,
+      "mrp": 9699,
+      "discount_pct": 65.0,
+      "saving": 6307,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B08N6CJM4M?tag=lootkabhandar-21",
+      "image": "img/3364.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 3364,
+      "posted_at": "2026-12-04T18:39:05+05:30"
+    },
     {
       "title": "Fevicreate Stick-n-Create Shell-Tastic Ocean Creatures Kit | Shell & Sand Art | Ocean Creatures | Fridge Magnets | Informative Flash Cards | Screen-Free Play | Gifting | Ages 5+",
       "price": 179,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3321,
       "posted_at": "2026-12-04T12:32:21+05:30"
-    },
-    {
-      "title": "i-Blason Halo Case for iPhone 13 Pro Max 6.7 inch (2021 Release), Slim Clear Case with TPU Inner Bumper",
-      "price": 100,
-      "mrp": 2000,
-      "discount_pct": 95.0,
-      "saving": 1900,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B09D2ZH5HL?tag=lootkabhandar-21",
-      "image": "img/3320.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 3320,
-      "posted_at": "2026-12-04T12:08:27+05:30"
     },
     {
       "kind": "coupon",
