@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T22:14:00+05:30",
+  "updated_at": "2026-12-05T23:55:31+05:30",
   "deals": [
+    {
+      "title": "Get ready to cook up a storm!Milton Pro Cook Induction Cookware Set 🔥😍💥 Now only",
+      "price": 1750,
+      "mrp": 5156,
+      "discount_pct": 66.0,
+      "saving": 3406,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CGXB5ZDP?tag=lootkabhandar-21",
+      "image": "img/3485.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 3485,
+      "posted_at": "2026-12-05T23:55:31+05:30"
+    },
+    {
+      "title": "Himalayan Shilajit Resin 20g",
+      "price": 149,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F8HR6ZJZ?tag=lootkabhandar-21",
+      "image": "img/3483.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3483,
+      "posted_at": "2026-12-05T23:48:57+05:30"
+    },
     {
       "title": "Grab this stylish deal before it’s gone!KOTTY Top Pencil Skirt Co-ords Set💥 Now only",
       "price": 761,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3424,
       "posted_at": "2026-12-05T12:38:27+05:30"
-    },
-    {
-      "title": "Adidas FIFA World Cup 26™ League Football",
-      "price": 2379,
-      "mrp": 5599,
-      "discount_pct": 57.0,
-      "saving": 3220,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FCSGM6W5?tag=lootkabhandar-21",
-      "image": "img/3423.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3423,
-      "posted_at": "2026-12-05T12:38:24+05:30"
-    },
-    {
-      "title": "Scotch-Brite Scrub Dots, Non-Scratch Sponge Suitable for Glassware, Ceramics and Non-Stick, plastic and copper utensils, rinses Clean, no stuck on messes, Anti-bacterial and Stays Odor Free (2 Pieces)",
-      "price": 99,
-      "mrp": 200,
-      "discount_pct": 50.0,
-      "saving": 101,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B08QV81LPT?tag=lootkabhandar-21",
-      "image": "img/3422.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3422,
-      "posted_at": "2026-12-05T12:38:20+05:30"
     },
     {
       "kind": "coupon",
