@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T13:13:52+05:30",
+  "updated_at": "2026-12-05T13:40:15+05:30",
   "deals": [
+    {
+      "title": "KBS Toothbrush Case Cover (Pack of -2) Capsule Shape Travel Holder Storage Box Container Cosmetics Makeup Brush Pencil Office Product Organizer Bathroom Organizer Accessories (Black-White)",
+      "price": 79,
+      "mrp": 165,
+      "discount_pct": 52.0,
+      "saving": 86,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CLGMT83D?tag=lootkabhandar-21",
+      "image": "img/3430.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 3430,
+      "posted_at": "2026-12-05T13:40:15+05:30"
+    },
+    {
+      "title": "iFFALCON 189 cm (75 Inches) 4K UHD Smart LED Google TV | 144Hz VRR | 3GB RAM | Dolby Vision & Atmos | Game Master | 75U75",
+      "price": 51999,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GYD6YC2N?tag=lootkabhandar-21",
+      "image": "img/3429.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 3429,
+      "posted_at": "2026-12-05T13:35:18+05:30"
+    },
+    {
+      "title": "Roadster Men Casual Chelsea Boots💰 ₹999 ₹6,495 · 85% off🛒 Myntra🔗",
+      "price": 999,
+      "mrp": null,
+      "discount_pct": 85.0,
+      "saving": null,
+      "store": "Myntra",
+      "link": "https://myntr.it/qD2iJCn",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 3428,
+      "posted_at": "2026-12-05T13:26:14+05:30"
+    },
     {
       "title": "Don't miss out on this incredible speaker!boAt Stone 193 Pro Bluetooth Speaker Deal 🔥😍💥 Now only",
       "price": 899,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3365,
       "posted_at": "2026-12-04T18:52:06+05:30"
-    },
-    {
-      "title": "This deal is too good to pass up!Preethi Blue Leaf Diamond Mixer Grinder Deal 🔥😍💥 Now only",
-      "price": 3391,
-      "mrp": 9699,
-      "discount_pct": 65.0,
-      "saving": 6307,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B08N6CJM4M?tag=lootkabhandar-21",
-      "image": "img/3364.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 3364,
-      "posted_at": "2026-12-04T18:39:05+05:30"
-    },
-    {
-      "title": "Fevicreate Stick-n-Create Shell-Tastic Ocean Creatures Kit | Shell & Sand Art | Ocean Creatures | Fridge Magnets | Informative Flash Cards | Screen-Free Play | Gifting | Ages 5+",
-      "price": 179,
-      "mrp": 449,
-      "discount_pct": 60.0,
-      "saving": 270,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FLPHW7GY?tag=lootkabhandar-21",
-      "image": "img/3363.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3363,
-      "posted_at": "2026-12-04T18:31:01+05:30"
-    },
-    {
-      "title": "Bosch 302L, 3 Star, MaxFlex Convert Frost Free Triple D... ₹",
-      "price": 37990,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H9T73HJ7?tag=lootkabhandar-21",
-      "image": "img/3362.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3362,
-      "posted_at": "2026-12-04T18:28:59+05:30"
     },
     {
       "kind": "coupon",
