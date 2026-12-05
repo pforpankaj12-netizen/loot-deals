@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T09:21:57+05:30",
+  "updated_at": "2026-12-05T09:56:03+05:30",
   "deals": [
+    {
+      "title": "Ant MASTER10 Wired Keyboard and Mouse Combo",
+      "price": 349,
+      "mrp": 1199,
+      "discount_pct": 71.0,
+      "saving": 850,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FH25BLFV?tag=lootkabhandar-21",
+      "image": "img/3408.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 3408,
+      "posted_at": "2026-12-05T09:56:03+05:30"
+    },
     {
       "title": "EVEREADY 9W LED Bulb, Cool Day Light, Pack of 10",
       "price": 378,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3347,
       "posted_at": "2026-12-04T15:19:27+05:30"
-    },
-    {
-      "title": "IFB 187L 5 Star Advanced Inverter Direct-Cool Single Door Refrigerator with 30 Hrs Cooling Retention, Big Vegetable Box, 4 Year Super Warranty & Base Stand (2026, IFBDC-213EYBNED, Divine Bliss Blue)",
-      "price": 13690,
-      "mrp": 18690,
-      "discount_pct": 26.8,
-      "saving": 5000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GW2JYSDR?tag=lootkabhandar-21",
-      "image": "img/3346.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 3346,
-      "posted_at": "2026-12-04T15:15:09+05:30"
     },
     {
       "kind": "coupon",
