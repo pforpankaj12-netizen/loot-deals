@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T19:14:12+05:30",
+  "updated_at": "2026-12-05T19:44:58+05:30",
   "deals": [
+    {
+      "title": "THE SACK CO. Stylish Cotton Tote Bag",
+      "price": 166,
+      "mrp": 499,
+      "discount_pct": 67.0,
+      "saving": 333,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09Y66V6PR?tag=lootkabhandar-21",
+      "image": "img/3460.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3460,
+      "posted_at": "2026-12-05T19:44:58+05:30"
+    },
     {
       "title": "Habibs De-Tan Treatment Kit Skin Brightening & Tan Removal Evens Skin Tone Salon Professional Formula Suitable for All Skin Types 12g X 6",
       "price": 356,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3401,
       "posted_at": "2026-12-05T09:01:48+05:30"
-    },
-    {
-      "title": "BUILDSKILL Rust-Proof Dual Stainless Steel Tube Washing Machine Stand | 200kg Capacity | Adjustable Size | 360° Locking Wheels | Anti-Skid | Fits Top/Front Load, Fridge & Dishwasher",
-      "price": 999,
-      "mrp": 3499,
-      "discount_pct": 71.0,
-      "saving": 2500,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GVRZR2C3?tag=lootkabhandar-21",
-      "image": "img/3399.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 3399,
-      "posted_at": "2026-12-05T08:34:31+05:30"
     },
     {
       "kind": "coupon",
