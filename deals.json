@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T16:18:43+05:30",
+  "updated_at": "2026-12-05T18:43:15+05:30",
   "deals": [
+    {
+      "title": "Loot : Bosch 335L Triple Door Maxflex Refrigerator Code at Checkout ➡ BOSCH2000• Flat",
+      "price": 25365,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GMPXF2SY?tag=lootkabhandar-21",
+      "image": "img/3455.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 3455,
+      "posted_at": "2026-12-05T18:43:15+05:30"
+    },
+    {
+      "title": "Wooden Aroma Diffuser",
+      "price": 179,
+      "mrp": 500,
+      "discount_pct": 64.0,
+      "saving": 321,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F67KZPMD?tag=lootkabhandar-21",
+      "image": "img/3454.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3454,
+      "posted_at": "2026-12-05T18:34:44+05:30"
+    },
+    {
+      "title": "Mild Care Foot Pads 10 Pieces",
+      "price": 149,
+      "mrp": 299,
+      "discount_pct": 50.0,
+      "saving": 150,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HHTDRGSW?tag=lootkabhandar-21",
+      "image": "img/3453.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3453,
+      "posted_at": "2026-12-05T18:33:22+05:30"
+    },
     {
       "title": "IFB 197L 5 Star Advanced Inverter Direct-Cool Single Door Refrigerator with 30 Hrs Cooling Retention, XL Bottle Bin, Big Vegetable Box & 4 Year Super Warranty (2026, IFBDC-223EYBSE, Brush Grey)",
       "price": 1000,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3386,
       "posted_at": "2026-12-04T23:06:10+05:30"
-    },
-    {
-      "title": "Ichaa Women's Cotton Nightwear Set",
-      "price": 189,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DWMMH8TH?tag=lootkabhandar-21",
-      "image": "img/3385.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3385,
-      "posted_at": "2026-12-04T22:50:13+05:30"
-    },
-    {
-      "title": "Arano Magic Eraser Cleaning Sponge Pack of 4, free from chemical",
-      "price": 299,
-      "mrp": 499,
-      "discount_pct": 40.0,
-      "saving": 200,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HPG8KLQZ?tag=lootkabhandar-21",
-      "image": "img/3384.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3384,
-      "posted_at": "2026-12-04T22:01:31+05:30"
-    },
-    {
-      "title": "Cortina Ribbed Fur Blanket Single Size",
-      "price": 699,
-      "mrp": 1499,
-      "discount_pct": 53.0,
-      "saving": 800,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HHJH1M5H?tag=lootkabhandar-21",
-      "image": "img/3383.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3383,
-      "posted_at": "2026-12-04T22:00:52+05:30"
     },
     {
       "kind": "coupon",
