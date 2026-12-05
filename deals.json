@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T13:40:15+05:30",
+  "updated_at": "2026-12-05T13:48:31+05:30",
   "deals": [
+    {
+      "title": "Grab this stylish must-have before it’s gone!Reebok Slim Fit Crew-Neck T-shirt Deal 🔥😍💥 Now only",
+      "price": 540,
+      "mrp": 1799,
+      "discount_pct": 70.0,
+      "saving": 1259,
+      "store": "Ajio",
+      "link": "https://ajiio.in/gEB4Bcm",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 3431,
+      "posted_at": "2026-12-05T13:48:31+05:30"
+    },
     {
       "title": "KBS Toothbrush Case Cover (Pack of -2) Capsule Shape Travel Holder Storage Box Container Cosmetics Makeup Brush Pencil Office Product Organizer Bathroom Organizer Accessories (Black-White)",
       "price": 79,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3366,
       "posted_at": "2026-12-04T19:19:06+05:30"
-    },
-    {
-      "title": "Ant Esports GP300 Pro V2 Wireless Gaming Controller",
-      "price": 999,
-      "mrp": 2999,
-      "discount_pct": 67.0,
-      "saving": 2000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B08D5XK13T?tag=lootkabhandar-21",
-      "image": "img/3365.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3365,
-      "posted_at": "2026-12-04T18:52:06+05:30"
     },
     {
       "kind": "coupon",
