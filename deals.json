@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T15:47:47+05:30",
+  "updated_at": "2026-12-05T16:18:43+05:30",
   "deals": [
+    {
+      "title": "IFB 197L 5 Star Advanced Inverter Direct-Cool Single Door Refrigerator with 30 Hrs Cooling Retention, XL Bottle Bin, Big Vegetable Box & 4 Year Super Warranty (2026, IFBDC-223EYBSE, Brush Grey)",
+      "price": 1000,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GW2YHFCX?tag=lootkabhandar-21",
+      "image": "img/3451.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 3451,
+      "posted_at": "2026-12-05T16:18:43+05:30"
+    },
     {
       "title": "Step up your running game!Skechers GO RUN CONSISTENT 2.0 Running Shoes For Women💥 Now only",
       "price": 2399,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3383,
       "posted_at": "2026-12-04T22:00:52+05:30"
-    },
-    {
-      "title": "Grab these before they're gone!Roadster Slip-On Comfort Sandals Deal 🔥😍💥 Now only",
-      "price": 443,
-      "mrp": null,
-      "discount_pct": 90.0,
-      "saving": null,
-      "store": "Myntra",
-      "link": "https://myntr.it/B9O9QoH",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3382,
-      "posted_at": "2026-12-04T21:16:01+05:30"
     },
     {
       "kind": "coupon",
