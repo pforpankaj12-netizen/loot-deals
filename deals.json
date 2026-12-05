@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T14:31:04+05:30",
+  "updated_at": "2026-12-05T14:59:53+05:30",
   "deals": [
+    {
+      "title": "Philips Wiz Wi-Fi Enabled E27 12-Watt LED Smart Bulb, Compatible Pack of 6 LED @3,591https://www.amazon.in/dp/B0BB25KXTB?tag=lootkabhandar-21",
+      "price": 6985,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0BB25KXTB?tag=lootkabhandar-21",
+      "image": "img/3446.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3446,
+      "posted_at": "2026-12-05T14:59:53+05:30"
+    },
+    {
+      "title": "Reebok Sport Wear Clothing for Women",
+      "price": 999,
+      "mrp": 4999,
+      "discount_pct": 80.0,
+      "saving": 4000,
+      "store": "Ajio",
+      "link": "https://ajiio.in/wbQgncr",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 3445,
+      "posted_at": "2026-12-05T14:41:56+05:30"
+    },
     {
       "title": "GUESS Water Resistant Wrist Watch-U1504G3M ( from )",
       "price": 10447,
@@ -495,32 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 3379,
       "posted_at": "2026-12-04T21:15:05+05:30"
-    },
-    {
-      "title": "Kinder Lantern Gift Pack 5 pack",
-      "price": 299,
-      "mrp": 500,
-      "discount_pct": 40.0,
-      "saving": 201,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HK34HPMX?tag=lootkabhandar-21",
-      "image": "img/3378.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3378,
-      "posted_at": "2026-12-04T20:55:50+05:30"
-    },
-    {
-      "title": "Slovic Cycle Pump for Bicycle, Bike & Car [100 PSI]",
-      "price": 299,
-      "mrp": 699,
-      "discount_pct": 57.0,
-      "saving": 400,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HGB23VYT?tag=lootkabhandar-21",
-      "image": "img/3377.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3377,
-      "posted_at": "2026-12-04T20:32:44+05:30"
     },
     {
       "kind": "coupon",
