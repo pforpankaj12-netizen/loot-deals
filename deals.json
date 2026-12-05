@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T23:53:28+05:30",
+  "updated_at": "2026-12-05T08:34:31+05:30",
   "deals": [
+    {
+      "title": "BUILDSKILL Rust-Proof Dual Stainless Steel Tube Washing Machine Stand | 200kg Capacity | Adjustable Size | 360° Locking Wheels | Anti-Skid | Fits Top/Front Load, Fridge & Dishwasher",
+      "price": 999,
+      "mrp": 3499,
+      "discount_pct": 71.0,
+      "saving": 2500,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GVRZR2C3?tag=lootkabhandar-21",
+      "image": "img/3399.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 3399,
+      "posted_at": "2026-12-05T08:34:31+05:30"
+    },
     {
       "title": "Grab this deal before it’s gone!Liberty Shoes Deal 🔥😍💥 Now only",
       "price": 819,
@@ -508,19 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 3340,
       "posted_at": "2026-12-04T14:18:03+05:30"
-    },
-    {
-      "title": "XIAOMI F Pro 55\" (138 cm) QLED 4K Smart Fire TV (HDR10+ | 34W Dolby Audio) @ ₹35,237",
-      "price": 35237,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Flipkart",
-      "link": "https://fktr.in/hVf95OK",
-      "image": null,
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 3339,
-      "posted_at": "2026-12-04T14:17:54+05:30"
     },
     {
       "kind": "coupon",
