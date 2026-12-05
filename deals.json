@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T08:34:31+05:30",
+  "updated_at": "2026-12-05T09:01:48+05:30",
   "deals": [
+    {
+      "title": "Grab them before they're gone!Crocs Fashion Deal 🔥😍💥 Now just",
+      "price": 2398,
+      "mrp": 5995,
+      "discount_pct": 60.0,
+      "saving": 3597,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FLZ9QJGR?tag=lootkabhandar-21",
+      "image": "img/3401.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3401,
+      "posted_at": "2026-12-05T09:01:48+05:30"
+    },
     {
       "title": "BUILDSKILL Rust-Proof Dual Stainless Steel Tube Washing Machine Stand | 200kg Capacity | Adjustable Size | 360° Locking Wheels | Anti-Skid | Fits Top/Front Load, Fridge & Dishwasher",
       "price": 999,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3341,
       "posted_at": "2026-12-04T14:21:08+05:30"
-    },
-    {
-      "title": "XIAOMI FX Series 55\" (138 cm) 4K Mini LED Smart Fire TV (HDR10 | 30W Dolby Audio) @ ₹40,967",
-      "price": 40967,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Flipkart",
-      "link": "https://fktr.in/aN56cVy",
-      "image": null,
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 3340,
-      "posted_at": "2026-12-04T14:18:03+05:30"
     },
     {
       "kind": "coupon",
