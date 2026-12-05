@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T09:56:03+05:30",
+  "updated_at": "2026-12-05T10:36:20+05:30",
   "deals": [
+    {
+      "title": "Night Suit for Women with Full Sleeve Button-Down Top with Pant Dress for Woman, Night Dress for Woman, Cotton Two-Piece Loungewear Set",
+      "price": 379,
+      "mrp": 1499,
+      "discount_pct": 74.0,
+      "saving": 1120,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0G4GWQ936?tag=lootkabhandar-21",
+      "image": "img/3411.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 3411,
+      "posted_at": "2026-12-05T10:36:20+05:30"
+    },
     {
       "title": "Ant MASTER10 Wired Keyboard and Mouse Combo",
       "price": 349,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3348,
       "posted_at": "2026-12-04T15:51:35+05:30"
-    },
-    {
-      "title": "Uttam Mukhwas Regional Special Combo Pack",
-      "price": 9,
-      "mrp": 387,
-      "discount_pct": 98.0,
-      "saving": 378,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HG5G3YZ9?tag=lootkabhandar-21",
-      "image": "img/3347.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3347,
-      "posted_at": "2026-12-04T15:19:27+05:30"
     },
     {
       "kind": "coupon",
