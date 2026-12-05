@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T15:42:12+05:30",
+  "updated_at": "2026-12-05T15:47:47+05:30",
   "deals": [
+    {
+      "title": "Step up your running game!Skechers GO RUN CONSISTENT 2.0 Running Shoes For Women💥 Now only",
+      "price": 2399,
+      "mrp": 5999,
+      "discount_pct": 60.0,
+      "saving": 3600,
+      "store": "Flipkart",
+      "link": "https://fktr.in/Q4wtKlQ",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 3450,
+      "posted_at": "2026-12-05T15:47:47+05:30"
+    },
     {
       "title": "HDMI to VGA Adapter Converter for Laptop PC Monitor Projector",
       "price": 99,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 3382,
       "posted_at": "2026-12-04T21:16:01+05:30"
-    },
-    {
-      "title": "Grab this deal before it’s gone!Set of 2 Multani Mitti Powder💥 Now only",
-      "price": 195,
-      "mrp": 1798,
-      "discount_pct": 89.0,
-      "saving": 1603,
-      "store": "Myntra",
-      "link": "https://myntr.it/eNl3qRD",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3381,
-      "posted_at": "2026-12-04T21:15:45+05:30"
     },
     {
       "kind": "coupon",
