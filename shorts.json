@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-05T16:36:05+05:30",
+ "updated_at": "2026-12-05T19:44:11+05:30",
  "shorts": [
   {
    "number": 227,
@@ -15,10 +15,10 @@
   },
   {
    "number": 226,
-   "title": "₹18,571 Bachao! Luxury Lee Cooper Watch only ₹4,479! 😱",
-   "top_deal": "",
+   "title": null,
+   "top_deal": null,
    "discount_pct": null,
-   "price": 18,
+   "price": null,
    "mrp": null,
    "video_id": "ELeyA97thRI",
    "youtube_url": "https://www.youtube.com/shorts/ELeyA97thRI",
@@ -37,8 +37,8 @@
   },
   {
    "number": 224,
-   "title": "Nike Sandals at 997 rupees? Amazon Loot!",
-   "top_deal": "Nike Sandals at 997 rupees? Amazon Loot!",
+   "title": null,
+   "top_deal": null,
    "discount_pct": null,
    "price": null,
    "mrp": null,
@@ -48,6 +48,16 @@
   }
  ],
  "reels": [
+  {
+   "product": "See This ₹324 White Crop Sweatshirt in 44 Seconds",
+   "price_text": "",
+   "youtube_id": "JzheWsSZ6BM",
+   "youtube_url": "https://www.youtube.com/shorts/JzheWsSZ6BM",
+   "instagram_url": "https://www.instagram.com/reel/DgkaSL8h4r2/",
+   "facebook_url": "https://www.facebook.com/reel/1140372921965843/",
+   "shop_url": "https://www.meesho.com/s/p/739gdc",
+   "date": "2026-12-05"
+  },
   {
    "product": "All 3 Cute Small Necklaces Under ₹192 — in Just 36 Seconds",
    "price_text": "",
@@ -77,16 +87,6 @@
    "facebook_url": "https://www.facebook.com/reel/1127900253571279/",
    "shop_url": "https://www.meesho.com/s/p/34hfm8",
    "date": "2026-12-04"
-  },
-  {
-   "product": "The ₹375 Sweater That Started on Meesho",
-   "price_text": "",
-   "youtube_id": "yA1AfBq4G58",
-   "youtube_url": "https://www.youtube.com/shorts/yA1AfBq4G58",
-   "instagram_url": "https://www.instagram.com/reel/DgfQv4MSfK0/",
-   "facebook_url": "https://www.facebook.com/reel/2198240007466574/",
-   "shop_url": "https://www.meesho.com/s/p/5pabti",
-   "date": "2026-12-03"
   }
  ]
 }
