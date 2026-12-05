@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T21:24:13+05:30",
+  "updated_at": "2026-12-05T21:44:51+05:30",
   "deals": [
+    {
+      "title": "Dr Trust Mauve Plum Foldable TPE Yoga Mat 6mm | High-Density Travel Fitness Mat | Stackable | Sweat-Proof | Anti-Slip Grip | Lightweight & Portable Exercise Mat, Compact Folding Design for Yoga, Pilates, Stretching, Meditation & Home Workouts 337",
+      "price": 1199,
+      "mrp": 4999,
+      "discount_pct": 76.0,
+      "saving": 3800,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HNT7549F?tag=lootkabhandar-21",
+      "image": "img/3476.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3476,
+      "posted_at": "2026-12-05T21:44:51+05:30"
+    },
     {
       "title": "GRAB : Nippo Thor AA Long Lasting Batteries (Pack Of 10) + Coupon. (Pack of 10) : Anti-Mosquito Racquet .",
       "price": 173,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3415,
       "posted_at": "2026-12-05T11:06:35+05:30"
-    },
-    {
-      "title": "Santoor Shower Gel 250ml - Refreshing Skin",
-      "price": 85,
-      "mrp": 150,
-      "discount_pct": 43.0,
-      "saving": 65,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CP5YCPMF?tag=lootkabhandar-21",
-      "image": "img/3414.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 3414,
-      "posted_at": "2026-12-05T11:06:17+05:30"
     },
     {
       "kind": "coupon",
