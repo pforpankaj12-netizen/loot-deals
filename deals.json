@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T14:59:53+05:30",
+  "updated_at": "2026-12-05T15:42:12+05:30",
   "deals": [
+    {
+      "title": "HDMI to VGA Adapter Converter for Laptop PC Monitor Projector",
+      "price": 99,
+      "mrp": 499,
+      "discount_pct": 80.0,
+      "saving": 400,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HK7QLB47?tag=lootkabhandar-21",
+      "image": "img/3449.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 3449,
+      "posted_at": "2026-12-05T15:42:12+05:30"
+    },
+    {
+      "title": "TCL 139 cm (55 inches) Smartchoice 4K Ultra HD Smart QLED Google TV ₹30440 (Effective)Apply ₹8,250 couponRs3000 off with HSBC Taj ccCollect ₹300 Prime cashbackhttps://www.amazon.in/dp/B0GVJSTKS6?tag=lootkabhandar-21",
+      "price": 8250,
+      "mrp": 30440,
+      "discount_pct": 72.9,
+      "saving": 22190,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GVJSTKS6?tag=lootkabhandar-21",
+      "image": "img/3448.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 3448,
+      "posted_at": "2026-12-05T15:26:39+05:30"
+    },
     {
       "title": "Philips Wiz Wi-Fi Enabled E27 12-Watt LED Smart Bulb, Compatible Pack of 6 LED @3,591https://www.amazon.in/dp/B0BB25KXTB?tag=lootkabhandar-21",
       "price": 6985,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3381,
       "posted_at": "2026-12-04T21:15:45+05:30"
-    },
-    {
-      "title": "Grab these stylish sandals before they're gone!LAPORRA Women Comfort Sandals Deal 🔥😍💥 Now only",
-      "price": 270,
-      "mrp": 1999,
-      "discount_pct": 86.0,
-      "saving": 1729,
-      "store": "Myntra",
-      "link": "https://myntr.it/4WF32Yz",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3380,
-      "posted_at": "2026-12-04T21:15:30+05:30"
-    },
-    {
-      "title": "Don’t miss out on this AMAZING deal!PUMA Sneakers Deal 🔥😍💥 Now only",
-      "price": 3149,
-      "mrp": 6999,
-      "discount_pct": 55.0,
-      "saving": 3850,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FNKDYVHM?tag=lootkabhandar-21",
-      "image": "img/3379.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 3379,
-      "posted_at": "2026-12-04T21:15:05+05:30"
     },
     {
       "kind": "coupon",
