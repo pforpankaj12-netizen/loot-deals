@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T11:30:23+05:30",
+  "updated_at": "2026-12-05T11:44:06+05:30",
   "deals": [
+    {
+      "title": "DNMX Women All-Over Print Boxy Fit T-Shirt💰 ₹160 ₹399 · 60% offFIG Women Relaxed Fit Top💰 ₹160 ₹799 · 80% off🛒 AJIO🔗",
+      "price": 160,
+      "mrp": 399,
+      "discount_pct": 60.0,
+      "saving": 239,
+      "store": "Ajio",
+      "link": "https://ajiio.in/F7FTz62",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 3420,
+      "posted_at": "2026-12-05T11:44:06+05:30"
+    },
     {
       "title": "Don't miss out on this steal!Daniel Hechter Deal 🔥😍💥 Now only",
       "price": 1766,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3356,
       "posted_at": "2026-12-04T16:48:18+05:30"
-    },
-    {
-      "title": "Loomra Rugs Premium Shaggy Carpet Rug 3X5 FEET",
-      "price": 5,
-      "mrp": 10,
-      "discount_pct": 50.0,
-      "saving": 5,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/clp/B0GBTRB8LY?lv=shuf&btn_type=ss&btn_ref=srctok-476db7afb23fd80b&channelId=704&ascsubtag=20261204cl67rvdv8zmx&tag=lootkabhandar-21",
-      "image": "img/3355.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3355,
-      "posted_at": "2026-12-04T16:47:53+05:30"
     },
     {
       "kind": "coupon",
