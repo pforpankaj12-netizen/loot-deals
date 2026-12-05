@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T12:38:27+05:30",
+  "updated_at": "2026-12-05T13:13:52+05:30",
   "deals": [
+    {
+      "title": "Don't miss out on this incredible speaker!boAt Stone 193 Pro Bluetooth Speaker Deal 🔥😍💥 Now only",
+      "price": 899,
+      "mrp": 2990,
+      "discount_pct": 70.0,
+      "saving": 2091,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DH8C24SS?tag=lootkabhandar-21",
+      "image": "img/3427.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 3427,
+      "posted_at": "2026-12-05T13:13:52+05:30"
+    },
+    {
+      "title": "KOTTY Womens High Waist Denim Jeans | Straight Fit",
+      "price": 229,
+      "mrp": 1999,
+      "discount_pct": 89.0,
+      "saving": 1770,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0BHN5F6RQ?tag=lootkabhandar-21",
+      "image": "img/3426.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 3426,
+      "posted_at": "2026-12-05T12:52:33+05:30"
+    },
     {
       "title": "Blue Elixir Epsom Salt",
       "price": 99,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3362,
       "posted_at": "2026-12-04T18:28:59+05:30"
-    },
-    {
-      "title": "Baytora Non Scratch Wire Dish Cloth (Pack of 15)",
-      "price": 139,
-      "mrp": 399,
-      "discount_pct": 65.0,
-      "saving": 260,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HD2CQXMK?tag=lootkabhandar-21",
-      "image": "img/3361.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3361,
-      "posted_at": "2026-12-04T18:04:46+05:30"
-    },
-    {
-      "title": "Essentials alert for your travels!Lunar's 45L Laptop Backpack Deal 🔥😍💥 Now only",
-      "price": 949,
-      "mrp": 2999,
-      "discount_pct": 68.0,
-      "saving": 2050,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DVTC1XTB?tag=lootkabhandar-21",
-      "image": "img/3360.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3360,
-      "posted_at": "2026-12-04T17:51:16+05:30"
     },
     {
       "kind": "coupon",
