@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T18:04:30+05:30",
+  "updated_at": "2026-12-06T18:47:08+05:30",
   "deals": [
+    {
+      "title": "Samsung Galaxy Watch6 Classic @16,999https://www.amazon.in/dp/B0CCV98L46?tag=lootkabhandar-21",
+      "price": 21999,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CCV98L46?tag=lootkabhandar-21",
+      "image": "img/3554.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 3554,
+      "posted_at": "2026-12-06T18:47:08+05:30"
+    },
+    {
+      "title": "PCI Experto 1200 mAh Rechargeable Anti-Mosquito Racquet | Electric Bug Zapper & Fly Swatter | Heavy Duty Mosquito Bat | Indoor & Outdoor Pest Control | Long Battery | Shock-Proof",
+      "price": 449,
+      "mrp": 999,
+      "discount_pct": 55.0,
+      "saving": 550,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DNZMVCF1?tag=lootkabhandar-21",
+      "image": "img/3553.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3553,
+      "posted_at": "2026-12-06T18:35:06+05:30"
+    },
     {
       "title": "Parachute Advansed Anti-Dandruff Shampoo 650ml",
       "price": 330,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3501,
       "posted_at": "2026-12-06T09:46:40+05:30"
-    },
-    {
-      "title": "Lakmē 5% Niacinamide & VIT C Water-Light Sunscreen Gel SPF 50 Pa++++in-Vivo Tested, 2X Glow,56g",
-      "price": 171,
-      "mrp": 305,
-      "discount_pct": 43.0,
-      "saving": 134,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CS6NQTFJ?tag=lootkabhandar-21",
-      "image": "img/3500.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 3500,
-      "posted_at": "2026-12-06T09:46:37+05:30"
-    },
-    {
-      "title": "Transform your space now!Stepora Shoe Rack Deal 🔥😍💥 Now only",
-      "price": 6599,
-      "mrp": 19999,
-      "discount_pct": 67.0,
-      "saving": 13400,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HJ4XM539?tag=lootkabhandar-21",
-      "image": "img/3498.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3498,
-      "posted_at": "2026-12-06T08:44:48+05:30"
     },
     {
       "kind": "coupon",
