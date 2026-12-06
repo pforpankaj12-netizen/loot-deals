@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T12:24:33+05:30",
+  "updated_at": "2026-12-06T13:09:56+05:30",
   "deals": [
+    {
+      "title": "Sony MHC-V73D Wireless Bluetooth Party Speaker @25,690https://www.amazon.in/dp/B08FMT6ZM1?tag=lootkabhandar-21",
+      "price": 32990,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B08FMT6ZM1?tag=lootkabhandar-21",
+      "image": "img/3520.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 3520,
+      "posted_at": "2026-12-06T13:09:56+05:30"
+    },
+    {
+      "title": "Vedhira A2 Desi Cow Ghee, 250ml",
+      "price": 349,
+      "mrp": 999,
+      "discount_pct": 65.0,
+      "saving": 650,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HPB3XGZM?tag=lootkabhandar-21",
+      "image": "img/3519.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3519,
+      "posted_at": "2026-12-06T12:57:03+05:30"
+    },
+    {
+      "title": "Raymond Home TC Queen 2 Pillow Covers💰 ₹374 ₹1,499 · 75% off🛒 Myntra🔗",
+      "price": 374,
+      "mrp": null,
+      "discount_pct": 75.0,
+      "saving": null,
+      "store": "Myntra",
+      "link": "https://myntr.it/iCzrFeI",
+      "image": null,
+      "category": "Home & Appliances",
+      "telegram_msg_id": 3518,
+      "posted_at": "2026-12-06T12:56:27+05:30"
+    },
     {
       "title": "Loot : Topwear Clothing Under ₹199. Men’s :",
       "price": 199,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3459,
       "posted_at": "2026-12-05T19:14:12+05:30"
-    },
-    {
-      "title": "AGEasy Unisex Adult Diaper Pants M (10 Units)",
-      "price": 219,
-      "mrp": 609,
-      "discount_pct": 64.0,
-      "saving": 390,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CZP4ZQ47?tag=lootkabhandar-21",
-      "image": "img/3458.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3458,
-      "posted_at": "2026-12-05T19:10:30+05:30"
-    },
-    {
-      "title": "Guess Round 42mm Black Dial Analog Men Watch - GW0805G1",
-      "price": 5877,
-      "mrp": 11995,
-      "discount_pct": 51.0,
-      "saving": 6118,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DCGMTCRS?tag=lootkabhandar-21",
-      "image": "img/3457.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 3457,
-      "posted_at": "2026-12-05T19:09:36+05:30"
-    },
-    {
-      "title": "Non-Scratch Wire Dishwashing Hand Gloves - Stainless Steel",
-      "price": 139,
-      "mrp": 399,
-      "discount_pct": 65.0,
-      "saving": 260,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FR2MX2FM?tag=lootkabhandar-21",
-      "image": "img/3456.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3456,
-      "posted_at": "2026-12-05T19:08:45+05:30"
     },
     {
       "kind": "coupon",
