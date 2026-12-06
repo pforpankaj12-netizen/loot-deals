@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T08:44:48+05:30",
+  "updated_at": "2026-12-06T09:46:44+05:30",
   "deals": [
+    {
+      "title": "Bio Essence Bio-Age&#39;Luxe Skin Expert Cream With Retinoid A | Retinol ++ | Firming, Fights Wrinkles & Fine Lines | Anti Ageing Cream | 45G",
+      "price": 832,
+      "mrp": 1849,
+      "discount_pct": 55.0,
+      "saving": 1017,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09HSJYK3V?tag=lootkabhandar-21",
+      "image": "img/3502.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 3502,
+      "posted_at": "2026-12-06T09:46:44+05:30"
+    },
+    {
+      "title": "Kensington Slim NanoSaver Portable Combination Lock for Nano Slot (K60627WW)",
+      "price": 5609,
+      "mrp": 14024,
+      "discount_pct": 60.0,
+      "saving": 8415,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09BVCGXQT?tag=lootkabhandar-21",
+      "image": "img/3501.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3501,
+      "posted_at": "2026-12-06T09:46:40+05:30"
+    },
+    {
+      "title": "Lakmē 5% Niacinamide & VIT C Water-Light Sunscreen Gel SPF 50 Pa++++in-Vivo Tested, 2X Glow,56g",
+      "price": 171,
+      "mrp": 305,
+      "discount_pct": 43.0,
+      "saving": 134,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CS6NQTFJ?tag=lootkabhandar-21",
+      "image": "img/3500.jpg",
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 3500,
+      "posted_at": "2026-12-06T09:46:37+05:30"
+    },
     {
       "title": "Transform your space now!Stepora Shoe Rack Deal 🔥😍💥 Now only",
       "price": 6599,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3440,
       "posted_at": "2026-12-05T14:29:14+05:30"
-    },
-    {
-      "title": "Grab this before it’s gone!Puma Men Essentials Sweat-Wicking Woven Tracksuit Deal 🔥😍💥 Now only",
-      "price": 2700,
-      "mrp": 5999,
-      "discount_pct": 55.0,
-      "saving": 3299,
-      "store": "Ajio",
-      "link": "https://ajiio.in/OQcexAk",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3435,
-      "posted_at": "2026-12-05T14:26:54+05:30"
-    },
-    {
-      "title": "Biotique Nectar Lotion 120ml (Pack Of 2)",
-      "price": 85,
-      "mrp": 204,
-      "discount_pct": 61.0,
-      "saving": 119,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B078LH5DWT?tag=lootkabhandar-21",
-      "image": "img/3434.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3434,
-      "posted_at": "2026-12-05T14:20:03+05:30"
-    },
-    {
-      "title": "Grab this stylish must-have before it’s gone!Reebok Slim Fit Crew-Neck T-shirt Deal 🔥😍💥 Now only",
-      "price": 540,
-      "mrp": 1799,
-      "discount_pct": 70.0,
-      "saving": 1259,
-      "store": "Ajio",
-      "link": "https://ajiio.in/gEB4Bcm",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3431,
-      "posted_at": "2026-12-05T13:48:31+05:30"
     },
     {
       "kind": "coupon",
