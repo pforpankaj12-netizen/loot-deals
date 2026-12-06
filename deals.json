@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T13:09:56+05:30",
+  "updated_at": "2026-12-06T13:50:35+05:30",
   "deals": [
+    {
+      "title": "Pidilite WD-40, Multipurpose Spray, Lubricant, Rust Remover, Squeak Noise Remover, Stain Remover, and Cleaning Agent, 63.8g",
+      "price": 85,
+      "mrp": 130,
+      "discount_pct": 34.0,
+      "saving": 45,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B092W36Z83?tag=lootkabhandar-21",
+      "image": "img/3522.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3522,
+      "posted_at": "2026-12-06T13:50:35+05:30"
+    },
     {
       "title": "Sony MHC-V73D Wireless Bluetooth Party Speaker @25,690https://www.amazon.in/dp/B08FMT6ZM1?tag=lootkabhandar-21",
       "price": 32990,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3460,
       "posted_at": "2026-12-05T19:44:58+05:30"
-    },
-    {
-      "title": "Habibs De-Tan Treatment Kit Skin Brightening & Tan Removal Evens Skin Tone Salon Professional Formula Suitable for All Skin Types 12g X 6",
-      "price": 356,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GXPP9GD5?tag=lootkabhandar-21",
-      "image": "img/3459.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3459,
-      "posted_at": "2026-12-05T19:14:12+05:30"
     },
     {
       "kind": "coupon",
