@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T14:23:29+05:30",
+  "updated_at": "2026-12-06T14:35:38+05:30",
   "deals": [
+    {
+      "title": "15 PACK 5-in-1 Dissolvable Magic Laundry Pods",
+      "price": 99,
+      "mrp": 299,
+      "discount_pct": 67.0,
+      "saving": 200,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HTDYZXBC?tag=lootkabhandar-21",
+      "image": "img/3533.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3533,
+      "posted_at": "2026-12-06T14:35:38+05:30"
+    },
     {
       "title": "Fashion Fiesta Loot 🔥Under ₹699Fashion & Lifestyle -",
       "price": 699,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3473,
       "posted_at": "2026-12-05T21:13:29+05:30"
-    },
-    {
-      "title": "Mega Deals Loot 🔥Under ₹699Fashion & Lifestyle -",
-      "price": 699,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Flipkart",
-      "link": "https://fktr.in/vmruINb",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3468,
-      "posted_at": "2026-12-05T20:43:45+05:30"
     },
     {
       "kind": "coupon",
