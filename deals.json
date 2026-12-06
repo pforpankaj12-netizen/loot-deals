@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T19:34:10+05:30",
+  "updated_at": "2026-12-06T20:13:16+05:30",
   "deals": [
+    {
+      "title": "Don't miss out on this stylish timepiece!Adidas Men Digital Wrist Watch Deal 🔥😍💥 Now just",
+      "price": 6622,
+      "mrp": 12495,
+      "discount_pct": 47.0,
+      "saving": 5873,
+      "store": "Ajio",
+      "link": "https://ajiio.in/If9wwkw",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 3563,
+      "posted_at": "2026-12-06T20:13:16+05:30"
+    },
     {
       "title": "AGEasy Massage Gun",
       "price": 3999,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3511,
       "posted_at": "2026-12-06T10:39:41+05:30"
-    },
-    {
-      "title": "Solid Baseball Casual Sports Adjustable Cotton Cap",
-      "price": 179,
-      "mrp": 499,
-      "discount_pct": 64.0,
-      "saving": 320,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CSBXYSQP?tag=lootkabhandar-21",
-      "image": "img/3510.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3510,
-      "posted_at": "2026-12-06T10:38:50+05:30"
     },
     {
       "kind": "coupon",
