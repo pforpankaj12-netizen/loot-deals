@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T17:53:59+05:30",
+  "updated_at": "2026-12-06T18:04:30+05:30",
   "deals": [
+    {
+      "title": "Parachute Advansed Anti-Dandruff Shampoo 650ml",
+      "price": 330,
+      "mrp": 599,
+      "discount_pct": 45.0,
+      "saving": 269,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GQVC8MPD?tag=lootkabhandar-21",
+      "image": "img/3552.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 3552,
+      "posted_at": "2026-12-06T18:04:30+05:30"
+    },
+    {
+      "title": "Unisex Analog Watch",
+      "price": 99,
+      "mrp": 499,
+      "discount_pct": 80.0,
+      "saving": 400,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HQHJ8Z55?tag=lootkabhandar-21",
+      "image": "img/3551.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 3551,
+      "posted_at": "2026-12-06T18:04:00+05:30"
+    },
     {
       "title": "Bata Women's Slip-on Slipper",
       "price": 292,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3498,
       "posted_at": "2026-12-06T08:44:48+05:30"
-    },
-    {
-      "title": "Get ready for a stylish upgrade!Safari Omega Spacious Laptop Backpack Deal 🔥😍💥 Now just",
-      "price": 699,
-      "mrp": 3396,
-      "discount_pct": 79.0,
-      "saving": 2697,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B097LC1DJ6?tag=lootkabhandar-21",
-      "image": "img/3497.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3497,
-      "posted_at": "2026-12-06T08:44:20+05:30"
-    },
-    {
-      "title": "Upgrade your style on the go!Safari Nudge Laptop Backpack Deal 🔥😍💥 Now only",
-      "price": 669,
-      "mrp": 2699,
-      "discount_pct": 75.0,
-      "saving": 2030,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B097BHM5TV?tag=lootkabhandar-21",
-      "image": "img/3496.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3496,
-      "posted_at": "2026-12-06T08:43:57+05:30"
     },
     {
       "kind": "coupon",
