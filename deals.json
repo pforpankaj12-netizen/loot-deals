@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T09:46:44+05:30",
+  "updated_at": "2026-12-06T09:51:52+05:30",
   "deals": [
+    {
+      "title": "Teakwood Leathers 3 Pc Oversized 360 Trolley Bag",
+      "price": 3149,
+      "mrp": 29999,
+      "discount_pct": 89.0,
+      "saving": 26850,
+      "store": "Myntra",
+      "link": "https://myntr.it/97WPQS9",
+      "image": "img/3504.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3504,
+      "posted_at": "2026-12-06T09:51:52+05:30"
+    },
+    {
+      "title": "Gear Large 31 L Laptop Backpack - Tan💰 ₹889 ~₹4,399~ · 80% offGear Large 31 L Laptop Backpack - Black💰 ₹939 ~₹4,409~ · 79% offGear Large 45 L Laptop Backpack - Grey, Black💰 ₹1,589 ~₹5,599~ · 72% off🛒 Flipkart🔗",
+      "price": 889,
+      "mrp": 4399,
+      "discount_pct": 80.0,
+      "saving": 3510,
+      "store": "Flipkart",
+      "link": "https://fktr.in/ld38y00",
+      "image": null,
+      "category": "Electronics",
+      "telegram_msg_id": 3503,
+      "posted_at": "2026-12-06T09:50:45+05:30"
+    },
     {
       "title": "Bio Essence Bio-Age&#39;Luxe Skin Expert Cream With Retinoid A | Retinol ++ | Firming, Fights Wrinkles & Fine Lines | Anti Ageing Cream | 45G",
       "price": 832,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3445,
       "posted_at": "2026-12-05T14:41:56+05:30"
-    },
-    {
-      "title": "GUESS Water Resistant Wrist Watch-U1504G3M ( from )",
-      "price": 10447,
-      "mrp": null,
-      "discount_pct": 45.0,
-      "saving": null,
-      "store": "Ajio",
-      "link": "https://ajiio.in/MsLeTEd",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3443,
-      "posted_at": "2026-12-05T14:31:04+05:30"
-    },
-    {
-      "title": "Mega Fashion Loot Under ₹699Fashion & Lifestyle -",
-      "price": 699,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Myntra",
-      "link": "https://myntr.it/ih1ZC21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3440,
-      "posted_at": "2026-12-05T14:29:14+05:30"
     },
     {
       "kind": "coupon",
