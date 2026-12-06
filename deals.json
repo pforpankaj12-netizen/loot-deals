@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T17:10:54+05:30",
+  "updated_at": "2026-12-06T17:33:53+05:30",
   "deals": [
+    {
+      "title": "Loot Fast (875 ml) : https://www.amazon.in/dp/B0HM87GFP5?tag=lootkabhandar-21Buy Max Qty | 200 ml .",
+      "price": 161,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HM87GFP5?tag=lootkabhandar-21",
+      "image": "img/3548.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3548,
+      "posted_at": "2026-12-06T17:33:53+05:30"
+    },
     {
       "title": "Air Fryer Disposable Paper Liners 100 Pcs",
       "price": 199,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 3491,
       "posted_at": "2026-12-06T08:19:07+05:30"
-    },
-    {
-      "title": "NeoFit Pro-Stabilizer Ligament Knee Brace (Medium)",
-      "price": 990,
-      "mrp": 4995,
-      "discount_pct": 80.0,
-      "saving": 4005,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B07H9LH1VW?tag=lootkabhandar-21",
-      "image": "img/3490.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3490,
-      "posted_at": "2026-12-06T08:18:42+05:30"
     },
     {
       "kind": "coupon",
