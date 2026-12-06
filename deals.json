@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T15:27:33+05:30",
+  "updated_at": "2026-12-06T15:52:21+05:30",
   "deals": [
+    {
+      "title": "Eastman Sledge Hammer With Fibre Glass Handle For Better Gripping And Shock Proof Application Industrial & Professional Use with just 1800 gms weight (E-3036)",
+      "price": 368,
+      "mrp": 1020,
+      "discount_pct": 63.0,
+      "saving": 652,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09FLZP9K2?tag=lootkabhandar-21",
+      "image": "img/3543.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3543,
+      "posted_at": "2026-12-06T15:52:21+05:30"
+    },
     {
       "title": "Steal the spotlight with these jeans!Kotty x fwd Women Straight Fit High-Rise Jeans Deal 🔥😍💥 Now just !",
       "price": 362,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3482,
       "posted_at": "2026-12-05T22:14:00+05:30"
-    },
-    {
-      "title": "Grab these before they're gone!AfroJack Women Leather Comfort Sandals Deal 🔥😍💥 Now only",
-      "price": 599,
-      "mrp": 4995,
-      "discount_pct": 88.0,
-      "saving": 4396,
-      "store": "Myntra",
-      "link": "https://myntr.it/oqPaJYl",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3481,
-      "posted_at": "2026-12-05T22:13:48+05:30"
     },
     {
       "kind": "coupon",
