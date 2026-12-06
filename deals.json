@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T15:52:21+05:30",
+  "updated_at": "2026-12-06T16:43:42+05:30",
   "deals": [
+    {
+      "title": "Amazon Basics Anti-Bacterial Sanitary Pads for Women XL | 280 mm Extra Coverage | Ultra-Absorbent Core | Soft & Comfortable Surface | Wings for Secure Fit | Medium to Heavy Flow Protection| 40 Count (40 X Pack of 1)",
+      "price": 399,
+      "mrp": 799,
+      "discount_pct": 50.0,
+      "saving": 400,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0G146K989?tag=lootkabhandar-21",
+      "image": "img/3545.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 3545,
+      "posted_at": "2026-12-06T16:43:42+05:30"
+    },
+    {
+      "title": "Ledure Uromaxx 9W Led Bulb (Qty-2)",
+      "price": 99,
+      "mrp": 350,
+      "discount_pct": 72.0,
+      "saving": 251,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FM4169BN?tag=lootkabhandar-21",
+      "image": "img/3544.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3544,
+      "posted_at": "2026-12-06T16:42:17+05:30"
+    },
     {
       "title": "Eastman Sledge Hammer With Fibre Glass Handle For Better Gripping And Shock Proof Application Industrial & Professional Use with just 1800 gms weight (E-3036)",
       "price": 368,
@@ -495,32 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 3485,
       "posted_at": "2026-12-05T23:55:31+05:30"
-    },
-    {
-      "title": "Himalayan Shilajit Resin 20g",
-      "price": 149,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F8HR6ZJZ?tag=lootkabhandar-21",
-      "image": "img/3483.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3483,
-      "posted_at": "2026-12-05T23:48:57+05:30"
-    },
-    {
-      "title": "Grab this stylish deal before it’s gone!KOTTY Top Pencil Skirt Co-ords Set💥 Now only",
-      "price": 761,
-      "mrp": 2999,
-      "discount_pct": 75.0,
-      "saving": 2238,
-      "store": "Flipkart",
-      "link": "https://fktr.in/XuUQof4",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3482,
-      "posted_at": "2026-12-05T22:14:00+05:30"
     },
     {
       "kind": "coupon",
