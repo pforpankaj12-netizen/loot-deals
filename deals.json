@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T17:33:53+05:30",
+  "updated_at": "2026-12-06T17:53:59+05:30",
   "deals": [
+    {
+      "title": "Bata Women's Slip-on Slipper",
+      "price": 292,
+      "mrp": 649,
+      "discount_pct": 55.0,
+      "saving": 357,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09ZYLRRWF?tag=lootkabhandar-21",
+      "image": "img/3550.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3550,
+      "posted_at": "2026-12-06T17:53:59+05:30"
+    },
     {
       "title": "Loot Fast (875 ml) : https://www.amazon.in/dp/B0HM87GFP5?tag=lootkabhandar-21Buy Max Qty | 200 ml .",
       "price": 161,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 3496,
       "posted_at": "2026-12-06T08:43:57+05:30"
-    },
-    {
-      "title": "NIVEA Soft Berry Blossom Moisturizer 200 ml",
-      "price": 134,
-      "mrp": 325,
-      "discount_pct": 59.0,
-      "saving": 191,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B07PGPY4XM?tag=lootkabhandar-21",
-      "image": "img/3491.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 3491,
-      "posted_at": "2026-12-06T08:19:07+05:30"
     },
     {
       "kind": "coupon",
