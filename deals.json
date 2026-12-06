@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T21:10:15+05:30",
+  "updated_at": "2026-12-06T21:40:38+05:30",
   "deals": [
+    {
+      "title": "Transform your space NOW!MISAN Shoe Cabinet Deal 🔥😍💥 Now only",
+      "price": 23999,
+      "mrp": 45999,
+      "discount_pct": 48.0,
+      "saving": 22000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HRS748D8?tag=lootkabhandar-21",
+      "image": "img/3573.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3573,
+      "posted_at": "2026-12-06T21:40:38+05:30"
+    },
+    {
+      "title": "Parachute Advansed Protein Conditioner | with Coconut Milk & Rosemary | For Hairfall Defense | Paraben free | 170ml for 📌",
+      "price": 107,
+      "mrp": null,
+      "discount_pct": 33.0,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GR61SGL2?tag=lootkabhandar-21",
+      "image": "img/3570.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 3570,
+      "posted_at": "2026-12-06T21:32:02+05:30"
+    },
+    {
+      "title": "Baidyanath Honey Squeezy Pack 800g Pack of 2 | Pure & Natural | Immunity Booster, Cough & Cold Relief | No Sugar Adulteration",
+      "price": 230,
+      "mrp": 440,
+      "discount_pct": 48.0,
+      "saving": 210,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DTY54YD4?tag=lootkabhandar-21",
+      "image": "img/3568.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3568,
+      "posted_at": "2026-12-06T21:23:52+05:30"
+    },
     {
       "title": "Grab this unmissable deal!BULLMER Men Pack of 2 Conversational Printed Cotton Regular Shorts💥 Now only",
       "price": 395,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3517,
       "posted_at": "2026-12-06T12:24:33+05:30"
-    },
-    {
-      "title": "CELLO Melamine Mug - Set of 4, Multicolour, 200ml",
-      "price": 279,
-      "mrp": 719,
-      "discount_pct": 61.0,
-      "saving": 440,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B07XY5XP65?tag=lootkabhandar-21",
-      "image": "img/3516.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3516,
-      "posted_at": "2026-12-06T12:14:03+05:30"
-    },
-    {
-      "title": "Kozons Plastic Cricket Bat for Tennis Ball 90 cm",
-      "price": 349,
-      "mrp": 999,
-      "discount_pct": 65.0,
-      "saving": 650,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HH6S31W3?tag=lootkabhandar-21",
-      "image": "img/3515.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3515,
-      "posted_at": "2026-12-06T12:12:12+05:30"
-    },
-    {
-      "title": "boAt New Launch Ultima Ember Smartwatch w/ 1.96” (4.97 cm) AMOLED Display, Personalized Fitness Nudges, Functional Crown, 100+ Sports Modes, Custom Watch Faces (Rose Gold)",
-      "price": 1588,
-      "mrp": 8999,
-      "discount_pct": 82.0,
-      "saving": 7411,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DSFS2LLC?tag=lootkabhandar-21",
-      "image": "img/3514.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3514,
-      "posted_at": "2026-12-06T11:48:32+05:30"
     },
     {
       "kind": "coupon",
