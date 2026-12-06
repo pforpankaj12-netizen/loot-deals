@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T21:56:01+05:30",
+  "updated_at": "2026-12-06T22:00:28+05:30",
   "deals": [
+    {
+      "title": "Bosch 368L Double Door Refrigerator with 2.5 L Water Dispenser With SBI CCBosch 187 L, Single Door Refrigerator",
+      "price": 28364,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GPQR66B7?tag=lootkabhandar-21",
+      "image": "img/3576.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 3576,
+      "posted_at": "2026-12-06T22:00:28+05:30"
+    },
     {
       "title": "Browntree Hamper-9p (560 g) | Cashewnut, Almond, Raisins, Pista, Walnut kernals, Apricot, Cranberry Slice, Apricot Seedless, Dried Mixed Fruit |Dry Fruits Corporate Gift Box Combo| Premium Dry Fruit Gift Hamper | Unique Gifts | Ideal gift box for all celebration | Ideal for corporate gifting & Festive Gifting",
       "price": 999,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 3520,
       "posted_at": "2026-12-06T13:09:56+05:30"
-    },
-    {
-      "title": "Vedhira A2 Desi Cow Ghee, 250ml",
-      "price": 349,
-      "mrp": 999,
-      "discount_pct": 65.0,
-      "saving": 650,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HPB3XGZM?tag=lootkabhandar-21",
-      "image": "img/3519.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3519,
-      "posted_at": "2026-12-06T12:57:03+05:30"
     },
     {
       "kind": "coupon",
