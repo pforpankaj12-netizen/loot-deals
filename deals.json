@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T19:17:08+05:30",
+  "updated_at": "2026-12-06T19:34:10+05:30",
   "deals": [
+    {
+      "title": "AGEasy Massage Gun",
+      "price": 3999,
+      "mrp": 9999,
+      "discount_pct": 60.0,
+      "saving": 6000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FN87L798?tag=lootkabhandar-21",
+      "image": "img/3562.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3562,
+      "posted_at": "2026-12-06T19:34:10+05:30"
+    },
     {
       "title": "IFB 206L 5 Star Advanced Inverter Refrigerator @17,090https://www.amazon.in/dp/B0GW345QCM?tag=lootkabhandar-21Apply + With SBI / Axis CC",
       "price": 20590,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3510,
       "posted_at": "2026-12-06T10:38:50+05:30"
-    },
-    {
-      "title": "Van Heusen Men Blazer",
-      "price": 3769,
-      "mrp": 7999,
-      "discount_pct": 53.0,
-      "saving": 4230,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HPF5NYYR?tag=lootkabhandar-21",
-      "image": "img/3509.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 3509,
-      "posted_at": "2026-12-06T10:38:01+05:30"
     },
     {
       "kind": "coupon",
