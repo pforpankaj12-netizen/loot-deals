@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T20:13:16+05:30",
+  "updated_at": "2026-12-06T20:27:20+05:30",
   "deals": [
+    {
+      "title": "Freecultr Unisex Premium Beanie Cap for Men Women Skull Slouchy Winter Woolen Knitted Inside Fur Caps (Pack of 1)",
+      "price": 219,
+      "mrp": 450,
+      "discount_pct": 51.0,
+      "saving": 231,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DQTDLR83?tag=lootkabhandar-21",
+      "image": "img/3566.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3566,
+      "posted_at": "2026-12-06T20:27:20+05:30"
+    },
     {
       "title": "Don't miss out on this stylish timepiece!Adidas Men Digital Wrist Watch Deal 🔥😍💥 Now just",
       "price": 6622,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3513,
       "posted_at": "2026-12-06T11:29:00+05:30"
-    },
-    {
-      "title": "1800mAh Rechargeable LED Study Table Lamp",
-      "price": 399,
-      "mrp": 1299,
-      "discount_pct": 69.0,
-      "saving": 900,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CFWCL1QM?tag=lootkabhandar-21",
-      "image": "img/3511.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3511,
-      "posted_at": "2026-12-06T10:39:41+05:30"
     },
     {
       "kind": "coupon",
