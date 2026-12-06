@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T20:27:20+05:30",
+  "updated_at": "2026-12-06T21:10:15+05:30",
   "deals": [
+    {
+      "title": "Grab this unmissable deal!BULLMER Men Pack of 2 Conversational Printed Cotton Regular Shorts💥 Now only",
+      "price": 395,
+      "mrp": 3998,
+      "discount_pct": 90.0,
+      "saving": 3603,
+      "store": "Myntra",
+      "link": "https://myntr.it/z847OkW",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 3567,
+      "posted_at": "2026-12-06T21:10:15+05:30"
+    },
     {
       "title": "Freecultr Unisex Premium Beanie Cap for Men Women Skull Slouchy Winter Woolen Knitted Inside Fur Caps (Pack of 1)",
       "price": 219,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 3514,
       "posted_at": "2026-12-06T11:48:32+05:30"
-    },
-    {
-      "title": "L'Oreal Paris Casting Crème Gloss 580 Hazelnut Brown",
-      "price": 441,
-      "mrp": 749,
-      "discount_pct": 41.0,
-      "saving": 308,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FXFS6LYK?tag=lootkabhandar-21",
-      "image": "img/3513.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3513,
-      "posted_at": "2026-12-06T11:29:00+05:30"
     },
     {
       "kind": "coupon",
