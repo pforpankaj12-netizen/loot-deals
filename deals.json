@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T12:22:08+05:30",
+  "updated_at": "2026-12-07T12:52:46+05:30",
   "deals": [
+    {
+      "title": "Loot : Topwear Clothing Under ₹199. Men’s :",
+      "price": 199,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Ajio",
+      "link": "https://ajiio.in/F7FTz62",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 3609,
+      "posted_at": "2026-12-07T12:52:46+05:30"
+    },
+    {
+      "title": "OhO Smart Glasses, Polarized Sunglasses with Bluetooth",
+      "price": 1990,
+      "mrp": 4999,
+      "discount_pct": 60.0,
+      "saving": 3009,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FH25RKYN?tag=lootkabhandar-21",
+      "image": "img/3608.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 3608,
+      "posted_at": "2026-12-07T12:47:11+05:30"
+    },
     {
       "title": "Lowest: Kalamandir 24K (999) 5g Gold Coin @ ₹68,784",
       "price": 68784,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3550,
       "posted_at": "2026-12-06T17:53:59+05:30"
-    },
-    {
-      "title": "Loot Fast (875 ml) : https://www.amazon.in/dp/B0HM87GFP5?tag=lootkabhandar-21Buy Max Qty | 200 ml .",
-      "price": 161,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HM87GFP5?tag=lootkabhandar-21",
-      "image": "img/3548.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3548,
-      "posted_at": "2026-12-06T17:33:53+05:30"
-    },
-    {
-      "title": "Air Fryer Disposable Paper Liners 100 Pcs",
-      "price": 199,
-      "mrp": 599,
-      "discount_pct": 67.0,
-      "saving": 400,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HLW78F89?tag=lootkabhandar-21",
-      "image": "img/3547.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3547,
-      "posted_at": "2026-12-06T17:10:54+05:30"
     },
     {
       "kind": "coupon",
