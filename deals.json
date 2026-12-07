@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T20:09:10+05:30",
+  "updated_at": "2026-12-07T20:20:59+05:30",
   "deals": [
+    {
+      "title": "GUESS Men Analogue Watch",
+      "price": 7223,
+      "mrp": 13995,
+      "discount_pct": 48.0,
+      "saving": 6772,
+      "store": "Ajio",
+      "link": "https://ajiio.in/EGyjkdD",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 3652,
+      "posted_at": "2026-12-07T20:20:59+05:30"
+    },
     {
       "title": "Raising Mentally Strong Kids: How to Combine the Power of Neuroscience With Love and Logic to Grow Confident, Kind, Responsible, and Resilient Children and Young Adults",
       "price": 349,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3605,
       "posted_at": "2026-12-07T12:02:02+05:30"
-    },
-    {
-      "title": "American Tourister Backpack Loot at ₹297◾",
-      "price": 297,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Flipkart",
-      "link": "https://fktr.in/jfs4H5t",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3604,
-      "posted_at": "2026-12-07T11:16:36+05:30"
     },
     {
       "kind": "coupon",
