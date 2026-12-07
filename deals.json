@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T21:10:42+05:30",
+  "updated_at": "2026-12-07T21:23:16+05:30",
   "deals": [
+    {
+      "title": "Epic audio experience awaits!boAt Rockerz 110 BT Headset Deal 🔥😍💥 Now only",
+      "price": 799,
+      "mrp": 2490,
+      "discount_pct": 68.0,
+      "saving": 1691,
+      "store": "Flipkart",
+      "link": "https://fktr.in/6k7wjWd",
+      "image": "img/3674.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3674,
+      "posted_at": "2026-12-07T21:23:16+05:30"
+    },
     {
       "title": "OhO Camera Glasses,4K Pro 24M Resolution H.265 Smart Glasses with Built-in Memory,UV400 Sunglasses for Outdoor Sport",
       "price": 5999,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 3612,
       "posted_at": "2026-12-07T14:03:52+05:30"
-    },
-    {
-      "title": "Pack of 12 ://www.amazon.in/dp/B09KNSF6QV?tag=lootkabhandar-21",
-      "price": 1296,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B09KNSF6QV?tag=lootkabhandar-21",
-      "image": "img/3610.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3610,
-      "posted_at": "2026-12-07T13:39:47+05:30"
     },
     {
       "kind": "coupon",
