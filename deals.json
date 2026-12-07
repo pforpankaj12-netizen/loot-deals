@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T10:00:01+05:30",
+  "updated_at": "2026-12-07T10:21:47+05:30",
   "deals": [
+    {
+      "title": "Dabur Red Gel Ayurvedic Toothpaste - 300g (150g x 2)",
+      "price": 125,
+      "mrp": 270,
+      "discount_pct": 53.0,
+      "saving": 145,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B07FW8H9C1?tag=lootkabhandar-21",
+      "image": "img/3597.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 3597,
+      "posted_at": "2026-12-07T10:21:47+05:30"
+    },
     {
       "title": "Drumstone Desert Air Cooler for Home and Office, High Air Delivery Cooling System with Large Water Tank, Powerful Air Throw, Energy Efficient Evaporative Cooler",
       "price": 1569,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 3541,
       "posted_at": "2026-12-06T15:27:04+05:30"
-    },
-    {
-      "title": "This deal is on fire!Sangria Girls Printed Mirror Work Tie and Dye Semi-Stitched Lehenga & Blouse With Dupatta Deal 🔥😍💥 Now only",
-      "price": 797,
-      "mrp": 7999,
-      "discount_pct": 90.0,
-      "saving": 7202,
-      "store": "Myntra",
-      "link": "https://myntr.it/uQa9hnm",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3540,
-      "posted_at": "2026-12-06T15:26:34+05:30"
     },
     {
       "kind": "coupon",
