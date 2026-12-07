@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T11:16:36+05:30",
+  "updated_at": "2026-12-07T12:02:02+05:30",
   "deals": [
+    {
+      "title": "AUTO SNAP Car Dust Cleaning Wax Coated Microfibers Duster Brush with Premium Long Handle Scratch-Free & Lint-Free Quick Dry Dust Cleaner One Swipe 2X Performance with Parrafin Wax Coated",
+      "price": 370,
+      "mrp": 1999,
+      "discount_pct": 81.0,
+      "saving": 1629,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H8J6FY65?tag=lootkabhandar-21",
+      "image": "img/3605.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3605,
+      "posted_at": "2026-12-07T12:02:02+05:30"
+    },
     {
       "title": "American Tourister Backpack Loot at ₹297◾",
       "price": 297,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 3545,
       "posted_at": "2026-12-06T16:43:42+05:30"
-    },
-    {
-      "title": "Ledure Uromaxx 9W Led Bulb (Qty-2)",
-      "price": 99,
-      "mrp": 350,
-      "discount_pct": 72.0,
-      "saving": 251,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FM4169BN?tag=lootkabhandar-21",
-      "image": "img/3544.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3544,
-      "posted_at": "2026-12-06T16:42:17+05:30"
     },
     {
       "kind": "coupon",
