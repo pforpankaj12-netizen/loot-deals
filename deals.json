@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T16:05:50+05:30",
+  "updated_at": "2026-12-07T16:37:43+05:30",
   "deals": [
+    {
+      "title": "Grab it before it's gone!boAt Electronics Deal 🔥😍💥 Now only",
+      "price": 2899,
+      "mrp": 9499,
+      "discount_pct": 69.0,
+      "saving": 6600,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F4955HLQ?tag=lootkabhandar-21",
+      "image": "img/3636.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3636,
+      "posted_at": "2026-12-07T16:37:43+05:30"
+    },
+    {
+      "title": "Apply Coupon : ONEPLUS25ONEPLUS Nord Buds 3R ₹1631",
+      "price": 1631,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Myntra",
+      "link": "https://myntr.it/glV3uvP",
+      "image": null,
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 3635,
+      "posted_at": "2026-12-07T16:21:24+05:30"
+    },
     {
       "title": "DOCTOR EXTRA SOFT Men's Classic Ultra Soft Sliders/Slippers with Cushion FootBed for Adult | Comfortable & Light Weight | Stylish & Anti-Skid | Waterproof & Everyday Flip Flops for Gents/Boys D-507",
       "price": 351,
@@ -495,32 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 3576,
       "posted_at": "2026-12-06T22:00:28+05:30"
-    },
-    {
-      "title": "Browntree Hamper-9p (560 g) | Cashewnut, Almond, Raisins, Pista, Walnut kernals, Apricot, Cranberry Slice, Apricot Seedless, Dried Mixed Fruit |Dry Fruits Corporate Gift Box Combo| Premium Dry Fruit Gift Hamper | Unique Gifts | Ideal gift box for all celebration | Ideal for corporate gifting & Festive Gifting",
-      "price": 999,
-      "mrp": 2100,
-      "discount_pct": 52.0,
-      "saving": 1101,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CL712F73?tag=lootkabhandar-21",
-      "image": "img/3575.jpg",
-      "category": "Grocery & Food",
-      "telegram_msg_id": 3575,
-      "posted_at": "2026-12-06T21:56:01+05:30"
-    },
-    {
-      "title": "Aurion Gym Belt for Weight Lifting Panther Black Leather for Weightlifting, Deadlift & Strength Training with Double Pronged Buckle and 4mm EVA Foam Padded Back Support Belt for Men & Women (S/M)",
-      "price": 949,
-      "mrp": 1899,
-      "discount_pct": 50.0,
-      "saving": 950,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B088MGGF7W?tag=lootkabhandar-21",
-      "image": "img/3574.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3574,
-      "posted_at": "2026-12-06T21:55:58+05:30"
     },
     {
       "kind": "coupon",
