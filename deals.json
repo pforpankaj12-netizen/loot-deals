@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T12:52:46+05:30",
+  "updated_at": "2026-12-07T13:39:47+05:30",
   "deals": [
+    {
+      "title": "Pack of 12 ://www.amazon.in/dp/B09KNSF6QV?tag=lootkabhandar-21",
+      "price": 1296,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09KNSF6QV?tag=lootkabhandar-21",
+      "image": "img/3610.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3610,
+      "posted_at": "2026-12-07T13:39:47+05:30"
+    },
     {
       "title": "Loot : Topwear Clothing Under ₹199. Men’s :",
       "price": 199,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 3551,
       "posted_at": "2026-12-06T18:04:00+05:30"
-    },
-    {
-      "title": "Bata Women's Slip-on Slipper",
-      "price": 292,
-      "mrp": 649,
-      "discount_pct": 55.0,
-      "saving": 357,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B09ZYLRRWF?tag=lootkabhandar-21",
-      "image": "img/3550.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3550,
-      "posted_at": "2026-12-06T17:53:59+05:30"
     },
     {
       "kind": "coupon",
