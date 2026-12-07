@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T22:03:04+05:30",
+  "updated_at": "2026-12-07T22:34:04+05:30",
   "deals": [
+    {
+      "title": "LOOT : Soap for Men (Pack of 2) @99 99 : : Coupon",
+      "price": 199,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/s/?keywords=kojic+acid+soap+for+skin+whitening&ie=UTF8&field-asin=B0HBBR8NJ8&rh=i%3Aaps&ascsubtag=20261207clsvirkbkv5i&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 3689,
+      "posted_at": "2026-12-07T22:34:04+05:30"
+    },
+    {
+      "title": "Bigmuscles Nutrition Real Mass Gainer Rich Chocolate",
+      "price": 649,
+      "mrp": 1999,
+      "discount_pct": 67.0,
+      "saving": 1350,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B07X8FWFMB?tag=lootkabhandar-21",
+      "image": "img/3688.jpg",
+      "category": "Grocery & Food",
+      "telegram_msg_id": 3688,
+      "posted_at": "2026-12-07T22:16:56+05:30"
+    },
     {
       "title": "Unbeatable deal on sports shoes!HRX Sports Shoes Deal 🔥😍💥 Now just",
       "price": 662,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3625,
       "posted_at": "2026-12-07T15:28:27+05:30"
-    },
-    {
-      "title": "Lenovo Idea Tab ( Smartchoice) with Tab Pen | WiFi+5G |11\" 2.5K IPS Display |6GB RAM + 128GB ROM (Expandable Upto 2TB)| MediaTek Dimensity 6300|7040mAh|4 Speakers| Grey",
-      "price": 27999,
-      "mrp": 53000,
-      "discount_pct": 47.0,
-      "saving": 25001,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HBBGL6C2?tag=lootkabhandar-21",
-      "image": "img/3623.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3623,
-      "posted_at": "2026-12-07T14:52:45+05:30"
-    },
-    {
-      "title": "Sony MDR-ZX310AP Over-Ear Headphones with Mic",
-      "price": 999,
-      "mrp": 2190,
-      "discount_pct": 54.0,
-      "saving": 1191,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B00IKYI6FO?tag=lootkabhandar-21",
-      "image": "img/3621.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3621,
-      "posted_at": "2026-12-07T14:36:08+05:30"
     },
     {
       "kind": "coupon",
