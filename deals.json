@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T14:14:19+05:30",
+  "updated_at": "2026-12-07T14:52:45+05:30",
   "deals": [
+    {
+      "title": "Lenovo Idea Tab ( Smartchoice) with Tab Pen | WiFi+5G |11\" 2.5K IPS Display |6GB RAM + 128GB ROM (Expandable Upto 2TB)| MediaTek Dimensity 6300|7040mAh|4 Speakers| Grey",
+      "price": 27999,
+      "mrp": 53000,
+      "discount_pct": 47.0,
+      "saving": 25001,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HBBGL6C2?tag=lootkabhandar-21",
+      "image": "img/3623.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 3623,
+      "posted_at": "2026-12-07T14:52:45+05:30"
+    },
+    {
+      "title": "Sony MDR-ZX310AP Over-Ear Headphones with Mic",
+      "price": 999,
+      "mrp": 2190,
+      "discount_pct": 54.0,
+      "saving": 1191,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B00IKYI6FO?tag=lootkabhandar-21",
+      "image": "img/3621.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 3621,
+      "posted_at": "2026-12-07T14:36:08+05:30"
+    },
     {
       "title": "Limited time offer!UNITED Men Genuine Leather Reversible Belt Deal 🔥😍💥 Now only",
       "price": 646,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3557,
       "posted_at": "2026-12-06T19:05:22+05:30"
-    },
-    {
-      "title": "Lavie Women's Tessie Stripe Crossbody Sling Bag | Ladies Purse Handbag | Gift for Women",
-      "price": 448,
-      "mrp": 2599,
-      "discount_pct": 83.0,
-      "saving": 2151,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FPR6HNH7?tag=lootkabhandar-21",
-      "image": "img/3556.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3556,
-      "posted_at": "2026-12-06T19:04:31+05:30"
-    },
-    {
-      "title": "MILTON Disney Kool Cheer 400 Thermo Water Bottle",
-      "price": 599,
-      "mrp": 1199,
-      "discount_pct": 50.0,
-      "saving": 600,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H5KMPD7C?tag=lootkabhandar-21",
-      "image": "img/3555.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3555,
-      "posted_at": "2026-12-06T19:03:09+05:30"
     },
     {
       "kind": "coupon",
