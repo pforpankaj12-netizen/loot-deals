@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T10:21:47+05:30",
+  "updated_at": "2026-12-07T11:16:36+05:30",
   "deals": [
+    {
+      "title": "American Tourister Backpack Loot at ₹297◾",
+      "price": 297,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Flipkart",
+      "link": "https://fktr.in/jfs4H5t",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 3604,
+      "posted_at": "2026-12-07T11:16:36+05:30"
+    },
+    {
+      "title": "More American Tourister Loot ₹299/-",
+      "price": 299,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Flipkart",
+      "link": "https://fktr.in/cfjrLz1",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 3603,
+      "posted_at": "2026-12-07T11:13:20+05:30"
+    },
+    {
+      "title": "MILTON Marine 900 Stainless Steel Water Bottle",
+      "price": 193,
+      "mrp": 490,
+      "discount_pct": 60.0,
+      "saving": 297,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FGXJQ9KF?tag=lootkabhandar-21",
+      "image": "img/3601.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3601,
+      "posted_at": "2026-12-07T10:58:55+05:30"
+    },
     {
       "title": "Dabur Red Gel Ayurvedic Toothpaste - 300g (150g x 2)",
       "price": 125,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3544,
       "posted_at": "2026-12-06T16:42:17+05:30"
-    },
-    {
-      "title": "Eastman Sledge Hammer With Fibre Glass Handle For Better Gripping And Shock Proof Application Industrial & Professional Use with just 1800 gms weight (E-3036)",
-      "price": 368,
-      "mrp": 1020,
-      "discount_pct": 63.0,
-      "saving": 652,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B09FLZP9K2?tag=lootkabhandar-21",
-      "image": "img/3543.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3543,
-      "posted_at": "2026-12-06T15:52:21+05:30"
-    },
-    {
-      "title": "Steal the spotlight with these jeans!Kotty x fwd Women Straight Fit High-Rise Jeans Deal 🔥😍💥 Now just !",
-      "price": 362,
-      "mrp": 3299,
-      "discount_pct": 89.0,
-      "saving": 2937,
-      "store": "Myntra",
-      "link": "https://myntr.it/uCO8szs",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3542,
-      "posted_at": "2026-12-06T15:27:33+05:30"
-    },
-    {
-      "title": "Unbeatable prices on trendy footwear!DIVASTRI Women T-Strap Flats Deal 🔥😍💥 Now just",
-      "price": 236,
-      "mrp": 2199,
-      "discount_pct": 89.0,
-      "saving": 1963,
-      "store": "Myntra",
-      "link": "https://myntr.it/2SKKia3",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3541,
-      "posted_at": "2026-12-06T15:27:04+05:30"
     },
     {
       "kind": "coupon",
