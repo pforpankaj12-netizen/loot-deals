@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T18:07:26+05:30",
+  "updated_at": "2026-12-07T19:10:12+05:30",
   "deals": [
+    {
+      "title": "DAYONS 0.5mm Derma Roller 540 Microneedles",
+      "price": 159,
+      "mrp": 999,
+      "discount_pct": 84.0,
+      "saving": 840,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0BFHSF4GQ?tag=lootkabhandar-21",
+      "image": "img/3646.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3646,
+      "posted_at": "2026-12-07T19:10:12+05:30"
+    },
+    {
+      "title": "Nike Unisex Woman Fresh Scent Deo Pack of 2 (200ml)",
+      "price": 434,
+      "mrp": 1038,
+      "discount_pct": 58.0,
+      "saving": 604,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B08XQQD59F?tag=lootkabhandar-21",
+      "image": "img/3645.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3645,
+      "posted_at": "2026-12-07T19:09:45+05:30"
+    },
     {
       "title": "Fossil Machine Brown Watch FS5972",
       "price": 10146,
@@ -495,32 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 3595,
       "posted_at": "2026-12-07T09:59:41+05:30"
-    },
-    {
-      "title": "Drumstone Money Counting Machine, Digital Banknote Counter with UV, MG and IR Detection, Front Loading Design for Cash Counting, Retail Stores, Offices and Business Use",
-      "price": 10029,
-      "mrp": 1002900,
-      "discount_pct": 99.0,
-      "saving": 992871,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HPKSPB42?tag=lootkabhandar-21",
-      "image": "img/3594.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3594,
-      "posted_at": "2026-12-07T09:59:38+05:30"
-    },
-    {
-      "title": "Don't miss out on this fantastic tech deal!realme P4 Lite - Beach Gold Deal 🔥😍💥 Now only",
-      "price": 11999,
-      "mrp": 24999,
-      "discount_pct": 52.0,
-      "saving": 13000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GRBH8916?tag=lootkabhandar-21",
-      "image": "img/3593.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 3593,
-      "posted_at": "2026-12-07T09:59:00+05:30"
     },
     {
       "kind": "coupon",
