@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T22:24:44+05:30",
+  "updated_at": "2026-12-07T08:05:01+05:30",
   "deals": [
+    {
+      "title": "Men's Synthetic Flip-Flops",
+      "price": 299,
+      "mrp": 799,
+      "discount_pct": 63.0,
+      "saving": 500,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B01FNZI7WY?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 3586,
+      "posted_at": "2026-12-07T08:05:01+05:30"
+    },
     {
       "title": "Nermosa Pure Cotton Printed Regular Shorts for Men, Pack of 3",
       "price": 299,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3532,
       "posted_at": "2026-12-06T14:23:29+05:30"
-    },
-    {
-      "title": "Fashion Loot Deals 🔥Under ₹699Fashion & Lifestyle -",
-      "price": 699,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Myntra",
-      "link": "https://myntr.it/Fg7G5Nv",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3530,
-      "posted_at": "2026-12-06T14:22:34+05:30"
     },
     {
       "kind": "coupon",
