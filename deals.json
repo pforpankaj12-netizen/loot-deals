@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T15:31:44+05:30",
+  "updated_at": "2026-12-07T16:05:50+05:30",
   "deals": [
+    {
+      "title": "DOCTOR EXTRA SOFT Men's Classic Ultra Soft Sliders/Slippers with Cushion FootBed for Adult | Comfortable & Light Weight | Stylish & Anti-Skid | Waterproof & Everyday Flip Flops for Gents/Boys D-507",
+      "price": 351,
+      "mrp": 2799,
+      "discount_pct": 87.0,
+      "saving": 2448,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0D133F9HW?tag=lootkabhandar-21",
+      "image": "img/3634.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 3634,
+      "posted_at": "2026-12-07T16:05:50+05:30"
+    },
+    {
+      "title": "Realistic Rubber Snakes Prank Toys | Halloween Party Decoration and Prank Toys & Gifts, Magic Shows Toy Snake for Kids | Practical Joke Fake Snake for Kids",
+      "price": 99,
+      "mrp": 499,
+      "discount_pct": 80.0,
+      "saving": 400,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F9YYBHJX?tag=lootkabhandar-21",
+      "image": "img/3633.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3633,
+      "posted_at": "2026-12-07T16:05:47+05:30"
+    },
+    {
+      "title": "Teaching Exam Mastery – DSSSB Paper 1 (General Paper) | 3000+ Topic-wise Questions with Detailed Explanations | Reasoning, GK, Hindi & English | For DSSSB PRT, TGT, PGT & JSA Exams 2026",
+      "price": 99,
+      "mrp": 799,
+      "discount_pct": 87.0,
+      "saving": 700,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FWKMKH16?tag=lootkabhandar-21",
+      "image": "img/3632.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3632,
+      "posted_at": "2026-12-07T16:05:44+05:30"
+    },
     {
       "title": "Huge steal on sporty shades!GYNK Men Mirrored Lens Sports Sunglasses Deal 🔥😍💥 Now just",
       "price": 291,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3574,
       "posted_at": "2026-12-06T21:55:58+05:30"
-    },
-    {
-      "title": "Transform your space NOW!MISAN Shoe Cabinet Deal 🔥😍💥 Now only",
-      "price": 23999,
-      "mrp": 45999,
-      "discount_pct": 48.0,
-      "saving": 22000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HRS748D8?tag=lootkabhandar-21",
-      "image": "img/3573.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3573,
-      "posted_at": "2026-12-06T21:40:38+05:30"
-    },
-    {
-      "title": "Parachute Advansed Protein Conditioner | with Coconut Milk & Rosemary | For Hairfall Defense | Paraben free | 170ml for 📌",
-      "price": 107,
-      "mrp": null,
-      "discount_pct": 33.0,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GR61SGL2?tag=lootkabhandar-21",
-      "image": "img/3570.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 3570,
-      "posted_at": "2026-12-06T21:32:02+05:30"
-    },
-    {
-      "title": "Baidyanath Honey Squeezy Pack 800g Pack of 2 | Pure & Natural | Immunity Booster, Cough & Cold Relief | No Sugar Adulteration",
-      "price": 230,
-      "mrp": 440,
-      "discount_pct": 48.0,
-      "saving": 210,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DTY54YD4?tag=lootkabhandar-21",
-      "image": "img/3568.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3568,
-      "posted_at": "2026-12-06T21:23:52+05:30"
     },
     {
       "kind": "coupon",
