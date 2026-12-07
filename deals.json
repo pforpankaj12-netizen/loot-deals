@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T08:05:01+05:30",
+  "updated_at": "2026-12-07T08:57:45+05:30",
   "deals": [
+    {
+      "title": "Noritake Birchwood 5-piece Place Setting, White",
+      "price": 12283,
+      "mrp": 32120,
+      "discount_pct": 61.0,
+      "saving": 19837,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B002Q5PV9W?tag=lootkabhandar-21",
+      "image": "img/3591.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3591,
+      "posted_at": "2026-12-07T08:57:45+05:30"
+    },
+    {
+      "title": "Retractable Teachers Classroom Hand Pointer, Extendable Pointer Finger Stick,Mini Finger Reading Pointer Stick,Kindergarten Student Teacher Teaching Reading Finger Shape (Purple)",
+      "price": 1285,
+      "mrp": 6730,
+      "discount_pct": 80.0,
+      "saving": 5445,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FFH8S2VZ?tag=lootkabhandar-21",
+      "image": "img/3590.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3590,
+      "posted_at": "2026-12-07T08:57:42+05:30"
+    },
     {
       "title": "Men's Synthetic Flip-Flops",
       "price": 299,
@@ -495,32 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 3535,
       "posted_at": "2026-12-06T15:06:59+05:30"
-    },
-    {
-      "title": "15 PACK 5-in-1 Dissolvable Magic Laundry Pods",
-      "price": 99,
-      "mrp": 299,
-      "discount_pct": 67.0,
-      "saving": 200,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HTDYZXBC?tag=lootkabhandar-21",
-      "image": "img/3533.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3533,
-      "posted_at": "2026-12-06T14:35:38+05:30"
-    },
-    {
-      "title": "Fashion Fiesta Loot 🔥Under ₹699Fashion & Lifestyle -",
-      "price": 699,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Myntra",
-      "link": "https://myntr.it/OwlAO5X",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3532,
-      "posted_at": "2026-12-06T14:23:29+05:30"
     },
     {
       "kind": "coupon",
