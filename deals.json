@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T20:20:59+05:30",
+  "updated_at": "2026-12-07T20:59:25+05:30",
   "deals": [
+    {
+      "title": "French Connection White Dial Automatic Watch for Women-FCA06-1",
+      "price": 2959,
+      "mrp": 19999,
+      "discount_pct": 85.0,
+      "saving": 17040,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CSSMW6F4?tag=lootkabhandar-21",
+      "image": "img/3663.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 3663,
+      "posted_at": "2026-12-07T20:59:25+05:30"
+    },
     {
       "title": "GUESS Men Analogue Watch",
       "price": 7223,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 3606,
       "posted_at": "2026-12-07T12:11:11+05:30"
-    },
-    {
-      "title": "AUTO SNAP Car Dust Cleaning Wax Coated Microfibers Duster Brush with Premium Long Handle Scratch-Free & Lint-Free Quick Dry Dust Cleaner One Swipe 2X Performance with Parrafin Wax Coated",
-      "price": 370,
-      "mrp": 1999,
-      "discount_pct": 81.0,
-      "saving": 1629,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H8J6FY65?tag=lootkabhandar-21",
-      "image": "img/3605.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3605,
-      "posted_at": "2026-12-07T12:02:02+05:30"
     },
     {
       "kind": "coupon",
