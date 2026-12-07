@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T14:03:59+05:30",
+  "updated_at": "2026-12-07T14:14:19+05:30",
   "deals": [
+    {
+      "title": "Limited time offer!UNITED Men Genuine Leather Reversible Belt Deal 🔥😍💥 Now only",
+      "price": 646,
+      "mrp": 1699,
+      "discount_pct": 62.0,
+      "saving": 1053,
+      "store": "Ajio",
+      "link": "https://ajiio.in/nW3324P",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 3615,
+      "posted_at": "2026-12-07T14:14:19+05:30"
+    },
     {
       "title": "Amazon Basics Car Boot Organizer with 3 Large Compartments & 8 Mesh Pockets | Foldable 600D Oxford Storage Box with Lid & Securing Straps (Black, 58×43×27 cm)",
       "price": 531,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3555,
       "posted_at": "2026-12-06T19:03:09+05:30"
-    },
-    {
-      "title": "Samsung Galaxy Watch6 Classic @16,999https://www.amazon.in/dp/B0CCV98L46?tag=lootkabhandar-21",
-      "price": 21999,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CCV98L46?tag=lootkabhandar-21",
-      "image": "img/3554.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 3554,
-      "posted_at": "2026-12-06T18:47:08+05:30"
     },
     {
       "kind": "coupon",
