@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T12:02:02+05:30",
+  "updated_at": "2026-12-07T12:22:08+05:30",
   "deals": [
+    {
+      "title": "Lowest: Kalamandir 24K (999) 5g Gold Coin @ ₹68,784",
+      "price": 68784,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Flipkart",
+      "link": "https://fktr.in/083z2rk",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 3607,
+      "posted_at": "2026-12-07T12:22:08+05:30"
+    },
+    {
+      "title": "Santoor Perfumed Body Lotion Extra Moisturising",
+      "price": 189,
+      "mrp": 400,
+      "discount_pct": 53.0,
+      "saving": 211,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0D9GTM1BC?tag=lootkabhandar-21",
+      "image": "img/3606.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 3606,
+      "posted_at": "2026-12-07T12:11:11+05:30"
+    },
     {
       "title": "AUTO SNAP Car Dust Cleaning Wax Coated Microfibers Duster Brush with Premium Long Handle Scratch-Free & Lint-Free Quick Dry Dust Cleaner One Swipe 2X Performance with Parrafin Wax Coated",
       "price": 370,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3547,
       "posted_at": "2026-12-06T17:10:54+05:30"
-    },
-    {
-      "title": "Heater Cushion Electric Heating Pad",
-      "price": 199,
-      "mrp": 999,
-      "discount_pct": 80.0,
-      "saving": 800,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HQN6YPX3?tag=lootkabhandar-21",
-      "image": "img/3546.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 3546,
-      "posted_at": "2026-12-06T17:10:05+05:30"
-    },
-    {
-      "title": "Amazon Basics Anti-Bacterial Sanitary Pads for Women XL | 280 mm Extra Coverage | Ultra-Absorbent Core | Soft & Comfortable Surface | Wings for Secure Fit | Medium to Heavy Flow Protection| 40 Count (40 X Pack of 1)",
-      "price": 399,
-      "mrp": 799,
-      "discount_pct": 50.0,
-      "saving": 400,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0G146K989?tag=lootkabhandar-21",
-      "image": "img/3545.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 3545,
-      "posted_at": "2026-12-06T16:43:42+05:30"
     },
     {
       "kind": "coupon",
