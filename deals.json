@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T19:22:11+05:30",
+  "updated_at": "2026-12-08T19:24:57+05:30",
   "deals": [
+    {
+      "title": "LINSO 2500W High Pressure Washer, 180 Bar Pressure",
+      "price": 210,
+      "mrp": 699,
+      "discount_pct": 70.0,
+      "saving": 489,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HSY2GZQ9?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 3743,
+      "posted_at": "2026-12-08T19:24:57+05:30"
+    },
+    {
+      "title": "BoroPlus Soft Ayurvedic Antiseptic Cream 50gm (Free Kesh King Shampoo 30ml) (Pack of 2)",
+      "price": 86,
+      "mrp": 260,
+      "discount_pct": 67.0,
+      "saving": 174,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DX79RV1L?tag=lootkabhandar-21",
+      "image": "img/3742.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 3742,
+      "posted_at": "2026-12-08T19:24:25+05:30"
+    },
     {
       "title": "SSC Combo Theory + MCQ Books: Reasoning, Quantitative Aptitude, English & GK in English | Set of 4 Books",
       "price": 449,
@@ -495,32 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 3698,
       "posted_at": "2026-12-08T08:12:15+05:30"
-    },
-    {
-      "title": "Rare Rabbit Mens Skin Sneaker",
-      "price": 2799,
-      "mrp": 6999,
-      "discount_pct": 60.0,
-      "saving": 4200,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GVKC277M?tag=lootkabhandar-21",
-      "image": "img/3697.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3697,
-      "posted_at": "2026-12-08T08:12:12+05:30"
-    },
-    {
-      "title": "Snag this backpack before it's gone!HP Campus Core 16 Laptop Backpack Deal 🔥😍💥 Now only",
-      "price": 549,
-      "mrp": 1798,
-      "discount_pct": 69.0,
-      "saving": 1249,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H875KBDT?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Electronics",
-      "telegram_msg_id": 3695,
-      "posted_at": "2026-12-08T00:21:47+05:30"
     },
     {
       "kind": "coupon",
