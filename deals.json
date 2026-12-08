@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T21:48:01+05:30",
+  "updated_at": "2026-12-08T22:19:20+05:30",
   "deals": [
+    {
+      "title": "Transform your wardrobe today!Latest Khadi Kurtaset with Khadi Silk Dupatta💥 Now only",
+      "price": 779,
+      "mrp": 2999,
+      "discount_pct": 74.0,
+      "saving": 2220,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FK2SG3J8?tag=lootkabhandar-21",
+      "image": "img/3770.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 3770,
+      "posted_at": "2026-12-08T22:19:20+05:30"
+    },
+    {
+      "title": "Gas Clothing T-shirt💰 ₹500 ~₹2,500~ · 80% offGas Clothing Shirt💰 ₹800 ~₹4,000~ · 80% offGas Clothing Jeans💰 ₹1,200 ~₹6,000~ · 80% offGas Clothing Jacket💰 ₹1,500 ~₹7,500~ · 80% offGas Clothing Sweater💰 ₹700 ~₹3,500~ · 80% off🛒 AJIO🔗 🔗 https://www.amazon.in/shop/woodailydeals/list/1HOPFVHOV23ST?domainId=influencer&asc_contentid=amzn1.ideas.1HOPFVHOV23ST&ascsubtag=20261208clrqly885rsu&tag=lootkabhandar-21",
+      "price": 500,
+      "mrp": 2500,
+      "discount_pct": 80.0,
+      "saving": 2000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/shop/woodailydeals/list/1HOPFVHOV23ST?domainId=influencer&asc_contentid=amzn1.ideas.1HOPFVHOV23ST&ascsubtag=20261208clrqly885rsu&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 3767,
+      "posted_at": "2026-12-08T22:00:38+05:30"
+    },
     {
       "title": "This deal won't last!Liberty Sneakers Deal 🔥😍💥 Now only",
       "price": 667,
@@ -495,32 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 3713,
       "posted_at": "2026-12-08T13:17:51+05:30"
-    },
-    {
-      "title": "7 in 1 Electronic Cleaner Kit, Keyboard Cleaner Kit with Brush, 3 in 1 Cleaning Pen for AirPods Pro, Multifunctional Cleaning Kit for Earphone, Keyboard, Laptop, Phone, PC Monitor (Multicolor)",
-      "price": 199,
-      "mrp": 999,
-      "discount_pct": 80.0,
-      "saving": 800,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0D2XZQ92R?tag=lootkabhandar-21",
-      "image": "img/3712.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3712,
-      "posted_at": "2026-12-08T13:17:31+05:30"
-    },
-    {
-      "title": "Grab it now! Perfect for college and office!American Tourister Valex 28L Backpack Deal 🔥😍💥 Now only",
-      "price": 999,
-      "mrp": 2500,
-      "discount_pct": 60.0,
-      "saving": 1501,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CKW55SQ6?tag=lootkabhandar-21",
-      "image": "img/3711.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3711,
-      "posted_at": "2026-12-08T13:04:53+05:30"
     },
     {
       "kind": "coupon",
