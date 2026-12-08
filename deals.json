@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T21:20:07+05:30",
+  "updated_at": "2026-12-08T21:24:03+05:30",
   "deals": [
+    {
+      "title": "ASUS NUC 15 Pro Tall Barebones Mini PC with Intel Series 2 Core Ultra 7 255H, up to 96GB DDR5 RAM, Dual Storage, Thunderbolt™ 4, Wi-Fi 7 & Bluetooth 5.4, Toolless Chassis Access, VESA Mount Included",
+      "price": 82449,
+      "mrp": 109000,
+      "discount_pct": 24.0,
+      "saving": 26551,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F1B1GD6W?tag=lootkabhandar-21",
+      "image": "img/3763.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3763,
+      "posted_at": "2026-12-08T21:24:03+05:30"
+    },
     {
       "title": "Dejan Women Backpack At Regular",
       "price": 653,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3709,
       "posted_at": "2026-12-08T12:23:29+05:30"
-    },
-    {
-      "title": "Don’t miss this fabulous lehenga deal!Girls Printed Ready to Wear Lehenga & Blouse With Dupatta Deal 🔥😍💥 Now only",
-      "price": 602,
-      "mrp": 6211,
-      "discount_pct": 90.0,
-      "saving": 5609,
-      "store": "Myntra",
-      "link": "https://myntr.it/47Vf9iX",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3706,
-      "posted_at": "2026-12-08T12:05:14+05:30"
     },
     {
       "kind": "coupon",
