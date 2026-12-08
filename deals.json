@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T16:20:09+05:30",
+  "updated_at": "2026-12-08T16:50:15+05:30",
   "deals": [
+    {
+      "title": "DR VAKU Infrared Digital Thermometer Non-Contact",
+      "price": 826,
+      "mrp": 1999,
+      "discount_pct": 59.0,
+      "saving": 1173,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B08D7SDNPL?tag=lootkabhandar-21",
+      "image": "img/3730.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3730,
+      "posted_at": "2026-12-08T16:50:15+05:30"
+    },
     {
       "title": "Flawsome Cotton Panty Liners (Pack of 10)",
       "price": 62,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 3668,
       "posted_at": "2026-12-07T21:10:42+05:30"
-    },
-    {
-      "title": "OhO Smart Glasses, Camera&Bluetooth Sunglasses with Open Ear Speaker Headset Headphone,Indoor&Outdoor Sports,Polarized UV Protection,",
-      "price": 4499,
-      "mrp": 19999,
-      "discount_pct": 77.0,
-      "saving": 15500,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FH27F9W1?tag=lootkabhandar-21",
-      "image": "img/3667.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3667,
-      "posted_at": "2026-12-07T21:10:39+05:30"
     },
     {
       "kind": "coupon",
