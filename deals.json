@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T15:39:04+05:30",
+  "updated_at": "2026-12-08T15:48:22+05:30",
   "deals": [
+    {
+      "title": "Arano Magic Eraser Cleaning Sponge Pack of 4, free from chemical",
+      "price": 99,
+      "mrp": 499,
+      "discount_pct": 80.0,
+      "saving": 400,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/clp/B0HPG8KLQZ?lv=shuf&social_share=cm_sw_r_cso_wa_apan_dp_AP75SC97BF4T86T45DP5&channelId=704&sid=gF0x8Q&ascsubtag=20261208cls593ib5p7p&tag=lootkabhandar-21",
+      "image": "img/3726.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3726,
+      "posted_at": "2026-12-08T15:48:22+05:30"
+    },
     {
       "title": "Bombay Shaving Company Trimmer At Regular",
       "price": 699,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 3663,
       "posted_at": "2026-12-07T20:59:25+05:30"
-    },
-    {
-      "title": "GUESS Men Analogue Watch",
-      "price": 7223,
-      "mrp": 13995,
-      "discount_pct": 48.0,
-      "saving": 6772,
-      "store": "Ajio",
-      "link": "https://ajiio.in/EGyjkdD",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3652,
-      "posted_at": "2026-12-07T20:20:59+05:30"
     },
     {
       "kind": "coupon",
