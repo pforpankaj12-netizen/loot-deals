@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T08:35:42+05:30",
+  "updated_at": "2026-12-08T09:13:53+05:30",
   "deals": [
+    {
+      "title": "Physical Weight Box Set, Metal Calibration Weights for Lab and School Use",
+      "price": 249,
+      "mrp": 1599,
+      "discount_pct": 84.0,
+      "saving": 1350,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HG12VQN2?tag=lootkabhandar-21",
+      "image": "img/3701.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3701,
+      "posted_at": "2026-12-08T09:13:53+05:30"
+    },
     {
       "title": "MILTON Helix 1000 Pet Water Bottle Set of 4, 1L",
       "price": 223,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3633,
       "posted_at": "2026-12-07T16:05:47+05:30"
-    },
-    {
-      "title": "Teaching Exam Mastery – DSSSB Paper 1 (General Paper) | 3000+ Topic-wise Questions with Detailed Explanations | Reasoning, GK, Hindi & English | For DSSSB PRT, TGT, PGT & JSA Exams 2026",
-      "price": 99,
-      "mrp": 799,
-      "discount_pct": 87.0,
-      "saving": 700,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FWKMKH16?tag=lootkabhandar-21",
-      "image": "img/3632.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3632,
-      "posted_at": "2026-12-07T16:05:44+05:30"
     },
     {
       "kind": "coupon",
