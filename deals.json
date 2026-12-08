@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T08:12:15+05:30",
+  "updated_at": "2026-12-08T08:24:23+05:30",
   "deals": [
+    {
+      "title": "Don't miss out on this amazing deal!Skechers Shoes Deal 🔥😍💥 Now only",
+      "price": 2375,
+      "mrp": 5499,
+      "discount_pct": 57.0,
+      "saving": 3124,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DDTXN81G?tag=lootkabhandar-21",
+      "image": "img/3699.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 3699,
+      "posted_at": "2026-12-08T08:24:23+05:30"
+    },
     {
       "title": "LUKER Diana 1050mm BLDC Ceiling Fan with IR Remote Control Energy Saving 3-in-1 LED Light Indicators Low Noise & High Air Delivery 2 Year Warranty (Pack of 1, Black)",
       "price": 12399,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 3631,
       "posted_at": "2026-12-07T15:31:44+05:30"
-    },
-    {
-      "title": "Grab it before it's gone!Red Tape Ergonomic Backpack Deal 🔥😍💥 Now just",
-      "price": 604,
-      "mrp": 5499,
-      "discount_pct": 89.0,
-      "saving": 4895,
-      "store": "Myntra",
-      "link": "https://myntr.it/86wEzav",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3630,
-      "posted_at": "2026-12-07T15:31:06+05:30"
     },
     {
       "kind": "coupon",
