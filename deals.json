@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T12:05:14+05:30",
+  "updated_at": "2026-12-08T12:23:29+05:30",
   "deals": [
+    {
+      "title": "Besquestix Non Scratch Wire Dish Cloth Scrubber 25 Pack",
+      "price": 179,
+      "mrp": 599,
+      "discount_pct": 70.0,
+      "saving": 420,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HN2YVHZB?tag=lootkabhandar-21",
+      "image": "img/3709.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3709,
+      "posted_at": "2026-12-08T12:23:29+05:30"
+    },
     {
       "title": "Don’t miss this fabulous lehenga deal!Girls Printed Ready to Wear Lehenga & Blouse With Dupatta Deal 🔥😍💥 Now only",
       "price": 602,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 3639,
       "posted_at": "2026-12-07T17:29:36+05:30"
-    },
-    {
-      "title": "Kurta Sets💰 ₹999 ₹7,999 · 87% off🛒 Myntra🔗",
-      "price": 999,
-      "mrp": null,
-      "discount_pct": 87.0,
-      "saving": null,
-      "store": "Myntra",
-      "link": "https://myntr.it/4Fy5t0l",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3638,
-      "posted_at": "2026-12-07T17:26:41+05:30"
     },
     {
       "kind": "coupon",
