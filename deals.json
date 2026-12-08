@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T17:20:54+05:30",
+  "updated_at": "2026-12-08T18:06:56+05:30",
   "deals": [
+    {
+      "title": "Celest Instant Lemon Iced Tea Powder 400g",
+      "price": 17,
+      "mrp": 70,
+      "discount_pct": 50.0,
+      "saving": 52,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FP98TCKJ?tag=lootkabhandar-21",
+      "image": "img/3737.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3737,
+      "posted_at": "2026-12-08T18:06:56+05:30"
+    },
+    {
+      "title": "Oil Spray Bottle 500ml",
+      "price": 299,
+      "mrp": 1149,
+      "discount_pct": 74.0,
+      "saving": 850,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/clp/B0HF8BNDQS?lv=shuf&social_share=cm_sw_r_cso_cp_apan_dp_H1BZJ4RT78E4M302M9BA&sid=bvDa4a&channelId=704&ascsubtag=20261208cl833t5op7ap&tag=lootkabhandar-21",
+      "image": "img/3736.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3736,
+      "posted_at": "2026-12-08T17:52:51+05:30"
+    },
     {
       "title": "Dining Table Cover for 4 Seater, Polyester Non-Woven",
       "price": 99,
@@ -495,32 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 3689,
       "posted_at": "2026-12-07T22:34:04+05:30"
-    },
-    {
-      "title": "Bigmuscles Nutrition Real Mass Gainer Rich Chocolate",
-      "price": 649,
-      "mrp": 1999,
-      "discount_pct": 67.0,
-      "saving": 1350,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B07X8FWFMB?tag=lootkabhandar-21",
-      "image": "img/3688.jpg",
-      "category": "Grocery & Food",
-      "telegram_msg_id": 3688,
-      "posted_at": "2026-12-07T22:16:56+05:30"
-    },
-    {
-      "title": "Unbeatable deal on sports shoes!HRX Sports Shoes Deal 🔥😍💥 Now just",
-      "price": 662,
-      "mrp": 4999,
-      "discount_pct": 87.0,
-      "saving": 4337,
-      "store": "Myntra",
-      "link": "https://myntr.it/V2YT2Sv",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3686,
-      "posted_at": "2026-12-07T22:03:04+05:30"
     },
     {
       "kind": "coupon",
