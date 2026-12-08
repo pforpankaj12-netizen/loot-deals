@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T09:13:53+05:30",
+  "updated_at": "2026-12-08T10:51:50+05:30",
   "deals": [
+    {
+      "title": "ANT Plugin USB 2.0 Extension Cable 3M",
+      "price": 104,
+      "mrp": 499,
+      "discount_pct": 79.0,
+      "saving": 395,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HFNJ2KP9?tag=lootkabhandar-21",
+      "image": "img/3703.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3703,
+      "posted_at": "2026-12-08T10:51:50+05:30"
+    },
+    {
+      "title": "Portronics Toad 101 Wired Optical Mouse, 1200 DPI",
+      "price": 99,
+      "mrp": 499,
+      "discount_pct": 80.0,
+      "saving": 400,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0BRKSQ7Z2?tag=lootkabhandar-21",
+      "image": "img/3702.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 3702,
+      "posted_at": "2026-12-08T10:50:41+05:30"
+    },
     {
       "title": "Physical Weight Box Set, Metal Calibration Weights for Lab and School Use",
       "price": 249,
@@ -495,32 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 3635,
       "posted_at": "2026-12-07T16:21:24+05:30"
-    },
-    {
-      "title": "DOCTOR EXTRA SOFT Men's Classic Ultra Soft Sliders/Slippers with Cushion FootBed for Adult | Comfortable & Light Weight | Stylish & Anti-Skid | Waterproof & Everyday Flip Flops for Gents/Boys D-507",
-      "price": 351,
-      "mrp": 2799,
-      "discount_pct": 87.0,
-      "saving": 2448,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0D133F9HW?tag=lootkabhandar-21",
-      "image": "img/3634.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 3634,
-      "posted_at": "2026-12-07T16:05:50+05:30"
-    },
-    {
-      "title": "Realistic Rubber Snakes Prank Toys | Halloween Party Decoration and Prank Toys & Gifts, Magic Shows Toy Snake for Kids | Practical Joke Fake Snake for Kids",
-      "price": 99,
-      "mrp": 499,
-      "discount_pct": 80.0,
-      "saving": 400,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F9YYBHJX?tag=lootkabhandar-21",
-      "image": "img/3633.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3633,
-      "posted_at": "2026-12-07T16:05:47+05:30"
     },
     {
       "kind": "coupon",
