@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T13:45:18+05:30",
+  "updated_at": "2026-12-08T14:33:05+05:30",
   "deals": [
+    {
+      "title": "General Loot Deals 🔥Under ₹700General -",
+      "price": 700,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Ajio",
+      "link": "https://ajiio.in/z0e76yj",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 3718,
+      "posted_at": "2026-12-08T14:33:05+05:30"
+    },
+    {
+      "title": "Mega Fashion Loot 🔥Under ₹700General -",
+      "price": 700,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Myntra",
+      "link": "https://myntr.it/Rw0ongq",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 3716,
+      "posted_at": "2026-12-08T14:32:18+05:30"
+    },
+    {
+      "title": "HELGA Water Proof Terry Cotton Mattress Protector",
+      "price": 99,
+      "mrp": 1299,
+      "discount_pct": 92.0,
+      "saving": 1200,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09SM431DV?tag=lootkabhandar-21",
+      "image": "img/3715.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 3715,
+      "posted_at": "2026-12-08T14:13:28+05:30"
+    },
     {
       "title": "French Connection Pink Sunray Dial Analog Watch",
       "price": 799,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3647,
       "posted_at": "2026-12-07T19:43:19+05:30"
-    },
-    {
-      "title": "DAYONS 0.5mm Derma Roller 540 Microneedles",
-      "price": 159,
-      "mrp": 999,
-      "discount_pct": 84.0,
-      "saving": 840,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BFHSF4GQ?tag=lootkabhandar-21",
-      "image": "img/3646.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3646,
-      "posted_at": "2026-12-07T19:10:12+05:30"
-    },
-    {
-      "title": "Nike Unisex Woman Fresh Scent Deo Pack of 2 (200ml)",
-      "price": 434,
-      "mrp": 1038,
-      "discount_pct": 58.0,
-      "saving": 604,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B08XQQD59F?tag=lootkabhandar-21",
-      "image": "img/3645.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3645,
-      "posted_at": "2026-12-07T19:09:45+05:30"
-    },
-    {
-      "title": "Fossil Machine Brown Watch FS5972",
-      "price": 10146,
-      "mrp": 14495,
-      "discount_pct": 30.0,
-      "saving": 4349,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BQ33ZF4X?tag=lootkabhandar-21",
-      "image": "img/3644.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 3644,
-      "posted_at": "2026-12-07T18:07:26+05:30"
     },
     {
       "kind": "coupon",
