@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T10:51:50+05:30",
+  "updated_at": "2026-12-08T11:15:42+05:30",
   "deals": [
+    {
+      "title": "Samsung Galaxy 45W Travel Adaptor (Without Cable), Black",
+      "price": 579,
+      "mrp": 3499,
+      "discount_pct": 83.0,
+      "saving": 2920,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DSFTRX77?tag=lootkabhandar-21",
+      "image": "img/3704.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3704,
+      "posted_at": "2026-12-08T11:15:42+05:30"
+    },
     {
       "title": "ANT Plugin USB 2.0 Extension Cable 3M",
       "price": 104,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3636,
       "posted_at": "2026-12-07T16:37:43+05:30"
-    },
-    {
-      "title": "Apply Coupon : ONEPLUS25ONEPLUS Nord Buds 3R ₹1631",
-      "price": 1631,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Myntra",
-      "link": "https://myntr.it/glV3uvP",
-      "image": null,
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 3635,
-      "posted_at": "2026-12-07T16:21:24+05:30"
     },
     {
       "kind": "coupon",
