@@ -1,7 +1,18 @@
 {
  "version": 1,
- "updated_at": "2026-12-08T11:07:45+05:30",
+ "updated_at": "2026-12-08T12:37:43+05:30",
  "shorts": [
+  {
+   "number": 235,
+   "title": null,
+   "top_deal": null,
+   "discount_pct": null,
+   "price": null,
+   "mrp": null,
+   "video_id": "L6N1rycLq3o",
+   "youtube_url": "https://www.youtube.com/shorts/L6N1rycLq3o",
+   "posted_at": "2026-12-08T12:19:48.270930+05:30"
+  },
   {
    "number": 234,
    "title": "Save 15,500 on Smart Glasses & 87% off Sliders!",
@@ -34,17 +45,6 @@
    "video_id": "fCrSGOc2wak",
    "youtube_url": "https://www.youtube.com/shorts/fCrSGOc2wak",
    "posted_at": "2026-12-08T00:31:15.239020+05:30"
-  },
-  {
-   "number": 231,
-   "title": "Pack of 2 Bulbs for 99 rupees? Shocking Loot!",
-   "top_deal": "Pack of 2 Bulbs for 99 rupees? Shocking Loot!",
-   "discount_pct": null,
-   "price": null,
-   "mrp": null,
-   "video_id": "t7pj8EdbeOQ",
-   "youtube_url": "https://www.youtube.com/shorts/t7pj8EdbeOQ",
-   "posted_at": "2026-12-07T09:39:55.830328+05:30"
   }
  ],
  "reels": [
