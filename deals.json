@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T17:20:19+05:30",
+  "updated_at": "2026-12-08T17:20:54+05:30",
   "deals": [
+    {
+      "title": "Dining Table Cover for 4 Seater, Polyester Non-Woven",
+      "price": 99,
+      "mrp": 299,
+      "discount_pct": 67.0,
+      "saving": 200,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HV455R4Q?tag=lootkabhandar-21",
+      "image": "img/3735.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3735,
+      "posted_at": "2026-12-08T17:20:54+05:30"
+    },
     {
       "title": "Clay Water Dispenser 2.5 Litre with Copper Stainless Steel Tap & Lid - Terracotta Mitti Water Pot/Matka, Natural Earthenware Drink Dispenser for Kitchen, Home & Office",
       "price": 999,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 3686,
       "posted_at": "2026-12-07T22:03:04+05:30"
-    },
-    {
-      "title": "Wesley Premium Water-resistant Laptop Backpack, Navy Blue, 45L Capacity, 16 Inch Compatible, Modern Minimalist Design with Multiple Compartments, Business Travel Bag",
-      "price": 711,
-      "mrp": 2999,
-      "discount_pct": 76.0,
-      "saving": 2288,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0G1BSZR9D?tag=lootkabhandar-21",
-      "image": "img/3685.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3685,
-      "posted_at": "2026-12-07T22:02:20+05:30"
     },
     {
       "kind": "coupon",
