@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T19:55:18+05:30",
+  "updated_at": "2026-12-08T20:29:15+05:30",
   "deals": [
+    {
+      "title": "JENSONS Premium Stainless Steel Lunch Box Leakproof Chapati Containers - Ideal Lunch Box for Men, Office & School Use, Durable Steel Lunch Box for School with Compact & Stylish Design (Blue)",
+      "price": 399,
+      "mrp": 799,
+      "discount_pct": 50.0,
+      "saving": 400,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F5WR9CJQ?tag=lootkabhandar-21",
+      "image": "img/3751.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 3751,
+      "posted_at": "2026-12-08T20:29:15+05:30"
+    },
     {
       "title": "Zima Leto Women's Blue Polyester Argyle Top",
       "price": 199,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3701,
       "posted_at": "2026-12-08T09:13:53+05:30"
-    },
-    {
-      "title": "MILTON Helix 1000 Pet Water Bottle Set of 4, 1L",
-      "price": 223,
-      "mrp": 699,
-      "discount_pct": 68.0,
-      "saving": 476,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B098KGQC7M?tag=lootkabhandar-21",
-      "image": "img/3700.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 3700,
-      "posted_at": "2026-12-08T08:35:42+05:30"
     },
     {
       "kind": "coupon",
