@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T12:23:29+05:30",
+  "updated_at": "2026-12-08T13:04:53+05:30",
   "deals": [
+    {
+      "title": "Grab it now! Perfect for college and office!American Tourister Valex 28L Backpack Deal 🔥😍💥 Now only",
+      "price": 999,
+      "mrp": 2500,
+      "discount_pct": 60.0,
+      "saving": 1501,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CKW55SQ6?tag=lootkabhandar-21",
+      "image": "img/3711.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3711,
+      "posted_at": "2026-12-08T13:04:53+05:30"
+    },
+    {
+      "title": "Electric Heating Pad with Soft Cover",
+      "price": 199,
+      "mrp": 999,
+      "discount_pct": 80.0,
+      "saving": 800,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/clp/B0HQN6YPX3?lv=shuf&social_share=cm_sw_r_cso_cp_apan_dp_E21RGPBHQG4D3002HDBK&channelId=704&sid=PAOuwQ&ascsubtag=20261208clytelpi79hb&tag=lootkabhandar-21",
+      "image": "img/3710.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3710,
+      "posted_at": "2026-12-08T12:50:04+05:30"
+    },
     {
       "title": "Besquestix Non Scratch Wire Dish Cloth Scrubber 25 Pack",
       "price": 179,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3641,
       "posted_at": "2026-12-07T18:01:15+05:30"
-    },
-    {
-      "title": "ZEBRONICS Blanc Slim Wireless Mouse",
-      "price": 429,
-      "mrp": 799,
-      "discount_pct": 46.0,
-      "saving": 370,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CQRNWJM2?tag=lootkabhandar-21",
-      "image": "img/3640.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3640,
-      "posted_at": "2026-12-07T18:00:52+05:30"
-    },
-    {
-      "title": "BEST : TCL (43 inches) 4K Ultra HD Smart QLED Google TV + With Axis/ With SBI CCTCL (32 inches) Smart QLED Google TV + /",
-      "price": 30141,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GVK5Q87C?tag=lootkabhandar-21",
-      "image": "img/3639.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3639,
-      "posted_at": "2026-12-07T17:29:36+05:30"
     },
     {
       "kind": "coupon",
