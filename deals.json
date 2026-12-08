@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T13:17:51+05:30",
+  "updated_at": "2026-12-08T13:45:18+05:30",
   "deals": [
+    {
+      "title": "French Connection Pink Sunray Dial Analog Watch",
+      "price": 799,
+      "mrp": 2995,
+      "discount_pct": 73.0,
+      "saving": 2196,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0G5PY1L2Y?tag=lootkabhandar-21",
+      "image": "img/3714.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 3714,
+      "posted_at": "2026-12-08T13:45:18+05:30"
+    },
     {
       "title": "Original 80W SuperVooc/Dart USB to Type C, Fast Charging Cable Compatible for 2/11 Pro Plus/11 Pro/Narzo 60 Pro/60/10 Pro Plus/10 Pro,/9 Pro/Narzo 50 Pro/50/9 PRO",
       "price": 60,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 3644,
       "posted_at": "2026-12-07T18:07:26+05:30"
-    },
-    {
-      "title": "Fastrack Black Wayfarer *380-390 UV protected Sunglasses for Men",
-      "price": 415,
-      "mrp": 899,
-      "discount_pct": 53.0,
-      "saving": 484,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B071CP6K43?tag=lootkabhandar-21",
-      "image": "img/3643.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 3643,
-      "posted_at": "2026-12-07T18:07:22+05:30"
     },
     {
       "kind": "coupon",
