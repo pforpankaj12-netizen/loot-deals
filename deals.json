@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T22:19:20+05:30",
+  "updated_at": "2026-12-08T22:38:24+05:30",
   "deals": [
+    {
+      "title": "Gear & F-Gear Backpack Starts ://www.amazon.in/s?i=luggage&rh=n%3A2917430031%2Cp_89%3AF%2BGear%257CF_Gear%257CGear%2Cp_6%3AAXOGFIT0PZZ7G%2Cp_n_pct-off-with-tax%3A27060456031&s=price-asc-rank&dc=&btn_ref=srctok-5bb5b8acfcb757b7&btn_type=ss&psc=1&qid=1794163754&rnid=2665398031&sid=fTXqU0&xpid=o42lpuAhN_fkY&ds=v1%3A1RTVUUttKYjUflLSxnhI4paLw2mPcVeEEofGTPD7HjE&tag=lootkabhandar-21",
+      "price": 589,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/s?i=luggage&rh=n%3A2917430031%2Cp_89%3AF%2BGear%257CF_Gear%257CGear%2Cp_6%3AAXOGFIT0PZZ7G%2Cp_n_pct-off-with-tax%3A27060456031&s=price-asc-rank&dc=&btn_ref=srctok-5bb5b8acfcb757b7&btn_type=ss&psc=1&qid=1794163754&rnid=2665398031&sid=fTXqU0&xpid=o42lpuAhN_fkY&ds=v1%3A1RTVUUttKYjUflLSxnhI4paLw2mPcVeEEofGTPD7HjE&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 3772,
+      "posted_at": "2026-12-08T22:38:24+05:30"
+    },
+    {
+      "title": "SMOWKLY Men's Premium Cotton Blend Solid Pyjama Set",
+      "price": 269,
+      "mrp": 999,
+      "discount_pct": 73.0,
+      "saving": 730,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CBK2VQRD?tag=lootkabhandar-21",
+      "image": "img/3771.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3771,
+      "posted_at": "2026-12-08T22:31:23+05:30"
+    },
     {
       "title": "Transform your wardrobe today!Latest Khadi Kurtaset with Khadi Silk Dupatta💥 Now only",
       "price": 779,
@@ -495,32 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 3715,
       "posted_at": "2026-12-08T14:13:28+05:30"
-    },
-    {
-      "title": "French Connection Pink Sunray Dial Analog Watch",
-      "price": 799,
-      "mrp": 2995,
-      "discount_pct": 73.0,
-      "saving": 2196,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0G5PY1L2Y?tag=lootkabhandar-21",
-      "image": "img/3714.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 3714,
-      "posted_at": "2026-12-08T13:45:18+05:30"
-    },
-    {
-      "title": "Original 80W SuperVooc/Dart USB to Type C, Fast Charging Cable Compatible for 2/11 Pro Plus/11 Pro/Narzo 60 Pro/60/10 Pro Plus/10 Pro,/9 Pro/Narzo 50 Pro/50/9 PRO",
-      "price": 60,
-      "mrp": 699,
-      "discount_pct": 91.0,
-      "saving": 639,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HD78DWHR?tag=lootkabhandar-21",
-      "image": "img/3713.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3713,
-      "posted_at": "2026-12-08T13:17:51+05:30"
     },
     {
       "kind": "coupon",
