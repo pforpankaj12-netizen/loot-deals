@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T11:32:57+05:30",
+  "updated_at": "2026-12-08T12:05:14+05:30",
   "deals": [
+    {
+      "title": "Don’t miss this fabulous lehenga deal!Girls Printed Ready to Wear Lehenga & Blouse With Dupatta Deal 🔥😍💥 Now only",
+      "price": 602,
+      "mrp": 6211,
+      "discount_pct": 90.0,
+      "saving": 5609,
+      "store": "Myntra",
+      "link": "https://myntr.it/47Vf9iX",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 3706,
+      "posted_at": "2026-12-08T12:05:14+05:30"
+    },
     {
       "title": "Just Herbs Luxe Dream Muse Mousse Liquid Lipstick",
       "price": 207,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 3638,
       "posted_at": "2026-12-07T17:26:41+05:30"
-    },
-    {
-      "title": "Havells 1000W Hair Dryer|Blow Dry for Men & Women|2 Temperature Settings|Travel Friendly|360° Radial Inlet| ThermoProtect Feature| HD1702",
-      "price": 599,
-      "mrp": 1295,
-      "discount_pct": 54.0,
-      "saving": 696,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H5L55GJY?tag=lootkabhandar-21",
-      "image": "img/3637.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 3637,
-      "posted_at": "2026-12-07T17:25:59+05:30"
     },
     {
       "kind": "coupon",
