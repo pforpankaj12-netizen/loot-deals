@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T08:24:23+05:30",
+  "updated_at": "2026-12-08T08:35:42+05:30",
   "deals": [
+    {
+      "title": "MILTON Helix 1000 Pet Water Bottle Set of 4, 1L",
+      "price": 223,
+      "mrp": 699,
+      "discount_pct": 68.0,
+      "saving": 476,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B098KGQC7M?tag=lootkabhandar-21",
+      "image": "img/3700.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 3700,
+      "posted_at": "2026-12-08T08:35:42+05:30"
+    },
     {
       "title": "Don't miss out on this amazing deal!Skechers Shoes Deal 🔥😍💥 Now only",
       "price": 2375,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3632,
       "posted_at": "2026-12-07T16:05:44+05:30"
-    },
-    {
-      "title": "Huge steal on sporty shades!GYNK Men Mirrored Lens Sports Sunglasses Deal 🔥😍💥 Now just",
-      "price": 291,
-      "mrp": 2999,
-      "discount_pct": 90.0,
-      "saving": 2708,
-      "store": "Myntra",
-      "link": "https://myntr.it/Gu2mFCZ",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3631,
-      "posted_at": "2026-12-07T15:31:44+05:30"
     },
     {
       "kind": "coupon",
