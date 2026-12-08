@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T15:48:22+05:30",
+  "updated_at": "2026-12-08T16:20:09+05:30",
   "deals": [
+    {
+      "title": "Flawsome Cotton Panty Liners (Pack of 10)",
+      "price": 62,
+      "mrp": 498,
+      "discount_pct": 87.0,
+      "saving": 436,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HCNRR16Y?tag=lootkabhandar-21",
+      "image": "img/3729.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3729,
+      "posted_at": "2026-12-08T16:20:09+05:30"
+    },
+    {
+      "title": "Frooti Mango Drink 600mlx6 (Gift Pack)",
+      "price": 150,
+      "mrp": 250,
+      "discount_pct": 40.0,
+      "saving": 100,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HB4PM1C1?tag=lootkabhandar-21",
+      "image": "img/3728.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3728,
+      "posted_at": "2026-12-08T16:19:46+05:30"
+    },
+    {
+      "title": "Nykaa Wanderlust Japanese Cherry Blossom Gift Set",
+      "price": 514,
+      "mrp": 1299,
+      "discount_pct": 60.0,
+      "saving": 785,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FPMBFY8K?tag=lootkabhandar-21",
+      "image": "img/3727.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3727,
+      "posted_at": "2026-12-08T16:18:51+05:30"
+    },
     {
       "title": "Arano Magic Eraser Cleaning Sponge Pack of 4, free from chemical",
       "price": 99,
@@ -482,45 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 3667,
       "posted_at": "2026-12-07T21:10:39+05:30"
-    },
-    {
-      "title": "Samsung Galaxy A54 5G (Awesome Violet, 8GB, 128GB Storage) | 50 MP No Shake Cam (OIS) | IP67 | Gorilla Glass 5 | Voice Focus | Travel Adapter to be Purchased Separately",
-      "price": 34999,
-      "mrp": 41999,
-      "discount_pct": 16.0,
-      "saving": 7000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BXD4K7KV?tag=lootkabhandar-21",
-      "image": "img/3666.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 3666,
-      "posted_at": "2026-12-07T21:10:36+05:30"
-    },
-    {
-      "title": "DiSano Honey 1kg @",
-      "price": 194,
-      "mrp": null,
-      "discount_pct": 61.0,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B08HSVPM3Y?tag=lootkabhandar-21",
-      "image": "img/3665.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3665,
-      "posted_at": "2026-12-07T21:07:34+05:30"
-    },
-    {
-      "title": "French Connection White Dial Automatic Watch for Women-FCA06-1",
-      "price": 2959,
-      "mrp": 19999,
-      "discount_pct": 85.0,
-      "saving": 17040,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CSSMW6F4?tag=lootkabhandar-21",
-      "image": "img/3663.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 3663,
-      "posted_at": "2026-12-07T20:59:25+05:30"
     },
     {
       "kind": "coupon",
