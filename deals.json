@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T19:24:57+05:30",
+  "updated_at": "2026-12-08T19:55:18+05:30",
   "deals": [
+    {
+      "title": "Zima Leto Women's Blue Polyester Argyle Top",
+      "price": 199,
+      "mrp": 1049,
+      "discount_pct": 81.0,
+      "saving": 850,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F3J4SXXH?tag=lootkabhandar-21",
+      "image": "img/3745.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3745,
+      "posted_at": "2026-12-08T19:55:18+05:30"
+    },
+    {
+      "title": "WINGS 2 FLY Boys Cotton Track Pants",
+      "price": 99,
+      "mrp": 699,
+      "discount_pct": 86.0,
+      "saving": 600,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HTW1MSTV?tag=lootkabhandar-21",
+      "image": "img/3744.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3744,
+      "posted_at": "2026-12-08T19:54:37+05:30"
+    },
     {
       "title": "LINSO 2500W High Pressure Washer, 180 Bar Pressure",
       "price": 210,
@@ -495,32 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 3700,
       "posted_at": "2026-12-08T08:35:42+05:30"
-    },
-    {
-      "title": "Don't miss out on this amazing deal!Skechers Shoes Deal 🔥😍💥 Now only",
-      "price": 2375,
-      "mrp": 5499,
-      "discount_pct": 57.0,
-      "saving": 3124,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DDTXN81G?tag=lootkabhandar-21",
-      "image": "img/3699.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 3699,
-      "posted_at": "2026-12-08T08:24:23+05:30"
-    },
-    {
-      "title": "LUKER Diana 1050mm BLDC Ceiling Fan with IR Remote Control Energy Saving 3-in-1 LED Light Indicators Low Noise & High Air Delivery 2 Year Warranty (Pack of 1, Black)",
-      "price": 12399,
-      "mrp": 17500,
-      "discount_pct": 29.0,
-      "saving": 5101,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FFT58N3G?tag=lootkabhandar-21",
-      "image": "img/3698.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 3698,
-      "posted_at": "2026-12-08T08:12:15+05:30"
     },
     {
       "kind": "coupon",
