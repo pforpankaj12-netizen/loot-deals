@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T21:24:03+05:30",
+  "updated_at": "2026-12-08T21:48:01+05:30",
   "deals": [
+    {
+      "title": "This deal won't last!Liberty Sneakers Deal 🔥😍💥 Now only",
+      "price": 667,
+      "mrp": 2199,
+      "discount_pct": 70.0,
+      "saving": 1532,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CX5JGZ5Q?tag=lootkabhandar-21",
+      "image": "img/3765.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 3765,
+      "posted_at": "2026-12-08T21:48:01+05:30"
+    },
+    {
+      "title": "Acer 108 cm (43 inches) Ultra I Series 4K Ultra HD Smart LED Google TV AR43UDGGU2875BD",
+      "price": 19999,
+      "mrp": 47999,
+      "discount_pct": 58.0,
+      "saving": 28000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FDW1R3WG?tag=lootkabhandar-21",
+      "image": "img/3764.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 3764,
+      "posted_at": "2026-12-08T21:30:31+05:30"
+    },
     {
       "title": "ASUS NUC 15 Pro Tall Barebones Mini PC with Intel Series 2 Core Ultra 7 255H, up to 96GB DDR5 RAM, Dual Storage, Thunderbolt™ 4, Wi-Fi 7 & Bluetooth 5.4, Toolless Chassis Access, VESA Mount Included",
       "price": 82449,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3711,
       "posted_at": "2026-12-08T13:04:53+05:30"
-    },
-    {
-      "title": "Electric Heating Pad with Soft Cover",
-      "price": 199,
-      "mrp": 999,
-      "discount_pct": 80.0,
-      "saving": 800,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/clp/B0HQN6YPX3?lv=shuf&social_share=cm_sw_r_cso_cp_apan_dp_E21RGPBHQG4D3002HDBK&channelId=704&sid=PAOuwQ&ascsubtag=20261208clytelpi79hb&tag=lootkabhandar-21",
-      "image": "img/3710.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3710,
-      "posted_at": "2026-12-08T12:50:04+05:30"
-    },
-    {
-      "title": "Besquestix Non Scratch Wire Dish Cloth Scrubber 25 Pack",
-      "price": 179,
-      "mrp": 599,
-      "discount_pct": 70.0,
-      "saving": 420,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HN2YVHZB?tag=lootkabhandar-21",
-      "image": "img/3709.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3709,
-      "posted_at": "2026-12-08T12:23:29+05:30"
     },
     {
       "kind": "coupon",
