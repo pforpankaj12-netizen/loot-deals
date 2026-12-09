@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T09:43:51+05:30",
+  "updated_at": "2026-12-09T09:56:25+05:30",
   "deals": [
+    {
+      "title": "RR Signature Zello PRO 25L Star Rated Storage Water Heater for Home | 8 Bar, Suitable for High Rise | Thermal Cutout | Safety Valve 2 Yr Warranty on Product & 5 Yr on Tank by RR",
+      "price": 5749,
+      "mrp": 13500,
+      "discount_pct": 57.0,
+      "saving": 7751,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0D8LH326T?tag=lootkabhandar-21",
+      "image": "img/3788.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 3788,
+      "posted_at": "2026-12-09T09:56:25+05:30"
+    },
     {
       "title": "Gear up for your adventures!Safari Nudge Laptop Backpack Deal 🔥😍💥 Now only",
       "price": 719,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3729,
       "posted_at": "2026-12-08T16:20:09+05:30"
-    },
-    {
-      "title": "Frooti Mango Drink 600mlx6 (Gift Pack)",
-      "price": 150,
-      "mrp": 250,
-      "discount_pct": 40.0,
-      "saving": 100,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HB4PM1C1?tag=lootkabhandar-21",
-      "image": "img/3728.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3728,
-      "posted_at": "2026-12-08T16:19:46+05:30"
     },
     {
       "kind": "coupon",
