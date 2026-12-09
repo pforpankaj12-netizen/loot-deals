@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T11:48:34+05:30",
+  "updated_at": "2026-12-09T12:30:00+05:30",
   "deals": [
+    {
+      "title": "Don't miss out on this style steal!Fastrack Watch Deal 🔥😍💥 Now only",
+      "price": 3759,
+      "mrp": 7995,
+      "discount_pct": 53.0,
+      "saving": 4236,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DPG6NKN8?tag=lootkabhandar-21",
+      "image": "img/3795.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 3795,
+      "posted_at": "2026-12-09T12:30:00+05:30"
+    },
     {
       "title": "SAFETY ZONE Fire Alarm Strobe Siren",
       "price": 819,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3735,
       "posted_at": "2026-12-08T17:20:54+05:30"
-    },
-    {
-      "title": "Clay Water Dispenser 2.5 Litre with Copper Stainless Steel Tap & Lid - Terracotta Mitti Water Pot/Matka, Natural Earthenware Drink Dispenser for Kitchen, Home & Office",
-      "price": 999,
-      "mrp": 2899,
-      "discount_pct": 65.0,
-      "saving": 1900,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H2N95VQ4?tag=lootkabhandar-21",
-      "image": "img/3734.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 3734,
-      "posted_at": "2026-12-08T17:20:19+05:30"
     },
     {
       "kind": "coupon",
