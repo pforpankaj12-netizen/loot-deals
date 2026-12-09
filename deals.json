@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T08:25:38+05:30",
+  "updated_at": "2026-12-09T08:58:16+05:30",
   "deals": [
+    {
+      "title": "AGARO Back Support, Memory Foam, Black",
+      "price": 390,
+      "mrp": 1999,
+      "discount_pct": 80.0,
+      "saving": 1609,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CM1266X7?tag=lootkabhandar-21",
+      "image": "img/3782.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3782,
+      "posted_at": "2026-12-09T08:58:16+05:30"
+    },
     {
       "title": "Portronics Dash 14 120W Party Speaker with Wireless Karaoke Mic, 4 Hours Playtime, Bass Boost Technology, RGB LED Lights, Dual Bass Driver, BT V5.3, USB/AUX in, Type C Charging(Black)",
       "price": 4989,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3725,
       "posted_at": "2026-12-08T15:39:04+05:30"
-    },
-    {
-      "title": "Step up your style with these must-have kicks!Red Tape Women Blue Woven Design Walking Shoes Deal 🔥😍💥 Now only",
-      "price": 975,
-      "mrp": 6099,
-      "discount_pct": 84.0,
-      "saving": 5124,
-      "store": "Myntra",
-      "link": "https://myntr.it/v0Dv4t9",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3724,
-      "posted_at": "2026-12-08T15:37:23+05:30"
     },
     {
       "kind": "coupon",
