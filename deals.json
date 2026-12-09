@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T13:08:00+05:30",
+  "updated_at": "2026-12-09T13:30:57+05:30",
   "deals": [
+    {
+      "title": "Mandala Outdoor Projector Lamp, 7 Color Changing Waterproof Accent Lamp, for Garden Fence Patio Deck Yard Pathway and Fence Lines, Made for Evening ambience and Decor Set of 1",
+      "price": 299,
+      "mrp": 719,
+      "discount_pct": 58.0,
+      "saving": 420,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HK13NMT3?tag=lootkabhandar-21",
+      "image": "img/3799.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3799,
+      "posted_at": "2026-12-09T13:30:57+05:30"
+    },
     {
       "title": "Japanese Soothing Massage Gel 100g",
       "price": 149,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3738,
       "posted_at": "2026-12-08T18:25:00+05:30"
-    },
-    {
-      "title": "Celest Instant Lemon Iced Tea Powder 400g",
-      "price": 17,
-      "mrp": 70,
-      "discount_pct": 50.0,
-      "saving": 52,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FP98TCKJ?tag=lootkabhandar-21",
-      "image": "img/3737.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3737,
-      "posted_at": "2026-12-08T18:06:56+05:30"
     },
     {
       "kind": "coupon",
