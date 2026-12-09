@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T12:41:30+05:30",
+  "updated_at": "2026-12-09T13:08:00+05:30",
   "deals": [
+    {
+      "title": "Japanese Soothing Massage Gel 100g",
+      "price": 149,
+      "mrp": 599,
+      "discount_pct": 75.0,
+      "saving": 450,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HCX7BKVQ?tag=lootkabhandar-21",
+      "image": "img/3798.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 3798,
+      "posted_at": "2026-12-09T13:08:00+05:30"
+    },
     {
       "title": "Guess Regular Fit Shirt with Spread Collar💰 ₹3500 ₹7000 · 50% offGuess Geometric Regular Fit Shirt💰 ₹4500 ₹10000 · 50% off🛒 AJIO🔗",
       "price": 3500,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3737,
       "posted_at": "2026-12-08T18:06:56+05:30"
-    },
-    {
-      "title": "Oil Spray Bottle 500ml",
-      "price": 299,
-      "mrp": 1149,
-      "discount_pct": 74.0,
-      "saving": 850,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/clp/B0HF8BNDQS?lv=shuf&social_share=cm_sw_r_cso_cp_apan_dp_H1BZJ4RT78E4M302M9BA&sid=bvDa4a&channelId=704&ascsubtag=20261208cl833t5op7ap&tag=lootkabhandar-21",
-      "image": "img/3736.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3736,
-      "posted_at": "2026-12-08T17:52:51+05:30"
     },
     {
       "kind": "coupon",
