@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T08:58:16+05:30",
+  "updated_at": "2026-12-09T09:27:15+05:30",
   "deals": [
+    {
+      "title": "Hamilton Beach 67601A Big Mouth Juice Extractor, Black",
+      "price": 15719,
+      "mrp": 50298,
+      "discount_pct": 68.0,
+      "saving": 34579,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B00E0IBKLQ?tag=lootkabhandar-21",
+      "image": "img/3786.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3786,
+      "posted_at": "2026-12-09T09:27:15+05:30"
+    },
+    {
+      "title": "DRUMSTONE Upgrade Model (10+5 Years Warranty) Portable Mini Air Cooler for Room Cooling | Personal AC Fan with 3 Wind Speeds, 3 Spray Modes, LED Light, Timer for Home, Office, Dorm, Travel-WHITE",
+      "price": 999,
+      "mrp": 2999,
+      "discount_pct": 66.0,
+      "saving": 2000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F6NHB1W1?tag=lootkabhandar-21",
+      "image": "img/3785.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 3785,
+      "posted_at": "2026-12-09T09:27:11+05:30"
+    },
     {
       "title": "AGARO Back Support, Memory Foam, Black",
       "price": 390,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3727,
       "posted_at": "2026-12-08T16:18:51+05:30"
-    },
-    {
-      "title": "Arano Magic Eraser Cleaning Sponge Pack of 4, free from chemical",
-      "price": 99,
-      "mrp": 499,
-      "discount_pct": 80.0,
-      "saving": 400,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/clp/B0HPG8KLQZ?lv=shuf&social_share=cm_sw_r_cso_wa_apan_dp_AP75SC97BF4T86T45DP5&channelId=704&sid=gF0x8Q&ascsubtag=20261208cls593ib5p7p&tag=lootkabhandar-21",
-      "image": "img/3726.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3726,
-      "posted_at": "2026-12-08T15:48:22+05:30"
-    },
-    {
-      "title": "Bombay Shaving Company Trimmer At Regular",
-      "price": 699,
-      "mrp": null,
-      "discount_pct": 65.0,
-      "saving": null,
-      "store": "Myntra",
-      "link": "https://myntr.it/DScpwch",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3725,
-      "posted_at": "2026-12-08T15:39:04+05:30"
     },
     {
       "kind": "coupon",
