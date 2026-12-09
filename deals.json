@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T11:29:06+05:30",
+  "updated_at": "2026-12-09T11:48:34+05:30",
   "deals": [
+    {
+      "title": "SAFETY ZONE Fire Alarm Strobe Siren",
+      "price": 819,
+      "mrp": 1799,
+      "discount_pct": 54.0,
+      "saving": 980,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CZGQN1MC?tag=lootkabhandar-21",
+      "image": "img/3793.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3793,
+      "posted_at": "2026-12-09T11:48:34+05:30"
+    },
     {
       "title": "Shoes Rack 4 Tier Shoe Rack with Shelf, Folding ShoeRack for Bedroom, Living Room, Entryway, White, ShoeRack, Footwear Stand for Home, Shoe Rack Plastic, Shoes Rack with 4 Layer (4 Layer)",
       "price": 159,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 3734,
       "posted_at": "2026-12-08T17:20:19+05:30"
-    },
-    {
-      "title": "ZEBRONICS Prima, Portable Bluetooth Speaker, 90 Watts, Upto 9 Hours Playback, Dual 11.8cm Drivers, Dual Passive Radiators, BTv5.4 | TWS | AUX | USB, Carry Strap, Deep Bass, Splash Proof (Blue)",
-      "price": 4499,
-      "mrp": 22999,
-      "discount_pct": 80.0,
-      "saving": 18500,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FD7TMLJP?tag=lootkabhandar-21",
-      "image": "img/3733.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3733,
-      "posted_at": "2026-12-08T17:20:16+05:30"
     },
     {
       "kind": "coupon",
