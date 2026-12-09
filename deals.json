@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T23:08:09+05:30",
+  "updated_at": "2026-12-09T08:20:08+05:30",
   "deals": [
+    {
+      "title": "Grab this deal before it's gone!PUMA Sports Shoes Deal 🔥😍💥 Now only",
+      "price": 2407,
+      "mrp": 7499,
+      "discount_pct": 68.0,
+      "saving": 5092,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GSGCH5BK?tag=lootkabhandar-21",
+      "image": "img/3779.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 3779,
+      "posted_at": "2026-12-09T08:20:08+05:30"
+    },
+    {
+      "title": "Don't miss this incredible deal!boAt Ultra-Slim Magnacharge Power Bank Deal 🔥😍💥 Now only",
+      "price": 1599,
+      "mrp": 4999,
+      "discount_pct": 68.0,
+      "saving": 3400,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GS5TSQ46?tag=lootkabhandar-21",
+      "image": "img/3778.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 3778,
+      "posted_at": "2026-12-09T08:19:48+05:30"
+    },
+    {
+      "title": "Don't miss out on this amazing bag!Safari Omega Spacious 5 Compartment Laptop Backpack Deal 🔥😍💥 Now only",
+      "price": 850,
+      "mrp": 3396,
+      "discount_pct": 75.0,
+      "saving": 2546,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B097LC1DJ6?tag=lootkabhandar-21",
+      "image": "img/3777.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 3777,
+      "posted_at": "2026-12-09T08:19:25+05:30"
+    },
     {
       "title": "boAt Rockerz 255 Pro+ Wireless Neckband",
       "price": 797,
@@ -482,45 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 3722,
       "posted_at": "2026-12-08T15:36:42+05:30"
-    },
-    {
-      "title": "Invisible Holder Charger Cable, 240W USB C to Lightning",
-      "price": 89,
-      "mrp": 1599,
-      "discount_pct": 94.0,
-      "saving": 1510,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GTZDPM3X?tag=lootkabhandar-21",
-      "image": "img/3721.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3721,
-      "posted_at": "2026-12-08T15:18:22+05:30"
-    },
-    {
-      "title": "General Loot Deals 🔥Under ₹700General -",
-      "price": 700,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Ajio",
-      "link": "https://ajiio.in/z0e76yj",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3718,
-      "posted_at": "2026-12-08T14:33:05+05:30"
-    },
-    {
-      "title": "Mega Fashion Loot 🔥Under ₹700General -",
-      "price": 700,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Myntra",
-      "link": "https://myntr.it/Rw0ongq",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3716,
-      "posted_at": "2026-12-08T14:32:18+05:30"
     },
     {
       "kind": "coupon",
