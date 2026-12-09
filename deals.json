@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T08:20:08+05:30",
+  "updated_at": "2026-12-09T08:25:38+05:30",
   "deals": [
+    {
+      "title": "Portronics Dash 14 120W Party Speaker with Wireless Karaoke Mic, 4 Hours Playtime, Bass Boost Technology, RGB LED Lights, Dual Bass Driver, BT V5.3, USB/AUX in, Type C Charging(Black)",
+      "price": 4989,
+      "mrp": 12999,
+      "discount_pct": 61.0,
+      "saving": 8010,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GZ9GC13Z?tag=lootkabhandar-21",
+      "image": "img/3781.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 3781,
+      "posted_at": "2026-12-09T08:25:38+05:30"
+    },
+    {
+      "title": "Kismile Single Serve Coffee Maker, Coffee Maker Compatible with K-Cup and Ground Coffee, Removable 1g Water Reservoir, Self-Cleaning Function, Black",
+      "price": 9162,
+      "mrp": 32034,
+      "discount_pct": 71.0,
+      "saving": 22872,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GXB32ZJR?tag=lootkabhandar-21",
+      "image": "img/3780.jpg",
+      "category": "Grocery & Food",
+      "telegram_msg_id": 3780,
+      "posted_at": "2026-12-09T08:25:34+05:30"
+    },
     {
       "title": "Grab this deal before it's gone!PUMA Sports Shoes Deal 🔥😍💥 Now only",
       "price": 2407,
@@ -495,32 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 3724,
       "posted_at": "2026-12-08T15:37:23+05:30"
-    },
-    {
-      "title": "Brighten up your space now!Orient Electric 12W Rimless Ceiling Light Deal 🔥😍💥 Now only",
-      "price": 4228,
-      "mrp": 20000,
-      "discount_pct": 79.0,
-      "saving": 15772,
-      "store": "Flipkart",
-      "link": "https://fktr.in/kMfjqcr",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3723,
-      "posted_at": "2026-12-08T15:36:53+05:30"
-    },
-    {
-      "title": "This deal is on fire!INVICTUS Men Round Toe Formal Loafers Deal 🔥😍💥 Now only",
-      "price": 498,
-      "mrp": 3999,
-      "discount_pct": 88.0,
-      "saving": 3501,
-      "store": "Myntra",
-      "link": "https://myntr.it/T5sJg4b",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3722,
-      "posted_at": "2026-12-08T15:36:42+05:30"
     },
     {
       "kind": "coupon",
