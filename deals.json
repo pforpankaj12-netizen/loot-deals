@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T12:30:00+05:30",
+  "updated_at": "2026-12-09T12:41:30+05:30",
   "deals": [
+    {
+      "title": "Guess Regular Fit Shirt with Spread Collar💰 ₹3500 ₹7000 · 50% offGuess Geometric Regular Fit Shirt💰 ₹4500 ₹10000 · 50% off🛒 AJIO🔗",
+      "price": 3500,
+      "mrp": 7000,
+      "discount_pct": 50.0,
+      "saving": 3500,
+      "store": "Ajio",
+      "link": "https://ajiio.in/5TpM3Eu",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 3796,
+      "posted_at": "2026-12-09T12:41:30+05:30"
+    },
     {
       "title": "Don't miss out on this style steal!Fastrack Watch Deal 🔥😍💥 Now only",
       "price": 3759,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3736,
       "posted_at": "2026-12-08T17:52:51+05:30"
-    },
-    {
-      "title": "Dining Table Cover for 4 Seater, Polyester Non-Woven",
-      "price": 99,
-      "mrp": 299,
-      "discount_pct": 67.0,
-      "saving": 200,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HV455R4Q?tag=lootkabhandar-21",
-      "image": "img/3735.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3735,
-      "posted_at": "2026-12-08T17:20:54+05:30"
     },
     {
       "kind": "coupon",
