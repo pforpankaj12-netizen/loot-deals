@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T20:57:47+05:30",
+  "updated_at": "2026-12-10T22:24:22+05:30",
   "deals": [
+    {
+      "title": "Grab it before it's gone!SASSAFRAS Curve Deal 🔥😍💥 Now only",
+      "price": 824,
+      "mrp": 2498,
+      "discount_pct": 67.0,
+      "saving": 1674,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FF4PTXDN?tag=lootkabhandar-21",
+      "image": "img/3887.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3887,
+      "posted_at": "2026-12-10T22:24:22+05:30"
+    },
     {
       "title": "BIG VUE Floor Up Motorised Projector Screen, Electric Tension Floor Rising Screen, Compatible with Ultra Short Throw Laser Projector with Pet Black Crystal Fabric (100 Inches)",
       "price": 56295,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 3837,
       "posted_at": "2026-12-10T11:00:27+05:30"
-    },
-    {
-      "title": "Wanna Party 10\" White Round Paper Lanterns Decorative Hanging Chinese Japanese Paper Lanterns Lamp for Birthday Halloween Wedding Baby Bridal Shower Fall Home Decor Party Decoration",
-      "price": 99,
-      "mrp": 350,
-      "discount_pct": 72.0,
-      "saving": 251,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FHWB4GZX?tag=lootkabhandar-21",
-      "image": "img/3836.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3836,
-      "posted_at": "2026-12-10T10:53:35+05:30"
     },
     {
       "kind": "coupon",
