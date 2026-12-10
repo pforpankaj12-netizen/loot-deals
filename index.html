@@ -34,7 +34,7 @@
      Slickdeals / HotUKDeals, adapted to what our feed actually has):
      - "Deal of the Day" hero = biggest % off deal, featured large
      - category tabs with per-category accent colours + counts
-     - sort: Newest / Biggest discount / Price: low to high
+     - sort: Newest / Biggest discount / Lowest price
      - store filter chips + live search box
      - cards show "You save ₹X", "posted 2h ago", NEW badge (<2h),
        HOT flame (>=70% off) — all from real feed fields only -->
@@ -256,7 +256,7 @@
       + '<div class="lld-controls"><select class="lld-sort" aria-label="Sort deals">'
       + '<option value="newest"' + (sortMode === 'newest' ? ' selected' : '') + '>Newest first</option>'
       + '<option value="discount"' + (sortMode === 'discount' ? ' selected' : '') + '>Biggest discount</option>'
-      + '<option value="price"' + (sortMode === 'price' ? ' selected' : '') + '>Price: low to high</option>'
+      + '<option value="price"' + (sortMode === 'price' ? ' selected' : '') + '>Lowest price</option>'
       + '</select><input class="lld-search" type="search" placeholder="Search deals…" value="' + esc(query) + '"></div>'
       + '<div class="lld-stores">' + storeChips + '</div>'
       + '<div class="lld-tabs" role="tablist">' + tabs + '</div>' + grid
