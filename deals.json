@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T18:57:27+05:30",
+  "updated_at": "2026-12-10T19:44:45+05:30",
   "deals": [
+    {
+      "title": "Marks & Spencer Pleat Front Relaxed Wide Leg Trousers",
+      "price": 800,
+      "mrp": 3999,
+      "discount_pct": 77.0,
+      "saving": 3199,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/shop/woodailydeals/list/1HOPFVHOV23ST?domainId=influencer&asc_contentid=amzn1.ideas.1HOPFVHOV23ST&ascsubtag=20261210cll75m1ahuki&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 3873,
+      "posted_at": "2026-12-10T19:44:45+05:30"
+    },
     {
       "title": "Lifelong Plastic Vacuum Storage Bags",
       "price": 173,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3823,
       "posted_at": "2026-12-10T09:48:46+05:30"
-    },
-    {
-      "title": "Gala Reusable Kitchen Sponge Wipes (Pack of 5) @ 202 TSA-Approved Luggage Combination Locks (Set of 2) @",
-      "price": 143,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B00M6P68NU?tag=lootkabhandar-21",
-      "image": "img/3819.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 3819,
-      "posted_at": "2026-12-10T09:33:56+05:30"
     },
     {
       "kind": "coupon",
