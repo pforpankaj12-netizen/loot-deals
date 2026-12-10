@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T13:28:46+05:30",
+  "updated_at": "2026-12-10T13:37:18+05:30",
   "deals": [
+    {
+      "title": "Besquestix Microfiber Cleaning Cloth Roll, 20 Pcs",
+      "price": 199,
+      "mrp": 599,
+      "discount_pct": 67.0,
+      "saving": 400,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HMCS4CG6?tag=lootkabhandar-21",
+      "image": "img/3843.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3843,
+      "posted_at": "2026-12-10T13:37:18+05:30"
+    },
     {
       "title": "Don't miss out on this fashion steal!Urbano Fashion Deal 🔥😍💥 Now just",
       "price": 557,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 3788,
       "posted_at": "2026-12-09T09:56:25+05:30"
-    },
-    {
-      "title": "Gear up for your adventures!Safari Nudge Laptop Backpack Deal 🔥😍💥 Now only",
-      "price": 719,
-      "mrp": 2699,
-      "discount_pct": 73.0,
-      "saving": 1980,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B097BHM5TV?tag=lootkabhandar-21",
-      "image": "img/3787.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3787,
-      "posted_at": "2026-12-09T09:43:51+05:30"
     },
     {
       "kind": "coupon",
