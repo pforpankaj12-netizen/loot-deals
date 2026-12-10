@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T22:24:22+05:30",
+  "updated_at": "2026-12-10T23:42:05+05:30",
   "deals": [
+    {
+      "title": "Grab it before it’s gone!CIMONI Unisex Solid Leather Crossbody Bag Deal 🔥😍💥 Now only",
+      "price": 566,
+      "mrp": 4999,
+      "discount_pct": 89.0,
+      "saving": 4433,
+      "store": "Myntra",
+      "link": "https://myntr.it/E717V1n",
+      "image": "img/3890.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3890,
+      "posted_at": "2026-12-10T23:42:05+05:30"
+    },
+    {
+      "title": "Puma Mens Rbd Tech Sneaker",
+      "price": 2799,
+      "mrp": 7999,
+      "discount_pct": 65.0,
+      "saving": 5200,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HFN2KYBV?tag=lootkabhandar-21",
+      "image": "img/3889.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3889,
+      "posted_at": "2026-12-10T23:35:32+05:30"
+    },
+    {
+      "title": "MILTON Sherry Tiffin (Bheem) Lunch Box",
+      "price": 88,
+      "mrp": 160,
+      "discount_pct": 45.0,
+      "saving": 72,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FH6RY241?tag=lootkabhandar-21",
+      "image": "img/3888.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 3888,
+      "posted_at": "2026-12-10T23:35:09+05:30"
+    },
     {
       "title": "Grab it before it's gone!SASSAFRAS Curve Deal 🔥😍💥 Now only",
       "price": 824,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3841,
       "posted_at": "2026-12-10T13:12:37+05:30"
-    },
-    {
-      "title": "PUNO Penguin-Shaped Boiled Egg Cooker, 3-in-1 Cook, Store and Serve Egg Holder for Making Soft or Hard Boiled Eggs, Holds 6 Eggs for Easy Cooking and Fridge Storage.",
-      "price": 122,
-      "mrp": 499,
-      "discount_pct": 76.0,
-      "saving": 377,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CJ91FK5Y?tag=lootkabhandar-21",
-      "image": "img/3840.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3840,
-      "posted_at": "2026-12-10T12:54:25+05:30"
-    },
-    {
-      "title": "Giggles & Wiggles Kids Wooden Angle Geometric Blocks Stacker Shape Sorter | 5 Column Puzzle Stacking Set | Montessori Educational Learning Toy for Toddlers",
-      "price": 100,
-      "mrp": 1499,
-      "discount_pct": 93.0,
-      "saving": 1399,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H1R92B7W?tag=lootkabhandar-21",
-      "image": "img/3838.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3838,
-      "posted_at": "2026-12-10T12:15:59+05:30"
-    },
-    {
-      "title": "S F JEANS CO AWARE Men Jeans",
-      "price": 299,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DLW493Y2?tag=lootkabhandar-21",
-      "image": "img/3837.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 3837,
-      "posted_at": "2026-12-10T11:00:27+05:30"
     },
     {
       "kind": "coupon",
