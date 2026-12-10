@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T11:00:27+05:30",
+  "updated_at": "2026-12-10T12:15:59+05:30",
   "deals": [
+    {
+      "title": "Giggles & Wiggles Kids Wooden Angle Geometric Blocks Stacker Shape Sorter | 5 Column Puzzle Stacking Set | Montessori Educational Learning Toy for Toddlers",
+      "price": 100,
+      "mrp": 1499,
+      "discount_pct": 93.0,
+      "saving": 1399,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H1R92B7W?tag=lootkabhandar-21",
+      "image": "img/3838.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3838,
+      "posted_at": "2026-12-10T12:15:59+05:30"
+    },
     {
       "title": "S F JEANS CO AWARE Men Jeans",
       "price": 299,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3782,
       "posted_at": "2026-12-09T08:58:16+05:30"
-    },
-    {
-      "title": "Portronics Dash 14 120W Party Speaker with Wireless Karaoke Mic, 4 Hours Playtime, Bass Boost Technology, RGB LED Lights, Dual Bass Driver, BT V5.3, USB/AUX in, Type C Charging(Black)",
-      "price": 4989,
-      "mrp": 12999,
-      "discount_pct": 61.0,
-      "saving": 8010,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GZ9GC13Z?tag=lootkabhandar-21",
-      "image": "img/3781.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3781,
-      "posted_at": "2026-12-09T08:25:38+05:30"
     },
     {
       "kind": "coupon",
