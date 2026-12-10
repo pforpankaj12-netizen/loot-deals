@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T18:06:14+05:30",
+  "updated_at": "2026-12-10T18:22:33+05:30",
   "deals": [
+    {
+      "title": "Men's Casual N Formal Single Pocket Striped Shirt",
+      "price": 209,
+      "mrp": 999,
+      "discount_pct": 79.0,
+      "saving": 790,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FR1T9434?tag=lootkabhandar-21",
+      "image": "img/3867.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 3867,
+      "posted_at": "2026-12-10T18:22:33+05:30"
+    },
+    {
+      "title": "Vismac GEMMA Premium 27W Fast Charging USB A to Type C Cable",
+      "price": 80,
+      "mrp": 999,
+      "discount_pct": 92.0,
+      "saving": 919,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CQHWT67Y?tag=lootkabhandar-21",
+      "image": "img/3866.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 3866,
+      "posted_at": "2026-12-10T18:22:15+05:30"
+    },
     {
       "title": "Grab this amazing laptop deal!Lenovo IdeaPad Slim 3 Laptop Deal 🔥😍💥 Now only",
       "price": 54300,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3815,
       "posted_at": "2026-12-10T09:27:09+05:30"
-    },
-    {
-      "title": "Command Clear Decorating Clips & Adhesive Strips (Pack of 20) @ 304 Stainless Steel Multipurpose Towel Rack (Brushed Steel)",
-      "price": 243,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0084M66QS?tag=lootkabhandar-21",
-      "image": "img/3814.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3814,
-      "posted_at": "2026-12-10T09:26:05+05:30"
-    },
-    {
-      "title": "Scotch-Brite Reusable Sponge Wipes (Pack of 5, Multicolor) @ 4-Way Multiplug 6A with Surge-Safe Build @",
-      "price": 350,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B016VXORNA?tag=lootkabhandar-21",
-      "image": "img/3813.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3813,
-      "posted_at": "2026-12-10T09:25:46+05:30"
     },
     {
       "kind": "coupon",
