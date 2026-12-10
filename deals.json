@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T16:55:36+05:30",
+  "updated_at": "2026-12-10T18:06:14+05:30",
   "deals": [
+    {
+      "title": "Grab this amazing laptop deal!Lenovo IdeaPad Slim 3 Laptop Deal 🔥😍💥 Now only",
+      "price": 54300,
+      "mrp": 111490,
+      "discount_pct": 51.0,
+      "saving": 57190,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H7HSNRK9?tag=lootkabhandar-21",
+      "image": "img/3865.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 3865,
+      "posted_at": "2026-12-10T18:06:14+05:30"
+    },
+    {
+      "title": "Sherpa Micromink Blanket Single Bed 400 GSM, Charcoal Grey",
+      "price": 899,
+      "mrp": 2999,
+      "discount_pct": 70.0,
+      "saving": 2100,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HKDHC7F7?tag=lootkabhandar-21",
+      "image": "img/3864.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3864,
+      "posted_at": "2026-12-10T17:56:39+05:30"
+    },
     {
       "title": "Ant Esports Infinity Flow 3 in 1 120mm ARGB Case Fan Kit with ARGB Infinity Mirror Design and Daisychainable Connections, 2000 RPM, 58.23 CFM Airflow - Black",
       "price": 1465,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3813,
       "posted_at": "2026-12-10T09:25:46+05:30"
-    },
-    {
-      "title": "BoroPlus Soft Light Moisturising Cream 50ml",
-      "price": 42,
-      "mrp": 130,
-      "discount_pct": 67.0,
-      "saving": 88,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CMCW69WH?tag=lootkabhandar-21",
-      "image": "img/3810.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 3810,
-      "posted_at": "2026-12-10T09:03:59+05:30"
-    },
-    {
-      "title": "EZRA Play Treat Cylinder Dog Chew Toy - Blue",
-      "price": 69,
-      "mrp": 199,
-      "discount_pct": 65.0,
-      "saving": 130,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FGQYFP9F?tag=lootkabhandar-21",
-      "image": "img/3809.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3809,
-      "posted_at": "2026-12-10T09:03:19+05:30"
     },
     {
       "kind": "coupon",
