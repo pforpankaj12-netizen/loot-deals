@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T13:30:57+05:30",
+  "updated_at": "2026-12-10T08:52:45+05:30",
   "deals": [
+    {
+      "title": "New Pig Hazmat Mat Pad, 14 oz Absorbency Per Pad, Absorbs Hazardous Chemicals - Acids, Bases & Unknowns, Lightweight, 20&#34; x 15&#34;, Pink (200 Pads), MAT302",
+      "price": 29985,
+      "mrp": 69439,
+      "discount_pct": 57.0,
+      "saving": 39454,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B00BUBTJ6Y?tag=lootkabhandar-21",
+      "image": "img/3802.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3802,
+      "posted_at": "2026-12-10T08:52:45+05:30"
+    },
+    {
+      "title": "PHILIPS DLC4150AB/94 18W Type-A to Type-C Fast Charging Cable (1.5m, Dark Slate) | Nylon Braided | Compatible with iPhone 15+ Series, USB-C iPad Models, Samsung Galaxy & All Type C Devices",
+      "price": 226,
+      "mrp": 798,
+      "discount_pct": 72.0,
+      "saving": 572,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GPF2TKCF?tag=lootkabhandar-21",
+      "image": "img/3801.jpg",
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 3801,
+      "posted_at": "2026-12-10T08:52:43+05:30"
+    },
+    {
+      "title": "Drumstone Portable Air Cooler Fan with Mist & Humidifier, 5-in-1 AC Cooler with Water Tank, Ice Cooling, LED Light, 3 Speed Modes, Personal Desk Air Cooler for Home, Office, Bedroom, Summer Cooling 02",
+      "price": 999,
+      "mrp": 2999,
+      "discount_pct": 67.0,
+      "saving": 2000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GVSDM59F?tag=lootkabhandar-21",
+      "image": "img/3800.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 3800,
+      "posted_at": "2026-12-10T08:52:40+05:30"
+    },
     {
       "title": "Mandala Outdoor Projector Lamp, 7 Color Changing Waterproof Accent Lamp, for Garden Fence Patio Deck Yard Pathway and Fence Lines, Made for Evening ambience and Decor Set of 1",
       "price": 299,
@@ -482,45 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 3742,
       "posted_at": "2026-12-08T19:24:25+05:30"
-    },
-    {
-      "title": "SSC Combo Theory + MCQ Books: Reasoning, Quantitative Aptitude, English & GK in English | Set of 4 Books",
-      "price": 449,
-      "mrp": 2199,
-      "discount_pct": 79.0,
-      "saving": 1750,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DTV3RX55?tag=lootkabhandar-21",
-      "image": "img/3741.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3741,
-      "posted_at": "2026-12-08T19:22:11+05:30"
-    },
-    {
-      "title": "Karungali Rudraksha Mala, 108+1 Beads | Removes Negativity, Calms Mind & Sharpens Clarity | Certified Black Ebony with Rudraksha | Temple Blessed & Energized | for Meditation & Protection",
-      "price": 379,
-      "mrp": 2000,
-      "discount_pct": 81.0,
-      "saving": 1621,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H5QTJC4V?tag=lootkabhandar-21",
-      "image": "img/3740.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3740,
-      "posted_at": "2026-12-08T19:22:08+05:30"
-    },
-    {
-      "title": "OhO sunshine AI Smart Glasses for Men & Women",
-      "price": 1499,
-      "mrp": 14999,
-      "discount_pct": 90.0,
-      "saving": 13500,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GHT7VRH7?tag=lootkabhandar-21",
-      "image": "img/3738.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3738,
-      "posted_at": "2026-12-08T18:25:00+05:30"
     },
     {
       "kind": "coupon",
