@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T10:53:35+05:30",
+  "updated_at": "2026-12-10T11:00:27+05:30",
   "deals": [
+    {
+      "title": "S F JEANS CO AWARE Men Jeans",
+      "price": 299,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DLW493Y2?tag=lootkabhandar-21",
+      "image": "img/3837.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 3837,
+      "posted_at": "2026-12-10T11:00:27+05:30"
+    },
     {
       "title": "Wanna Party 10\" White Round Paper Lanterns Decorative Hanging Chinese Japanese Paper Lanterns Lamp for Birthday Halloween Wedding Baby Bridal Shower Fall Home Decor Party Decoration",
       "price": 99,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 3781,
       "posted_at": "2026-12-09T08:25:38+05:30"
-    },
-    {
-      "title": "Kismile Single Serve Coffee Maker, Coffee Maker Compatible with K-Cup and Ground Coffee, Removable 1g Water Reservoir, Self-Cleaning Function, Black",
-      "price": 9162,
-      "mrp": 32034,
-      "discount_pct": 71.0,
-      "saving": 22872,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GXB32ZJR?tag=lootkabhandar-21",
-      "image": "img/3780.jpg",
-      "category": "Grocery & Food",
-      "telegram_msg_id": 3780,
-      "posted_at": "2026-12-09T08:25:34+05:30"
     },
     {
       "kind": "coupon",
