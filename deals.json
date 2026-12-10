@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T18:22:33+05:30",
+  "updated_at": "2026-12-10T18:56:33+05:30",
   "deals": [
+    {
+      "title": "Robustt Health Faucet for Toilet 2 Flow Modes (Grey) – Jet Spray for Toilet with Stream & Rain Settings, Button Control, Chrome Finish Bathroom Faucet with Adhesive Wall Mount Holder (Without Hose)",
+      "price": 199,
+      "mrp": 899,
+      "discount_pct": 78.0,
+      "saving": 700,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GWR7XJXX?tag=lootkabhandar-21",
+      "image": "img/3871.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3871,
+      "posted_at": "2026-12-10T18:56:33+05:30"
+    },
+    {
+      "title": "Google Pixelsnap Phone Case Pixel 10 Pro Fold - Durable Protection - Stain-Resistant Silicone - Moonstone",
+      "price": 13781,
+      "mrp": 37936,
+      "discount_pct": 64.0,
+      "saving": 24155,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FGNZMP3G?tag=lootkabhandar-21",
+      "image": "img/3870.jpg",
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 3870,
+      "posted_at": "2026-12-10T18:56:31+05:30"
+    },
+    {
+      "title": "Samsung Original 25W USB Type-C Travel Adaptor",
+      "price": 412,
+      "mrp": 799,
+      "discount_pct": 48.0,
+      "saving": 387,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0D2R2MXXJ?tag=lootkabhandar-21",
+      "image": "img/3869.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3869,
+      "posted_at": "2026-12-10T18:49:53+05:30"
+    },
     {
       "title": "Men's Casual N Formal Single Pocket Striped Shirt",
       "price": 209,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3818,
       "posted_at": "2026-12-10T09:30:37+05:30"
-    },
-    {
-      "title": "Havells Heavy Duty 4-Way Extension Board with Surge Protection @ Duralock Ultra XL+ 90mm Stainless Steel Padlock (3 Keys)",
-      "price": 426,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B00J1YQWC6?tag=lootkabhandar-21",
-      "image": "img/3817.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3817,
-      "posted_at": "2026-12-10T09:28:46+05:30"
-    },
-    {
-      "title": "Avimee Herbal Instant Water Softener @ LA16 Digital Smart Door Lock (6-Way Unlock)",
-      "price": 425,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DQJ46TYL?tag=lootkabhandar-21",
-      "image": "img/3816.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3816,
-      "posted_at": "2026-12-10T09:27:27+05:30"
-    },
-    {
-      "title": "Ruhe 304 Stainless Steel Square Tile Insert Floor Drain (5x5 Inch) @ 1/4\" Drive Metric Socket & Bit Set (46-Piece)",
-      "price": 999,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B08MLDWMN6?tag=lootkabhandar-21",
-      "image": "img/3815.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3815,
-      "posted_at": "2026-12-10T09:27:09+05:30"
     },
     {
       "kind": "coupon",
