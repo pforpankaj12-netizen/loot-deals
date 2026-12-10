@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T12:54:25+05:30",
+  "updated_at": "2026-12-10T13:28:46+05:30",
   "deals": [
+    {
+      "title": "Don't miss out on this fashion steal!Urbano Fashion Deal 🔥😍💥 Now just",
+      "price": 557,
+      "mrp": 1799,
+      "discount_pct": 69.0,
+      "saving": 1242,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0C7RCGNFG?tag=lootkabhandar-21",
+      "image": "img/3842.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3842,
+      "posted_at": "2026-12-10T13:28:46+05:30"
+    },
+    {
+      "title": "Shoe Shine Wipes 80 Series",
+      "price": 299,
+      "mrp": 599,
+      "discount_pct": 50.0,
+      "saving": 300,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/clp/B0H3FF2SN7?lv=shuf&social_share=cm_sw_r_cso_cp_apan_dp_6BX5TME3GMC29CWEVW4J&channelId=704&sid=Fh5gcA&ascsubtag=20261210clvy41wnk1yt&tag=lootkabhandar-21",
+      "image": "img/3841.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3841,
+      "posted_at": "2026-12-10T13:12:37+05:30"
+    },
     {
       "title": "PUNO Penguin-Shaped Boiled Egg Cooker, 3-in-1 Cook, Store and Serve Egg Holder for Making Soft or Hard Boiled Eggs, Holds 6 Eggs for Easy Cooking and Fridge Storage.",
       "price": 122,
@@ -495,32 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 3787,
       "posted_at": "2026-12-09T09:43:51+05:30"
-    },
-    {
-      "title": "Hamilton Beach 67601A Big Mouth Juice Extractor, Black",
-      "price": 15719,
-      "mrp": 50298,
-      "discount_pct": 68.0,
-      "saving": 34579,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B00E0IBKLQ?tag=lootkabhandar-21",
-      "image": "img/3786.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3786,
-      "posted_at": "2026-12-09T09:27:15+05:30"
-    },
-    {
-      "title": "DRUMSTONE Upgrade Model (10+5 Years Warranty) Portable Mini Air Cooler for Room Cooling | Personal AC Fan with 3 Wind Speeds, 3 Spray Modes, LED Light, Timer for Home, Office, Dorm, Travel-WHITE",
-      "price": 999,
-      "mrp": 2999,
-      "discount_pct": 66.0,
-      "saving": 2000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F6NHB1W1?tag=lootkabhandar-21",
-      "image": "img/3785.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 3785,
-      "posted_at": "2026-12-09T09:27:11+05:30"
     },
     {
       "kind": "coupon",
