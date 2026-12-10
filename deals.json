@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T19:44:45+05:30",
+  "updated_at": "2026-12-10T20:14:37+05:30",
   "deals": [
+    {
+      "title": "Air Purifier Grab . Price",
+      "price": 2999,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HFW89379?tag=lootkabhandar-21",
+      "image": "img/3879.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3879,
+      "posted_at": "2026-12-10T20:14:37+05:30"
+    },
+    {
+      "title": "in: Save 50% on Blackout Curtain by Story @ Home starts from [ applied]",
+      "price": 249,
+      "mrp": null,
+      "discount_pct": 89.0,
+      "saving": null,
+      "store": "Amazon",
+      "link": "http://Amazon.in/?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 3878,
+      "posted_at": "2026-12-10T20:11:33+05:30"
+    },
+    {
+      "title": "Grass Anti-Skid Doormat",
+      "price": 89,
+      "mrp": 349,
+      "discount_pct": 74.0,
+      "saving": 260,
+      "store": "Myntra",
+      "link": "https://myntr.it/iCzrFeI",
+      "image": "img/3876.png",
+      "category": "Other",
+      "telegram_msg_id": 3876,
+      "posted_at": "2026-12-10T20:08:21+05:30"
+    },
     {
       "title": "Marks & Spencer Pleat Front Relaxed Wide Leg Trousers",
       "price": 800,
@@ -482,45 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 3828,
       "posted_at": "2026-12-10T10:08:54+05:30"
-    },
-    {
-      "title": "adidas Mens Calicoz Sneaker M Sneaker",
-      "price": 2400,
-      "mrp": 5999,
-      "discount_pct": 60.0,
-      "saving": 3599,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GFN3F435?tag=lootkabhandar-21",
-      "image": "img/3827.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3827,
-      "posted_at": "2026-12-10T10:08:32+05:30"
-    },
-    {
-      "title": "This deal won't last long!Roadster Round Toe Slip-On Loafers Deal 🔥😍💥 Now only",
-      "price": 614,
-      "mrp": 4999,
-      "discount_pct": 88.0,
-      "saving": 4385,
-      "store": "Myntra",
-      "link": "https://myntr.it/kDpaU7m",
-      "image": "img/3826.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 3826,
-      "posted_at": "2026-12-10T10:07:57+05:30"
-    },
-    {
-      "title": "LOQUE Men’s Wool Blend Selection Sweater Half Zip",
-      "price": 689,
-      "mrp": 2499,
-      "discount_pct": 72.0,
-      "saving": 1810,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/b?node=1571271031&ascsubtag=20261210cldf1j96yurs&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3823,
-      "posted_at": "2026-12-10T09:48:46+05:30"
     },
     {
       "kind": "coupon",
