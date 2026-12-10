@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T18:56:33+05:30",
+  "updated_at": "2026-12-10T18:57:27+05:30",
   "deals": [
+    {
+      "title": "Lifelong Plastic Vacuum Storage Bags",
+      "price": 173,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DFCC57BB?tag=lootkabhandar-21",
+      "image": "img/3872.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 3872,
+      "posted_at": "2026-12-10T18:57:27+05:30"
+    },
     {
       "title": "Robustt Health Faucet for Toilet 2 Flow Modes (Grey) – Jet Spray for Toilet with Stream & Rain Settings, Button Control, Chrome Finish Bathroom Faucet with Adhesive Wall Mount Holder (Without Hose)",
       "price": 199,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 3819,
       "posted_at": "2026-12-10T09:33:56+05:30"
-    },
-    {
-      "title": "Parryware SmartFlush In-Cistern Automatic Toilet Bowl Cleaner - Citrus 500 I Lasts upto 600* Flushes | 99.9% Disinfection | Cleans after every flushes | FCSF0103",
-      "price": 334,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BW4BJ5G2?tag=lootkabhandar-21",
-      "image": "img/3818.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3818,
-      "posted_at": "2026-12-10T09:30:37+05:30"
     },
     {
       "kind": "coupon",
