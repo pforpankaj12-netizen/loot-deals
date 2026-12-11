@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T17:24:31+05:30",
+  "updated_at": "2026-12-11T18:04:24+05:30",
   "deals": [
+    {
+      "title": "Salonpas Deep Pain Relieving Gel 2.75oz",
+      "price": 2999,
+      "mrp": 299900,
+      "discount_pct": 99.0,
+      "saving": 296901,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B00DIHY940?tag=lootkabhandar-21",
+      "image": "img/3935.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 3935,
+      "posted_at": "2026-12-11T18:04:24+05:30"
+    },
+    {
+      "title": "WROGN Men's 100% Cotton Jeans | Solid | Baggy Fit",
+      "price": 799,
+      "mrp": 2899,
+      "discount_pct": 72.0,
+      "saving": 2100,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GWLHHSD1?tag=lootkabhandar-21",
+      "image": "img/3934.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 3934,
+      "posted_at": "2026-12-11T18:04:07+05:30"
+    },
     {
       "title": "BeastLife Pro 100% Whey Protein Powder 2 Lbs",
       "price": 2799,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3878,
       "posted_at": "2026-12-10T20:11:33+05:30"
-    },
-    {
-      "title": "Grass Anti-Skid Doormat",
-      "price": 89,
-      "mrp": 349,
-      "discount_pct": 74.0,
-      "saving": 260,
-      "store": "Myntra",
-      "link": "https://myntr.it/iCzrFeI",
-      "image": "img/3876.png",
-      "category": "Other",
-      "telegram_msg_id": 3876,
-      "posted_at": "2026-12-10T20:08:21+05:30"
-    },
-    {
-      "title": "Marks & Spencer Pleat Front Relaxed Wide Leg Trousers",
-      "price": 800,
-      "mrp": 3999,
-      "discount_pct": 77.0,
-      "saving": 3199,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/shop/woodailydeals/list/1HOPFVHOV23ST?domainId=influencer&asc_contentid=amzn1.ideas.1HOPFVHOV23ST&ascsubtag=20261210cll75m1ahuki&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3873,
-      "posted_at": "2026-12-10T19:44:45+05:30"
     },
     {
       "kind": "coupon",
