@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T19:06:14+05:30",
+  "updated_at": "2026-12-11T19:40:17+05:30",
   "deals": [
+    {
+      "title": "Single Bed Comforter 220 GSM 150x220 CM, Mauve",
+      "price": 344,
+      "mrp": 1799,
+      "discount_pct": 81.0,
+      "saving": 1455,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HGRSP9MM?tag=lootkabhandar-21",
+      "image": "img/3943.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3943,
+      "posted_at": "2026-12-11T19:40:17+05:30"
+    },
     {
       "title": "IRIS Aroma Reed Diffuser - 100ml | Zesty Lemongrass",
       "price": 449,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3885,
       "posted_at": "2026-12-10T20:57:47+05:30"
-    },
-    {
-      "title": "Careflection || PS5 Gaming Racing Steering Wheel - Gamepad Joypad Grip Controller Accessories for Sony PlayStation 5, Works with PS5 Car Driving Video Games - Black",
-      "price": 337,
-      "mrp": 2999,
-      "discount_pct": 89.0,
-      "saving": 2662,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BNXJBCB1?tag=lootkabhandar-21",
-      "image": "img/3884.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3884,
-      "posted_at": "2026-12-10T20:57:45+05:30"
     },
     {
       "kind": "coupon",
