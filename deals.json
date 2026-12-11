@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T20:31:17+05:30",
+  "updated_at": "2026-12-11T22:01:43+05:30",
   "deals": [
+    {
+      "title": "MIST N FOGG Women and Girls Camisole",
+      "price": 99,
+      "mrp": 399,
+      "discount_pct": 75.0,
+      "saving": 300,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GMWG5RS6?tag=lootkabhandar-21",
+      "image": "img/3958.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3958,
+      "posted_at": "2026-12-11T22:01:43+05:30"
+    },
     {
       "title": "Unbeatable deal for the little ones!Boys Ethnic Motifs Kurta with Pyjamas Deal 🔥😍💥 Now just",
       "price": 263,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3908,
       "posted_at": "2026-12-11T12:01:42+05:30"
-    },
-    {
-      "title": "Allen Cooper Men Striped Slim Fit Shirt💰 ₹770 ₹3,499 · 78% offAllen Cooper Men Slim Fit Shirt💰 ₹780 ₹2,999 · 74% off🛒 AJIO🔗",
-      "price": 770,
-      "mrp": 3499,
-      "discount_pct": 78.0,
-      "saving": 2729,
-      "store": "Ajio",
-      "link": "https://ajiio.in/9zfP0G8",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 3906,
-      "posted_at": "2026-12-11T11:56:12+05:30"
     },
     {
       "kind": "coupon",
