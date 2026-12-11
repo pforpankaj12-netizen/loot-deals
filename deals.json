@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T23:42:05+05:30",
+  "updated_at": "2026-12-11T08:58:40+05:30",
   "deals": [
+    {
+      "title": "External Blu Ray Drive with Read and Burn Function Bluray Burner for PC",
+      "price": 999,
+      "mrp": 1999,
+      "discount_pct": 50.0,
+      "saving": 1000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CMZ3NC5Q?tag=lootkabhandar-21",
+      "image": "img/3894.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3894,
+      "posted_at": "2026-12-11T08:58:40+05:30"
+    },
     {
       "title": "Grab it before it’s gone!CIMONI Unisex Solid Leather Crossbody Bag Deal 🔥😍💥 Now only",
       "price": 566,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3842,
       "posted_at": "2026-12-10T13:28:46+05:30"
-    },
-    {
-      "title": "Shoe Shine Wipes 80 Series",
-      "price": 299,
-      "mrp": 599,
-      "discount_pct": 50.0,
-      "saving": 300,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/clp/B0H3FF2SN7?lv=shuf&social_share=cm_sw_r_cso_cp_apan_dp_6BX5TME3GMC29CWEVW4J&channelId=704&sid=Fh5gcA&ascsubtag=20261210clvy41wnk1yt&tag=lootkabhandar-21",
-      "image": "img/3841.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3841,
-      "posted_at": "2026-12-10T13:12:37+05:30"
     },
     {
       "kind": "coupon",
