@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T16:03:04+05:30",
+  "updated_at": "2026-12-11T16:32:23+05:30",
   "deals": [
+    {
+      "title": "Upgrade your style with this amazing deal!Safari Forge 34L Laptop Backpack Deal 🔥😍💥 Now only",
+      "price": 1429,
+      "mrp": 4499,
+      "discount_pct": 68.0,
+      "saving": 3070,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B097B3HR97?tag=lootkabhandar-21",
+      "image": "img/3929.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 3929,
+      "posted_at": "2026-12-11T16:32:23+05:30"
+    },
     {
       "title": "Adidas low-top sneaker in all-black colorway, shown from the side. Features a smooth upper with perforated stripe detail, lace-up front, padded collar, and the adidas wordmark on the midsole.",
       "price": 2639,
@@ -508,19 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 3870,
       "posted_at": "2026-12-10T18:56:31+05:30"
-    },
-    {
-      "title": "Samsung Original 25W USB Type-C Travel Adaptor",
-      "price": 412,
-      "mrp": 799,
-      "discount_pct": 48.0,
-      "saving": 387,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0D2R2MXXJ?tag=lootkabhandar-21",
-      "image": "img/3869.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3869,
-      "posted_at": "2026-12-10T18:49:53+05:30"
     },
     {
       "kind": "coupon",
