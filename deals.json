@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T16:32:23+05:30",
+  "updated_at": "2026-12-11T16:50:01+05:30",
   "deals": [
+    {
+      "title": "Wolf-Garten 196-655-650 Grass Catcher, 20L Grass Catching Capacity, Compatible with Mower TT 350 S, Suitable for Grass Collection, Lawn Aesthetics, Easier Cleanup, FS-350, Dimensions: 5.7x8.8x15.7 cm",
+      "price": 95,
+      "mrp": 1950,
+      "discount_pct": 95.0,
+      "saving": 1855,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0BYNRDY82?tag=lootkabhandar-21",
+      "image": "img/3931.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3931,
+      "posted_at": "2026-12-11T16:50:01+05:30"
+    },
+    {
+      "title": "Milton Stainless Steel Water Bottle .https://www.amazon.in/dp/B07JQWP48X?tag=lootkabhandar-21",
+      "price": 398,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B07JQWP48X?tag=lootkabhandar-21",
+      "image": "img/3930.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3930,
+      "posted_at": "2026-12-11T16:44:42+05:30"
+    },
     {
       "title": "Upgrade your style with this amazing deal!Safari Forge 34L Laptop Backpack Deal 🔥😍💥 Now only",
       "price": 1429,
@@ -495,32 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 3872,
       "posted_at": "2026-12-10T18:57:27+05:30"
-    },
-    {
-      "title": "Robustt Health Faucet for Toilet 2 Flow Modes (Grey) – Jet Spray for Toilet with Stream & Rain Settings, Button Control, Chrome Finish Bathroom Faucet with Adhesive Wall Mount Holder (Without Hose)",
-      "price": 199,
-      "mrp": 899,
-      "discount_pct": 78.0,
-      "saving": 700,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GWR7XJXX?tag=lootkabhandar-21",
-      "image": "img/3871.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3871,
-      "posted_at": "2026-12-10T18:56:33+05:30"
-    },
-    {
-      "title": "Google Pixelsnap Phone Case Pixel 10 Pro Fold - Durable Protection - Stain-Resistant Silicone - Moonstone",
-      "price": 13781,
-      "mrp": 37936,
-      "discount_pct": 64.0,
-      "saving": 24155,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FGNZMP3G?tag=lootkabhandar-21",
-      "image": "img/3870.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 3870,
-      "posted_at": "2026-12-10T18:56:31+05:30"
     },
     {
       "kind": "coupon",
