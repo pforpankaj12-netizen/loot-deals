@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T18:38:18+05:30",
+  "updated_at": "2026-12-11T19:06:14+05:30",
   "deals": [
+    {
+      "title": "IRIS Aroma Reed Diffuser - 100ml | Zesty Lemongrass",
+      "price": 449,
+      "mrp": 999,
+      "discount_pct": 55.0,
+      "saving": 550,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FT3HQ8LK?tag=lootkabhandar-21",
+      "image": "img/3942.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3942,
+      "posted_at": "2026-12-11T19:06:14+05:30"
+    },
+    {
+      "title": "Aristocrat Commander Soft Case Large Size Trolley Bag",
+      "price": 2673,
+      "mrp": 11240,
+      "discount_pct": 76.0,
+      "saving": 8567,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0C1K4F8NN?tag=lootkabhandar-21",
+      "image": "img/3941.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3941,
+      "posted_at": "2026-12-11T19:05:54+05:30"
+    },
     {
       "title": "Bosch 335L Triple Door Maxflex Refrigerator Code at Checkout ➡ BOSCHFF2500• Flat Off",
       "price": 30356,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3884,
       "posted_at": "2026-12-10T20:57:45+05:30"
-    },
-    {
-      "title": "TGK 360 Rotatable Flip Cover Case for Lenovo Tab 10.1 inch 2025 TB-311FU TB-311XU (Black)",
-      "price": 299,
-      "mrp": 1499,
-      "discount_pct": 80.0,
-      "saving": 1200,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GKQJ9VGX?tag=lootkabhandar-21",
-      "image": "img/3883.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3883,
-      "posted_at": "2026-12-10T20:57:42+05:30"
-    },
-    {
-      "title": "Induction Cooktop 2200W | Single Burner Electric Induction Stove with Toughened Glass Cooktop",
-      "price": 1890,
-      "mrp": 5999,
-      "discount_pct": 68.0,
-      "saving": 4109,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HJZDHT5G?tag=lootkabhandar-21",
-      "image": "img/3882.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 3882,
-      "posted_at": "2026-12-10T20:57:40+05:30"
     },
     {
       "kind": "coupon",
