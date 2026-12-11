@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T14:41:35+05:30",
+  "updated_at": "2026-12-11T14:58:05+05:30",
   "deals": [
+    {
+      "title": "Ant Esports AEH0105 HDMI Cable 4K 18Gbps",
+      "price": 89,
+      "mrp": 699,
+      "discount_pct": 87.0,
+      "saving": 610,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CDPJ565Q?tag=lootkabhandar-21",
+      "image": "img/3922.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3922,
+      "posted_at": "2026-12-11T14:58:05+05:30"
+    },
     {
       "title": "Unmissable deal on fabulous flats!Killer Women Embellished One Toe Flats Deal 🔥😍💥 Now just",
       "price": 520,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3861,
       "posted_at": "2026-12-10T16:55:33+05:30"
-    },
-    {
-      "title": "Bodyband Yoga Mat for Women and Men 4mm with Carry Strap EVA Material Extra Thick Exercise Mat for Workout Yoga Fitness Pilates and Meditation, Anti Tear Anti Slip For Home & Gym Use - Army Green",
-      "price": 199,
-      "mrp": 699,
-      "discount_pct": 72.0,
-      "saving": 500,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0C49ZCDMG?tag=lootkabhandar-21",
-      "image": "img/3860.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3860,
-      "posted_at": "2026-12-10T16:55:31+05:30"
     },
     {
       "kind": "coupon",
