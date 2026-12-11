@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T12:40:41+05:30",
+  "updated_at": "2026-12-11T14:41:35+05:30",
   "deals": [
+    {
+      "title": "Unmissable deal on fabulous flats!Killer Women Embellished One Toe Flats Deal 🔥😍💥 Now just",
+      "price": 520,
+      "mrp": 4999,
+      "discount_pct": 89.0,
+      "saving": 4479,
+      "store": "Myntra",
+      "link": "https://myntr.it/Ij0hkT7",
+      "image": "img/3919.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3919,
+      "posted_at": "2026-12-11T14:41:35+05:30"
+    },
+    {
+      "title": "Grab yours before it's gone!ALCIS Straight Track Pant Deal 🔥😍💥 Now only",
+      "price": 725,
+      "mrp": 2499,
+      "discount_pct": 71.0,
+      "saving": 1774,
+      "store": "Ajio",
+      "link": "https://ajiio.in/H2DW36l",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 3918,
+      "posted_at": "2026-12-11T14:41:30+05:30"
+    },
+    {
+      "title": "STRIFF Cell Phone Stand, Fully Adjustable Foldable Desktop Phone Holder Cradle Dock, Thick Case Friendly, Compatible with All Phone (PS2)",
+      "price": 99,
+      "mrp": 599,
+      "discount_pct": 83.0,
+      "saving": 500,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09VZBGL1N?tag=lootkabhandar-21",
+      "image": "img/3915.jpg",
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 3915,
+      "posted_at": "2026-12-11T14:10:59+05:30"
+    },
     {
       "title": "Himalaya Hydrating Aloe Vera Face Wash 200 ml | Aloe Vera & Vitamin E | Creamy Gentle Cleanser for Bouncy & Dewy skin | Clinically Tested | Paraben Free | For Dry Skin",
       "price": 175,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3860,
       "posted_at": "2026-12-10T16:55:31+05:30"
-    },
-    {
-      "title": "FOVERA Finger Cot Splint for Finger Support & Immobilization – Lightweight Protective Finger Brace for Fracture, Sprain, Strain & Injured Fingers (M, Pack of 1)",
-      "price": 99,
-      "mrp": 499,
-      "discount_pct": 80.0,
-      "saving": 400,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GVJDZ2X7?tag=lootkabhandar-21",
-      "image": "img/3859.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3859,
-      "posted_at": "2026-12-10T16:55:29+05:30"
-    },
-    {
-      "title": "1pc Dumpling Squishy Stress Ball, Mystery Box Butter Squishy Toy, Cute Big Mochi Squishy Ball for Kids & Adults, Sensory Fidget Toy for Anxiety Relief, Birthday Return Gift, Multicolor",
-      "price": 199,
-      "mrp": 899,
-      "discount_pct": 78.0,
-      "saving": 700,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HDT9QMB1?tag=lootkabhandar-21",
-      "image": "img/3858.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3858,
-      "posted_at": "2026-12-10T16:55:27+05:30"
-    },
-    {
-      "title": "Butter Squishy Slow Rise Stress Relief Toy, Realistic Butter Stick Fidget Toy, Soft Squeeze Sensory Desk Toy for Kids Teens Adults, Portable 40g Novelty Gift (Butter Squishy)",
-      "price": 99,
-      "mrp": 999,
-      "discount_pct": 90.0,
-      "saving": 900,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H4GSWBJF?tag=lootkabhandar-21",
-      "image": "img/3857.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3857,
-      "posted_at": "2026-12-10T16:55:24+05:30"
     },
     {
       "kind": "coupon",
