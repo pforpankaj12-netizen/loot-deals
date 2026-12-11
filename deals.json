@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T18:04:24+05:30",
+  "updated_at": "2026-12-11T18:17:05+05:30",
   "deals": [
+    {
+      "title": "Noise New Launch ColorFit Pulse Air Smartwatch with BT Calling, 1.85\" TFT Display, Lightweight 45g Design, Heart Rate & Step Tracking, Multi-Sport Modes, Find My Phone, Water Resistant (Jet Black)",
+      "price": 1399,
+      "mrp": 4999,
+      "discount_pct": 72.0,
+      "saving": 3600,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H3BXLJ3T?tag=lootkabhandar-21",
+      "image": "img/3936.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 3936,
+      "posted_at": "2026-12-11T18:17:05+05:30"
+    },
     {
       "title": "Salonpas Deep Pain Relieving Gel 2.75oz",
       "price": 2999,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3879,
       "posted_at": "2026-12-10T20:14:37+05:30"
-    },
-    {
-      "title": "in: Save 50% on Blackout Curtain by Story @ Home starts from [ applied]",
-      "price": 249,
-      "mrp": null,
-      "discount_pct": 89.0,
-      "saving": null,
-      "store": "Amazon",
-      "link": "http://Amazon.in/?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3878,
-      "posted_at": "2026-12-10T20:11:33+05:30"
     },
     {
       "kind": "coupon",
