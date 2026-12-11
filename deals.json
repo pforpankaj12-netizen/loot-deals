@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T19:40:17+05:30",
+  "updated_at": "2026-12-11T20:05:21+05:30",
   "deals": [
+    {
+      "title": "Man Matters Intimate Wash with Aloe Vera, Tea Tree for Men Anti Bacterial, Anti Itch, Anti Odour | Better Private Parts Hygiene| pH Balanced Intimate |120 ml",
+      "price": 247,
+      "mrp": 495,
+      "discount_pct": 50.0,
+      "saving": 248,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B088QMNBFH?tag=lootkabhandar-21",
+      "image": "img/3946.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3946,
+      "posted_at": "2026-12-11T20:05:21+05:30"
+    },
+    {
+      "title": "Premium Wooden Masala Spoons Set of 12 | Handcrafted Natural Wood Spice Spoons with Heart & Leaf Engraving | Mini Kitchen Spoons for Salt, Sugar, Tea, Honey & Spices",
+      "price": 199,
+      "mrp": 699,
+      "discount_pct": 72.0,
+      "saving": 500,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HKG3G5KZ?tag=lootkabhandar-21",
+      "image": "img/3945.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 3945,
+      "posted_at": "2026-12-11T20:05:18+05:30"
+    },
     {
       "title": "Single Bed Comforter 220 GSM 150x220 CM, Mauve",
       "price": 344,
@@ -495,32 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 3888,
       "posted_at": "2026-12-10T23:35:09+05:30"
-    },
-    {
-      "title": "Grab it before it's gone!SASSAFRAS Curve Deal 🔥😍💥 Now only",
-      "price": 824,
-      "mrp": 2498,
-      "discount_pct": 67.0,
-      "saving": 1674,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FF4PTXDN?tag=lootkabhandar-21",
-      "image": "img/3887.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3887,
-      "posted_at": "2026-12-10T22:24:22+05:30"
-    },
-    {
-      "title": "BIG VUE Floor Up Motorised Projector Screen, Electric Tension Floor Rising Screen, Compatible with Ultra Short Throw Laser Projector with Pet Black Crystal Fabric (100 Inches)",
-      "price": 56295,
-      "mrp": 282400,
-      "discount_pct": 80.0,
-      "saving": 226105,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BPYBZXBC?tag=lootkabhandar-21",
-      "image": "img/3885.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3885,
-      "posted_at": "2026-12-10T20:57:47+05:30"
     },
     {
       "kind": "coupon",
