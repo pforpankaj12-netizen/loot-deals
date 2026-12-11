@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T18:17:05+05:30",
+  "updated_at": "2026-12-11T18:38:18+05:30",
   "deals": [
+    {
+      "title": "Bosch 335L Triple Door Maxflex Refrigerator Code at Checkout ➡ BOSCHFF2500• Flat Off",
+      "price": 30356,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GMPXF2SY?tag=lootkabhandar-21",
+      "image": "img/3940.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 3940,
+      "posted_at": "2026-12-11T18:38:18+05:30"
+    },
+    {
+      "title": "Pack of 1 Nylon Bathroom Mat Anti-Skid Bath Rug | Floor Mat for Bathroom, Kitchen, Bedroom & Office |Navy Blue Stripes Design-(37x57cm)",
+      "price": 149,
+      "mrp": 399,
+      "discount_pct": 63.0,
+      "saving": 250,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F1TVVK2C?tag=lootkabhandar-21",
+      "image": "img/3939.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 3939,
+      "posted_at": "2026-12-11T18:34:24+05:30"
+    },
+    {
+      "title": "GO DESi Milk Peda - 150 grams | 66% Khoa",
+      "price": 137,
+      "mrp": 400,
+      "discount_pct": 66.0,
+      "saving": 263,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F3NHYBKV?tag=lootkabhandar-21",
+      "image": "img/3938.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3938,
+      "posted_at": "2026-12-11T18:33:47+05:30"
+    },
     {
       "title": "Noise New Launch ColorFit Pulse Air Smartwatch with BT Calling, 1.85\" TFT Display, Lightweight 45g Design, Heart Rate & Step Tracking, Multi-Sport Modes, Find My Phone, Water Resistant (Jet Black)",
       "price": 1399,
@@ -482,45 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 3882,
       "posted_at": "2026-12-10T20:57:40+05:30"
-    },
-    {
-      "title": "ProElite Tempered Glass Screen Protector for OnePlus Pad 3 13.2 inch 2025, Premium Tempered Glass Screen Protector for OnePlus Pad 3 13.2 inch 2025, [1 Pack]",
-      "price": 299,
-      "mrp": 1999,
-      "discount_pct": 85.0,
-      "saving": 1700,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FNJJCL37?tag=lootkabhandar-21",
-      "image": "img/3881.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 3881,
-      "posted_at": "2026-12-10T20:57:37+05:30"
-    },
-    {
-      "title": "Amazon Basics Side Window Sun Shade for Kia Sonet (2024 Onwards) - Front Half Cut + Rear Zipper | Custom-Fit Magnetic Car Curtains | Black | Pack of 4 Pcs | Cotton Mesh",
-      "price": 329,
-      "mrp": 4399,
-      "discount_pct": 93.0,
-      "saving": 4070,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GTW65ZX6?tag=lootkabhandar-21",
-      "image": "img/3880.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3880,
-      "posted_at": "2026-12-10T20:57:35+05:30"
-    },
-    {
-      "title": "Air Purifier Grab . Price",
-      "price": 2999,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HFW89379?tag=lootkabhandar-21",
-      "image": "img/3879.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3879,
-      "posted_at": "2026-12-10T20:14:37+05:30"
     },
     {
       "kind": "coupon",
