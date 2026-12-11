@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T22:43:15+05:30",
+  "updated_at": "2026-12-11T23:48:54+05:30",
   "deals": [
+    {
+      "title": "Don't miss out on this amazing deal!Skechers Shoes Deal 🔥😍💥 Now just",
+      "price": 1980,
+      "mrp": 5499,
+      "discount_pct": 64.0,
+      "saving": 3519,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DDTXN81G?tag=lootkabhandar-21",
+      "image": "img/3962.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 3962,
+      "posted_at": "2026-12-11T23:48:54+05:30"
+    },
     {
       "title": "Solimo Sleek Induction Bottom Aluminium Pressure Cooker 5L",
       "price": 979,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 3911,
       "posted_at": "2026-12-11T12:01:50+05:30"
-    },
-    {
-      "title": "Amazon Brand - Solimo Bike Cover for Honda Activa (Dark Blue & Silver)",
-      "price": 249,
-      "mrp": 759,
-      "discount_pct": 67.0,
-      "saving": 510,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B07J6QYPYD?tag=lootkabhandar-21",
-      "image": "img/3910.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3910,
-      "posted_at": "2026-12-11T12:01:47+05:30"
     },
     {
       "kind": "coupon",
