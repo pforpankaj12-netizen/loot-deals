@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T22:01:43+05:30",
+  "updated_at": "2026-12-11T22:43:15+05:30",
   "deals": [
+    {
+      "title": "Solimo Sleek Induction Bottom Aluminium Pressure Cooker 5L",
+      "price": 979,
+      "mrp": 1999,
+      "discount_pct": 51.0,
+      "saving": 1020,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0C77WSF76?tag=lootkabhandar-21",
+      "image": "img/3961.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 3961,
+      "posted_at": "2026-12-11T22:43:15+05:30"
+    },
+    {
+      "title": "Cockatoo KX-Thar Ride-On Electric Car for Kids",
+      "price": 2999,
+      "mrp": 19999,
+      "discount_pct": 85.0,
+      "saving": 17000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F3P4TC87?tag=lootkabhandar-21",
+      "image": "img/3960.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3960,
+      "posted_at": "2026-12-11T22:42:54+05:30"
+    },
     {
       "title": "MIST N FOGG Women and Girls Camisole",
       "price": 99,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3910,
       "posted_at": "2026-12-11T12:01:47+05:30"
-    },
-    {
-      "title": "Elk 3D Wooden World Map Wall Decor For Home Office Brown Size L 156x89 CM",
-      "price": 1443,
-      "mrp": 5999,
-      "discount_pct": 76.0,
-      "saving": 4556,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H9RRDWNM?tag=lootkabhandar-21",
-      "image": "img/3909.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3909,
-      "posted_at": "2026-12-11T12:01:45+05:30"
-    },
-    {
-      "title": "Royals Directional Compass for Feng Shui and Travel – Precision Navigation Instrument for Hiking, Camping, Vastu, Outdoor Survival, Trekking, Backpacking, Map Reading and Adventure Activities",
-      "price": 80,
-      "mrp": 599,
-      "discount_pct": 87.0,
-      "saving": 519,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FJ8KV9BN?tag=lootkabhandar-21",
-      "image": "img/3908.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3908,
-      "posted_at": "2026-12-11T12:01:42+05:30"
     },
     {
       "kind": "coupon",
