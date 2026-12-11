@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T16:50:01+05:30",
+  "updated_at": "2026-12-11T17:24:31+05:30",
   "deals": [
+    {
+      "title": "BeastLife Pro 100% Whey Protein Powder 2 Lbs",
+      "price": 2799,
+      "mrp": 5999,
+      "discount_pct": 53.0,
+      "saving": 3200,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0D83JBB4F?tag=lootkabhandar-21",
+      "image": "img/3932.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3932,
+      "posted_at": "2026-12-11T17:24:31+05:30"
+    },
     {
       "title": "Wolf-Garten 196-655-650 Grass Catcher, 20L Grass Catching Capacity, Compatible with Mower TT 350 S, Suitable for Grass Collection, Lawn Aesthetics, Easier Cleanup, FS-350, Dimensions: 5.7x8.8x15.7 cm",
       "price": 95,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 3873,
       "posted_at": "2026-12-10T19:44:45+05:30"
-    },
-    {
-      "title": "Lifelong Plastic Vacuum Storage Bags",
-      "price": 173,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DFCC57BB?tag=lootkabhandar-21",
-      "image": "img/3872.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 3872,
-      "posted_at": "2026-12-10T18:57:27+05:30"
     },
     {
       "kind": "coupon",
