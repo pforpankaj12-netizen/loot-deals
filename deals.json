@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T08:58:40+05:30",
+  "updated_at": "2026-12-11T10:00:07+05:30",
   "deals": [
+    {
+      "title": "Jabra Evolve2 65 Wireless Headset – Noise Cancelling Microsoft Teams Certified Mono Headphones with Long-Lasting Battery – USB-A Bluetooth Adapter – Black",
+      "price": 11078,
+      "mrp": 41170,
+      "discount_pct": 73.0,
+      "saving": 30092,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B086M9RTTX?tag=lootkabhandar-21",
+      "image": "img/3901.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 3901,
+      "posted_at": "2026-12-11T10:00:07+05:30"
+    },
+    {
+      "title": "Vikson International Blue Totoro Incense Holder | Studio Ghibli Anime Stick Burner, Kawaii Ash Catcher Tray & Rigid Polymer Desk Decor",
+      "price": 999,
+      "mrp": 1999,
+      "discount_pct": 50.0,
+      "saving": 1000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H7Y1RP18?tag=lootkabhandar-21",
+      "image": "img/3900.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3900,
+      "posted_at": "2026-12-11T09:59:15+05:30"
+    },
     {
       "title": "External Blu Ray Drive with Read and Burn Function Bluray Burner for PC",
       "price": 999,
@@ -495,32 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 3844,
       "posted_at": "2026-12-10T14:13:42+05:30"
-    },
-    {
-      "title": "Besquestix Microfiber Cleaning Cloth Roll, 20 Pcs",
-      "price": 199,
-      "mrp": 599,
-      "discount_pct": 67.0,
-      "saving": 400,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HMCS4CG6?tag=lootkabhandar-21",
-      "image": "img/3843.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3843,
-      "posted_at": "2026-12-10T13:37:18+05:30"
-    },
-    {
-      "title": "Don't miss out on this fashion steal!Urbano Fashion Deal 🔥😍💥 Now just",
-      "price": 557,
-      "mrp": 1799,
-      "discount_pct": 69.0,
-      "saving": 1242,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0C7RCGNFG?tag=lootkabhandar-21",
-      "image": "img/3842.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3842,
-      "posted_at": "2026-12-10T13:28:46+05:30"
     },
     {
       "kind": "coupon",
