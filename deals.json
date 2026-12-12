@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T12:16:48+05:30",
+  "updated_at": "2026-12-12T13:42:27+05:30",
   "deals": [
+    {
+      "title": "Biotique Lip Gloss",
+      "price": 149,
+      "mrp": null,
+      "discount_pct": 70.0,
+      "saving": null,
+      "store": "Myntra",
+      "link": "https://myntr.it/0A59oPa",
+      "image": "img/4003.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4003,
+      "posted_at": "2026-12-12T13:42:27+05:30"
+    },
+    {
+      "title": "Grab this stylish travel essential now!ARISTOCRAT Men Striped Small Trolley Bag Deal 🔥😍💥 Now only",
+      "price": 1714,
+      "mrp": 8440,
+      "discount_pct": 80.0,
+      "saving": 6726,
+      "store": "Ajio",
+      "link": "https://ajiio.in/amru1N8",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4002,
+      "posted_at": "2026-12-12T13:42:22+05:30"
+    },
+    {
+      "title": "Don't miss out on this stylish find!GUESS Analogue Watch with Stainless Steel Strap 🔥💥 Now only",
+      "price": 10781,
+      "mrp": 20995,
+      "discount_pct": 49.0,
+      "saving": 10214,
+      "store": "Ajio",
+      "link": "https://ajiio.in/BR5b13H",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4001,
+      "posted_at": "2026-12-12T13:42:20+05:30"
+    },
     {
       "title": "Grab Fast (200 ml) : https://www.amazon.in/dp/B0H62G2T4X?tag=lootkabhandar-21Buy Max Qty | 100 ml",
       "price": 137,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3942,
       "posted_at": "2026-12-11T19:06:14+05:30"
-    },
-    {
-      "title": "Aristocrat Commander Soft Case Large Size Trolley Bag",
-      "price": 2673,
-      "mrp": 11240,
-      "discount_pct": 76.0,
-      "saving": 8567,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0C1K4F8NN?tag=lootkabhandar-21",
-      "image": "img/3941.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3941,
-      "posted_at": "2026-12-11T19:05:54+05:30"
-    },
-    {
-      "title": "Bosch 335L Triple Door Maxflex Refrigerator Code at Checkout ➡ BOSCHFF2500• Flat Off",
-      "price": 30356,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GMPXF2SY?tag=lootkabhandar-21",
-      "image": "img/3940.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 3940,
-      "posted_at": "2026-12-11T18:38:18+05:30"
-    },
-    {
-      "title": "Pack of 1 Nylon Bathroom Mat Anti-Skid Bath Rug | Floor Mat for Bathroom, Kitchen, Bedroom & Office |Navy Blue Stripes Design-(37x57cm)",
-      "price": 149,
-      "mrp": 399,
-      "discount_pct": 63.0,
-      "saving": 250,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F1TVVK2C?tag=lootkabhandar-21",
-      "image": "img/3939.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 3939,
-      "posted_at": "2026-12-11T18:34:24+05:30"
     },
     {
       "kind": "coupon",
