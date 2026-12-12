@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T10:07:21+05:30",
+  "updated_at": "2026-12-12T11:27:04+05:30",
   "deals": [
+    {
+      "title": "ASIAN Plastowares Turn & Lock Storage Containers 1200ml, Set of 3",
+      "price": 115,
+      "mrp": 235,
+      "discount_pct": 51.0,
+      "saving": 120,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CC2STGRN?tag=lootkabhandar-21",
+      "image": "img/3988.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3988,
+      "posted_at": "2026-12-12T11:27:04+05:30"
+    },
+    {
+      "title": "IFB 187L 5 Star Advanced Inverter Refrigerator • • Code at Checkout ➡ IFBSAVE1500",
+      "price": 14190,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GW2JYSDR?tag=lootkabhandar-21",
+      "image": "img/3982.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 3982,
+      "posted_at": "2026-12-12T10:55:42+05:30"
+    },
+    {
+      "title": "Microfiber Utility Cleaning Towels | 400 GSM | Pack of 4",
+      "price": 199,
+      "mrp": 999,
+      "discount_pct": 80.0,
+      "saving": 800,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H5HGH7Z4?tag=lootkabhandar-21",
+      "image": "img/3981.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3981,
+      "posted_at": "2026-12-12T10:42:23+05:30"
+    },
     {
       "title": "HUION Kamvas Pro 19 (4K) Drawing Tablet with 18.4\" UHD IPS Touch Display | 16384 Pressure Levels | 150% sRGB | Anti-Glare Glass | USB-C Connectivity | Integrated Stand for Designers & Animators",
       "price": 55726,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3927,
       "posted_at": "2026-12-11T16:03:01+05:30"
-    },
-    {
-      "title": "Amazon Basics Extended Mouse Pad with Anti-Fray Stitched Edges, Waterproof, Non-Slip Rubber Base Mousepad for Gamer/Laptop/PC (Size - 800 mm x 300 mm x 2 mm)",
-      "price": 284,
-      "mrp": 599,
-      "discount_pct": 53.0,
-      "saving": 315,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DDQBGBYD?tag=lootkabhandar-21",
-      "image": "img/3926.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3926,
-      "posted_at": "2026-12-11T16:02:59+05:30"
-    },
-    {
-      "title": "Smart & Handsome Face Wash, 150g",
-      "price": 78,
-      "mrp": 117,
-      "discount_pct": 69.0,
-      "saving": 39,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0B4GYZ4FR?tag=lootkabhandar-21",
-      "image": "img/3925.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 3925,
-      "posted_at": "2026-12-11T15:55:01+05:30"
-    },
-    {
-      "title": "BSB HOME Ribbed Faux Fur Cushion Covers Set of 2",
-      "price": 369,
-      "mrp": 1199,
-      "discount_pct": 69.0,
-      "saving": 830,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HK8BS8S1?tag=lootkabhandar-21",
-      "image": "img/3924.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 3924,
-      "posted_at": "2026-12-11T15:37:24+05:30"
     },
     {
       "kind": "coupon",
