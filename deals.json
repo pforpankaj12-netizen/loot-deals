@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T15:20:12+05:30",
+  "updated_at": "2026-12-12T16:04:19+05:30",
   "deals": [
+    {
+      "title": "Ojas Bilona A2 Gir Cow Ghee, 500 ml",
+      "price": 599,
+      "mrp": 1900,
+      "discount_pct": 68.0,
+      "saving": 1301,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H9F34MBH?tag=lootkabhandar-21",
+      "image": "img/4007.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4007,
+      "posted_at": "2026-12-12T16:04:19+05:30"
+    },
     {
       "title": "Building Blocks Set of 100 Pcs Interlocking Colourful Toy",
       "price": 199,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 3949,
       "posted_at": "2026-12-11T20:28:46+05:30"
-    },
-    {
-      "title": "Man Matters Intimate Wash with Aloe Vera, Tea Tree for Men Anti Bacterial, Anti Itch, Anti Odour | Better Private Parts Hygiene| pH Balanced Intimate |120 ml",
-      "price": 247,
-      "mrp": 495,
-      "discount_pct": 50.0,
-      "saving": 248,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B088QMNBFH?tag=lootkabhandar-21",
-      "image": "img/3946.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3946,
-      "posted_at": "2026-12-11T20:05:21+05:30"
     },
     {
       "kind": "coupon",
