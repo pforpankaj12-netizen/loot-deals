@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T11:46:32+05:30",
+  "updated_at": "2026-12-12T11:52:36+05:30",
   "deals": [
+    {
+      "title": "PowerMax Fitness WalkPad-2",
+      "price": 9999,
+      "mrp": 29800,
+      "discount_pct": 66.0,
+      "saving": 19801,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FP8XT52S?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 3993,
+      "posted_at": "2026-12-12T11:52:36+05:30"
+    },
     {
       "title": "Grab this before it's gone!Safari Forge 34L Laptop Backpack Deal 🔥😍💥 Now only",
       "price": 1429,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3932,
       "posted_at": "2026-12-11T17:24:31+05:30"
-    },
-    {
-      "title": "Wolf-Garten 196-655-650 Grass Catcher, 20L Grass Catching Capacity, Compatible with Mower TT 350 S, Suitable for Grass Collection, Lawn Aesthetics, Easier Cleanup, FS-350, Dimensions: 5.7x8.8x15.7 cm",
-      "price": 95,
-      "mrp": 1950,
-      "discount_pct": 95.0,
-      "saving": 1855,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BYNRDY82?tag=lootkabhandar-21",
-      "image": "img/3931.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3931,
-      "posted_at": "2026-12-11T16:50:01+05:30"
     },
     {
       "kind": "coupon",
