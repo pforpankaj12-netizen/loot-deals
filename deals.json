@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T21:45:42+05:30",
+  "updated_at": "2026-12-12T22:31:13+05:30",
   "deals": [
+    {
+      "title": "Cotton Blend Sleeveless Frock for Girls",
+      "price": 59,
+      "mrp": 199,
+      "discount_pct": 70.0,
+      "saving": 140,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HLWD7PN1?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4042,
+      "posted_at": "2026-12-12T22:31:13+05:30"
+    },
     {
       "title": "Womens Baby Pink Cotton Blend Readymade Blouse",
       "price": 99,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4001,
       "posted_at": "2026-12-12T13:42:20+05:30"
-    },
-    {
-      "title": "Grab Fast (200 ml) : https://www.amazon.in/dp/B0H62G2T4X?tag=lootkabhandar-21Buy Max Qty | 100 ml",
-      "price": 137,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H62G2T4X?tag=lootkabhandar-21",
-      "image": "img/3998.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3998,
-      "posted_at": "2026-12-12T12:16:48+05:30"
     },
     {
       "kind": "coupon",
