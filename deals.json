@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T21:02:23+05:30",
+  "updated_at": "2026-12-12T21:08:48+05:30",
   "deals": [
+    {
+      "title": "Homica Kitchen Scissors with Sheath",
+      "price": 199,
+      "mrp": 900,
+      "discount_pct": 78.0,
+      "saving": 701,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H12H21PQ?tag=lootkabhandar-21",
+      "image": "img/4038.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 4038,
+      "posted_at": "2026-12-12T21:08:48+05:30"
+    },
     {
       "title": "New Balance Men 370 Lace-Up Sneakers",
       "price": 5939,
@@ -508,19 +521,6 @@
       "category": "Jewellery",
       "telegram_msg_id": 3995,
       "posted_at": "2026-12-12T12:08:13+05:30"
-    },
-    {
-      "title": "FACESCANADA High Cover Concealer - Caramel Crunch 03, 4ml | High Coverage Liquid Concealer | Blends Easily | Natural Finish | Covers Spots, Blemishes & Dark Circles | With Shea Butter & Vitamin E",
-      "price": 127,
-      "mrp": 199,
-      "discount_pct": 36.0,
-      "saving": 72,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BRCXN4SR?tag=lootkabhandar-21",
-      "image": "img/3994.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3994,
-      "posted_at": "2026-12-12T12:08:11+05:30"
     },
     {
       "kind": "coupon",
