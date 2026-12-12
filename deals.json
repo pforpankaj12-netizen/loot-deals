@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T14:09:00+05:30",
+  "updated_at": "2026-12-12T14:47:40+05:30",
   "deals": [
+    {
+      "title": "Bosch 503L, 4 Door Side-by-Side Refrigerator @68,865https://www.amazon.in/dp/B0H452DL2H?tag=lootkabhandar-21Apply + With SBI CC",
+      "price": 87990,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H452DL2H?tag=lootkabhandar-21",
+      "image": "img/4005.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4005,
+      "posted_at": "2026-12-12T14:47:40+05:30"
+    },
     {
       "title": "Philips Lumea 8000 Series IPL Hair Removal Device - Alternative to Laser Hair Removal, SenseIQ Technology and Lumea App, 2 Attachments for Body & Face, for Women & Men, BRI932/03",
       "price": 57446,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 3945,
       "posted_at": "2026-12-11T20:05:18+05:30"
-    },
-    {
-      "title": "Single Bed Comforter 220 GSM 150x220 CM, Mauve",
-      "price": 344,
-      "mrp": 1799,
-      "discount_pct": 81.0,
-      "saving": 1455,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HGRSP9MM?tag=lootkabhandar-21",
-      "image": "img/3943.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3943,
-      "posted_at": "2026-12-11T19:40:17+05:30"
     },
     {
       "kind": "coupon",
