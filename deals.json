@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T19:47:38+05:30",
+  "updated_at": "2026-12-12T20:04:53+05:30",
   "deals": [
+    {
+      "title": "Don't miss out on this awesome tech deal!boAt Stone 510 Portable Bluetooth Speaker Deal 🔥😍💥 Now only",
+      "price": 2399,
+      "mrp": 7990,
+      "discount_pct": 70.0,
+      "saving": 5591,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HGGK8VD9?tag=lootkabhandar-21",
+      "image": "img/4030.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4030,
+      "posted_at": "2026-12-12T20:04:53+05:30"
+    },
     {
       "title": "Halonix 25W LED Light Bulb | White (6500K)",
       "price": 199,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3988,
       "posted_at": "2026-12-12T11:27:04+05:30"
-    },
-    {
-      "title": "IFB 187L 5 Star Advanced Inverter Refrigerator • • Code at Checkout ➡ IFBSAVE1500",
-      "price": 14190,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GW2JYSDR?tag=lootkabhandar-21",
-      "image": "img/3982.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 3982,
-      "posted_at": "2026-12-12T10:55:42+05:30"
     },
     {
       "kind": "coupon",
