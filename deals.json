@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T22:31:13+05:30",
+  "updated_at": "2026-12-12T23:21:41+05:30",
   "deals": [
+    {
+      "title": "Multipurpose Kitchen Cleaner 500ml",
+      "price": 169,
+      "mrp": 299,
+      "discount_pct": 43.0,
+      "saving": 130,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HKLLPRH8?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Kitchen",
+      "telegram_msg_id": 4044,
+      "posted_at": "2026-12-12T23:21:41+05:30"
+    },
     {
       "title": "Cotton Blend Sleeveless Frock for Girls",
       "price": 59,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4002,
       "posted_at": "2026-12-12T13:42:22+05:30"
-    },
-    {
-      "title": "Don't miss out on this stylish find!GUESS Analogue Watch with Stainless Steel Strap 🔥💥 Now only",
-      "price": 10781,
-      "mrp": 20995,
-      "discount_pct": 49.0,
-      "saving": 10214,
-      "store": "Ajio",
-      "link": "https://ajiio.in/BR5b13H",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 4001,
-      "posted_at": "2026-12-12T13:42:20+05:30"
     },
     {
       "kind": "coupon",
