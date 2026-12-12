@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-12T09:20:24+05:30",
+ "updated_at": "2026-12-12T09:24:16+05:30",
  "shorts": [
   {
    "number": 241,
@@ -15,9 +15,9 @@
   },
   {
    "number": 240,
-   "title": null,
-   "top_deal": null,
-   "discount_pct": null,
+   "title": "Aaj Ke 5 Best Deals! ₹2999 Se Loot Shuru | 99.0% OFF Tak — Loot Ka Bhandara",
+   "top_deal": "Aaj Ke 5 Best Deals! ₹2999 Se Loot Shuru | 99.0% OFF Tak — Loot Ka Bhandara",
+   "discount_pct": 0.0,
    "price": null,
    "mrp": null,
    "video_id": "7SALfm8GB0E",
@@ -26,9 +26,9 @@
   },
   {
    "number": 239,
-   "title": null,
-   "top_deal": null,
-   "discount_pct": null,
+   "title": "Aaj Ke 5 Best Deals! ₹549 Se Loot Shuru | 89.0% OFF Tak — Loot Ka Bhandara",
+   "top_deal": "Aaj Ke 5 Best Deals! ₹549 Se Loot Shuru | 89.0% OFF Tak — Loot Ka Bhandara",
+   "discount_pct": 0.0,
    "price": null,
    "mrp": null,
    "video_id": "lt62w1yzpLc",
@@ -48,6 +48,16 @@
   }
  ],
  "reels": [
+  {
+   "product": "From Meesho to You: ₹309 Kurti",
+   "price_text": "",
+   "youtube_id": "16DTEZVvZy8",
+   "youtube_url": "https://www.youtube.com/shorts/16DTEZVvZy8",
+   "instagram_url": "",
+   "facebook_url": "",
+   "shop_url": "https://www.meesho.com/af_invite/24203536:instagram_stories:16664249?p_id=471341438&ext_id=7smhdq&utm_source=instagram_stories",
+   "date": "2026-12-12"
+  },
   {
    "product": "Could This ₹281 Aqua Night Suit Set Be Your Next Favourite?",
    "price_text": "",
@@ -76,16 +86,6 @@
    "instagram_url": "https://www.instagram.com/reel/DgxSSZIig8R/",
    "facebook_url": "https://www.facebook.com/reel/2986951965006938/",
    "shop_url": "https://www.meesho.com/af_invite/24203536:instagram_stories:16659552?p_id=421943954&ext_id=6z7q1e&utm_source=instagram_stories",
-   "date": "2026-12-10"
-  },
-  {
-   "product": "From Meesho to You: ₹574 Teddy Co-Ord Set",
-   "price_text": "",
-   "youtube_id": "iBIKUFc9AZI",
-   "youtube_url": "https://www.youtube.com/shorts/iBIKUFc9AZI",
-   "instagram_url": "https://www.instagram.com/reel/DgwNnCRgJPG/",
-   "facebook_url": "https://www.facebook.com/reel/1626530058801016/",
-   "shop_url": "https://www.meesho.com/s/p/7jc530",
    "date": "2026-12-10"
   }
  ]
