@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T21:08:48+05:30",
+  "updated_at": "2026-12-12T21:32:55+05:30",
   "deals": [
+    {
+      "title": "Rodent Repellent Tablets 24 Pcs",
+      "price": 249,
+      "mrp": 499,
+      "discount_pct": 50.0,
+      "saving": 250,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HVKM6F8F?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Electronics",
+      "telegram_msg_id": 4039,
+      "posted_at": "2026-12-12T21:32:55+05:30"
+    },
     {
       "title": "Homica Kitchen Scissors with Sheath",
       "price": 199,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3996,
       "posted_at": "2026-12-12T12:08:15+05:30"
-    },
-    {
-      "title": "Permanent Match Lighter Keychain | Reusable Metal Match Stick Fire Starter | Waterproof Survival Flint Lighter | Outdoor Camping Hiking Emergency Fire Ignition Tool with Key Ring For All Season",
-      "price": 599,
-      "mrp": 1699,
-      "discount_pct": 65.0,
-      "saving": 1100,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HKMRVJLJ?tag=lootkabhandar-21",
-      "image": "img/3995.jpg",
-      "category": "Jewellery",
-      "telegram_msg_id": 3995,
-      "posted_at": "2026-12-12T12:08:13+05:30"
     },
     {
       "kind": "coupon",
