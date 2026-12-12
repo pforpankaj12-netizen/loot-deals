@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-12T09:07:20+05:30",
+ "updated_at": "2026-12-12T09:20:24+05:30",
  "shorts": [
   {
    "number": 241,
@@ -15,9 +15,9 @@
   },
   {
    "number": 240,
-   "title": "Aaj Ke 5 Best Deals! ₹2999 Se Loot Shuru | 99.0% OFF Tak — Loot Ka Bhandara",
-   "top_deal": "Aaj Ke 5 Best Deals! ₹2999 Se Loot Shuru | 99.0% OFF Tak — Loot Ka Bhandara",
-   "discount_pct": 0.0,
+   "title": null,
+   "top_deal": null,
+   "discount_pct": null,
    "price": null,
    "mrp": null,
    "video_id": "7SALfm8GB0E",
@@ -26,9 +26,9 @@
   },
   {
    "number": 239,
-   "title": "Aaj Ke 5 Best Deals! ₹549 Se Loot Shuru | 89.0% OFF Tak — Loot Ka Bhandara",
-   "top_deal": "Aaj Ke 5 Best Deals! ₹549 Se Loot Shuru | 89.0% OFF Tak — Loot Ka Bhandara",
-   "discount_pct": 0.0,
+   "title": null,
+   "top_deal": null,
+   "discount_pct": null,
    "price": null,
    "mrp": null,
    "video_id": "lt62w1yzpLc",
