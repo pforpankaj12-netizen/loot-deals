@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T20:16:04+05:30",
+  "updated_at": "2026-12-12T21:02:23+05:30",
   "deals": [
+    {
+      "title": "New Balance Men 370 Lace-Up Sneakers",
+      "price": 5939,
+      "mrp": 10999,
+      "discount_pct": 40.0,
+      "saving": 5060,
+      "store": "Ajio",
+      "link": "https://ajiio.in/i3D6uxa",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4037,
+      "posted_at": "2026-12-12T21:02:23+05:30"
+    },
     {
       "title": "NIVEA Nourishing Body Milk 400ml",
       "price": 199,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3994,
       "posted_at": "2026-12-12T12:08:11+05:30"
-    },
-    {
-      "title": "PowerMax Fitness WalkPad-2",
-      "price": 9999,
-      "mrp": 29800,
-      "discount_pct": 66.0,
-      "saving": 19801,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FP8XT52S?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3993,
-      "posted_at": "2026-12-12T11:52:36+05:30"
     },
     {
       "kind": "coupon",
