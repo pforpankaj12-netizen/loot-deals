@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T21:39:38+05:30",
+  "updated_at": "2026-12-12T21:45:42+05:30",
   "deals": [
+    {
+      "title": "Womens Baby Pink Cotton Blend Readymade Blouse",
+      "price": 99,
+      "mrp": 499,
+      "discount_pct": 80.0,
+      "saving": 400,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HVKWR569?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4041,
+      "posted_at": "2026-12-12T21:45:42+05:30"
+    },
     {
       "title": "Livon Keratin Shampoo for Women & Men",
       "price": 278,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3998,
       "posted_at": "2026-12-12T12:16:48+05:30"
-    },
-    {
-      "title": "EVM EnSonic Over Ear Wireless Headphones | Bluetooth 5.3+EDR | 40mm Drivers | Deep Bass Sound | 40H Playtime | HD Mic | Foldable Design | AUX Support, Lightweight | 1 Year Warranty (EVM-WHF-01-Grey)",
-      "price": 679,
-      "mrp": 3999,
-      "discount_pct": 83.0,
-      "saving": 3320,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FYQJ7NLT?tag=lootkabhandar-21",
-      "image": "img/3997.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3997,
-      "posted_at": "2026-12-12T12:16:10+05:30"
     },
     {
       "kind": "coupon",
