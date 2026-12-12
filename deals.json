@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T13:42:27+05:30",
+  "updated_at": "2026-12-12T14:09:00+05:30",
   "deals": [
+    {
+      "title": "Philips Lumea 8000 Series IPL Hair Removal Device - Alternative to Laser Hair Removal, SenseIQ Technology and Lumea App, 2 Attachments for Body & Face, for Women & Men, BRI932/03",
+      "price": 57446,
+      "mrp": 109148,
+      "discount_pct": 47.0,
+      "saving": 51702,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FGB8SR2M?tag=lootkabhandar-21",
+      "image": "img/4004.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4004,
+      "posted_at": "2026-12-12T14:09:00+05:30"
+    },
     {
       "title": "Biotique Lip Gloss",
       "price": 149,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3943,
       "posted_at": "2026-12-11T19:40:17+05:30"
-    },
-    {
-      "title": "IRIS Aroma Reed Diffuser - 100ml | Zesty Lemongrass",
-      "price": 449,
-      "mrp": 999,
-      "discount_pct": 55.0,
-      "saving": 550,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FT3HQ8LK?tag=lootkabhandar-21",
-      "image": "img/3942.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3942,
-      "posted_at": "2026-12-11T19:06:14+05:30"
     },
     {
       "kind": "coupon",
