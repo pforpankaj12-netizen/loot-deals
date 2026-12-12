@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T11:52:36+05:30",
+  "updated_at": "2026-12-12T12:08:15+05:30",
   "deals": [
+    {
+      "title": "Amazon Brand - Symactive Heavy Resistance Band for Workout Set Exercise | Resistance Bands | Loop Bands | Toning Bands | for Home & Gym, Exercise & Stretching | for Men & Women",
+      "price": 314,
+      "mrp": 2499,
+      "discount_pct": 87.0,
+      "saving": 2185,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0D31QX19C?tag=lootkabhandar-21",
+      "image": "img/3996.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3996,
+      "posted_at": "2026-12-12T12:08:15+05:30"
+    },
+    {
+      "title": "Permanent Match Lighter Keychain | Reusable Metal Match Stick Fire Starter | Waterproof Survival Flint Lighter | Outdoor Camping Hiking Emergency Fire Ignition Tool with Key Ring For All Season",
+      "price": 599,
+      "mrp": 1699,
+      "discount_pct": 65.0,
+      "saving": 1100,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HKMRVJLJ?tag=lootkabhandar-21",
+      "image": "img/3995.jpg",
+      "category": "Jewellery",
+      "telegram_msg_id": 3995,
+      "posted_at": "2026-12-12T12:08:13+05:30"
+    },
+    {
+      "title": "FACESCANADA High Cover Concealer - Caramel Crunch 03, 4ml | High Coverage Liquid Concealer | Blends Easily | Natural Finish | Covers Spots, Blemishes & Dark Circles | With Shea Butter & Vitamin E",
+      "price": 127,
+      "mrp": 199,
+      "discount_pct": 36.0,
+      "saving": 72,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0BRCXN4SR?tag=lootkabhandar-21",
+      "image": "img/3994.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3994,
+      "posted_at": "2026-12-12T12:08:11+05:30"
+    },
     {
       "title": "PowerMax Fitness WalkPad-2",
       "price": 9999,
@@ -482,45 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 3936,
       "posted_at": "2026-12-11T18:17:05+05:30"
-    },
-    {
-      "title": "Salonpas Deep Pain Relieving Gel 2.75oz",
-      "price": 2999,
-      "mrp": 299900,
-      "discount_pct": 99.0,
-      "saving": 296901,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B00DIHY940?tag=lootkabhandar-21",
-      "image": "img/3935.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 3935,
-      "posted_at": "2026-12-11T18:04:24+05:30"
-    },
-    {
-      "title": "WROGN Men's 100% Cotton Jeans | Solid | Baggy Fit",
-      "price": 799,
-      "mrp": 2899,
-      "discount_pct": 72.0,
-      "saving": 2100,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GWLHHSD1?tag=lootkabhandar-21",
-      "image": "img/3934.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 3934,
-      "posted_at": "2026-12-11T18:04:07+05:30"
-    },
-    {
-      "title": "BeastLife Pro 100% Whey Protein Powder 2 Lbs",
-      "price": 2799,
-      "mrp": 5999,
-      "discount_pct": 53.0,
-      "saving": 3200,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0D83JBB4F?tag=lootkabhandar-21",
-      "image": "img/3932.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3932,
-      "posted_at": "2026-12-11T17:24:31+05:30"
     },
     {
       "kind": "coupon",
