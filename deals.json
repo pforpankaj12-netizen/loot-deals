@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T12:08:15+05:30",
+  "updated_at": "2026-12-12T12:16:48+05:30",
   "deals": [
+    {
+      "title": "Grab Fast (200 ml) : https://www.amazon.in/dp/B0H62G2T4X?tag=lootkabhandar-21Buy Max Qty | 100 ml",
+      "price": 137,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H62G2T4X?tag=lootkabhandar-21",
+      "image": "img/3998.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3998,
+      "posted_at": "2026-12-12T12:16:48+05:30"
+    },
+    {
+      "title": "EVM EnSonic Over Ear Wireless Headphones | Bluetooth 5.3+EDR | 40mm Drivers | Deep Bass Sound | 40H Playtime | HD Mic | Foldable Design | AUX Support, Lightweight | 1 Year Warranty (EVM-WHF-01-Grey)",
+      "price": 679,
+      "mrp": 3999,
+      "discount_pct": 83.0,
+      "saving": 3320,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FYQJ7NLT?tag=lootkabhandar-21",
+      "image": "img/3997.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 3997,
+      "posted_at": "2026-12-12T12:16:10+05:30"
+    },
     {
       "title": "Amazon Brand - Symactive Heavy Resistance Band for Workout Set Exercise | Resistance Bands | Loop Bands | Toning Bands | for Home & Gym, Exercise & Stretching | for Men & Women",
       "price": 314,
@@ -495,32 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 3939,
       "posted_at": "2026-12-11T18:34:24+05:30"
-    },
-    {
-      "title": "GO DESi Milk Peda - 150 grams | 66% Khoa",
-      "price": 137,
-      "mrp": 400,
-      "discount_pct": 66.0,
-      "saving": 263,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F3NHYBKV?tag=lootkabhandar-21",
-      "image": "img/3938.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3938,
-      "posted_at": "2026-12-11T18:33:47+05:30"
-    },
-    {
-      "title": "Noise New Launch ColorFit Pulse Air Smartwatch with BT Calling, 1.85\" TFT Display, Lightweight 45g Design, Heart Rate & Step Tracking, Multi-Sport Modes, Find My Phone, Water Resistant (Jet Black)",
-      "price": 1399,
-      "mrp": 4999,
-      "discount_pct": 72.0,
-      "saving": 3600,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H3BXLJ3T?tag=lootkabhandar-21",
-      "image": "img/3936.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3936,
-      "posted_at": "2026-12-11T18:17:05+05:30"
     },
     {
       "kind": "coupon",
