@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T19:41:57+05:30",
+  "updated_at": "2026-12-12T19:47:38+05:30",
   "deals": [
+    {
+      "title": "Halonix 25W LED Light Bulb | White (6500K)",
+      "price": 199,
+      "mrp": 425,
+      "discount_pct": 53.0,
+      "saving": 226,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GXVBTFJP?tag=lootkabhandar-21",
+      "image": "img/4029.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4029,
+      "posted_at": "2026-12-12T19:47:38+05:30"
+    },
     {
       "title": "L🔥🔥🔥LIFELONG 3 LTR WATER HEATER (GEYSER) @ 1500✅ ADD 2 QTYS IN CART👉🏻",
       "price": 1500,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 3982,
       "posted_at": "2026-12-12T10:55:42+05:30"
-    },
-    {
-      "title": "Microfiber Utility Cleaning Towels | 400 GSM | Pack of 4",
-      "price": 199,
-      "mrp": 999,
-      "discount_pct": 80.0,
-      "saving": 800,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H5HGH7Z4?tag=lootkabhandar-21",
-      "image": "img/3981.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3981,
-      "posted_at": "2026-12-12T10:42:23+05:30"
     },
     {
       "kind": "coupon",
