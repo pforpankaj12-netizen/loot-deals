@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T17:09:04+05:30",
+  "updated_at": "2026-12-12T17:20:49+05:30",
   "deals": [
+    {
+      "title": "Flipkart Loot: 2g Gold Coins & BarsKalamandir 24K 999 Fine Gold Lakshmiji Coin (2g) @ ₹26,864",
+      "price": 26864,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Flipkart",
+      "link": "https://fktr.in/083z2rk",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4013,
+      "posted_at": "2026-12-12T17:20:49+05:30"
+    },
     {
       "title": "Soft Velvet Electric Rechargeable hot Water Heating Bag/Hot Bottle Pouch Pad with Auto Cut for Pain Relief and Body Warming (Multi-Color)",
       "price": 199,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 3955,
       "posted_at": "2026-12-11T20:31:17+05:30"
-    },
-    {
-      "title": "Grab this stunning saree before it’s gone!Sangria Woven Design Art Silk Saree Deal 🔥😍💥 Now only",
-      "price": 726,
-      "mrp": null,
-      "discount_pct": 87.0,
-      "saving": null,
-      "store": "Myntra",
-      "link": "https://myntr.it/z91eadU",
-      "image": "img/3954.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 3954,
-      "posted_at": "2026-12-11T20:31:13+05:30"
     },
     {
       "kind": "coupon",
