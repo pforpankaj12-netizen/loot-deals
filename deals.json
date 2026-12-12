@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T19:29:17+05:30",
+  "updated_at": "2026-12-12T19:35:11+05:30",
   "deals": [
+    {
+      "title": "Super Angel 5-in-1 Laundry Pods (Pack of 16)",
+      "price": 99,
+      "mrp": 599,
+      "discount_pct": 83.0,
+      "saving": 500,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HV9PTQ3M?tag=lootkabhandar-21",
+      "image": "img/4026.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4026,
+      "posted_at": "2026-12-12T19:35:11+05:30"
+    },
     {
       "title": "Min. 2 Qnty | : Dabur Gulabari Shower Gel, 250 ml",
       "price": 89,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 3980,
       "posted_at": "2026-12-12T10:07:21+05:30"
-    },
-    {
-      "title": "Scotch-Brite Height Adjustable Handle Bathroom Tile Scrubber Brush- Cleans Tiles, Hard to Reach Corners, Floors Without Bending, Tough Stain Removal, 180° Rotating Triangular Head for Easy Cleaning",
-      "price": 299,
-      "mrp": 600,
-      "discount_pct": 50.0,
-      "saving": 301,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FT33QZN3?tag=lootkabhandar-21",
-      "image": "img/3979.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3979,
-      "posted_at": "2026-12-12T10:07:18+05:30"
     },
     {
       "kind": "coupon",
