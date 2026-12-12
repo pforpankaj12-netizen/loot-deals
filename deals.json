@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T21:32:55+05:30",
+  "updated_at": "2026-12-12T21:39:38+05:30",
   "deals": [
+    {
+      "title": "Livon Keratin Shampoo for Women & Men",
+      "price": 278,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HFKCYBQV?tag=lootkabhandar-21",
+      "image": "img/4040.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4040,
+      "posted_at": "2026-12-12T21:39:38+05:30"
+    },
     {
       "title": "Rodent Repellent Tablets 24 Pcs",
       "price": 249,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 3997,
       "posted_at": "2026-12-12T12:16:10+05:30"
-    },
-    {
-      "title": "Amazon Brand - Symactive Heavy Resistance Band for Workout Set Exercise | Resistance Bands | Loop Bands | Toning Bands | for Home & Gym, Exercise & Stretching | for Men & Women",
-      "price": 314,
-      "mrp": 2499,
-      "discount_pct": 87.0,
-      "saving": 2185,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0D31QX19C?tag=lootkabhandar-21",
-      "image": "img/3996.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3996,
-      "posted_at": "2026-12-12T12:08:15+05:30"
     },
     {
       "kind": "coupon",
