@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T18:44:43+05:30",
+  "updated_at": "2026-12-12T19:06:28+05:30",
   "deals": [
+    {
+      "title": "Ayumcure Himalayan Sea Buckthorn Juice 1000ml",
+      "price": 499,
+      "mrp": 1199,
+      "discount_pct": 58.0,
+      "saving": 700,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HNWH5F6T?tag=lootkabhandar-21",
+      "image": "img/4024.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4024,
+      "posted_at": "2026-12-12T19:06:28+05:30"
+    },
     {
       "title": "BENAVJI Garbage Bags Medium 90 Pcs I 30 Pcs",
       "price": 89,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3978,
       "posted_at": "2026-12-12T10:07:16+05:30"
-    },
-    {
-      "title": "WOW Cooking Oils Virgin Cold Pressed Sunflower Oil | 2 Ltr Bottle",
-      "price": 177,
-      "mrp": 998,
-      "discount_pct": 82.0,
-      "saving": 821,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/s?i=merchant-items&me=A2HJJJI02WHB6Q&rh=n%3A2454178031&ascsubtag=20261212cl2gf8fybvd4&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 3975,
-      "posted_at": "2026-12-12T09:56:18+05:30"
     },
     {
       "kind": "coupon",
