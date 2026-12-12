@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T19:35:11+05:30",
+  "updated_at": "2026-12-12T19:41:57+05:30",
   "deals": [
+    {
+      "title": "L🔥🔥🔥LIFELONG 3 LTR WATER HEATER (GEYSER) @ 1500✅ ADD 2 QTYS IN CART👉🏻",
+      "price": 1500,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Myntra",
+      "link": "https://myntr.it/O8z0Z2X",
+      "image": "img/4027.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4027,
+      "posted_at": "2026-12-12T19:41:57+05:30"
+    },
     {
       "title": "Super Angel 5-in-1 Laundry Pods (Pack of 16)",
       "price": 99,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3981,
       "posted_at": "2026-12-12T10:42:23+05:30"
-    },
-    {
-      "title": "HUION Kamvas Pro 19 (4K) Drawing Tablet with 18.4\" UHD IPS Touch Display | 16384 Pressure Levels | 150% sRGB | Anti-Glare Glass | USB-C Connectivity | Integrated Stand for Designers & Animators",
-      "price": 55726,
-      "mrp": 68999,
-      "discount_pct": 19.0,
-      "saving": 13273,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0D3FC16SY?tag=lootkabhandar-21",
-      "image": "img/3980.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3980,
-      "posted_at": "2026-12-12T10:07:21+05:30"
     },
     {
       "kind": "coupon",
