@@ -1,7 +1,18 @@
 {
  "version": 1,
- "updated_at": "2026-12-12T08:06:14+05:30",
+ "updated_at": "2026-12-12T08:36:56+05:30",
  "shorts": [
+  {
+   "number": 241,
+   "title": null,
+   "top_deal": null,
+   "discount_pct": null,
+   "price": null,
+   "mrp": null,
+   "video_id": "754MkHlCLMs",
+   "youtube_url": "https://www.youtube.com/shorts/754MkHlCLMs",
+   "posted_at": "2026-12-12T08:21:17.653077+05:30"
+  },
   {
    "number": 240,
    "title": "Aaj Ke 5 Best Deals! ₹2999 Se Loot Shuru | 99.0% OFF Tak — Loot Ka Bhandara",
@@ -34,17 +45,6 @@
    "video_id": "L6N1rycLq3o",
    "youtube_url": "https://www.youtube.com/shorts/L6N1rycLq3o",
    "posted_at": "2026-12-08T12:19:48.270930+05:30"
-  },
-  {
-   "number": 234,
-   "title": "Save 15,500 on Smart Glasses & 87% off Sliders!",
-   "top_deal": "Save 15",
-   "discount_pct": null,
-   "price": null,
-   "mrp": null,
-   "video_id": "xLNQV0r_a_w",
-   "youtube_url": "https://www.youtube.com/shorts/xLNQV0r_a_w",
-   "posted_at": "2026-12-08T10:52:01.012092+05:30"
   }
  ],
  "reels": [
