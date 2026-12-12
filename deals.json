@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T16:10:14+05:30",
+  "updated_at": "2026-12-12T17:09:04+05:30",
   "deals": [
+    {
+      "title": "Soft Velvet Electric Rechargeable hot Water Heating Bag/Hot Bottle Pouch Pad with Auto Cut for Pain Relief and Body Warming (Multi-Color)",
+      "price": 199,
+      "mrp": 600,
+      "discount_pct": 67.0,
+      "saving": 401,
+      "store": "Amazon",
+      "link": "https://amazon.in/clp/B0HQN6YPX3?lv=shuf&social_share=cm_sw_r_cso_cp_apan_dp_A6H1QZ46YAAK1CM6NJYZ&channelId=704&ascsubtag=20261212clt942l1y3r7&tag=lootkabhandar-21",
+      "image": "img/4012.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4012,
+      "posted_at": "2026-12-12T17:09:04+05:30"
+    },
     {
       "title": "Gala 132769 Laxmi Broom",
       "price": 104,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 3954,
       "posted_at": "2026-12-11T20:31:13+05:30"
-    },
-    {
-      "title": "Step up your sneaker game now!Puma Softride Frequence Sneakers Deal 🔥😍💥 Now only",
-      "price": 2659,
-      "mrp": 6999,
-      "discount_pct": 62.0,
-      "saving": 4340,
-      "store": "Myntra",
-      "link": "https://myntr.it/P3B6sH1",
-      "image": "img/3953.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 3953,
-      "posted_at": "2026-12-11T20:31:08+05:30"
     },
     {
       "kind": "coupon",
