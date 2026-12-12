@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T20:11:56+05:30",
+  "updated_at": "2026-12-12T20:16:04+05:30",
   "deals": [
+    {
+      "title": "NIVEA Nourishing Body Milk 400ml",
+      "price": 199,
+      "mrp": 499,
+      "discount_pct": 60.0,
+      "saving": 300,
+      "store": "Amazon",
+      "link": "https://amazon.in/b?node=1355016031&ascsubtag=20261212clnwh548tmyq&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4035,
+      "posted_at": "2026-12-12T20:16:04+05:30"
+    },
     {
       "title": "Invisible Holder Charger Cable, 240W USB C to Lightning Cable 1.5M/4.9FT Braided Fast Charging Cord, 90 degree Connector & 360° Adjustable Stand for iphone, Gaming, Home, Office, Black, 1 PACK",
       "price": 89,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3993,
       "posted_at": "2026-12-12T11:52:36+05:30"
-    },
-    {
-      "title": "Grab this before it's gone!Safari Forge 34L Laptop Backpack Deal 🔥😍💥 Now only",
-      "price": 1429,
-      "mrp": 4499,
-      "discount_pct": 68.0,
-      "saving": 3070,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B097B4J3WD?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Electronics",
-      "telegram_msg_id": 3992,
-      "posted_at": "2026-12-12T11:46:32+05:30"
     },
     {
       "kind": "coupon",
