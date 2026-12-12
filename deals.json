@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T19:06:28+05:30",
+  "updated_at": "2026-12-12T19:29:17+05:30",
   "deals": [
+    {
+      "title": "Min. 2 Qnty | : Dabur Gulabari Shower Gel, 250 ml",
+      "price": 89,
+      "mrp": null,
+      "discount_pct": 59.0,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CJLY8XS3?tag=lootkabhandar-21",
+      "image": "img/4025.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4025,
+      "posted_at": "2026-12-12T19:29:17+05:30"
+    },
     {
       "title": "Ayumcure Himalayan Sea Buckthorn Juice 1000ml",
       "price": 499,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3979,
       "posted_at": "2026-12-12T10:07:18+05:30"
-    },
-    {
-      "title": "Amazon Basics Resistance Band | Stretching & Pull Up Power Band | Supported Resistance 18.1–36.3 Kg | 1.25&#34; Wide | Suitable for Home & Gym Workouts | for Men & Women | Purple",
-      "price": 380,
-      "mrp": 1199,
-      "discount_pct": 68.0,
-      "saving": 819,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F3GFXMDK?tag=lootkabhandar-21",
-      "image": "img/3978.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3978,
-      "posted_at": "2026-12-12T10:07:16+05:30"
     },
     {
       "kind": "coupon",
