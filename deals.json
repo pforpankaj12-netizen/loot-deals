@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T11:36:57+05:30",
+  "updated_at": "2026-12-12T11:46:32+05:30",
   "deals": [
+    {
+      "title": "Grab this before it's gone!Safari Forge 34L Laptop Backpack Deal 🔥😍💥 Now only",
+      "price": 1429,
+      "mrp": 4499,
+      "discount_pct": 68.0,
+      "saving": 3070,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B097B4J3WD?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Electronics",
+      "telegram_msg_id": 3992,
+      "posted_at": "2026-12-12T11:46:32+05:30"
+    },
+    {
+      "title": "Pigeon Healthifry 5.4L Digital Air Fryer 1500W",
+      "price": 5649,
+      "mrp": 12995,
+      "discount_pct": 57.0,
+      "saving": 7346,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GS124R73?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 3991,
+      "posted_at": "2026-12-12T11:45:05+05:30"
+    },
+    {
+      "title": "Sherpa Micromink Blanket for Single Bed 400 GSM",
+      "price": 899,
+      "mrp": 2999,
+      "discount_pct": 70.0,
+      "saving": 2100,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HKDFVYQ5?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 3990,
+      "posted_at": "2026-12-12T11:44:35+05:30"
+    },
     {
       "title": "Wipro Northwest Venia 6A Bell Push (pack of 20)",
       "price": 497,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3931,
       "posted_at": "2026-12-11T16:50:01+05:30"
-    },
-    {
-      "title": "Milton Stainless Steel Water Bottle .https://www.amazon.in/dp/B07JQWP48X?tag=lootkabhandar-21",
-      "price": 398,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B07JQWP48X?tag=lootkabhandar-21",
-      "image": "img/3930.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3930,
-      "posted_at": "2026-12-11T16:44:42+05:30"
-    },
-    {
-      "title": "Upgrade your style with this amazing deal!Safari Forge 34L Laptop Backpack Deal 🔥😍💥 Now only",
-      "price": 1429,
-      "mrp": 4499,
-      "discount_pct": 68.0,
-      "saving": 3070,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B097B3HR97?tag=lootkabhandar-21",
-      "image": "img/3929.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3929,
-      "posted_at": "2026-12-11T16:32:23+05:30"
-    },
-    {
-      "title": "Adidas low-top sneaker in all-black colorway, shown from the side. Features a smooth upper with perforated stripe detail, lace-up front, padded collar, and the adidas wordmark on the midsole.",
-      "price": 2639,
-      "mrp": 6599,
-      "discount_pct": 60.0,
-      "saving": 3960,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B09VSY3BLC?tag=lootkabhandar-21",
-      "image": "img/3928.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3928,
-      "posted_at": "2026-12-11T16:03:04+05:30"
     },
     {
       "kind": "coupon",
