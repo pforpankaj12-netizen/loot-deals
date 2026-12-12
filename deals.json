@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T17:47:50+05:30",
+  "updated_at": "2026-12-12T17:54:02+05:30",
   "deals": [
+    {
+      "title": "Fort Collins Qube By Fort Collins Men's Windcheater Jacket @ 768 off : Men's Casual Trousers | (Pack of 1) @ 299",
+      "price": 299,
+      "mrp": 768,
+      "discount_pct": 57.0,
+      "saving": 469,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0BHYLWN19?tag=lootkabhandar-21",
+      "image": "img/4015.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4015,
+      "posted_at": "2026-12-12T17:54:02+05:30"
+    },
     {
       "title": "Parachute Advansed Protein Conditioner | with Coconut Milk & Rosemary | For Hairfall Defense | Paraben free | 170ml",
       "price": 169,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3960,
       "posted_at": "2026-12-11T22:42:54+05:30"
-    },
-    {
-      "title": "MIST N FOGG Women and Girls Camisole",
-      "price": 99,
-      "mrp": 399,
-      "discount_pct": 75.0,
-      "saving": 300,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GMWG5RS6?tag=lootkabhandar-21",
-      "image": "img/3958.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3958,
-      "posted_at": "2026-12-11T22:01:43+05:30"
     },
     {
       "kind": "coupon",
