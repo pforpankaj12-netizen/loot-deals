@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T23:48:54+05:30",
+  "updated_at": "2026-12-12T08:06:17+05:30",
   "deals": [
+    {
+      "title": "Milan Plastic Garbage Dustbin With Dome Lid 80 Litre Yellow",
+      "price": 740,
+      "mrp": 1920,
+      "discount_pct": 61.0,
+      "saving": 1180,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FRSTH35M?tag=lootkabhandar-21",
+      "image": "img/3966.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3966,
+      "posted_at": "2026-12-12T08:06:17+05:30"
+    },
+    {
+      "title": "Milan Plastic Garbage Waste Dustbin with Step-On Pedal 65 Ltr Blue",
+      "price": 970,
+      "mrp": 3110,
+      "discount_pct": 69.0,
+      "saving": 2140,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FRSXP8Q8?tag=lootkabhandar-21",
+      "image": "img/3965.jpg",
+      "category": "Other",
+      "telegram_msg_id": 3965,
+      "posted_at": "2026-12-12T08:06:07+05:30"
+    },
     {
       "title": "Don't miss out on this amazing deal!Skechers Shoes Deal 🔥😍💥 Now just",
       "price": 1980,
@@ -495,32 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 3913,
       "posted_at": "2026-12-11T12:40:27+05:30"
-    },
-    {
-      "title": "Rubans Gold Plated Kundan Wedding Choker Necklace Set with Earrings",
-      "price": 549,
-      "mrp": 4996,
-      "discount_pct": 89.0,
-      "saving": 4447,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FPG29LDM?tag=lootkabhandar-21",
-      "image": "img/3912.jpg",
-      "category": "Jewellery",
-      "telegram_msg_id": 3912,
-      "posted_at": "2026-12-11T12:01:52+05:30"
-    },
-    {
-      "title": "GOBOULT Dive+ with 1.85\" HD Display, Bluetooth Calling Smartwatch, 500 Nits Brightness, 7 Days Battery Life, 150+ Watch Faces, 100+ Sport Modes, IP68 Waterproof Smart Watch (ICY Blue)",
-      "price": 1020,
-      "mrp": 8499,
-      "discount_pct": 88.0,
-      "saving": 7479,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BMVVH1X9?tag=lootkabhandar-21",
-      "image": "img/3911.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3911,
-      "posted_at": "2026-12-11T12:01:50+05:30"
     },
     {
       "kind": "coupon",
