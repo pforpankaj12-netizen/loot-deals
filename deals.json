@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T18:11:05+05:30",
+  "updated_at": "2026-12-12T18:37:46+05:30",
   "deals": [
+    {
+      "title": "Gesto 4W Solar Wall Lights Waterproof IP65",
+      "price": 575,
+      "mrp": 1999,
+      "discount_pct": 71.0,
+      "saving": 1424,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GH83BYFC?tag=lootkabhandar-21",
+      "image": "img/4021.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4021,
+      "posted_at": "2026-12-12T18:37:46+05:30"
+    },
     {
       "title": "DOCTOR EXTRA SOFT Men's Classic Ultra Soft Sliders/Slippers with Cushion FootBed for Adult | Comfortable & Light Weight | Stylish & Anti-Skid | Waterproof & Everyday Flip Flops for Gents/Boys D-507",
       "price": 351,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3968,
       "posted_at": "2026-12-12T08:16:11+05:30"
-    },
-    {
-      "title": "Pspeaches Boys Cotton Full Sleeves Mandarin Collar Printed Kurta and Pyjamas 2 Piece Set|Ethnic Wear For Cute Baby Boys|Traditional & Festive Outfit",
-      "price": 674,
-      "mrp": 3499,
-      "discount_pct": 81.0,
-      "saving": 2825,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H3FH8MFD?tag=lootkabhandar-21",
-      "image": "img/3967.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 3967,
-      "posted_at": "2026-12-12T08:15:52+05:30"
     },
     {
       "kind": "coupon",
