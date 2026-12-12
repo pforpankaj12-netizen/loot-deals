@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T18:37:46+05:30",
+  "updated_at": "2026-12-12T18:44:43+05:30",
   "deals": [
+    {
+      "title": "BENAVJI Garbage Bags Medium 90 Pcs I 30 Pcs",
+      "price": 89,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0D1KRG6BY?tag=lootkabhandar-21",
+      "image": "img/4023.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4023,
+      "posted_at": "2026-12-12T18:44:43+05:30"
+    },
+    {
+      "title": "IFB 197L 5 Star Advanced Inverter Refrigerator at • • Code at Checkout : IFBSAVE1500",
+      "price": 13489,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GW2YHFCX?tag=lootkabhandar-21",
+      "image": "img/4022.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4022,
+      "posted_at": "2026-12-12T18:44:15+05:30"
+    },
     {
       "title": "Gesto 4W Solar Wall Lights Waterproof IP65",
       "price": 575,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3975,
       "posted_at": "2026-12-12T09:56:18+05:30"
-    },
-    {
-      "title": "Ant Globe 10 Wired Optical Mouse 1200 DPI",
-      "price": 99,
-      "mrp": 699,
-      "discount_pct": 86.0,
-      "saving": 600,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FCSGHXRN?tag=lootkabhandar-21",
-      "image": "img/3973.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 3973,
-      "posted_at": "2026-12-12T09:02:29+05:30"
-    },
-    {
-      "title": "STRIDERS Stitch 2 Wheel Scooter Multicolor for 3+ Years",
-      "price": 448,
-      "mrp": 2199,
-      "discount_pct": 80.0,
-      "saving": 1751,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GFLVVT9F?tag=lootkabhandar-21",
-      "image": "img/3968.jpg",
-      "category": "Other",
-      "telegram_msg_id": 3968,
-      "posted_at": "2026-12-12T08:16:11+05:30"
     },
     {
       "kind": "coupon",
