@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T14:47:40+05:30",
+  "updated_at": "2026-12-12T15:20:12+05:30",
   "deals": [
+    {
+      "title": "Building Blocks Set of 100 Pcs Interlocking Colourful Toy",
+      "price": 199,
+      "mrp": 995,
+      "discount_pct": 80.0,
+      "saving": 796,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HTJVV8CD?tag=lootkabhandar-21",
+      "image": "img/4006.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4006,
+      "posted_at": "2026-12-12T15:20:12+05:30"
+    },
     {
       "title": "Bosch 503L, 4 Door Side-by-Side Refrigerator @68,865https://www.amazon.in/dp/B0H452DL2H?tag=lootkabhandar-21Apply + With SBI CC",
       "price": 87990,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 3946,
       "posted_at": "2026-12-11T20:05:21+05:30"
-    },
-    {
-      "title": "Premium Wooden Masala Spoons Set of 12 | Handcrafted Natural Wood Spice Spoons with Heart & Leaf Engraving | Mini Kitchen Spoons for Salt, Sugar, Tea, Honey & Spices",
-      "price": 199,
-      "mrp": 699,
-      "discount_pct": 72.0,
-      "saving": 500,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HKG3G5KZ?tag=lootkabhandar-21",
-      "image": "img/3945.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 3945,
-      "posted_at": "2026-12-11T20:05:18+05:30"
     },
     {
       "kind": "coupon",
