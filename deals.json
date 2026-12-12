@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T23:21:41+05:30",
+  "updated_at": "2026-12-12T23:44:44+05:30",
   "deals": [
+    {
+      "title": "Dove Peptide Bond Strength Leave-in Crème Serum 52 ml",
+      "price": 140,
+      "mrp": 299,
+      "discount_pct": 53.0,
+      "saving": 159,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0F8W8W4PT?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4045,
+      "posted_at": "2026-12-12T23:44:44+05:30"
+    },
     {
       "title": "Multipurpose Kitchen Cleaner 500ml",
       "price": 169,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4003,
       "posted_at": "2026-12-12T13:42:27+05:30"
-    },
-    {
-      "title": "Grab this stylish travel essential now!ARISTOCRAT Men Striped Small Trolley Bag Deal 🔥😍💥 Now only",
-      "price": 1714,
-      "mrp": 8440,
-      "discount_pct": 80.0,
-      "saving": 6726,
-      "store": "Ajio",
-      "link": "https://ajiio.in/amru1N8",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4002,
-      "posted_at": "2026-12-12T13:42:22+05:30"
     },
     {
       "kind": "coupon",
