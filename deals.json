@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T19:16:57+05:30",
+  "updated_at": "2026-12-13T19:28:07+05:30",
   "deals": [
+    {
+      "title": "This deal won't last!PUMA Fashion Sneakers Deal 🔥😍💥 Grab yours for just",
+      "price": 3240,
+      "mrp": 7499,
+      "discount_pct": 57.0,
+      "saving": 4259,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H27HR7WK?tag=lootkabhandar-21",
+      "image": "img/4093.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4093,
+      "posted_at": "2026-12-13T19:28:07+05:30"
+    },
     {
       "title": "AGEasy Fully Automatic Digital BP Monitor",
       "price": 999,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4039,
       "posted_at": "2026-12-12T21:32:55+05:30"
-    },
-    {
-      "title": "Homica Kitchen Scissors with Sheath",
-      "price": 199,
-      "mrp": 900,
-      "discount_pct": 78.0,
-      "saving": 701,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H12H21PQ?tag=lootkabhandar-21",
-      "image": "img/4038.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4038,
-      "posted_at": "2026-12-12T21:08:48+05:30"
     },
     {
       "kind": "coupon",
