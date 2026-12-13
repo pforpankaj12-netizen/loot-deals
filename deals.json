@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T22:05:13+05:30",
+  "updated_at": "2026-12-13T22:16:26+05:30",
   "deals": [
+    {
+      "title": "Safari Forge 34L Laptop Backpack, 3 compartments, Raincover, Antitheft pocket, Trolley Sleeve, Organizer, Bottle holder, Front pocket, College bag, school bag, Formal backpack, Color- Black",
+      "price": 1429,
+      "mrp": 4499,
+      "discount_pct": 68.0,
+      "saving": 3070,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B097B3MCSN?tag=lootkabhandar-21",
+      "image": "img/4109.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4109,
+      "posted_at": "2026-12-13T22:16:26+05:30"
+    },
     {
       "title": "Pigeon Favourite 7 Piece Gift Set Non-Stick Coated Comes with Fry Pan, Kadhai, Lid, Sauce Pan, Spatula, Tadka Pan and a Tawa - Gas Stove Compatible (Red)",
       "price": 955,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4066,
       "posted_at": "2026-12-13T12:13:57+05:30"
-    },
-    {
-      "title": "Unibic Swaadesi Kaju Bakery Biscuits - No Maida, No Palm Oil I Bakery Biscuits I 225 gm",
-      "price": 96,
-      "mrp": 240,
-      "discount_pct": 60.0,
-      "saving": 144,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FBMBNF31?tag=lootkabhandar-21",
-      "image": "img/4065.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4065,
-      "posted_at": "2026-12-13T12:13:54+05:30"
     },
     {
       "kind": "coupon",
