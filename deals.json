@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T09:48:10+05:30",
+  "updated_at": "2026-12-13T10:13:18+05:30",
   "deals": [
+    {
+      "title": "YOHO Bubbles Women Ortho slippers | Soft comfortable and stylish flip flop slippers for Women in exciting colors |Lightweight | Anti Skid | Daily Use Chappal",
+      "price": 323,
+      "mrp": 699,
+      "discount_pct": 54.0,
+      "saving": 376,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09X5RN57S?tag=lootkabhandar-21",
+      "image": "img/4059.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4059,
+      "posted_at": "2026-12-13T10:13:18+05:30"
+    },
     {
       "title": "Refresh your entryway style!MISAN Shoe Cabinet Deal 🔥😍💥 Now only",
       "price": 25999,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 4008,
       "posted_at": "2026-12-12T16:09:43+05:30"
-    },
-    {
-      "title": "Ojas Bilona A2 Gir Cow Ghee, 500 ml",
-      "price": 599,
-      "mrp": 1900,
-      "discount_pct": 68.0,
-      "saving": 1301,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H9F34MBH?tag=lootkabhandar-21",
-      "image": "img/4007.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4007,
-      "posted_at": "2026-12-12T16:04:19+05:30"
     },
     {
       "kind": "coupon",
