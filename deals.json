@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T12:14:09+05:30",
+  "updated_at": "2026-12-13T12:39:23+05:30",
   "deals": [
+    {
+      "title": "Cargo for Men Cotton Cargo Pants",
+      "price": 628,
+      "mrp": 4999,
+      "discount_pct": 87.0,
+      "saving": 4371,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GV7LBGBF?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4068,
+      "posted_at": "2026-12-13T12:39:23+05:30"
+    },
     {
       "title": "SHIENZY Women Korean Style Night Suit | Round Neck Short Sleeve Cute Printed Cotton Blend Pajama Set for Girls & Women | Soft Nightwear, Loungewear, Sleepwear for Women | Full Pyjama Set | Co-ord Set",
       "price": 361,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4013,
       "posted_at": "2026-12-12T17:20:49+05:30"
-    },
-    {
-      "title": "Soft Velvet Electric Rechargeable hot Water Heating Bag/Hot Bottle Pouch Pad with Auto Cut for Pain Relief and Body Warming (Multi-Color)",
-      "price": 199,
-      "mrp": 600,
-      "discount_pct": 67.0,
-      "saving": 401,
-      "store": "Amazon",
-      "link": "https://amazon.in/clp/B0HQN6YPX3?lv=shuf&social_share=cm_sw_r_cso_cp_apan_dp_A6H1QZ46YAAK1CM6NJYZ&channelId=704&ascsubtag=20261212clt942l1y3r7&tag=lootkabhandar-21",
-      "image": "img/4012.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4012,
-      "posted_at": "2026-12-12T17:09:04+05:30"
     },
     {
       "kind": "coupon",
