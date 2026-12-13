@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T08:34:42+05:30",
+  "updated_at": "2026-12-13T09:48:10+05:30",
   "deals": [
+    {
+      "title": "Refresh your entryway style!MISAN Shoe Cabinet Deal 🔥😍💥 Now only",
+      "price": 25999,
+      "mrp": 45999,
+      "discount_pct": 43.0,
+      "saving": 20000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HRS748D8?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4057,
+      "posted_at": "2026-12-13T09:48:10+05:30"
+    },
     {
       "title": "Wipro Elato CAF 201 Digital Air Fryer | 1200W | 4.2L",
       "price": 3870,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4007,
       "posted_at": "2026-12-12T16:04:19+05:30"
-    },
-    {
-      "title": "Building Blocks Set of 100 Pcs Interlocking Colourful Toy",
-      "price": 199,
-      "mrp": 995,
-      "discount_pct": 80.0,
-      "saving": 796,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HTJVV8CD?tag=lootkabhandar-21",
-      "image": "img/4006.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4006,
-      "posted_at": "2026-12-12T15:20:12+05:30"
     },
     {
       "kind": "coupon",
