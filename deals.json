@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T19:51:02+05:30",
+  "updated_at": "2026-12-13T20:17:03+05:30",
   "deals": [
+    {
+      "title": "Cockatoo-Kids Buzzy Ride Chota Bheem Licensed Baby Car, Panda Cycle for Baby, Swing Car for Kids with Smooth & Silent Ride, PU Wheels, Comfortable Seat, Ideal for Toddlers 1-3 Years, Red",
+      "price": 599,
+      "mrp": 2999,
+      "discount_pct": 80.0,
+      "saving": 2400,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FCG4R92M?tag=lootkabhandar-21",
+      "image": "img/4104.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4104,
+      "posted_at": "2026-12-13T20:17:03+05:30"
+    },
+    {
+      "title": "WIN 11 Professional (PRO) Lifetime Digital License, 1 PC Activation Key, 32/64-Bit Compatible, Instant Email Delivery, Unlimited Reinstallations [OS Key Card]",
+      "price": 142,
+      "mrp": 999,
+      "discount_pct": 86.0,
+      "saving": 857,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GR1RX87N?tag=lootkabhandar-21",
+      "image": "img/4103.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4103,
+      "posted_at": "2026-12-13T20:17:00+05:30"
+    },
+    {
+      "title": "MINUTIAE Solitare Diamond Dangling Clip On Austrian Zirconium Earring For Women And Girls",
+      "price": 199,
+      "mrp": 1999,
+      "discount_pct": 90.0,
+      "saving": 1800,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B08JJ8XKPP?tag=lootkabhandar-21",
+      "image": "img/4102.jpg",
+      "category": "Jewellery",
+      "telegram_msg_id": 4102,
+      "posted_at": "2026-12-13T20:16:57+05:30"
+    },
     {
       "title": "Panasonic Dura Saver 9W LED Bulb (Pack of 2)",
       "price": 104,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4054,
       "posted_at": "2026-12-13T08:34:42+05:30"
-    },
-    {
-      "title": "boAt Airdopes 300, Cinematic Spatial Audio, 50HRS Battery, 4Mic AI ENx, Fast Charge, App Support, Low Latency, IPX4, v5.3 Bluetooth Earbuds, TWS Ear Buds Wireless Earphones with mic (Chrome White)",
-      "price": 850,
-      "mrp": 6490,
-      "discount_pct": 87.0,
-      "saving": 5640,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0D3DK779N?tag=lootkabhandar-21",
-      "image": "img/4052.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4052,
-      "posted_at": "2026-12-13T08:12:41+05:30"
-    },
-    {
-      "title": "Burg Wächter Electronic Locker",
-      "price": 2090,
-      "mrp": 25999,
-      "discount_pct": 92.0,
-      "saving": 23909,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B00J95WM6C?tag=lootkabhandar-21",
-      "image": "img/4048.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4048,
-      "posted_at": "2026-12-13T08:06:14+05:30"
-    },
-    {
-      "title": "Dove Peptide Bond Strength Leave-in Crème Serum 52 ml",
-      "price": 140,
-      "mrp": 299,
-      "discount_pct": 53.0,
-      "saving": 159,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0F8W8W4PT?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4045,
-      "posted_at": "2026-12-12T23:44:44+05:30"
     },
     {
       "kind": "coupon",
