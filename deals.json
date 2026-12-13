@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T17:49:56+05:30",
+  "updated_at": "2026-12-13T18:16:15+05:30",
   "deals": [
+    {
+      "title": "Gap Women Flared Fit High Rise Mid Washed Jeans",
+      "price": 787,
+      "mrp": 2999,
+      "discount_pct": 74.0,
+      "saving": 2212,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F6YP9LL6?tag=lootkabhandar-21",
+      "image": "img/4089.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4089,
+      "posted_at": "2026-12-13T18:16:15+05:30"
+    },
+    {
+      "title": "Lavie Women's Small Bifold Purse | Ladies 2 Fold Wallet",
+      "price": 278,
+      "mrp": 1599,
+      "discount_pct": 83.0,
+      "saving": 1321,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09P42TZ61?tag=lootkabhandar-21",
+      "image": "img/4088.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4088,
+      "posted_at": "2026-12-13T18:16:12+05:30"
+    },
+    {
+      "title": "Dehaat Honest Farms Pesticide Free Unpolished Kabuli Chana, 500 Gram",
+      "price": 89,
+      "mrp": 155,
+      "discount_pct": 43.0,
+      "saving": 66,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0BX4284KB?tag=lootkabhandar-21",
+      "image": "img/4087.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4087,
+      "posted_at": "2026-12-13T18:16:10+05:30"
+    },
     {
       "title": "Hair Oil Applicator Comb with Scalp Dispenser",
       "price": 199,
@@ -482,45 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 4034,
       "posted_at": "2026-12-12T20:11:56+05:30"
-    },
-    {
-      "title": "Ant Esports Crystal Spectra Computer Case/Gaming Cabinet - Black & White | Pre-Installed 5 ARGB Infinity Mirror PWM Fans",
-      "price": 3944,
-      "mrp": 10900,
-      "discount_pct": 64.0,
-      "saving": 6956,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FKZ6VMZN?tag=lootkabhandar-21",
-      "image": "img/4033.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4033,
-      "posted_at": "2026-12-12T20:11:54+05:30"
-    },
-    {
-      "title": "XYXX Sculpt Shapewear Vest for Men | Comfortable & Stretchable Body Shaper for Man | 4 Point Posture Supporting Tummy Tucker, Compression Vest for Men",
-      "price": 499,
-      "mrp": 1199,
-      "discount_pct": 58.0,
-      "saving": 700,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H99R7RBL?tag=lootkabhandar-21",
-      "image": "img/4032.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4032,
-      "posted_at": "2026-12-12T20:11:51+05:30"
-    },
-    {
-      "title": "XYXX Ultra-Breathable Solid Cotton Chambray Pyjamas For Men",
-      "price": 499,
-      "mrp": 1199,
-      "discount_pct": 58.0,
-      "saving": 700,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GY4W4BM5?tag=lootkabhandar-21",
-      "image": "img/4031.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4031,
-      "posted_at": "2026-12-12T20:11:48+05:30"
     },
     {
       "kind": "coupon",
