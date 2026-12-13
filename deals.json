@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T20:30:10+05:30",
+  "updated_at": "2026-12-13T21:24:49+05:30",
   "deals": [
+    {
+      "title": "Zista Microfiber Cleaning Cloth Roll 20PCS",
+      "price": 149,
+      "mrp": 999,
+      "discount_pct": 85.0,
+      "saving": 850,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HVFQYQZQ?tag=lootkabhandar-21",
+      "image": "img/4106.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4106,
+      "posted_at": "2026-12-13T21:24:49+05:30"
+    },
     {
       "title": "Kuber Industries Pack of 2 Cotton Towels",
       "price": 156,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4059,
       "posted_at": "2026-12-13T10:13:18+05:30"
-    },
-    {
-      "title": "Refresh your entryway style!MISAN Shoe Cabinet Deal 🔥😍💥 Now only",
-      "price": 25999,
-      "mrp": 45999,
-      "discount_pct": 43.0,
-      "saving": 20000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HRS748D8?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4057,
-      "posted_at": "2026-12-13T09:48:10+05:30"
     },
     {
       "kind": "coupon",
