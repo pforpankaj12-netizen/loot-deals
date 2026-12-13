@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T16:07:29+05:30",
+  "updated_at": "2026-12-13T16:13:17+05:30",
   "deals": [
+    {
+      "title": "FOKRIM Gold and White Geometric Wallpaper for Walls Sticker 45.5x300.5cm (14-SQFT) Peel and Stick✅Deal Price ❌MRP",
+      "price": 176,
+      "mrp": 599,
+      "discount_pct": 70.6,
+      "saving": 423,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0BLN569CJ?tag=lootkabhandar-21",
+      "image": "img/4081.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4081,
+      "posted_at": "2026-12-13T16:13:17+05:30"
+    },
     {
       "title": "Grab this before it's gone!Adidas Women Water-Resistant Analogue Watch Deal 🔥😍💥 Now just",
       "price": 6017,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 4025,
       "posted_at": "2026-12-12T19:29:17+05:30"
-    },
-    {
-      "title": "Ayumcure Himalayan Sea Buckthorn Juice 1000ml",
-      "price": 499,
-      "mrp": 1199,
-      "discount_pct": 58.0,
-      "saving": 700,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HNWH5F6T?tag=lootkabhandar-21",
-      "image": "img/4024.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4024,
-      "posted_at": "2026-12-12T19:06:28+05:30"
     },
     {
       "kind": "coupon",
