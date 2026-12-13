@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T14:34:53+05:30",
+  "updated_at": "2026-12-13T14:51:41+05:30",
   "deals": [
+    {
+      "title": "WROGN Men's Anti-slip Sliders",
+      "price": 415,
+      "mrp": 1299,
+      "discount_pct": 68.0,
+      "saving": 884,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GV4NV4XZ?tag=lootkabhandar-21",
+      "image": "img/4078.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4078,
+      "posted_at": "2026-12-13T14:51:41+05:30"
+    },
     {
       "title": "Safari Omega Spacious 5 Compartment Laptop Backpack",
       "price": 446,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4022,
       "posted_at": "2026-12-12T18:44:15+05:30"
-    },
-    {
-      "title": "Gesto 4W Solar Wall Lights Waterproof IP65",
-      "price": 575,
-      "mrp": 1999,
-      "discount_pct": 71.0,
-      "saving": 1424,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GH83BYFC?tag=lootkabhandar-21",
-      "image": "img/4021.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4021,
-      "posted_at": "2026-12-12T18:37:46+05:30"
     },
     {
       "kind": "coupon",
