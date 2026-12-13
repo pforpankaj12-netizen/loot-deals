@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T14:51:41+05:30",
+  "updated_at": "2026-12-13T15:34:58+05:30",
   "deals": [
+    {
+      "title": "Bosch 503L, 4 Door Side-by-Side Refrigerator",
+      "price": 68865,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H452DL2H?tag=lootkabhandar-21",
+      "image": "img/4079.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4079,
+      "posted_at": "2026-12-13T15:34:58+05:30"
+    },
     {
       "title": "WROGN Men's Anti-slip Sliders",
       "price": 415,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4023,
       "posted_at": "2026-12-12T18:44:43+05:30"
-    },
-    {
-      "title": "IFB 197L 5 Star Advanced Inverter Refrigerator at • • Code at Checkout : IFBSAVE1500",
-      "price": 13489,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GW2YHFCX?tag=lootkabhandar-21",
-      "image": "img/4022.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4022,
-      "posted_at": "2026-12-12T18:44:15+05:30"
     },
     {
       "kind": "coupon",
