@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T17:28:18+05:30",
+  "updated_at": "2026-12-13T17:49:56+05:30",
   "deals": [
+    {
+      "title": "Hair Oil Applicator Comb with Scalp Dispenser",
+      "price": 199,
+      "mrp": 1299,
+      "discount_pct": 85.0,
+      "saving": 1100,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HMLZ8KYC?tag=lootkabhandar-21",
+      "image": "img/4086.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4086,
+      "posted_at": "2026-12-13T17:49:56+05:30"
+    },
     {
       "title": "Scrub Pad Sponge Dishwashing Cloth Set - Pack of 5",
       "price": 99,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4031,
       "posted_at": "2026-12-12T20:11:48+05:30"
-    },
-    {
-      "title": "Don't miss out on this awesome tech deal!boAt Stone 510 Portable Bluetooth Speaker Deal 🔥😍💥 Now only",
-      "price": 2399,
-      "mrp": 7990,
-      "discount_pct": 70.0,
-      "saving": 5591,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HGGK8VD9?tag=lootkabhandar-21",
-      "image": "img/4030.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4030,
-      "posted_at": "2026-12-12T20:04:53+05:30"
     },
     {
       "kind": "coupon",
