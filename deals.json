@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T16:13:17+05:30",
+  "updated_at": "2026-12-13T16:15:33+05:30",
   "deals": [
+    {
+      "title": "amazon basics Mobile Holder for Bikes | Anti-Shaking Design | 360° Rotation | Secure Fit for 6–9 cm Phones | GPS & Navigation Mount",
+      "price": 284,
+      "mrp": 1199,
+      "discount_pct": 76.0,
+      "saving": 915,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DYJJMLQM?tag=lootkabhandar-21",
+      "image": "img/4083.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4083,
+      "posted_at": "2026-12-13T16:15:33+05:30"
+    },
+    {
+      "title": "ANT Master Case T70 Keyboard Case for Samsung Galaxy Tab S10 Lite, 10.9 Inch (Black), Detachable Bluetooth Keyboard, 7-Color Backlit Keys, 420mAh Battery, Type-C Charging, Protective Folding Stand",
+      "price": 999,
+      "mrp": 4799,
+      "discount_pct": 79.0,
+      "saving": 3800,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HHNFC91X?tag=lootkabhandar-21",
+      "image": "img/4082.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4082,
+      "posted_at": "2026-12-13T16:15:31+05:30"
+    },
     {
       "title": "FOKRIM Gold and White Geometric Wallpaper for Walls Sticker 45.5x300.5cm (14-SQFT) Peel and Stick✅Deal Price ❌MRP",
       "price": 176,
@@ -495,32 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4027,
       "posted_at": "2026-12-12T19:41:57+05:30"
-    },
-    {
-      "title": "Super Angel 5-in-1 Laundry Pods (Pack of 16)",
-      "price": 99,
-      "mrp": 599,
-      "discount_pct": 83.0,
-      "saving": 500,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HV9PTQ3M?tag=lootkabhandar-21",
-      "image": "img/4026.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4026,
-      "posted_at": "2026-12-12T19:35:11+05:30"
-    },
-    {
-      "title": "Min. 2 Qnty | : Dabur Gulabari Shower Gel, 250 ml",
-      "price": 89,
-      "mrp": null,
-      "discount_pct": 59.0,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CJLY8XS3?tag=lootkabhandar-21",
-      "image": "img/4025.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4025,
-      "posted_at": "2026-12-12T19:29:17+05:30"
     },
     {
       "kind": "coupon",
