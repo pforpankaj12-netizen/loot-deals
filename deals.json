@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T10:13:18+05:30",
+  "updated_at": "2026-12-13T12:02:05+05:30",
   "deals": [
+    {
+      "title": "Pandhal Mattanchere Spice Matured Plum Cake",
+      "price": 149,
+      "mrp": 250,
+      "discount_pct": 40.0,
+      "saving": 101,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B09PBXKTS4?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4064,
+      "posted_at": "2026-12-13T12:02:05+05:30"
+    },
     {
       "title": "YOHO Bubbles Women Ortho slippers | Soft comfortable and stylish flip flop slippers for Women in exciting colors |Lightweight | Anti Skid | Daily Use Chappal",
       "price": 323,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4009,
       "posted_at": "2026-12-12T16:09:45+05:30"
-    },
-    {
-      "title": "Amazon Brand - Presto! Premium Perfume Garbage Bags on Roll with Tie String | Medium | 19x22 Inch | 120 Count | 30 X 4 Packs | Black",
-      "price": 178,
-      "mrp": 800,
-      "discount_pct": 78.0,
-      "saving": 622,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GNRZR3R1?tag=lootkabhandar-21",
-      "image": "img/4008.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4008,
-      "posted_at": "2026-12-12T16:09:43+05:30"
     },
     {
       "kind": "coupon",
