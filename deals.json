@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T13:02:58+05:30",
+  "updated_at": "2026-12-13T13:25:36+05:30",
   "deals": [
+    {
+      "title": "Safari Omega Pro Laptop Backpack With Raincover, 3 Compartments, Bottle Holder, Organizer, Unisex Bag For Boys & Girls, School/College/Office/Travel Bag, Color- Black, 35L",
+      "price": 547,
+      "mrp": 3775,
+      "discount_pct": 86.0,
+      "saving": 3228,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B097JM3NX5?tag=lootkabhandar-21",
+      "image": "img/4072.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4072,
+      "posted_at": "2026-12-13T13:25:36+05:30"
+    },
     {
       "title": "Smart And Handsome Men Bright Charge Face Wash",
       "price": 117,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4016,
       "posted_at": "2026-12-12T18:10:57+05:30"
-    },
-    {
-      "title": "Fort Collins Qube By Fort Collins Men's Windcheater Jacket @ 768 off : Men's Casual Trousers | (Pack of 1) @ 299",
-      "price": 299,
-      "mrp": 768,
-      "discount_pct": 57.0,
-      "saving": 469,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BHYLWN19?tag=lootkabhandar-21",
-      "image": "img/4015.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4015,
-      "posted_at": "2026-12-12T17:54:02+05:30"
     },
     {
       "kind": "coupon",
