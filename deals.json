@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T22:16:26+05:30",
+  "updated_at": "2026-12-13T22:32:38+05:30",
   "deals": [
+    {
+      "title": "BSB HOME Premium Super Soft Cloudy Printed Mink Blanket",
+      "price": 629,
+      "mrp": 1999,
+      "discount_pct": 68.0,
+      "saving": 1370,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FPBJGRZW?tag=lootkabhandar-21",
+      "image": "img/4110.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4110,
+      "posted_at": "2026-12-13T22:32:38+05:30"
+    },
     {
       "title": "Safari Forge 34L Laptop Backpack, 3 compartments, Raincover, Antitheft pocket, Trolley Sleeve, Organizer, Bottle holder, Front pocket, College bag, school bag, Formal backpack, Color- Black",
       "price": 1429,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4067,
       "posted_at": "2026-12-13T12:14:09+05:30"
-    },
-    {
-      "title": "Storio 2.4GHz 4x4 Gesture Sensor RC Smoke Stunt Car | Hand Gesture Control Double Sided 360° Spinning Drift Car with Spray Mist, Lights & Music | High Speed Off Road Remote Control Toy for Boys",
-      "price": 1079,
-      "mrp": 4299,
-      "discount_pct": 75.0,
-      "saving": 3220,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GG4QQSV9?tag=lootkabhandar-21",
-      "image": "img/4066.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4066,
-      "posted_at": "2026-12-13T12:13:57+05:30"
     },
     {
       "kind": "coupon",
