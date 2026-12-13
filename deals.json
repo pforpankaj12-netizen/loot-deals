@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T21:24:49+05:30",
+  "updated_at": "2026-12-13T21:59:23+05:30",
   "deals": [
+    {
+      "title": "Everlast Natural Rubber Resistance Tube, Green",
+      "price": 89,
+      "mrp": 899,
+      "discount_pct": 90.0,
+      "saving": 810,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B09YZX5DZ4?tag=lootkabhandar-21",
+      "image": "img/4107.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4107,
+      "posted_at": "2026-12-13T21:59:23+05:30"
+    },
     {
       "title": "Zista Microfiber Cleaning Cloth Roll 20PCS",
       "price": 149,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4064,
       "posted_at": "2026-12-13T12:02:05+05:30"
-    },
-    {
-      "title": "YOHO Bubbles Women Ortho slippers | Soft comfortable and stylish flip flop slippers for Women in exciting colors |Lightweight | Anti Skid | Daily Use Chappal",
-      "price": 323,
-      "mrp": 699,
-      "discount_pct": 54.0,
-      "saving": 376,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B09X5RN57S?tag=lootkabhandar-21",
-      "image": "img/4059.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4059,
-      "posted_at": "2026-12-13T10:13:18+05:30"
     },
     {
       "kind": "coupon",
