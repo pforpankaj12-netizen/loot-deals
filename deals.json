@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T14:14:51+05:30",
+  "updated_at": "2026-12-13T14:34:53+05:30",
   "deals": [
+    {
+      "title": "Safari Omega Spacious 5 Compartment Laptop Backpack",
+      "price": 446,
+      "mrp": 1999,
+      "discount_pct": 78.0,
+      "saving": 1553,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B097LC1DJ6?tag=lootkabhandar-21",
+      "image": "img/4077.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4077,
+      "posted_at": "2026-12-13T14:34:53+05:30"
+    },
+    {
+      "title": "Saffola Honey Active, 1kg, Made with Forest Honey, Pure Honey, No sugar adulteration, Natural Immunity booster",
+      "price": 181,
+      "mrp": 499,
+      "discount_pct": 64.0,
+      "saving": 318,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B08B44K4YS?tag=lootkabhandar-21",
+      "image": "img/4076.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4076,
+      "posted_at": "2026-12-13T14:34:46+05:30"
+    },
     {
       "title": "Boldfit winter jacket for men Full Sleeve jacket man hooded jackets for winter wear Standard Length bomber jackets for monsoon puffer jacket for man",
       "price": 1038,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4021,
       "posted_at": "2026-12-12T18:37:46+05:30"
-    },
-    {
-      "title": "DOCTOR EXTRA SOFT Men's Classic Ultra Soft Sliders/Slippers with Cushion FootBed for Adult | Comfortable & Light Weight | Stylish & Anti-Skid | Waterproof & Everyday Flip Flops for Gents/Boys D-507",
-      "price": 351,
-      "mrp": 2799,
-      "discount_pct": 87.0,
-      "saving": 2448,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0D133D429?tag=lootkabhandar-21",
-      "image": "img/4020.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4020,
-      "posted_at": "2026-12-12T18:11:05+05:30"
-    },
-    {
-      "title": "FRONTECH MS-0105 Wired Gaming Mouse | 7200 DPI | 6 Programmable Buttons | 7-Color RGB Gaming Mouse Rainbow Lighting | Ergonomic Gaming Mouse | White & Blue | USB Interface | 1.5m Braided Cable",
-      "price": 316,
-      "mrp": 1350,
-      "discount_pct": 77.0,
-      "saving": 1034,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FC2X9PPB?tag=lootkabhandar-21",
-      "image": "img/4019.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4019,
-      "posted_at": "2026-12-12T18:11:03+05:30"
     },
     {
       "kind": "coupon",
