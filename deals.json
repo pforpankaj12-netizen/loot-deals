@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T19:39:34+05:30",
+  "updated_at": "2026-12-13T19:45:18+05:30",
   "deals": [
+    {
+      "title": "Aqueria 875ml Saver Pack Serum Infused Brightening Body Wash 875ml | Removes Body Acne, Tan & Uneven Skin Tone | With Salicylic Acid, Lactic Acid, Alpha Arbutin & Hyaluronic Acid | Exfoliates Dead Skin, Brightens & Hydrates | 3-in-1 Cleanse, Exfoliate & Hydrate | Smooth, Glowing Skin | All Skin Types | Super saver Jumbo pack | lasts upto 100 washes | Shower Gel For Men & Women",
+      "price": 22,
+      "mrp": 199,
+      "discount_pct": 88.6,
+      "saving": 176,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HJ1RFP76?tag=lootkabhandar-21",
+      "image": "img/4100.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4100,
+      "posted_at": "2026-12-13T19:45:18+05:30"
+    },
     {
       "title": "Don't miss out on this amazing deal!GAP Skinny Fit Sports Leggings Deal 🔥😍💥 Now only",
       "price": 700,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 4044,
       "posted_at": "2026-12-12T23:21:41+05:30"
-    },
-    {
-      "title": "Cotton Blend Sleeveless Frock for Girls",
-      "price": 59,
-      "mrp": 199,
-      "discount_pct": 70.0,
-      "saving": 140,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HLWD7PN1?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4042,
-      "posted_at": "2026-12-12T22:31:13+05:30"
     },
     {
       "kind": "coupon",
