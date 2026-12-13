@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T18:21:49+05:30",
+  "updated_at": "2026-12-13T18:49:19+05:30",
   "deals": [
+    {
+      "title": "Vyora Storage Box Organiser with Zip, 22L",
+      "price": 474,
+      "mrp": 2499,
+      "discount_pct": 81.0,
+      "saving": 2025,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HJWTX6C4?tag=lootkabhandar-21",
+      "image": "img/4091.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4091,
+      "posted_at": "2026-12-13T18:49:19+05:30"
+    },
     {
       "title": "Hair Colour Comb Stick for Men & Women, 20g",
       "price": 129,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4037,
       "posted_at": "2026-12-12T21:02:23+05:30"
-    },
-    {
-      "title": "NIVEA Nourishing Body Milk 400ml",
-      "price": 199,
-      "mrp": 499,
-      "discount_pct": 60.0,
-      "saving": 300,
-      "store": "Amazon",
-      "link": "https://amazon.in/b?node=1355016031&ascsubtag=20261212clnwh548tmyq&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4035,
-      "posted_at": "2026-12-12T20:16:04+05:30"
     },
     {
       "kind": "coupon",
