@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T15:34:58+05:30",
+  "updated_at": "2026-12-13T16:07:29+05:30",
   "deals": [
+    {
+      "title": "Grab this before it's gone!Adidas Women Water-Resistant Analogue Watch Deal 🔥😍💥 Now just",
+      "price": 6017,
+      "mrp": 14995,
+      "discount_pct": 60.0,
+      "saving": 8978,
+      "store": "Ajio",
+      "link": "https://ajiio.in/PNoy0ow",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4080,
+      "posted_at": "2026-12-13T16:07:29+05:30"
+    },
     {
       "title": "Bosch 503L, 4 Door Side-by-Side Refrigerator",
       "price": 68865,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4024,
       "posted_at": "2026-12-12T19:06:28+05:30"
-    },
-    {
-      "title": "BENAVJI Garbage Bags Medium 90 Pcs I 30 Pcs",
-      "price": 89,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0D1KRG6BY?tag=lootkabhandar-21",
-      "image": "img/4023.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4023,
-      "posted_at": "2026-12-12T18:44:43+05:30"
     },
     {
       "kind": "coupon",
