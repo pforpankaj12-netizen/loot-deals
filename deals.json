@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T22:32:38+05:30",
+  "updated_at": "2026-12-13T23:11:19+05:30",
   "deals": [
+    {
+      "title": "Unbeatable price alert!PUMA Stylish Sneakers Deal 🔥😍💥 Now only",
+      "price": 2519,
+      "mrp": 5999,
+      "discount_pct": 58.0,
+      "saving": 3480,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HF78BG3T?tag=lootkabhandar-21",
+      "image": "img/4111.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4111,
+      "posted_at": "2026-12-13T23:11:19+05:30"
+    },
     {
       "title": "BSB HOME Premium Super Soft Cloudy Printed Mink Blanket",
       "price": 629,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4068,
       "posted_at": "2026-12-13T12:39:23+05:30"
-    },
-    {
-      "title": "SHIENZY Women Korean Style Night Suit | Round Neck Short Sleeve Cute Printed Cotton Blend Pajama Set for Girls & Women | Soft Nightwear, Loungewear, Sleepwear for Women | Full Pyjama Set | Co-ord Set",
-      "price": 361,
-      "mrp": 4999,
-      "discount_pct": 93.0,
-      "saving": 4638,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GK5R9DJG?tag=lootkabhandar-21",
-      "image": "img/4067.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4067,
-      "posted_at": "2026-12-13T12:14:09+05:30"
     },
     {
       "kind": "coupon",
