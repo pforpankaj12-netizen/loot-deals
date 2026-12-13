@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T17:22:44+05:30",
+  "updated_at": "2026-12-13T17:28:18+05:30",
   "deals": [
+    {
+      "title": "Scrub Pad Sponge Dishwashing Cloth Set - Pack of 5",
+      "price": 99,
+      "mrp": 412,
+      "discount_pct": 76.0,
+      "saving": 313,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0D9DHFLK8?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4085,
+      "posted_at": "2026-12-13T17:28:18+05:30"
+    },
     {
       "title": "Bosch 302L, MaxFlex Convert Triple Door Refrigerator at",
       "price": 31865,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4030,
       "posted_at": "2026-12-12T20:04:53+05:30"
-    },
-    {
-      "title": "Halonix 25W LED Light Bulb | White (6500K)",
-      "price": 199,
-      "mrp": 425,
-      "discount_pct": 53.0,
-      "saving": 226,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GXVBTFJP?tag=lootkabhandar-21",
-      "image": "img/4029.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4029,
-      "posted_at": "2026-12-12T19:47:38+05:30"
     },
     {
       "kind": "coupon",
