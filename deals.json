@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T08:12:41+05:30",
+  "updated_at": "2026-12-13T08:34:42+05:30",
   "deals": [
+    {
+      "title": "Wipro Elato CAF 201 Digital Air Fryer | 1200W | 4.2L",
+      "price": 3870,
+      "mrp": 8000,
+      "discount_pct": 52.0,
+      "saving": 4130,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FGPMXG9P?tag=lootkabhandar-21",
+      "image": "img/4054.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4054,
+      "posted_at": "2026-12-13T08:34:42+05:30"
+    },
     {
       "title": "boAt Airdopes 300, Cinematic Spatial Audio, 50HRS Battery, 4Mic AI ENx, Fast Charge, App Support, Low Latency, IPX4, v5.3 Bluetooth Earbuds, TWS Ear Buds Wireless Earphones with mic (Chrome White)",
       "price": 850,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4006,
       "posted_at": "2026-12-12T15:20:12+05:30"
-    },
-    {
-      "title": "Bosch 503L, 4 Door Side-by-Side Refrigerator @68,865https://www.amazon.in/dp/B0H452DL2H?tag=lootkabhandar-21Apply + With SBI CC",
-      "price": 87990,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H452DL2H?tag=lootkabhandar-21",
-      "image": "img/4005.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4005,
-      "posted_at": "2026-12-12T14:47:40+05:30"
     },
     {
       "kind": "coupon",
