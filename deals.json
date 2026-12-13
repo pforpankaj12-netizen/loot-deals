@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T12:02:05+05:30",
+  "updated_at": "2026-12-13T12:14:09+05:30",
   "deals": [
+    {
+      "title": "SHIENZY Women Korean Style Night Suit | Round Neck Short Sleeve Cute Printed Cotton Blend Pajama Set for Girls & Women | Soft Nightwear, Loungewear, Sleepwear for Women | Full Pyjama Set | Co-ord Set",
+      "price": 361,
+      "mrp": 4999,
+      "discount_pct": 93.0,
+      "saving": 4638,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GK5R9DJG?tag=lootkabhandar-21",
+      "image": "img/4067.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4067,
+      "posted_at": "2026-12-13T12:14:09+05:30"
+    },
+    {
+      "title": "Storio 2.4GHz 4x4 Gesture Sensor RC Smoke Stunt Car | Hand Gesture Control Double Sided 360° Spinning Drift Car with Spray Mist, Lights & Music | High Speed Off Road Remote Control Toy for Boys",
+      "price": 1079,
+      "mrp": 4299,
+      "discount_pct": 75.0,
+      "saving": 3220,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GG4QQSV9?tag=lootkabhandar-21",
+      "image": "img/4066.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4066,
+      "posted_at": "2026-12-13T12:13:57+05:30"
+    },
+    {
+      "title": "Unibic Swaadesi Kaju Bakery Biscuits - No Maida, No Palm Oil I Bakery Biscuits I 225 gm",
+      "price": 96,
+      "mrp": 240,
+      "discount_pct": 60.0,
+      "saving": 144,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FBMBNF31?tag=lootkabhandar-21",
+      "image": "img/4065.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4065,
+      "posted_at": "2026-12-13T12:13:54+05:30"
+    },
     {
       "title": "Pandhal Mattanchere Spice Matured Plum Cake",
       "price": 149,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4012,
       "posted_at": "2026-12-12T17:09:04+05:30"
-    },
-    {
-      "title": "Gala 132769 Laxmi Broom",
-      "price": 104,
-      "mrp": 205,
-      "discount_pct": 49.0,
-      "saving": 101,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B01MU0Z5VN?tag=lootkabhandar-21",
-      "image": "img/4011.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4011,
-      "posted_at": "2026-12-12T16:10:14+05:30"
-    },
-    {
-      "title": "Drools Adult Cat Wet Mousse 80g | Salmon Flavour | Rich in Protein | Promotes Hydration & Easy to Digest | Grain Free | No Artificial Flavours | Packed with Essential Vitamins & Antioxidants",
-      "price": 25,
-      "mrp": 40,
-      "discount_pct": 38.0,
-      "saving": 15,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FTFW5ZLT?tag=lootkabhandar-21",
-      "image": "img/4010.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4010,
-      "posted_at": "2026-12-12T16:10:11+05:30"
-    },
-    {
-      "title": "DOCTOR EXTRA SOFT Men's Classic Ultra Soft Sliders/Slippers with Cushion FootBed for Adult | Comfortable & Light Weight | Stylish & Anti-Skid | Waterproof & Everyday Flip Flops for Gents/Boys D-507",
-      "price": 351,
-      "mrp": 2799,
-      "discount_pct": 87.0,
-      "saving": 2448,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0D132BXCK?tag=lootkabhandar-21",
-      "image": "img/4009.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4009,
-      "posted_at": "2026-12-12T16:09:45+05:30"
     },
     {
       "kind": "coupon",
