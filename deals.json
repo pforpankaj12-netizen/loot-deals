@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T18:16:15+05:30",
+  "updated_at": "2026-12-13T18:21:49+05:30",
   "deals": [
+    {
+      "title": "Hair Colour Comb Stick for Men & Women, 20g",
+      "price": 129,
+      "mrp": 499,
+      "discount_pct": 74.0,
+      "saving": 370,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HV819CPK?tag=lootkabhandar-21",
+      "image": "img/4090.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4090,
+      "posted_at": "2026-12-13T18:21:49+05:30"
+    },
     {
       "title": "Gap Women Flared Fit High Rise Mid Washed Jeans",
       "price": 787,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4035,
       "posted_at": "2026-12-12T20:16:04+05:30"
-    },
-    {
-      "title": "Invisible Holder Charger Cable, 240W USB C to Lightning Cable 1.5M/4.9FT Braided Fast Charging Cord, 90 degree Connector & 360° Adjustable Stand for iphone, Gaming, Home, Office, Black, 1 PACK",
-      "price": 89,
-      "mrp": 799,
-      "discount_pct": 89.0,
-      "saving": 710,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GTZ84HYF?tag=lootkabhandar-21",
-      "image": "img/4034.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 4034,
-      "posted_at": "2026-12-12T20:11:56+05:30"
     },
     {
       "kind": "coupon",
