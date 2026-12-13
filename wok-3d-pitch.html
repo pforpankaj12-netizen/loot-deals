@@ -29,9 +29,12 @@
   button,[role="button"],select,input{ min-height:44px; }
   button{ font-family:inherit; cursor:pointer; }
   .wrap{ max-width:1440px; margin:0 auto; padding:14px clamp(12px,2.5vw,28px) 34px; }
-  header.top{ display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 16px; padding:6px 2px 14px; }
-  header.top h1{ font-family:"Anton",sans-serif; font-weight:400; font-size:clamp(30px,4.4vw,52px); letter-spacing:.02em; margin:0; text-transform:uppercase; }
+  header.top{ display:flex; flex-wrap:wrap; align-items:center; gap:8px 16px; padding:6px 2px 14px; }
+  .logo-slot{ display:flex; align-items:center; gap:12px; min-width:0; }
+  .logo-mark{ width:48px; height:48px; flex:0 0 auto; border-radius:50%; border:2px solid var(--gold); color:var(--gold); display:flex; align-items:center; justify-content:center; font-family:"Anton",sans-serif; font-size:24px; background:radial-gradient(circle at 35% 30%, #3a2417, #1c130e); }
+  header.top h1{ font-family:"Anton",sans-serif; font-weight:400; font-size:clamp(28px,4vw,44px); letter-spacing:.02em; margin:0; text-transform:uppercase; line-height:1; }
   header.top h1 .wok{ color:var(--gold); }
+  header.top .tagline{ margin:2px 0 0; color:var(--muted); font-size:13.5px; }
   header.top p{ margin:0; color:var(--muted); font-size:15px; }
   header.top .live{ margin-left:auto; display:inline-flex; align-items:center; gap:8px; color:var(--gold2); font-size:13px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; }
   header.top .live::before{ content:""; width:9px; height:9px; border-radius:50%; background:var(--gold); box-shadow:0 0 10px var(--gold); animation:pulse 2.2s infinite; }
@@ -44,9 +47,14 @@
   .stage{
     position:relative; border-radius:20px; overflow:hidden;
     background:#0d0b0a; border:1px solid var(--line);
-    height:min(72vh,680px); min-height:440px;
+    height:min(62vh,620px); min-height:380px;
   }
-  @media (max-width:960px){ .stage{ height:58vh; min-height:400px; } }
+  @media (max-width:960px){ .stage{ height:52vh; min-height:360px; } }
+  .order-hint{
+    margin:10px 2px 0; padding:9px 14px; border-radius:999px; text-align:center;
+    background:rgba(232,169,61,.1); border:1px solid rgba(232,169,61,.4);
+    color:var(--gold2); font-size:14px; font-weight:600;
+  }
   .stage canvas{ display:block; width:100%; height:100%; touch-action:none; }
   .stage .hint{
     position:absolute; top:12px; left:12px; z-index:5;
@@ -72,19 +80,42 @@
   }
   .navbtn:hover{ background:var(--crimson); color:#fff; }
   .navbtn.prev{ left:12px; } .navbtn.next{ right:12px; }
+  /* Compact dish strip — sits BELOW the 3D stage so it never covers the table */
   .dishcard{
-    position:absolute; left:12px; right:12px; bottom:12px; z-index:6;
-    background:linear-gradient(160deg, rgba(33,22,17,.92), rgba(20,13,10,.94));
-    border:1px solid rgba(232,169,61,.4); border-radius:var(--radius);
-    padding:14px 16px; display:flex; flex-wrap:wrap; gap:10px 18px; align-items:center;
-    backdrop-filter:blur(8px);
+    margin-top:10px;
+    background:linear-gradient(160deg, rgba(33,22,17,.98), rgba(20,13,10,.98));
+    border:1px solid rgba(232,169,61,.4); border-radius:14px;
+    padding:8px 12px; display:flex; flex-wrap:nowrap; gap:8px 12px; align-items:center;
   }
-  .dishcard .info{ flex:1 1 240px; min-width:0; }
-  .dishcard .tag{ color:var(--gold); font-size:12px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; }
-  .dishcard h2{ font-family:"Anton",sans-serif; font-weight:400; text-transform:uppercase; letter-spacing:.015em; font-size:clamp(22px,3vw,32px); margin:2px 0 3px; }
-  .dishcard p{ margin:0; color:var(--muted); font-size:14px; }
-  .dishcard .price{ font-size:24px; font-weight:700; color:var(--gold2); white-space:nowrap; }
-  .dishcard .actions{ display:flex; gap:8px; flex-wrap:wrap; }
+  .dishcard .info{ flex:1 1 auto; min-width:0; }
+  .dishcard .tag{ color:var(--gold); font-size:10.5px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .dishcard h2{ font-family:"Anton",sans-serif; font-weight:400; text-transform:uppercase; letter-spacing:.015em; font-size:19px; margin:0; line-height:1.1; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .dishcard p{ margin:1px 0 0; color:var(--muted); font-size:12.5px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .dishcard .price{ font-size:19px; font-weight:700; color:var(--gold2); white-space:nowrap; }
+  .dishcard .actions{ display:flex; gap:6px; flex:0 0 auto; }
+  .dishcard .actions .btn{ padding:8px 12px; font-size:13px; min-height:44px; }
+  @media (max-width:560px){
+    .dishcard{ flex-wrap:wrap; }
+    .dishcard .info{ flex:1 1 calc(100% - 84px); }
+    .dishcard .actions{ flex:1 1 100%; }
+    .dishcard .actions .btn{ flex:1; }
+  }
+  .lower{ display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:18px; align-items:start; }
+  @media (max-width:960px){ .lower{ grid-template-columns:1fr; } }
+  .menu-list{ list-style:none; margin:0; padding:0; }
+  .menu-list li{ display:flex; align-items:baseline; gap:10px; padding:9px 0; border-bottom:1px solid var(--line); }
+  .menu-list li:last-child{ border-bottom:0; }
+  .menu-list .mn{ font-weight:600; font-size:14.5px; }
+  .menu-list .mn small{ display:block; color:var(--muted); font-weight:400; font-size:12px; }
+  .menu-list .dots{ flex:1; border-bottom:1px dotted var(--line); }
+  .menu-list .mp{ font-weight:700; color:var(--gold2); white-space:nowrap; font-size:14.5px; }
+  .stars{ color:var(--gold); font-size:20px; letter-spacing:2px; }
+  .review{ background:var(--panel2); border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin:0 0 10px; }
+  .review p{ margin:0 0 4px; font-size:14px; }
+  .review cite{ color:var(--muted); font-size:12.5px; font-style:normal; }
+  .example-note{ display:inline-block; font-size:11px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--ink); background:var(--gold); border-radius:999px; padding:3px 9px; margin-bottom:10px; }
+  .trow .rm{ flex:0 0 auto; width:36px; height:36px; min-height:36px; border-radius:50%; border:1px solid var(--line); background:transparent; color:var(--muted); font-size:16px; line-height:1; }
+  .trow .rm:hover{ border-color:#c0453e; color:#ff9a92; }
   .btn{
     border-radius:999px; border:1px solid var(--gold); padding:10px 18px;
     font-weight:700; font-size:14.5px; background:transparent; color:var(--gold2);
@@ -156,15 +187,20 @@
 <body>
 <div class="wrap">
   <header class="top">
-    <h1>The <span class="wok">Wok</span></h1>
-    <p>Chinese kitchen &amp; cocktail bar — the table is live in 3D. Drag to look around, click a dish to put it on your table.</p>
+    <div class="logo-slot">
+      <div class="logo-mark" aria-hidden="true">W</div>
+      <div>
+        <h1>The <span class="wok">Wok</span></h1>
+        <p class="tagline">Chinese kitchen &amp; cocktail bar</p>
+      </div>
+    </div>
     <span class="live">Live 3D table</span>
   </header>
 
   <div class="layout">
     <div>
-      <section class="stage" id="stage" aria-label="3D restaurant scene"><canvas data-engine="three.js r186" width="800" height="503" style="display: block;"></canvas>
-        <div class="hint">Drag to orbit · Scroll or pinch to zoom · Click a dish on the table to add it</div>
+      <section class="stage" id="stage" aria-label="3D restaurant scene">
+        <div class="hint">Drag to orbit · Scroll or pinch to zoom · Tap a dish on the table to see it</div>
         <div class="mood" role="group" aria-label="Lighting mood">
           <button type="button" data-mood="day" aria-pressed="false">Day</button>
           <button type="button" data-mood="sunset" aria-pressed="true">Sunset</button>
@@ -172,38 +208,39 @@
         </div>
         <button type="button" class="navbtn prev" id="btnPrev" aria-label="Previous dish">‹</button>
         <button type="button" class="navbtn next" id="btnNext" aria-label="Next dish">›</button>
-        <div class="dishcard">
-          <div class="info">
-            <div class="tag" id="dcTag">Dim sum · steamed</div>
-            <h2 id="dcName">Truffle Xiao Long Bao</h2>
-            <p id="dcDesc">Pork &amp; black-truffle soup dumplings in a bamboo steamer, ginger black vinegar on the side.</p>
-          </div>
-          <div class="price" id="dcPrice">₹645</div>
-          <div class="actions">
-            <button type="button" class="btn" id="btnView">View the dish</button>
-            <button type="button" class="btn crimson" id="btnAdd">Add to table</button>
-          </div>
-        </div>
         <div class="errbox" id="errbox"></div>
       </section>
+      <p class="order-hint">Add your order — tap a dish and it appears on your table.</p>
+      <div class="dishcard">
+        <div class="info">
+          <div class="tag" id="dcTag">Dim sum · steamed</div>
+          <h2 id="dcName">Truffle Xiao Long Bao</h2>
+          <p id="dcDesc">Truffle soup dumplings, bamboo steamer.</p>
+        </div>
+        <div class="price" id="dcPrice">₹645</div>
+        <div class="actions">
+          <button type="button" class="btn" id="btnView">View dish</button>
+          <button type="button" class="btn crimson" id="btnAdd">Add to table</button>
+        </div>
+      </div>
       <div class="stagebar">
         <button type="button" class="btn" id="btnAuto" aria-pressed="true">Auto-rotate: On</button>
         <button type="button" class="btn" id="btnReset">Reset view</button>
-        <span class="note" id="stageNote">The lazy Susan turns on its own — pick a dish to bring it to the front.</span>
+        <span class="note" id="stageNote">The lazy Susan turns on its own — browse with ‹ ›, then Add to table.</span>
       </div>
     </div>
 
     <aside class="side">
       <section class="card" aria-label="Signature dishes">
         <h3>Signature dishes</h3>
-        <p class="sub">Tap a dish to swing the table round to it. Tap + to put it on your table.</p>
-        <div id="dishList"><div class="dishrow active"><span class="dot" style="background:#d9b380"></span><span class="nm">Truffle Xiao Long Bao<small>Dim sum · steamed</small></span><span class="pr">₹645</span><button type="button" class="add" aria-label="Add Truffle Xiao Long Bao to your table">+</button></div><div class="dishrow"><span class="dot" style="background:#b3231b"></span><span class="nm">Red Oil Wontons<small>Dim sum · chilli oil</small></span><span class="pr">₹495</span><button type="button" class="add" aria-label="Add Red Oil Wontons to your table">+</button></div><div class="dishrow"><span class="dot" style="background:#e2703a"></span><span class="nm">Kung Pao Tiger Prawns<small>From the wok</small></span><span class="pr">₹895</span><button type="button" class="add" aria-label="Add Kung Pao Tiger Prawns to your table">+</button></div><div class="dishrow"><span class="dot" style="background:#8a3b16"></span><span class="nm">Cantonese Roast Duck<small>From the roast</small></span><span class="pr">₹1,195</span><button type="button" class="add" aria-label="Add Cantonese Roast Duck to your table">+</button></div><div class="dishrow"><span class="dot" style="background:#e8c97a"></span><span class="nm">Dan Dan Noodles<small>Noodles &amp; rice</small></span><span class="pr">₹545</span><button type="button" class="add" aria-label="Add Dan Dan Noodles to your table">+</button></div><div class="dishrow"><span class="dot" style="background:#f2a93b"></span><span class="nm">Mango Pomelo Sago<small>Something sweet · chilled</small></span><span class="pr">₹395</span><button type="button" class="add" aria-label="Add Mango Pomelo Sago to your table">+</button></div></div>
+        <p class="sub">Tap a dish to preview it on the table. Tap + to add it to your order.</p>
+        <div id="dishList"></div>
       </section>
 
       <section class="card" aria-label="Your table ticket">
         <h3>Your table</h3>
         <p class="sub">Your pre-order so far — it carries into the booking below.</p>
-        <div id="ticket"><div class="ticket-empty">Nothing yet — click a dish in the 3D scene, or tap + in the list.</div></div>
+        <div id="ticket"><div class="ticket-empty">Nothing yet — browse the dishes and tap “Add to table”, or tap + in the list.</div></div>
         <div class="total"><span>Total</span><b id="grandTotal">₹0</b></div>
       </section>
 
@@ -211,9 +248,9 @@
         <h3>Book a table</h3>
         <p class="sub">One screen. Your pre-order rides along with the booking.</p>
         <form class="book" id="bookForm" novalidate="">
-          <div class="preorder" id="preorderBox">Pre-order: <b>nothing yet</b> — click dishes on the 3D table to add them.</div>
+          <div class="preorder" id="preorderBox">Pre-order: <b>nothing yet</b> — use “Add to table” on a dish to start your order.</div>
           <label>Date
-            <input type="date" id="fDate" required="" min="2026-12-10">
+            <input type="date" id="fDate" required="" min="2026-12-11">
           </label>
           <label>Time
             <select id="fTime" required="">
@@ -242,6 +279,29 @@
     </aside>
   </div>
 
+  <div class="lower">
+    <section class="card" aria-label="Full menu">
+      <h3>Menu</h3>
+      <p class="sub">Signature dishes — browse above, tap Add to table to build your order.</p>
+      <ul class="menu-list">
+        <li><span class="mn">Truffle Xiao Long Bao<small>Dim sum · steamed</small></span><span class="dots"></span><span class="mp">₹645</span></li>
+        <li><span class="mn">Red Oil Wontons<small>Dim sum · chilli oil</small></span><span class="dots"></span><span class="mp">₹495</span></li>
+        <li><span class="mn">Kung Pao Tiger Prawns<small>From the wok</small></span><span class="dots"></span><span class="mp">₹895</span></li>
+        <li><span class="mn">Cantonese Roast Duck<small>From the roast</small></span><span class="dots"></span><span class="mp">₹1,195</span></li>
+        <li><span class="mn">Dan Dan Noodles<small>Noodles &amp; rice</small></span><span class="dots"></span><span class="mp">₹545</span></li>
+        <li><span class="mn">Mango Pomelo Sago<small>Something sweet · chilled</small></span><span class="dots"></span><span class="mp">₹395</span></li>
+      </ul>
+    </section>
+    <section class="card" aria-label="Reviews">
+      <h3>Reviews</h3>
+      <p class="sub"><span class="stars" aria-hidden="true">★★★★★</span> <b style="color:var(--gold2)">4.8</b> average rating</p>
+      <span class="example-note">Example reviews — replaced per restaurant</span>
+      <div class="review"><p>“The duck arrived lacquered and crisp, and ordering from the 3D table was genuinely fun.”</p><cite>— Example review · ★★★★★</cite></div>
+      <div class="review"><p>“Xiao long bao with real soup inside. Booked, pre-ordered, seated in minutes.”</p><cite>— Example review · ★★★★★</cite></div>
+      <div class="review"><p>“Great date-night spot — moody lights, strong cocktails, dan dan noodles with a kick.”</p><cite>— Example review · ★★★★☆</cite></div>
+    </section>
+  </div>
+
   <footer>The Wok — Chinese kitchen &amp; cocktail bar by the sea · Open daily 12:00–23:30 · Demo: dishes are 3D models built in the browser, no photos.</footer>
 </div>
 
@@ -261,17 +321,17 @@ function start(){
 
 /* ---------------- data ---------------- */
 var DISHES = [
-  { name:"Truffle Xiao Long Bao", price:645, tag:"Dim sum · steamed", color:0xd9b380,
+  { name:"Truffle Xiao Long Bao", price:645, tag:"Dim sum · steamed", color:0xd9b380, short:"Truffle soup dumplings, bamboo steamer.",
     desc:"Pork & black-truffle soup dumplings in a bamboo steamer, ginger black vinegar on the side." },
-  { name:"Red Oil Wontons", price:495, tag:"Dim sum · chilli oil", color:0xb3231b,
+  { name:"Red Oil Wontons", price:495, tag:"Dim sum · chilli oil", color:0xb3231b, short:"Prawn wontons in house chilli oil.",
     desc:"Prawn wontons slicked with house chilli oil, black vinegar and toasted sesame." },
-  { name:"Kung Pao Tiger Prawns", price:895, tag:"From the wok", color:0xe2703a,
+  { name:"Kung Pao Tiger Prawns", price:895, tag:"From the wok", color:0xe2703a, short:"Wok prawns, peanuts & Sichuan pepper.",
     desc:"Wok-tossed tiger prawns with peanuts, dried chillies and Sichuan pepper." },
-  { name:"Cantonese Roast Duck", price:1195, tag:"From the roast", color:0x8a3b16,
+  { name:"Cantonese Roast Duck", price:1195, tag:"From the roast", color:0x8a3b16, short:"Crisp roast duck, plum sauce, pancakes.",
     desc:"Cherry-wood roasted duck, crisp lacquered skin, plum sauce and steamed pancakes." },
-  { name:"Dan Dan Noodles", price:545, tag:"Noodles & rice", color:0xe8c97a,
+  { name:"Dan Dan Noodles", price:545, tag:"Noodles & rice", color:0xe8c97a, short:"Hand-pulled noodles, sesame-chilli sauce.",
     desc:"Hand-pulled noodles under sesame-chilli sauce, minced pork and peanut crumble." },
-  { name:"Mango Pomelo Sago", price:395, tag:"Something sweet · chilled", color:0xf2a93b,
+  { name:"Mango Pomelo Sago", price:395, tag:"Something sweet · chilled", color:0xf2a93b, short:"Chilled coconut sago, mango & pomelo.",
     desc:"Chilled coconut sago with mango, pomelo pearls and a mint leaf. Served cold — no steam." }
 ];
 function inr(n){ return "₹" + n.toLocaleString("en-IN"); }
@@ -289,8 +349,8 @@ var scene = new THREE.Scene();
 scene.background = new THREE.Color(0x2a1a12);
 scene.fog = new THREE.Fog(0x2a1a12, 18, 40);
 
-var camera = new THREE.PerspectiveCamera(42, 1, 0.1, 100);
-var HOME_POS = new THREE.Vector3(6.6, 5.4, 8.6);
+var camera = new THREE.PerspectiveCamera(52, 1, 0.1, 100);
+var HOME_POS = new THREE.Vector3(8.4, 7.6, 12.2);
 var HOME_TGT = new THREE.Vector3(0, 1.0, 0);
 camera.position.copy(HOME_POS);
 
@@ -352,7 +412,7 @@ function makeOrbitCam(cam, dom){
   var api = {
     target: target,
     minDistance: 3.0,
-    maxDistance: 17,
+    maxDistance: 22,
     maxPolarAngle: 1.48,
     addEventListener: function(ev, fn){ if (listeners[ev]) listeners[ev].push(fn); },
     update: function(){
@@ -694,11 +754,21 @@ for (var di = 0; di < 6; di++){
 highlightRing = mesh(new THREE.TorusGeometry(0.68, 0.03, 8, 40), new THREE.MeshStandardMaterial({ color:0xe8a93d, emissive:0xe8a93d, emissiveIntensity:1.4, roughness:0.4 }), 0, 0.1, 0, dishGroups[0]);
 highlightRing.rotation.x = Math.PI/2; highlightRing.castShadow = false;
 
+/* Table starts nearly empty: on load only the currently browsed dish sits
+   on the table as a preview. Dishes join the table when added to the order
+   and stay there; removing a dish from the ticket takes it off the table. */
+function syncDishVisibility(){
+  for (var vi = 0; vi < dishGroups.length; vi++){
+    dishGroups[vi].visible = !!order[vi] || vi === current;
+  }
+}
+syncDishVisibility();
+
 /* ---------------- moods ---------------- */
 var MOODS = {
-  day:    { bg:0x8a7a68, fog:[16,42], hemi:1.15, sun:2.4, sunColor:0xfff1da, sunPos:[8,12,6],  pendant:10, bulb:0.7, win:0xdfeaf2, winI:0.55, exposure:1.15, rim:6 },
-  sunset: { bg:0x2a1a12, fog:[18,40], hemi:0.55, sun:1.6, sunColor:0xffd9a0, sunPos:[7,11,5],   pendant:30, bulb:2.6, win:0xff9a3c, winI:0.95, exposure:1.12, rim:18 },
-  night:  { bg:0x0b0e16, fog:[14,34], hemi:0.16, sun:0.3, sunColor:0x9db8ff, sunPos:[-6,12,-4], pendant:58, bulb:3.6, win:0x2c4a7a, winI:0.5,  exposure:1.02, rim:26 }
+  day:    { bg:0x8a7a68, fog:[22,52], hemi:1.15, sun:2.4, sunColor:0xfff1da, sunPos:[8,12,6],  pendant:10, bulb:0.7, win:0xdfeaf2, winI:0.55, exposure:1.15, rim:6 },
+  sunset: { bg:0x2a1a12, fog:[24,50], hemi:0.55, sun:1.6, sunColor:0xffd9a0, sunPos:[7,11,5],   pendant:30, bulb:2.6, win:0xff9a3c, winI:0.95, exposure:1.12, rim:18 },
+  night:  { bg:0x0b0e16, fog:[20,44], hemi:0.16, sun:0.3, sunColor:0x9db8ff, sunPos:[-6,12,-4], pendant:58, bulb:3.6, win:0x2c4a7a, winI:0.5,  exposure:1.02, rim:26 }
 };
 var baseBulb = 2.6;
 function setMood(name){
@@ -752,7 +822,9 @@ function selectDish(idx, opts){
   current = idx;
   var d = DISHES[idx];
   dcTag.textContent = d.tag; dcName.textContent = d.name;
-  dcDesc.textContent = d.desc; dcPrice.textContent = inr(d.price);
+  dcDesc.textContent = d.short || d.desc; dcPrice.textContent = inr(d.price);
+  document.getElementById('btnAdd').textContent = order[idx] ? 'Add another' : 'Add to table';
+  syncDishVisibility();
   dishGroups[idx].add(highlightRing);
   var rows = document.querySelectorAll('.dishrow');
   for (var i = 0; i < rows.length; i++) rows[i].classList.toggle('active', i === idx);
@@ -764,13 +836,21 @@ function totalPrice(){ var t = 0; for (var k in order) t += DISHES[k].price * or
 function addToTable(idx, qty){
   order[idx] = (order[idx] || 0) + (qty || 1);
   if (order[idx] <= 0) delete order[idx];
+  syncDishVisibility();
+  if (idx === current) document.getElementById('btnAdd').textContent = order[idx] ? 'Add another' : 'Add to table';
+  renderTicket();
+}
+function removeFromTable(idx){
+  delete order[idx];
+  syncDishVisibility();
+  if (idx === current) document.getElementById('btnAdd').textContent = 'Add to table';
   renderTicket();
 }
 function renderTicket(){
   var box = document.getElementById('ticket');
   var keys = Object.keys(order);
   if (!keys.length){
-    box.innerHTML = '<div class="ticket-empty">Nothing yet — click a dish in the 3D scene, or tap + in the list.</div>';
+    box.innerHTML = '<div class="ticket-empty">Nothing yet — browse the dishes and tap “Add to table”, or tap + in the list.</div>';
   } else {
     var html = '';
     keys.forEach(function(k){
@@ -778,17 +858,19 @@ function renderTicket(){
       html += '<div class="trow"><div class="nm">' + d.name + '<small>' + inr(d.price) + ' each</small></div>' +
         '<div class="qty"><button type="button" data-dec="' + k + '" aria-label="Remove one">−</button><b>' + order[k] + '</b>' +
         '<button type="button" data-inc="' + k + '" aria-label="Add one">+</button></div>' +
-        '<div class="lt">' + inr(d.price * order[k]) + '</div></div>';
+        '<div class="lt">' + inr(d.price * order[k]) + '</div>' +
+        '<button type="button" class="rm" data-rm="' + k + '" aria-label="Remove ' + d.name + ' from your table">×</button></div>';
     });
     box.innerHTML = html;
-    var incs = box.querySelectorAll('[data-inc]'), decs = box.querySelectorAll('[data-dec]');
+    var incs = box.querySelectorAll('[data-inc]'), decs = box.querySelectorAll('[data-dec]'), rms = box.querySelectorAll('[data-rm]');
     incs.forEach(function(b){ b.addEventListener('click', function(){ addToTable(+b.getAttribute('data-inc'), 1); }); });
     decs.forEach(function(b){ b.addEventListener('click', function(){ addToTable(+b.getAttribute('data-dec'), -1); }); });
+    rms.forEach(function(b){ b.addEventListener('click', function(){ removeFromTable(+b.getAttribute('data-rm')); }); });
   }
   document.getElementById('grandTotal').textContent = inr(totalPrice());
   var po = document.getElementById('preorderBox');
   if (!keys.length){
-    po.innerHTML = 'Pre-order: <b>nothing yet</b> — click dishes on the 3D table to add them.';
+    po.innerHTML = 'Pre-order: <b>nothing yet</b> — use “Add to table” on a dish to start your order.';
   } else {
     var parts = keys.map(function(k){ return order[k] + ' × ' + DISHES[k].name; });
     po.innerHTML = 'Pre-order: <b>' + parts.join(' · ') + '</b> — total <b>' + inr(totalPrice()) + '</b> (' + totalQty() + ' item' + (totalQty() === 1 ? '' : 's') + '). It will be ready when you sit down.';
@@ -839,9 +921,11 @@ renderer.domElement.addEventListener('pointerup', function(e){
   if (hits.length){
     var idx = hits[0].object.userData.dishIndex;
     if (idx != null){
+      // Tapping a dish already on the table just shows its compact card.
       selectDish(idx, { swing:false });
-      addToTable(idx, 1);
-      document.getElementById('stageNote').textContent = DISHES[idx].name + ' added to your table — ' + inr(totalPrice()) + ' so far.';
+      document.getElementById('stageNote').textContent = order[idx]
+        ? DISHES[idx].name + ' is on your table — use + / − in the ticket to change it.'
+        : 'Showing ' + DISHES[idx].name + ' — tap “Add to table” to put it on your table.';
     }
   }
 });
