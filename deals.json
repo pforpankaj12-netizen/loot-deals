@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T13:25:36+05:30",
+  "updated_at": "2026-12-13T14:14:51+05:30",
   "deals": [
+    {
+      "title": "Boldfit winter jacket for men Full Sleeve jacket man hooded jackets for winter wear Standard Length bomber jackets for monsoon puffer jacket for man",
+      "price": 1038,
+      "mrp": 4999,
+      "discount_pct": 79.0,
+      "saving": 3961,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DK3KWS4N?tag=lootkabhandar-21",
+      "image": "img/4075.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4075,
+      "posted_at": "2026-12-13T14:14:51+05:30"
+    },
+    {
+      "title": "LAKMÉ Makeup+Skincare VitC Superglow Skin Perfecting Tint Neutral medium N220 25ml, Natural finish, Liquid form for All skin type",
+      "price": 157,
+      "mrp": 399,
+      "discount_pct": 61.0,
+      "saving": 242,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0D4YRPTKB?tag=lootkabhandar-21",
+      "image": "img/4074.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4074,
+      "posted_at": "2026-12-13T14:14:49+05:30"
+    },
+    {
+      "title": "Electronic Spices PACK OF 2 Coreless Magnetic Mini HM Motor for Robotic Helicopter",
+      "price": 66,
+      "mrp": 229,
+      "discount_pct": 71.0,
+      "saving": 163,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B07S1X3HJ5?tag=lootkabhandar-21",
+      "image": "img/4073.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4073,
+      "posted_at": "2026-12-13T14:14:47+05:30"
+    },
     {
       "title": "Safari Omega Pro Laptop Backpack With Raincover, 3 Compartments, Bottle Holder, Organizer, Unisex Bag For Boys & Girls, School/College/Office/Travel Bag, Color- Black, 35L",
       "price": 547,
@@ -482,45 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4019,
       "posted_at": "2026-12-12T18:11:03+05:30"
-    },
-    {
-      "title": "Bata womens Slipper Sandal",
-      "price": 324,
-      "mrp": 649,
-      "discount_pct": 50.0,
-      "saving": 325,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B07VVJSW4X?tag=lootkabhandar-21",
-      "image": "img/4018.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4018,
-      "posted_at": "2026-12-12T18:11:01+05:30"
-    },
-    {
-      "title": "Bata Susan Thong Women's Grey Heels - 3 UK (5712822)",
-      "price": 224,
-      "mrp": 749,
-      "discount_pct": 70.0,
-      "saving": 525,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B09Y885RP3?tag=lootkabhandar-21",
-      "image": "img/4017.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4017,
-      "posted_at": "2026-12-12T18:10:59+05:30"
-    },
-    {
-      "title": "Bata Women&#39;s Slipper Mule",
-      "price": 269,
-      "mrp": 899,
-      "discount_pct": 70.0,
-      "saving": 630,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0C9J7GTYV?tag=lootkabhandar-21",
-      "image": "img/4016.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4016,
-      "posted_at": "2026-12-12T18:10:57+05:30"
     },
     {
       "kind": "coupon",
