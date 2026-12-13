@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T23:44:44+05:30",
+  "updated_at": "2026-12-13T08:06:14+05:30",
   "deals": [
+    {
+      "title": "Burg Wächter Electronic Locker",
+      "price": 2090,
+      "mrp": 25999,
+      "discount_pct": 92.0,
+      "saving": 23909,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B00J95WM6C?tag=lootkabhandar-21",
+      "image": "img/4048.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4048,
+      "posted_at": "2026-12-13T08:06:14+05:30"
+    },
     {
       "title": "Dove Peptide Bond Strength Leave-in Crème Serum 52 ml",
       "price": 140,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 4004,
       "posted_at": "2026-12-12T14:09:00+05:30"
-    },
-    {
-      "title": "Biotique Lip Gloss",
-      "price": 149,
-      "mrp": null,
-      "discount_pct": 70.0,
-      "saving": null,
-      "store": "Myntra",
-      "link": "https://myntr.it/0A59oPa",
-      "image": "img/4003.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4003,
-      "posted_at": "2026-12-12T13:42:27+05:30"
     },
     {
       "kind": "coupon",
