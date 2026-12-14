@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T09:14:37+05:30",
+  "updated_at": "2026-12-14T10:15:46+05:30",
   "deals": [
+    {
+      "title": "Ambrane 60W / 3A Fast Charging Type C to USB Cable",
+      "price": 99,
+      "mrp": 399,
+      "discount_pct": 75.0,
+      "saving": 300,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B09YLXYP7Y?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Electronics",
+      "telegram_msg_id": 4125,
+      "posted_at": "2026-12-14T10:15:46+05:30"
+    },
     {
       "title": "FUR JADEN Rucksack Backpack 50L",
       "price": 866,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4078,
       "posted_at": "2026-12-13T14:51:41+05:30"
-    },
-    {
-      "title": "Safari Omega Spacious 5 Compartment Laptop Backpack",
-      "price": 446,
-      "mrp": 1999,
-      "discount_pct": 78.0,
-      "saving": 1553,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B097LC1DJ6?tag=lootkabhandar-21",
-      "image": "img/4077.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4077,
-      "posted_at": "2026-12-13T14:34:53+05:30"
     },
     {
       "kind": "coupon",
