@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T17:21:27+05:30",
+  "updated_at": "2026-12-14T17:34:23+05:30",
   "deals": [
+    {
+      "title": "Signoraware Bake 'N' Serve Borosilicate Glass Dish Set 700ml + 500ml",
+      "price": 344,
+      "mrp": 1199,
+      "discount_pct": 71.0,
+      "saving": 855,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0F758VPXF?tag=lootkabhandar-21",
+      "image": "img/4164.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4164,
+      "posted_at": "2026-12-14T17:34:23+05:30"
+    },
     {
       "title": "HP S1000 Mouse, 1600 DPI, 2.4Ghz Wireless Connection, Symmetrical Design for Smooth Scrolls, Black (7YA12PA)",
       "price": 340,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4118,
       "posted_at": "2026-12-14T08:17:49+05:30"
-    },
-    {
-      "title": "Boldfit Electric Scalp Massager | Portable Head Massager with 96 Bristles, 3 Modes & 360° Kneading | IPX7 Waterproof, 1200mAh Rechargeable | Type-C Charging | For Scalp, Head & Body Use | Teal",
-      "price": 421,
-      "mrp": 2799,
-      "discount_pct": 85.0,
-      "saving": 2378,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GPVV4X9J?tag=lootkabhandar-21",
-      "image": "img/4117.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4117,
-      "posted_at": "2026-12-14T08:17:46+05:30"
     },
     {
       "kind": "coupon",
