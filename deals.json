@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T20:39:10+05:30",
+  "updated_at": "2026-12-14T20:50:29+05:30",
   "deals": [
+    {
+      "title": "Lacoste 12.12 Ladies Qtz Basic Blue Round Dial Watch",
+      "price": 2204,
+      "mrp": 7600,
+      "discount_pct": 71.0,
+      "saving": 5396,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0B7MMYBFR?tag=lootkabhandar-21",
+      "image": "img/4179.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4179,
+      "posted_at": "2026-12-14T20:50:29+05:30"
+    },
     {
       "title": "Loot For Needy | Acer (43 inches) 4K Ultra HD Smart Google TV With Axis/SBI CC Acer (50 inches) 4K Ultra HD Smart QLED Google TV",
       "price": 19499,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4136,
       "posted_at": "2026-12-14T12:19:38+05:30"
-    },
-    {
-      "title": "Amazon Basics Dual-Colour TPE Yoga & Exercise Mat with Carrying Strap | 6 mm Thick | Reversible Non-Slip Grippy Surface | Lightweight & Durable Rubber-Like Material | Floor Protection | Ideal for Yoga, Pilates, Stretching & Fitness | 183 x 61 cm | Dark Blue & Light Blue",
-      "price": 457,
-      "mrp": 2040,
-      "discount_pct": 78.0,
-      "saving": 1583,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0G6D89Y8K?tag=lootkabhandar-21",
-      "image": "img/4135.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4135,
-      "posted_at": "2026-12-14T12:19:36+05:30"
     },
     {
       "kind": "coupon",
