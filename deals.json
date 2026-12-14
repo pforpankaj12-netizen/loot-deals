@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T19:36:41+05:30",
+  "updated_at": "2026-12-14T19:43:13+05:30",
   "deals": [
+    {
+      "title": "Grab this before it's gone!ALCIS Heathered Slim Fit Crew-Neck T-shirt Deal 🔥😍💥 Now only",
+      "price": 352,
+      "mrp": 1699,
+      "discount_pct": 79.0,
+      "saving": 1347,
+      "store": "Ajio",
+      "link": "https://ajiio.in/MVxiq4a",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4174,
+      "posted_at": "2026-12-14T19:43:13+05:30"
+    },
+    {
+      "title": "Grab this before it's gone!ARISTOCRAT Unisex Skyway Check-in Trolley Bag Deal 🔥😍💥 Now only",
+      "price": 4053,
+      "mrp": 11240,
+      "discount_pct": 64.0,
+      "saving": 7187,
+      "store": "Ajio",
+      "link": "https://ajiio.in/AG976If",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4173,
+      "posted_at": "2026-12-14T19:43:11+05:30"
+    },
+    {
+      "title": "boAt Stone 193 Pro /190 Pro with 5W Signature Sound, Up to 12hrs of Playtime, TWS Feature, Built-in Mic, Bluetooth v5.3, AUX Port, TF Card Connectivity, IPX6 & Type-C Bluetooth Speaker(Raging Black)",
+      "price": 999,
+      "mrp": 2990,
+      "discount_pct": 67.0,
+      "saving": 1991,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DH8C24SS?tag=lootkabhandar-21",
+      "image": "img/4172.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4172,
+      "posted_at": "2026-12-14T19:43:08+05:30"
+    },
     {
       "title": "Kids Toothbrush Set - 4 Pack Bunny Toothbrushes",
       "price": 499,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4131,
       "posted_at": "2026-12-14T10:49:59+05:30"
-    },
-    {
-      "title": "Lapcare (LPC-278A) Black Laser Toner Cartridge Compatible for HP LaserJet P1560, P1566, P1600, P1606DN, Canon LBP6200d, Canon D550, LBP6230dn, LBP6230dw, MF4410, MF4450, MF4870dn, MF4890dw and More",
-      "price": 449,
-      "mrp": 1597,
-      "discount_pct": 72.0,
-      "saving": 1148,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B01KC1ZDMQ?tag=lootkabhandar-21",
-      "image": "img/4130.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4130,
-      "posted_at": "2026-12-14T10:18:48+05:30"
-    },
-    {
-      "title": "PALMONAS Rainbow of Gems Layered Necklace for Women - 18K Gold Plated Necklace, Women's Jewellery | Gift for Girls & Women",
-      "price": 1099,
-      "mrp": 4299,
-      "discount_pct": 74.0,
-      "saving": 3200,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DHP6CQS1?tag=lootkabhandar-21",
-      "image": "img/4129.jpg",
-      "category": "Jewellery",
-      "telegram_msg_id": 4129,
-      "posted_at": "2026-12-14T10:18:46+05:30"
-    },
-    {
-      "title": "PALMONAS Gold Chain Bracelet with Beads for Womens - Waterproof & Anti-Tarnish, Gift for Girls & Women",
-      "price": 1199,
-      "mrp": 5199,
-      "discount_pct": 77.0,
-      "saving": 4000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F9B2ZBC8?tag=lootkabhandar-21",
-      "image": "img/4128.jpg",
-      "category": "Jewellery",
-      "telegram_msg_id": 4128,
-      "posted_at": "2026-12-14T10:18:44+05:30"
     },
     {
       "kind": "coupon",
