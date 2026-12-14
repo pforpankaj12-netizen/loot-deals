@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T18:23:58+05:30",
+  "updated_at": "2026-12-14T18:29:42+05:30",
   "deals": [
+    {
+      "title": "ROSEWELL Belt Loop Vegan Leather Key Ring Keychain",
+      "price": 50,
+      "mrp": 599,
+      "discount_pct": 92.0,
+      "saving": 549,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0D796QCGS?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Jewellery",
+      "telegram_msg_id": 4168,
+      "posted_at": "2026-12-14T18:29:42+05:30"
+    },
     {
       "title": "Loot for Needy | 🔥 iFFALCON (75 Inches) 4K UHD Smart LED Google TV 🔥 TCL (43 inches) 4K Ultra HD Smart QLED Google TV + With Axis/",
       "price": 58249,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4125,
       "posted_at": "2026-12-14T10:15:46+05:30"
-    },
-    {
-      "title": "FUR JADEN Rucksack Backpack 50L",
-      "price": 866,
-      "mrp": 5000,
-      "discount_pct": 83.0,
-      "saving": 4134,
-      "store": "Amazon",
-      "link": "https://amazon.in/s?i=luggage&rh=n%3A2917430031&ascsubtag=20261214clmnqak8umrh&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4122,
-      "posted_at": "2026-12-14T09:14:37+05:30"
     },
     {
       "kind": "coupon",
