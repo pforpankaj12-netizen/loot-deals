@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T19:43:13+05:30",
+  "updated_at": "2026-12-14T19:48:53+05:30",
   "deals": [
+    {
+      "title": "Flavour Foodie Premium Dried Blueberries Plum 500gm",
+      "price": 249,
+      "mrp": 699,
+      "discount_pct": 64.0,
+      "saving": 450,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H3VXC8FR?tag=lootkabhandar-21",
+      "image": "img/4175.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4175,
+      "posted_at": "2026-12-14T19:48:53+05:30"
+    },
     {
       "title": "Grab this before it's gone!ALCIS Heathered Slim Fit Crew-Neck T-shirt Deal 🔥😍💥 Now only",
       "price": 352,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4132,
       "posted_at": "2026-12-14T10:51:14+05:30"
-    },
-    {
-      "title": "Saffola 25g Hi Protein Oats 400g",
-      "price": 144,
-      "mrp": 299,
-      "discount_pct": 52.0,
-      "saving": 155,
-      "store": "Amazon",
-      "link": "https://amazon.in/s?hidden-keywords=B0GGHLBJL3+%7C+B09KV1R96H+%7C+B0H1JMCXHF+%7C+B0GGJ2TH8Z+%7C+B0HGQQL5S8+%7C+B0G1SKX4CM&ascsubtag=20261214clu6pth5l47v&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4131,
-      "posted_at": "2026-12-14T10:49:59+05:30"
     },
     {
       "kind": "coupon",
