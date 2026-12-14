@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T18:18:00+05:30",
+  "updated_at": "2026-12-14T18:22:02+05:30",
   "deals": [
+    {
+      "title": "Jaquar 5W + 2W Twilite Round COB Light for Ceiling | Natural White | 3-Way Mood Light with Ring Ambience | High Lumen Efficiency Spotlight for False Ceiling (Cutout - 55mm) | Pack of 4",
+      "price": 2124,
+      "mrp": 5700,
+      "discount_pct": 63.0,
+      "saving": 3576,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0G4QKQ8TV?tag=lootkabhandar-21",
+      "image": "img/4166.jpg",
+      "category": "Jewellery",
+      "telegram_msg_id": 4166,
+      "posted_at": "2026-12-14T18:22:02+05:30"
+    },
     {
       "title": "Anjeer 1kg Figs (1 x 1 kg)Deal Price",
       "price": 355,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4120,
       "posted_at": "2026-12-14T08:17:54+05:30"
-    },
-    {
-      "title": "RENPHO Eye Massager with Heat, Bluetooth Music Rechargeable Eye Heat Massager for Relax and Reduce Eye Strain Dark Circles Eye Bags Dry Eye Improve Sleep, Ideal Valentine's Day Gifts",
-      "price": 8002,
-      "mrp": 20006,
-      "discount_pct": 60.0,
-      "saving": 12004,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B07SM61FCT?tag=lootkabhandar-21",
-      "image": "img/4119.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4119,
-      "posted_at": "2026-12-14T08:17:51+05:30"
     },
     {
       "kind": "coupon",
