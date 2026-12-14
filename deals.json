@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T18:22:02+05:30",
+  "updated_at": "2026-12-14T18:23:58+05:30",
   "deals": [
+    {
+      "title": "Loot for Needy | 🔥 iFFALCON (75 Inches) 4K UHD Smart LED Google TV 🔥 TCL (43 inches) 4K Ultra HD Smart QLED Google TV + With Axis/",
+      "price": 58249,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GYD6YC2N?tag=lootkabhandar-21",
+      "image": "img/4167.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4167,
+      "posted_at": "2026-12-14T18:23:58+05:30"
+    },
     {
       "title": "Jaquar 5W + 2W Twilite Round COB Light for Ceiling | Natural White | 3-Way Mood Light with Ring Ambience | High Lumen Efficiency Spotlight for False Ceiling (Cutout - 55mm) | Pack of 4",
       "price": 2124,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4122,
       "posted_at": "2026-12-14T09:14:37+05:30"
-    },
-    {
-      "title": "BOSS Audio Systems CH6530B Chaos Series 6.5 Inch Car Stereo Door Speakers - 300 Watts Max, 3 Way, Full Range Audio, Tweeters, Coaxial, Sold in Pairs…",
-      "price": 6061,
-      "mrp": 18707,
-      "discount_pct": 68.0,
-      "saving": 12646,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B09MDRM2LB?tag=lootkabhandar-21",
-      "image": "img/4120.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4120,
-      "posted_at": "2026-12-14T08:17:54+05:30"
     },
     {
       "kind": "coupon",
