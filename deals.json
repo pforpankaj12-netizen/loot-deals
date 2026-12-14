@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T19:08:37+05:30",
+  "updated_at": "2026-12-14T19:19:51+05:30",
   "deals": [
+    {
+      "title": "Bhuvenika Dried Afghani Anjeer 1Kg",
+      "price": 444,
+      "mrp": 999,
+      "discount_pct": 56.0,
+      "saving": 555,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HG1TK71L?tag=lootkabhandar-21",
+      "image": "img/4170.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4170,
+      "posted_at": "2026-12-14T19:19:51+05:30"
+    },
     {
       "title": "tfv Women Top & Shorts Set - Floral Design",
       "price": 200,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4127,
       "posted_at": "2026-12-14T10:18:42+05:30"
-    },
-    {
-      "title": "GLUN Magic Silicone Dish Washing Gloves, Silicon Cleaning Gloves, Silicon Hand Gloves for Kitchen Dishwashing and Pet Grooming, Great for Washing Dish, Car, Bathroom (1 Pair,Assorted)",
-      "price": 162,
-      "mrp": 999,
-      "discount_pct": 84.0,
-      "saving": 837,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B08GSTHXQ8?tag=lootkabhandar-21",
-      "image": "img/4126.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4126,
-      "posted_at": "2026-12-14T10:18:40+05:30"
     },
     {
       "kind": "coupon",
