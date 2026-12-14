@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T12:22:46+05:30",
+  "updated_at": "2026-12-14T12:50:16+05:30",
   "deals": [
+    {
+      "title": "DNMX Men Mid-Wash Slim Fit Jeans💰 ₹455 ₹1,299 · 65% offDNMX Men Heavily Washed Loose Fit Jeans💰 ₹525 ₹1,499 · 65% off🛒 AJIO🔗",
+      "price": 455,
+      "mrp": 1299,
+      "discount_pct": 65.0,
+      "saving": 844,
+      "store": "Ajio",
+      "link": "https://ajiio.in/S0CH16d",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4139,
+      "posted_at": "2026-12-14T12:50:16+05:30"
+    },
     {
       "title": "CELLO Amore Whiskey Rocks Glass Set of 6 Pcs, 325 ml",
       "price": 298,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4092,
       "posted_at": "2026-12-13T19:16:57+05:30"
-    },
-    {
-      "title": "Vyora Storage Box Organiser with Zip, 22L",
-      "price": 474,
-      "mrp": 2499,
-      "discount_pct": 81.0,
-      "saving": 2025,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HJWTX6C4?tag=lootkabhandar-21",
-      "image": "img/4091.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4091,
-      "posted_at": "2026-12-13T18:49:19+05:30"
     },
     {
       "kind": "coupon",
