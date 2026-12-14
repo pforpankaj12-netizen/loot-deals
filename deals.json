@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T15:20:42+05:30",
+  "updated_at": "2026-12-14T15:23:45+05:30",
   "deals": [
+    {
+      "title": "Grab this before it's gone!Titan Watch Deal 🔥😍💥 Now only",
+      "price": 5399,
+      "mrp": 13995,
+      "discount_pct": 61.0,
+      "saving": 8596,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CLR9LP6T?tag=lootkabhandar-21",
+      "image": "img/4155.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4155,
+      "posted_at": "2026-12-14T15:23:45+05:30"
+    },
     {
       "title": "Boldfit Winter Slippers for Man & Woman Unisex Warm Plush Slides Anti Skid Soft Flip Flop Fluffy Sliders for Men & Women for Home, Bedroom & Indoor Use Polar Slides, Grey",
       "price": 261,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 4108,
       "posted_at": "2026-12-13T22:05:13+05:30"
-    },
-    {
-      "title": "Everlast Natural Rubber Resistance Tube, Green",
-      "price": 89,
-      "mrp": 899,
-      "discount_pct": 90.0,
-      "saving": 810,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B09YZX5DZ4?tag=lootkabhandar-21",
-      "image": "img/4107.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4107,
-      "posted_at": "2026-12-13T21:59:23+05:30"
     },
     {
       "kind": "coupon",
