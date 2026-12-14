@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T18:29:42+05:30",
+  "updated_at": "2026-12-14T19:08:37+05:30",
   "deals": [
+    {
+      "title": "tfv Women Top & Shorts Set - Floral Design",
+      "price": 200,
+      "mrp": 1499,
+      "discount_pct": 86.0,
+      "saving": 1299,
+      "store": "Flipkart",
+      "link": "https://fktr.in/AA7uWQb",
+      "image": "img/4169.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4169,
+      "posted_at": "2026-12-14T19:08:37+05:30"
+    },
     {
       "title": "ROSEWELL Belt Loop Vegan Leather Key Ring Keychain",
       "price": 50,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 4126,
       "posted_at": "2026-12-14T10:18:40+05:30"
-    },
-    {
-      "title": "Ambrane 60W / 3A Fast Charging Type C to USB Cable",
-      "price": 99,
-      "mrp": 399,
-      "discount_pct": 75.0,
-      "saving": 300,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B09YLXYP7Y?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Electronics",
-      "telegram_msg_id": 4125,
-      "posted_at": "2026-12-14T10:15:46+05:30"
     },
     {
       "kind": "coupon",
