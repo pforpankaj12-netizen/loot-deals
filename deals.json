@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T20:22:43+05:30",
+  "updated_at": "2026-12-14T20:39:10+05:30",
   "deals": [
+    {
+      "title": "Loot For Needy | Acer (43 inches) 4K Ultra HD Smart Google TV With Axis/SBI CC Acer (50 inches) 4K Ultra HD Smart QLED Google TV",
+      "price": 19499,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FDW1R3WG?tag=lootkabhandar-21",
+      "image": "img/4178.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4178,
+      "posted_at": "2026-12-14T20:39:10+05:30"
+    },
     {
       "title": "JK Copier Paper - A4, 75 GSM, 1 Ream, 500 Sheets",
       "price": 209,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 4135,
       "posted_at": "2026-12-14T12:19:36+05:30"
-    },
-    {
-      "title": "Milton Elfin Thermosteel 750 ml Water Bottle, 24 Hr Hot and Cold I Leak Proof Lid, ISI Certified I Vacuum Insulated I for Office, Gym, School I Light Blue",
-      "price": 398,
-      "mrp": 1135,
-      "discount_pct": 65.0,
-      "saving": 737,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B08Z3H97M2?tag=lootkabhandar-21",
-      "image": "img/4134.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4134,
-      "posted_at": "2026-12-14T12:19:33+05:30"
     },
     {
       "kind": "coupon",
