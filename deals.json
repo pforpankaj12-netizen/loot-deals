@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T15:50:29+05:30",
+  "updated_at": "2026-12-14T16:28:19+05:30",
   "deals": [
+    {
+      "title": "Don’t miss out on this chic deal!FOSSIL Women Solid Abstract Leather Clutch Deal 🔥😍💥 Now only",
+      "price": 8498,
+      "mrp": 16995,
+      "discount_pct": 50.0,
+      "saving": 8497,
+      "store": "Ajio",
+      "link": "https://ajiio.in/sPafS6F",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4157,
+      "posted_at": "2026-12-14T16:28:19+05:30"
+    },
     {
       "title": "Unibic Sugar Free Oats Cookies 225 Gm",
       "price": 145,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4110,
       "posted_at": "2026-12-13T22:32:38+05:30"
-    },
-    {
-      "title": "Safari Forge 34L Laptop Backpack, 3 compartments, Raincover, Antitheft pocket, Trolley Sleeve, Organizer, Bottle holder, Front pocket, College bag, school bag, Formal backpack, Color- Black",
-      "price": 1429,
-      "mrp": 4499,
-      "discount_pct": 68.0,
-      "saving": 3070,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B097B3MCSN?tag=lootkabhandar-21",
-      "image": "img/4109.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4109,
-      "posted_at": "2026-12-13T22:16:26+05:30"
     },
     {
       "kind": "coupon",
