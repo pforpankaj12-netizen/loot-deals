@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T13:18:26+05:30",
+  "updated_at": "2026-12-14T13:40:50+05:30",
   "deals": [
+    {
+      "title": "Titan Watch at ₹3,740",
+      "price": 3740,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Myntra",
+      "link": "https://myntr.it/Rb4pB2Q",
+      "image": "img/4146.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4146,
+      "posted_at": "2026-12-14T13:40:50+05:30"
+    },
+    {
+      "title": "Don't miss out on this stunning ceiling lamp!Orient Electric 12W CCT Recessed Panel Lamp Deal 🔥😍💥 Now only",
+      "price": 6301,
+      "mrp": 22000,
+      "discount_pct": 71.0,
+      "saving": 15699,
+      "store": "Flipkart",
+      "link": "https://fktr.in/bnb5Fwh",
+      "image": "img/4145.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4145,
+      "posted_at": "2026-12-14T13:40:45+05:30"
+    },
+    {
+      "title": "Home & Gadget Steal 🔥Under ₹700Home & Living -",
+      "price": 700,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Flipkart",
+      "link": "https://fktr.in/nAfcBwc",
+      "image": "img/4143.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4143,
+      "posted_at": "2026-12-14T13:40:39+05:30"
+    },
     {
       "title": "IFB 9 Kg 5 Star Fully Automatic Front Load Washing Machine at With bank offers",
       "price": 30865,
@@ -482,45 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 4100,
       "posted_at": "2026-12-13T19:45:18+05:30"
-    },
-    {
-      "title": "Don't miss out on this amazing deal!GAP Skinny Fit Sports Leggings Deal 🔥😍💥 Now only",
-      "price": 700,
-      "mrp": 2499,
-      "discount_pct": 72.0,
-      "saving": 1799,
-      "store": "Ajio",
-      "link": "https://ajiio.in/DoVUViP",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4096,
-      "posted_at": "2026-12-13T19:39:34+05:30"
-    },
-    {
-      "title": "Time to upgrade your gear!Wildcraft Zorb 30 L Laptop Backpack 🔥😍💥 Now only",
-      "price": 749,
-      "mrp": 2299,
-      "discount_pct": 67.0,
-      "saving": 1550,
-      "store": "Flipkart",
-      "link": "https://fktr.in/9ZQPJiD",
-      "image": "img/4095.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4095,
-      "posted_at": "2026-12-13T19:39:32+05:30"
-    },
-    {
-      "title": "Breathable Arm Compression Sleeve",
-      "price": 125,
-      "mrp": 299,
-      "discount_pct": 58.0,
-      "saving": 174,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HCZ2CRKT?tag=lootkabhandar-21",
-      "image": "img/4094.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4094,
-      "posted_at": "2026-12-13T19:33:40+05:30"
     },
     {
       "kind": "coupon",
