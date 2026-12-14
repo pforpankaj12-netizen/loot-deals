@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T12:50:16+05:30",
+  "updated_at": "2026-12-14T13:06:59+05:30",
   "deals": [
+    {
+      "title": "Treo by Milton Opalware Aurelia Stria Dinner Set of 6",
+      "price": 409,
+      "mrp": 1199,
+      "discount_pct": 66.0,
+      "saving": 790,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0G813XR4L?tag=lootkabhandar-21",
+      "image": "img/4141.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 4141,
+      "posted_at": "2026-12-14T13:06:59+05:30"
+    },
     {
       "title": "DNMX Men Mid-Wash Slim Fit Jeans💰 ₹455 ₹1,299 · 65% offDNMX Men Heavily Washed Loose Fit Jeans💰 ₹525 ₹1,499 · 65% off🛒 AJIO🔗",
       "price": 455,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4093,
       "posted_at": "2026-12-13T19:28:07+05:30"
-    },
-    {
-      "title": "AGEasy Fully Automatic Digital BP Monitor",
-      "price": 999,
-      "mrp": 2999,
-      "discount_pct": 67.0,
-      "saving": 2000,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FPCXNVPL?tag=lootkabhandar-21",
-      "image": "img/4092.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4092,
-      "posted_at": "2026-12-13T19:16:57+05:30"
     },
     {
       "kind": "coupon",
