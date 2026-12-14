@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T13:40:50+05:30",
+  "updated_at": "2026-12-14T13:46:24+05:30",
   "deals": [
+    {
+      "title": "Men Brand Print Boxy Fit Crew-Neck T-Shirt💰 ₹576 ~₹2,620~ · 78% offMen Printed Slim Fit Crew-Neck T-Shirt💰 ₹576 ~₹2,620~ · 78% offMen Geometric Print Regular Fit Crew-Neck T-Shirt💰 ₹576 ~₹2,620~ · 78% offStriped Slim Fit Crew-Neck T-Shirt💰 ₹576 ~₹2,620~ · 78% off🛒 AJIO🔗",
+      "price": 576,
+      "mrp": 2620,
+      "discount_pct": 78.0,
+      "saving": 2044,
+      "store": "Ajio",
+      "link": "https://ajiio.in/397MPE7",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4148,
+      "posted_at": "2026-12-14T13:46:24+05:30"
+    },
     {
       "title": "Titan Watch at ₹3,740",
       "price": 3740,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4101,
       "posted_at": "2026-12-13T19:51:02+05:30"
-    },
-    {
-      "title": "Aqueria 875ml Saver Pack Serum Infused Brightening Body Wash 875ml | Removes Body Acne, Tan & Uneven Skin Tone | With Salicylic Acid, Lactic Acid, Alpha Arbutin & Hyaluronic Acid | Exfoliates Dead Skin, Brightens & Hydrates | 3-in-1 Cleanse, Exfoliate & Hydrate | Smooth, Glowing Skin | All Skin Types | Super saver Jumbo pack | lasts upto 100 washes | Shower Gel For Men & Women",
-      "price": 22,
-      "mrp": 199,
-      "discount_pct": 88.6,
-      "saving": 176,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HJ1RFP76?tag=lootkabhandar-21",
-      "image": "img/4100.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4100,
-      "posted_at": "2026-12-13T19:45:18+05:30"
     },
     {
       "kind": "coupon",
