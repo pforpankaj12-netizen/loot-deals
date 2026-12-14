@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-14T13:06:25+05:30",
+ "updated_at": "2026-12-14T14:06:24+05:30",
  "shorts": [
   {
    "number": 248,
@@ -49,6 +49,16 @@
  ],
  "reels": [
   {
+   "product": "The ₹564 Sweater That Started on Meesho",
+   "price_text": "",
+   "youtube_id": "NuJkQOMCCjQ",
+   "youtube_url": "https://www.youtube.com/shorts/NuJkQOMCCjQ",
+   "instagram_url": "https://www.instagram.com/reel/Dg63kzrBAEu/",
+   "facebook_url": "https://www.facebook.com/reel/2042220853122990/",
+   "shop_url": "https://www.meesho.com/af_invite/24203536:instagram_stories:16661385?p_id=439763353&ext_id=79tnkp&utm_source=instagram_stories",
+   "date": "2026-12-14"
+  },
+  {
    "product": "Could This ₹441 Stylish Western Women Full Sleeves Coat Be Your Next Favourite?",
    "price_text": "",
    "youtube_id": "1H6WtjtsgKk",
@@ -77,16 +87,6 @@
    "facebook_url": "https://www.facebook.com/reel/1522220736420883/",
    "shop_url": "https://www.meesho.com/af_invite/24203536:instagram_stories:16664249?p_id=471341438&ext_id=7smhdq&utm_source=instagram_stories",
    "date": "2026-12-12"
-  },
-  {
-   "product": "Could This ₹281 Aqua Night Suit Set Be Your Next Favourite?",
-   "price_text": "",
-   "youtube_id": "ZN81b2bY2QY",
-   "youtube_url": "https://www.youtube.com/shorts/ZN81b2bY2QY",
-   "instagram_url": "https://www.instagram.com/reel/Dgz3D-pq5T2/",
-   "facebook_url": "https://www.facebook.com/reel/1687902873029426/",
-   "shop_url": "https://www.meesho.com/af_invite/24203536:instagram_stories:16651256?p_id=219495575&ext_id=3mojvb&utm_source=instagram_stories",
-   "date": "2026-12-11"
   }
  ]
 }
