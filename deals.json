@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T08:17:54+05:30",
+  "updated_at": "2026-12-14T09:14:37+05:30",
   "deals": [
+    {
+      "title": "FUR JADEN Rucksack Backpack 50L",
+      "price": 866,
+      "mrp": 5000,
+      "discount_pct": 83.0,
+      "saving": 4134,
+      "store": "Amazon",
+      "link": "https://amazon.in/s?i=luggage&rh=n%3A2917430031&ascsubtag=20261214clmnqak8umrh&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4122,
+      "posted_at": "2026-12-14T09:14:37+05:30"
+    },
     {
       "title": "BOSS Audio Systems CH6530B Chaos Series 6.5 Inch Car Stereo Door Speakers - 300 Watts Max, 3 Way, Full Range Audio, Tweeters, Coaxial, Sold in Pairs…",
       "price": 6061,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4077,
       "posted_at": "2026-12-13T14:34:53+05:30"
-    },
-    {
-      "title": "Saffola Honey Active, 1kg, Made with Forest Honey, Pure Honey, No sugar adulteration, Natural Immunity booster",
-      "price": 181,
-      "mrp": 499,
-      "discount_pct": 64.0,
-      "saving": 318,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B08B44K4YS?tag=lootkabhandar-21",
-      "image": "img/4076.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4076,
-      "posted_at": "2026-12-13T14:34:46+05:30"
     },
     {
       "kind": "coupon",
