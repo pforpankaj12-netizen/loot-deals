@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T19:48:53+05:30",
+  "updated_at": "2026-12-14T20:22:04+05:30",
   "deals": [
+    {
+      "title": "Nippon Paint n-Shield Chain Lubricant Spray, 150ml",
+      "price": 149,
+      "mrp": 332,
+      "discount_pct": 55.0,
+      "saving": 183,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FPD153TS?tag=lootkabhandar-21",
+      "image": "img/4176.jpg",
+      "category": "Jewellery",
+      "telegram_msg_id": 4176,
+      "posted_at": "2026-12-14T20:22:04+05:30"
+    },
     {
       "title": "Flavour Foodie Premium Dried Blueberries Plum 500gm",
       "price": 249,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4133,
       "posted_at": "2026-12-14T11:44:36+05:30"
-    },
-    {
-      "title": "boAt USB Cable – Up to , from",
-      "price": 129,
-      "mrp": null,
-      "discount_pct": 85.0,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/s?k=boat+cable&i=computers&rh=n%3A976392031%2Cp_89%3AboAt%2Cp_n_pct-off-with-tax%3A27060456031&s=price-asc-rank&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4132,
-      "posted_at": "2026-12-14T10:51:14+05:30"
     },
     {
       "kind": "coupon",
