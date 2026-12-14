@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T21:12:53+05:30",
+  "updated_at": "2026-12-14T21:18:33+05:30",
   "deals": [
+    {
+      "title": "Doraemon Cotton Single Bedsheet Combo",
+      "price": 249,
+      "mrp": 999,
+      "discount_pct": 75.0,
+      "saving": 750,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HKPYKRJ5?tag=lootkabhandar-21",
+      "image": "img/4181.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4181,
+      "posted_at": "2026-12-14T21:18:33+05:30"
+    },
     {
       "title": "boAt Stone Spinx Pro Bluetooth Speaker with 20 W RMS Sound, Up to 8 hrs of Playtime, BTv5.0, Built-in Mic, RGB LEDs, TWS Feature, TF Card, AUX Port & USB Type-C Port(Tropical Blue)",
       "price": 2699,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4138,
       "posted_at": "2026-12-14T12:22:46+05:30"
-    },
-    {
-      "title": "Women's Cotton Blend Oversized Fit Half Sleeve Printed Round Neck T-Shirt",
-      "price": 235,
-      "mrp": 1599,
-      "discount_pct": 85.0,
-      "saving": 1364,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DNZP547N?tag=lootkabhandar-21",
-      "image": "img/4137.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4137,
-      "posted_at": "2026-12-14T12:19:41+05:30"
     },
     {
       "kind": "coupon",
