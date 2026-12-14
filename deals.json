@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T16:50:38+05:30",
+  "updated_at": "2026-12-14T17:02:08+05:30",
   "deals": [
+    {
+      "title": "Grab it before it’s gone!Symbol Premium Deal 🔥😍💥 Now only",
+      "price": 669,
+      "mrp": 3099,
+      "discount_pct": 78.0,
+      "saving": 2430,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F6SZHM76?tag=lootkabhandar-21",
+      "image": "img/4162.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4162,
+      "posted_at": "2026-12-14T17:02:08+05:30"
+    },
     {
       "title": "Crompton Arno Plus 25L 5-Star Storage Water Heater",
       "price": 8199,
@@ -508,19 +521,6 @@
       "category": "Grocery & Food",
       "telegram_msg_id": 4116,
       "posted_at": "2026-12-14T08:14:27+05:30"
-    },
-    {
-      "title": "Safari Omega Large Laptop Backpack with Raincover",
-      "price": 325,
-      "mrp": 1999,
-      "discount_pct": 84.0,
-      "saving": 1674,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B097JJ2CK6?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Electronics",
-      "telegram_msg_id": 4115,
-      "posted_at": "2026-12-14T08:14:09+05:30"
     },
     {
       "kind": "coupon",
