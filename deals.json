@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T13:06:59+05:30",
+  "updated_at": "2026-12-14T13:18:26+05:30",
   "deals": [
+    {
+      "title": "IFB 9 Kg 5 Star Fully Automatic Front Load Washing Machine at With bank offers",
+      "price": 30865,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F8QV7RCR?tag=lootkabhandar-21",
+      "image": "img/4142.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4142,
+      "posted_at": "2026-12-14T13:18:26+05:30"
+    },
     {
       "title": "Treo by Milton Opalware Aurelia Stria Dinner Set of 6",
       "price": 409,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4094,
       "posted_at": "2026-12-13T19:33:40+05:30"
-    },
-    {
-      "title": "This deal won't last!PUMA Fashion Sneakers Deal 🔥😍💥 Grab yours for just",
-      "price": 3240,
-      "mrp": 7499,
-      "discount_pct": 57.0,
-      "saving": 4259,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H27HR7WK?tag=lootkabhandar-21",
-      "image": "img/4093.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4093,
-      "posted_at": "2026-12-13T19:28:07+05:30"
     },
     {
       "kind": "coupon",
