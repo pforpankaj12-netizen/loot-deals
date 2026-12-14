@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T17:34:23+05:30",
+  "updated_at": "2026-12-14T18:18:00+05:30",
   "deals": [
+    {
+      "title": "Anjeer 1kg Figs (1 x 1 kg)Deal Price",
+      "price": 355,
+      "mrp": 1499,
+      "discount_pct": 76.3,
+      "saving": 1144,
+      "store": "Flipkart",
+      "link": "https://fktr.in/uXnAUsu",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4165,
+      "posted_at": "2026-12-14T18:18:00+05:30"
+    },
     {
       "title": "Signoraware Bake 'N' Serve Borosilicate Glass Dish Set 700ml + 500ml",
       "price": 344,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4119,
       "posted_at": "2026-12-14T08:17:51+05:30"
-    },
-    {
-      "title": "Urbano Fashion Men's Regular Fit Washed Full Sleeve Denim Jacket",
-      "price": 731,
-      "mrp": 3199,
-      "discount_pct": 77.0,
-      "saving": 2468,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0D7SL3453?tag=lootkabhandar-21",
-      "image": "img/4118.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4118,
-      "posted_at": "2026-12-14T08:17:49+05:30"
     },
     {
       "kind": "coupon",
