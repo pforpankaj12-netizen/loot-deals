@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T23:03:33+05:30",
+  "updated_at": "2026-12-14T23:58:49+05:30",
   "deals": [
+    {
+      "title": "Blanket Clips for Duvet & Bedsheets (1 Piece) – Mushroom Shape Anti-Slip Quilt Fastener, Bed Sheet Holder Clip, Comforter Gripper Pins, Curtain & Sofa Cover Fixing Clips for Home Bedding",
+      "price": 29,
+      "mrp": 99,
+      "discount_pct": 71.0,
+      "saving": 70,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HMVWN2PK?tag=lootkabhandar-21",
+      "image": "img/4188.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4188,
+      "posted_at": "2026-12-14T23:58:49+05:30"
+    },
     {
       "title": "GreenFinity Regular Phool Makhana - 200g + 100g",
       "price": 149,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4145,
       "posted_at": "2026-12-14T13:40:45+05:30"
-    },
-    {
-      "title": "Home & Gadget Steal 🔥Under ₹700Home & Living -",
-      "price": 700,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Flipkart",
-      "link": "https://fktr.in/nAfcBwc",
-      "image": "img/4143.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4143,
-      "posted_at": "2026-12-14T13:40:39+05:30"
     },
     {
       "kind": "coupon",
