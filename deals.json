@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T10:18:48+05:30",
+  "updated_at": "2026-12-14T10:51:14+05:30",
   "deals": [
+    {
+      "title": "boAt USB Cable – Up to , from",
+      "price": 129,
+      "mrp": null,
+      "discount_pct": 85.0,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/s?k=boat+cable&i=computers&rh=n%3A976392031%2Cp_89%3AboAt%2Cp_n_pct-off-with-tax%3A27060456031&s=price-asc-rank&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4132,
+      "posted_at": "2026-12-14T10:51:14+05:30"
+    },
+    {
+      "title": "Saffola 25g Hi Protein Oats 400g",
+      "price": 144,
+      "mrp": 299,
+      "discount_pct": 52.0,
+      "saving": 155,
+      "store": "Amazon",
+      "link": "https://amazon.in/s?hidden-keywords=B0GGHLBJL3+%7C+B09KV1R96H+%7C+B0H1JMCXHF+%7C+B0GGJ2TH8Z+%7C+B0HGQQL5S8+%7C+B0G1SKX4CM&ascsubtag=20261214clu6pth5l47v&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4131,
+      "posted_at": "2026-12-14T10:49:59+05:30"
+    },
     {
       "title": "Lapcare (LPC-278A) Black Laser Toner Cartridge Compatible for HP LaserJet P1560, P1566, P1600, P1606DN, Canon LBP6200d, Canon D550, LBP6230dn, LBP6230dw, MF4410, MF4450, MF4870dn, MF4890dw and More",
       "price": 449,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4085,
       "posted_at": "2026-12-13T17:28:18+05:30"
-    },
-    {
-      "title": "Bosch 302L, MaxFlex Convert Triple Door Refrigerator at",
-      "price": 31865,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H9T73HJ7?tag=lootkabhandar-21",
-      "image": "img/4084.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4084,
-      "posted_at": "2026-12-13T17:22:44+05:30"
-    },
-    {
-      "title": "amazon basics Mobile Holder for Bikes | Anti-Shaking Design | 360° Rotation | Secure Fit for 6–9 cm Phones | GPS & Navigation Mount",
-      "price": 284,
-      "mrp": 1199,
-      "discount_pct": 76.0,
-      "saving": 915,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DYJJMLQM?tag=lootkabhandar-21",
-      "image": "img/4083.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4083,
-      "posted_at": "2026-12-13T16:15:33+05:30"
     },
     {
       "kind": "coupon",
