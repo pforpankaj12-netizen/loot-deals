@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T16:34:01+05:30",
+  "updated_at": "2026-12-14T16:50:38+05:30",
   "deals": [
+    {
+      "title": "Crompton Arno Plus 25L 5-Star Storage Water Heater",
+      "price": 8199,
+      "mrp": 17600,
+      "discount_pct": 53.0,
+      "saving": 9401,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H5WY9WNT?tag=lootkabhandar-21",
+      "image": "img/4161.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4161,
+      "posted_at": "2026-12-14T16:50:38+05:30"
+    },
     {
       "title": "Blanket for Duvet & Bedsheets - Mushroom Shape Clips",
       "price": 29,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4115,
       "posted_at": "2026-12-14T08:14:09+05:30"
-    },
-    {
-      "title": "Grab it before it's gone!Liberty Deal 🔥😍💥 Now only",
-      "price": 679,
-      "mrp": 2199,
-      "discount_pct": 69.0,
-      "saving": 1520,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CX5JGZ5Q?tag=lootkabhandar-21",
-      "image": "img/4114.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4114,
-      "posted_at": "2026-12-14T08:08:10+05:30"
     },
     {
       "kind": "coupon",
