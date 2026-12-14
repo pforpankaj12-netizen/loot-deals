@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T14:19:05+05:30",
+  "updated_at": "2026-12-14T15:07:01+05:30",
   "deals": [
+    {
+      "title": "Pigeon Amaze Plus Electric Kettle 1.5 L, 1300 Watt",
+      "price": 479,
+      "mrp": 1199,
+      "discount_pct": 60.0,
+      "saving": 720,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B07WMS7TWB?tag=lootkabhandar-21",
+      "image": "img/4151.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 4151,
+      "posted_at": "2026-12-14T15:07:01+05:30"
+    },
     {
       "title": "Marwar Bites Chia Seeds 1kg",
       "price": 299,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4104,
       "posted_at": "2026-12-13T20:17:03+05:30"
-    },
-    {
-      "title": "WIN 11 Professional (PRO) Lifetime Digital License, 1 PC Activation Key, 32/64-Bit Compatible, Instant Email Delivery, Unlimited Reinstallations [OS Key Card]",
-      "price": 142,
-      "mrp": 999,
-      "discount_pct": 86.0,
-      "saving": 857,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GR1RX87N?tag=lootkabhandar-21",
-      "image": "img/4103.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4103,
-      "posted_at": "2026-12-13T20:17:00+05:30"
     },
     {
       "kind": "coupon",
