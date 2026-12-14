@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T12:19:41+05:30",
+  "updated_at": "2026-12-14T12:22:46+05:30",
   "deals": [
+    {
+      "title": "CELLO Amore Whiskey Rocks Glass Set of 6 Pcs, 325 ml",
+      "price": 298,
+      "mrp": 629,
+      "discount_pct": 53.0,
+      "saving": 331,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H4H6VSSN?tag=lootkabhandar-21",
+      "image": "img/4138.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4138,
+      "posted_at": "2026-12-14T12:22:46+05:30"
+    },
     {
       "title": "Women's Cotton Blend Oversized Fit Half Sleeve Printed Round Neck T-Shirt",
       "price": 235,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4091,
       "posted_at": "2026-12-13T18:49:19+05:30"
-    },
-    {
-      "title": "Hair Colour Comb Stick for Men & Women, 20g",
-      "price": 129,
-      "mrp": 499,
-      "discount_pct": 74.0,
-      "saving": 370,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HV819CPK?tag=lootkabhandar-21",
-      "image": "img/4090.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4090,
-      "posted_at": "2026-12-13T18:21:49+05:30"
     },
     {
       "kind": "coupon",
