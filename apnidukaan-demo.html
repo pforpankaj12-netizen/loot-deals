@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ApniDukaan — Poora Shehar, Ek App (Demo)</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+  body{background:#0f172a;color:#0f172a;display:flex;justify-content:center;min-height:100vh}
+  .phone{width:100%;max-width:430px;background:#f8fafc;min-height:100vh;display:flex;flex-direction:column;box-shadow:0 0 40px rgba(0,0,0,.5)}
+  header{background:linear-gradient(135deg,#16a34a,#15803d);color:#fff;padding:18px 16px 14px}
+  header h1{font-size:24px;letter-spacing:.3px}
+  header p{font-size:13px;opacity:.92;margin-top:2px}
+  .demo-tag{display:inline-block;background:#facc15;color:#713f12;font-size:11px;font-weight:700;padding:2px 8px;border-radius:99px;margin-top:8px}
+  nav{display:flex;background:#fff;border-bottom:1px solid #e2e8f0;position:sticky;top:0;z-index:5}
+  nav button{flex:1;padding:13px 4px;border:none;background:none;font-size:14px;font-weight:600;color:#64748b;cursor:pointer;border-bottom:3px solid transparent}
+  nav button.active{color:#16a34a;border-bottom-color:#16a34a}
+  main{flex:1;padding:16px;overflow-y:auto}
+  .view{display:none}
+  .view.active{display:block}
+  h2{font-size:17px;margin:4px 0 12px}
+  .sub{font-size:13px;color:#64748b;margin:-6px 0 14px}
+  .shop{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:14px;margin-bottom:12px}
+  .shop-head{display:flex;justify-content:space-between;align-items:center}
+  .shop-head b{font-size:15px}
+  .dist{font-size:12px;color:#16a34a;font-weight:700;background:#dcfce7;padding:3px 8px;border-radius:99px}
+  .shop small{color:#64748b;font-size:12px}
+  .item{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-top:1px dashed #e2e8f0;margin-top:10px}
+  .item:first-of-type{margin-top:6px}
+  .item .nm{font-size:14px;font-weight:600}
+  .item .pr{font-size:13px;color:#475569}
+  .qty{display:flex;align-items:center;gap:10px}
+  .qty button{width:30px;height:30px;border-radius:9px;border:1px solid #16a34a;background:#fff;color:#16a34a;font-size:17px;font-weight:700;cursor:pointer}
+  .qty button.add{background:#16a34a;color:#fff;width:auto;padding:0 14px;font-size:13px}
+  .qty span{font-weight:700;min-width:16px;text-align:center}
+  .cartbar{position:sticky;bottom:0;background:#0f172a;color:#fff;border-radius:14px;padding:14px;display:none;justify-content:space-between;align-items:center;margin-top:14px}
+  .cartbar.show{display:flex}
+  .cartbar button{background:#16a34a;color:#fff;border:none;padding:11px 18px;border-radius:10px;font-weight:700;font-size:14px;cursor:pointer}
+  .card{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:16px;margin-bottom:12px}
+  .bcast-shop{display:flex;justify-content:space-between;align-items:center;padding:12px;border:1px solid #e2e8f0;border-radius:12px;margin-bottom:10px;background:#fff}
+  .bcast-shop .st{font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px;background:#fef9c3;color:#854d0e}
+  .bcast-shop.won{border-color:#16a34a;background:#f0fdf4}
+  .bcast-shop.won .st{background:#16a34a;color:#fff}
+  .bcast-shop.lost{opacity:.55}
+  .bcast-shop.lost .st{background:#e2e8f0;color:#475569}
+  .pulse{animation:pulse 1s infinite}
+  @keyframes pulse{50%{opacity:.45}}
+  .otp{font-size:34px;font-weight:800;letter-spacing:8px;text-align:center;color:#16a34a;background:#f0fdf4;border:2px dashed #16a34a;border-radius:14px;padding:14px;margin:12px 0}
+  .row{display:flex;justify-content:space-between;font-size:14px;padding:6px 0}
+  .row b{font-weight:700}
+  .big-btn{width:100%;background:#16a34a;color:#fff;border:none;padding:15px;border-radius:12px;font-size:16px;font-weight:700;cursor:pointer;margin-top:10px}
+  .big-btn:disabled{background:#94a3b8}
+  .ghost-btn{width:100%;background:#fff;color:#16a34a;border:1.5px solid #16a34a;padding:13px;border-radius:12px;font-size:15px;font-weight:700;cursor:pointer;margin-top:10px}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+  .stat{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:16px}
+  .stat .v{font-size:26px;font-weight:800;color:#16a34a}
+  .stat .l{font-size:12px;color:#64748b;margin-top:2px}
+  .bar-row{margin:10px 0;font-size:13px}
+  .bar{height:10px;background:#e2e8f0;border-radius:99px;overflow:hidden;margin-top:4px}
+  .bar i{display:block;height:100%;background:#16a34a;border-radius:99px}
+  .bar.slow i{background:#f59e0b}
+  .empty{text-align:center;color:#94a3b8;padding:28px 10px;font-size:14px}
+  .steps{display:flex;gap:6px;margin:14px 0}
+  .steps div{flex:1;text-align:center;font-size:11px;color:#94a3b8;font-weight:600}
+  .steps div::before{content:'';display:block;height:5px;border-radius:99px;background:#e2e8f0;margin-bottom:6px}
+  .steps div.done{color:#16a34a}
+  .steps div.done::before{background:#16a34a}
+  footer{padding:14px 16px;font-size:12px;color:#94a3b8;text-align:center;background:#fff;border-top:1px solid #e2e8f0}
+</style>
+</head>
+<body>
+<div class="phone">
+  <header>
+    <h1>🛒 ApniDukaan</h1>
+    <p>Poora shehar, ek app. Na godown, na stock — dukaanon ka network.</p>
+    <span class="demo-tag">LIVE DEMO — khud chala ke dekho</span>
+  </header>
+  <nav>
+    <button id="tab-customer" class="active" onclick="showView('customer')">👤 Customer</button>
+    <button id="tab-vendor" onclick="showView('vendor')">🏪 Dukaan</button>
+    <button id="tab-owner" onclick="showView('owner')">📊 Owner</button>
+  </nav>
+  <main>
+    <!-- CUSTOMER VIEW -->
+    <section id="view-customer" class="view active">
+      <div id="cust-browse">
+        <h2>Paas ki dukaanen</h2>
+        <p class="sub">Saamaan dukaan ka, network aapka. Order sirf un dukaanon ko jayega jinke paas stock hai.</p>
+        <div id="shop-list"></div>
+        <div class="cartbar" id="cartbar">
+          <div><b id="cart-count">0 item</b><br><small id="cart-total">₹0</small></div>
+          <button onclick="placeOrder()">Order Karo →</button>
+        </div>
+      </div>
+      <div id="cust-tracking" style="display:none">
+        <h2 id="track-title">Order bhej diya 📡</h2>
+        <p class="sub" id="track-sub">Paas ki 3 dukaanon ko order gaya hai. Jo pehle accept karegi, order usi ka — double booking nahi.</p>
+        <div class="steps" id="track-steps">
+          <div class="done">Order</div><div id="st-accept">Accept</div><div id="st-pack">Packing</div><div id="st-deliver">Delivery</div>
+        </div>
+        <div id="bcast-list"></div>
+        <div class="card" id="cust-otp-card" style="display:none">
+          <b>🔐 Delivery OTP</b>
+          <div class="otp" id="cust-otp">----</div>
+          <p class="sub" style="margin:0">Rider ko ye OTP batao, tabhi order milega. Galat delivery = impossible.</p>
+        </div>
+        <button class="ghost-btn" id="cust-again" style="display:none" onclick="resetDemo()">Ek aur order karke dekho ↺</button>
+      </div>
+    </section>
+
+    <!-- VENDOR VIEW -->
+    <section id="view-vendor" class="view">
+      <h2>🏪 Sharma Kirana Store</h2>
+      <p class="sub">Vendor app — dukaan ke phone pe. Maal aapka, dukaan aapki, order app se.</p>
+      <div id="vendor-empty" class="empty">Abhi koi order nahi.<br>Customer tab se order karke dekho — yahan turant ayega. ⚡</div>
+      <div id="vendor-order" style="display:none">
+        <div class="card">
+          <div class="row"><span>Order ID</span><b id="v-order-id">#DA-1001</b></div>
+          <div class="row"><span>Customer</span><b>0.8 km door</b></div>
+          <div id="v-items"></div>
+          <div class="row" style="border-top:1px dashed #e2e8f0;margin-top:6px;padding-top:10px"><span>Total</span><b id="v-total">₹0</b></div>
+          <div class="row"><span>Aapki kamai (commission ke baad)</span><b id="v-earn" style="color:#16a34a">₹0</b></div>
+        </div>
+        <div id="v-actions"></div>
+        <div class="card" id="v-otp-card" style="display:none">
+          <b>🛵 Rider pickup OTP</b>
+          <div class="otp" id="v-otp">----</div>
+          <p class="sub" style="margin:0">Rider ye OTP dalega tabhi saamaan release hoga. Stock reserve ho gaya hai — koi aur ye order nahi le sakta.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- OWNER VIEW -->
+    <section id="view-owner" class="view">
+      <h2>📊 Owner Dashboard</h2>
+      <p class="sub">Ek screen, poora shehar. Aap network ke malik ho — stock ek bhi packet aapka nahi.</p>
+      <div class="stats">
+        <div class="stat"><div class="v" id="o-orders">47</div><div class="l">Aaj ke order</div></div>
+        <div class="stat"><div class="v" id="o-gmv">₹18,460</div><div class="l">Aaj ki bikri (GMV)</div></div>
+        <div class="stat"><div class="v" id="o-comm">₹1,846</div><div class="l">Aapka commission (10%)</div></div>
+        <div class="stat"><div class="v">128</div><div class="l">Judi hui dukaanen</div></div>
+      </div>
+      <div class="card">
+        <b>⚡ Sabse fast dukaanen</b>
+        <div class="bar-row">Sharma Kirana — avg accept 38 sec<div class="bar"><i style="width:92%"></i></div></div>
+        <div class="bar-row">Gupta General Store — avg accept 1 min 12 sec<div class="bar"><i style="width:74%"></i></div></div>
+        <div class="bar-row">Fresh Bakery Point — avg accept 2 min 5 sec<div class="bar"><i style="width:55%"></i></div></div>
+      </div>
+      <div class="card">
+        <b>🐢 Slow area (dhyaan do)</b>
+        <div class="bar-row">Station Road side — sirf 6 dukaanen, order miss ho rahe hain<div class="bar slow"><i style="width:28%"></i></div></div>
+        <p class="sub" style="margin:8px 0 0">Yahan 10 dukaanen aur jodo, miss order khatm. Data bolta hai, andaza nahi.</p>
+      </div>
+      <div class="card" id="o-live" style="display:none">
+        <b>🔴 Live order</b>
+        <div class="row"><span id="o-live-text">—</span><b id="o-live-amt">—</b></div>
+      </div>
+    </section>
+  </main>
+  <footer>ApniDukaan demo system — naam, rang, shehar sab aapke hisaab se badlega.<br>Software humara, network aapka.</footer>
+</div>
+
+<script>
+var SHOPS = [
+  {id:'sharma', name:'Sharma Kirana Store', type:'Kirana • doodh, bread, rashan', dist:'0.8 km', acceptIn:2600,
+   items:[{id:'doodh',nm:'Amul Doodh 500ml',pr:28},{id:'bread',nm:'Bread (Brown)',pr:30},{id:'atta',nm:'Atta 5kg',pr:240}]},
+  {id:'gupta', name:'Gupta General Store', type:'General • ghar ka saamaan', dist:'1.2 km', acceptIn:5200,
+   items:[{id:'sabun',nm:'Sabun (3 pack)',pr:99},{id:'chai',nm:'Chai Patti 250g',pr:130}]},
+  {id:'bakery', name:'Fresh Bakery Point', type:'Bakery • cake, bun, biscuit', dist:'1.6 km', acceptIn:8000,
+   items:[{id:'cake',nm:'Chocolate Cake 500g',pr:350},{id:'bun',nm:'Bun (4 pc)',pr:40}]}
+];
+var cart = {};           // itemId -> qty
+var orderSeq = 1001;
+var order = null;        // current order state
+var timers = [];
+
+function fmt(n){ return '₹' + n.toLocaleString('en-IN'); }
+function findItem(id){
+  for (var i=0;i<SHOPS.length;i++) for (var j=0;j<SHOPS[i].items.length;j++)
+    if (SHOPS[i].items[j].id===id) return SHOPS[i].items[j];
+  return null;
+}
+function cartCount(){ var c=0; for (var k in cart) c+=cart[k]; return c; }
+function cartTotal(){ var t=0; for (var k in cart) t+=cart[k]*findItem(k).pr; return t; }
+
+function renderShops(){
+  var html='';
+  SHOPS.forEach(function(s){
+    html += '<div class="shop"><div class="shop-head"><b>'+s.name+'</b><span class="dist">'+s.dist+'</span></div><small>'+s.type+'</small>';
+    s.items.forEach(function(it){
+      var q = cart[it.id]||0;
+      html += '<div class="item"><div><div class="nm">'+it.nm+'</div><div class="pr">'+fmt(it.pr)+'</div></div>';
+      if (q===0) html += '<div class="qty"><button class="add" onclick="chg(\''+it.id+'\',1)">ADD +</button></div>';
+      else html += '<div class="qty"><button onclick="chg(\''+it.id+'\',-1)">−</button><span>'+q+'</span><button onclick="chg(\''+it.id+'\',1)">+</button></div>';
+      html += '</div>';
+    });
+    html += '</div>';
+  });
+  document.getElementById('shop-list').innerHTML = html;
+  var bar = document.getElementById('cartbar');
+  if (cartCount()>0){
+    bar.className='cartbar show';
+    document.getElementById('cart-count').textContent = cartCount()+' item';
+    document.getElementById('cart-total').textContent = fmt(cartTotal())+' • delivery dukaan se';
+  } else bar.className='cartbar';
+}
+function chg(id,d){
+  cart[id]=(cart[id]||0)+d;
+  if (cart[id]<=0) delete cart[id];
+  renderShops();
+}
+
+function showView(v){
+  ['customer','vendor','owner'].forEach(function(x){
+    document.getElementById('view-'+x).className = 'view'+(x===v?' active':'');
+    document.getElementById('tab-'+x).className = (x===v?'active':'');
+  });
+  window.scrollTo(0,0);
+}
+
+function placeOrder(){
+  if (cartCount()===0) return;
+  var otp = String(Math.floor(1000+Math.random()*9000));
+  order = { id:'#DA-'+(orderSeq++), items:JSON.parse(JSON.stringify(cart)), total:cartTotal(), otp:otp, winner:null, stage:'broadcast' };
+  cart = {};
+  document.getElementById('cust-browse').style.display='none';
+  document.getElementById('cust-tracking').style.display='block';
+  document.getElementById('track-title').textContent='Order bhej diya 📡';
+  document.getElementById('track-sub').textContent='Paas ki 3 dukaanon ko order gaya hai. Jo pehle accept karegi, order usi ka — double booking nahi.';
+  document.getElementById('cust-otp-card').style.display='none';
+  document.getElementById('cust-again').style.display='none';
+  ['st-accept','st-pack','st-deliver'].forEach(function(id){document.getElementById(id).className='';});
+  renderBroadcast();
+  renderVendor();
+  // fastest shop wins the broadcast
+  var sorted = SHOPS.slice().sort(function(a,b){return a.acceptIn-b.acceptIn;});
+  timers.push(setTimeout(function(){ acceptOrder(sorted[0]); }, sorted[0].acceptIn));
+}
+
+function renderBroadcast(){
+  var html='';
+  SHOPS.forEach(function(s){
+    var cls='bcast-shop', st='<span class="st pulse">⏳ Jawab ka wait…</span>';
+    if (order && order.winner){
+      if (order.winner.id===s.id){ cls+=' won'; st='<span class="st">✅ Accept kar liya</span>'; }
+      else { cls+=' lost'; st='<span class="st">Order mil gaya dusri dukaan ko</span>'; }
+    }
+    html += '<div class="'+cls+'"><div><b>'+s.name+'</b><br><small style="color:#64748b">'+s.dist+' door</small></div>'+st+'</div>';
+  });
+  document.getElementById('bcast-list').innerHTML = html;
+}
+
+function acceptOrder(shop){
+  if (!order || order.winner) return;
+  order.winner = shop; order.stage='accepted';
+  renderBroadcast(); renderVendor(); renderOwnerLive();
+  document.getElementById('track-title').textContent='✅ '+shop.name+' ne accept kiya!';
+  document.getElementById('track-sub').textContent='Stock reserve ho gaya. Dukaan tab me jaake dekho — wahan order aur OTP dikh raha hai.';
+  document.getElementById('st-accept').className='done';
+  document.getElementById('cust-otp').textContent = order.otp;
+  document.getElementById('cust-otp-card').style.display='block';
+  timers.push(setTimeout(function(){
+    if(!order) return;
+    document.getElementById('st-pack').className='done';
+    document.getElementById('track-sub').textContent='Packing ho gayi, rider nikal gaya 🛵 OTP ready rakho.';
+    renderVendor();
+  }, 3500));
+  timers.push(setTimeout(function(){
+    if(!order) return;
+    order.stage='delivered';
+    document.getElementById('st-deliver').className='done';
+    document.getElementById('track-title').textContent='🎉 Order mil gaya!';
+    document.getElementById('track-sub').textContent='OTP match, delivery complete. Dukaan ko paisa, aapko commission — stock ek packet bhi aapka nahi tha.';
+    document.getElementById('cust-again').style.display='block';
+    renderVendor();
+  }, 8000));
+}
+
+function renderVendor(){
+  var empty=document.getElementById('vendor-empty'), box=document.getElementById('vendor-order');
+  if (!order){ empty.style.display='block'; box.style.display='none'; return; }
+  empty.style.display='none'; box.style.display='block';
+  document.getElementById('v-order-id').textContent = order.id;
+  var html='';
+  for (var k in order.items){
+    var it=findItem(k);
+    html += '<div class="row"><span>'+it.nm+' × '+order.items[k]+'</span><b>'+fmt(it.pr*order.items[k])+'</b></div>';
+  }
+  document.getElementById('v-items').innerHTML = html;
+  document.getElementById('v-total').textContent = fmt(order.total);
+  document.getElementById('v-earn').textContent = fmt(Math.round(order.total*0.9));
+  var act=document.getElementById('v-actions'), otpCard=document.getElementById('v-otp-card');
+  if (order.stage==='broadcast'){
+    act.innerHTML='<button class="big-btn" onclick="vendorAccept()">⚡ Accept Karo — pehle aao, pehle pao</button><p class="sub" style="text-align:center;margin-top:8px">Ye order 2 aur dukaanon ko bhi gaya hai. Der ki to gaya!</p>';
+    otpCard.style.display='none';
+  } else if (order.stage==='delivered'){
+    act.innerHTML='<button class="big-btn" disabled>✅ Delivery complete — paisa kal subah account me</button>';
+    otpCard.style.display='block';
+    document.getElementById('v-otp').textContent=order.otp;
+  } else {
+    act.innerHTML='<button class="big-btn" disabled>✅ Accept ho gaya — packing karo</button>';
+    otpCard.style.display='block';
+    document.getElementById('v-otp').textContent=order.otp;
+  }
+}
+function vendorAccept(){ acceptOrder(SHOPS[0]); }
+
+var ownerOrders=47, ownerGmv=18460;
+function renderOwnerLive(){
+  ownerOrders++; ownerGmv+=order.total;
+  document.getElementById('o-orders').textContent=ownerOrders;
+  document.getElementById('o-gmv').textContent=fmt(ownerGmv);
+  document.getElementById('o-comm').textContent=fmt(Math.round(ownerGmv*0.10));
+  document.getElementById('o-live').style.display='block';
+  document.getElementById('o-live-text').textContent=order.id+' → '+order.winner.name;
+  document.getElementById('o-live-amt').textContent=fmt(order.total);
+}
+
+function resetDemo(){
+  timers.forEach(clearTimeout); timers=[];
+  order=null; cart={};
+  document.getElementById('cust-tracking').style.display='none';
+  document.getElementById('cust-browse').style.display='block';
+  renderShops(); renderVendor();
+}
+renderShops();
+</script>
+</body>
+</html>
