@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T10:51:14+05:30",
+  "updated_at": "2026-12-14T11:44:36+05:30",
   "deals": [
+    {
+      "title": "LG 43 L 3 Star Direct Cool Minibar Single Door Refrigerator",
+      "price": 9440,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GL7M6KT4?tag=lootkabhandar-21",
+      "image": "img/4133.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4133,
+      "posted_at": "2026-12-14T11:44:36+05:30"
+    },
     {
       "title": "boAt USB Cable – Up to , from",
       "price": 129,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 4086,
       "posted_at": "2026-12-13T17:49:56+05:30"
-    },
-    {
-      "title": "Scrub Pad Sponge Dishwashing Cloth Set - Pack of 5",
-      "price": 99,
-      "mrp": 412,
-      "discount_pct": 76.0,
-      "saving": 313,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0D9DHFLK8?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4085,
-      "posted_at": "2026-12-13T17:28:18+05:30"
     },
     {
       "kind": "coupon",
