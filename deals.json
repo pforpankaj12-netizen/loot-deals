@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T20:50:29+05:30",
+  "updated_at": "2026-12-14T21:12:53+05:30",
   "deals": [
+    {
+      "title": "boAt Stone Spinx Pro Bluetooth Speaker with 20 W RMS Sound, Up to 8 hrs of Playtime, BTv5.0, Built-in Mic, RGB LEDs, TWS Feature, TF Card, AUX Port & USB Type-C Port(Tropical Blue)",
+      "price": 2699,
+      "mrp": 9999,
+      "discount_pct": 73.0,
+      "saving": 7300,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CVQDJCYL?tag=lootkabhandar-21",
+      "image": "img/4180.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4180,
+      "posted_at": "2026-12-14T21:12:53+05:30"
+    },
     {
       "title": "Lacoste 12.12 Ladies Qtz Basic Blue Round Dial Watch",
       "price": 2204,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4137,
       "posted_at": "2026-12-14T12:19:41+05:30"
-    },
-    {
-      "title": "Urbano Fashion Men's Regular Fit Washed Full Sleeve Denim Jacket",
-      "price": 731,
-      "mrp": 2399,
-      "discount_pct": 70.0,
-      "saving": 1668,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B08PFZQKC1?tag=lootkabhandar-21",
-      "image": "img/4136.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4136,
-      "posted_at": "2026-12-14T12:19:38+05:30"
     },
     {
       "kind": "coupon",
