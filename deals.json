@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T17:02:08+05:30",
+  "updated_at": "2026-12-14T17:21:27+05:30",
   "deals": [
+    {
+      "title": "HP S1000 Mouse, 1600 DPI, 2.4Ghz Wireless Connection, Symmetrical Design for Smooth Scrolls, Black (7YA12PA)",
+      "price": 340,
+      "mrp": 899,
+      "discount_pct": 62.0,
+      "saving": 559,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0847MDVNB?tag=lootkabhandar-21",
+      "image": "img/4163.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4163,
+      "posted_at": "2026-12-14T17:21:27+05:30"
+    },
     {
       "title": "Grab it before it’s gone!Symbol Premium Deal 🔥😍💥 Now only",
       "price": 669,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4117,
       "posted_at": "2026-12-14T08:17:46+05:30"
-    },
-    {
-      "title": "Cocosutra Sugar Free Peppermint Drinking Chocolate Mix 200g",
-      "price": 106,
-      "mrp": 579,
-      "discount_pct": 82.0,
-      "saving": 473,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B09YYR9ZBN?tag=lootkabhandar-21",
-      "image": "img/4116.jpg",
-      "category": "Grocery & Food",
-      "telegram_msg_id": 4116,
-      "posted_at": "2026-12-14T08:14:27+05:30"
     },
     {
       "kind": "coupon",
