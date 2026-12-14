@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T23:11:19+05:30",
+  "updated_at": "2026-12-14T08:08:10+05:30",
   "deals": [
+    {
+      "title": "Grab it before it's gone!Liberty Deal 🔥😍💥 Now only",
+      "price": 679,
+      "mrp": 2199,
+      "discount_pct": 69.0,
+      "saving": 1520,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CX5JGZ5Q?tag=lootkabhandar-21",
+      "image": "img/4114.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4114,
+      "posted_at": "2026-12-14T08:08:10+05:30"
+    },
     {
       "title": "Unbeatable price alert!PUMA Stylish Sneakers Deal 🔥😍💥 Now only",
       "price": 2519,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4069,
       "posted_at": "2026-12-13T12:45:28+05:30"
-    },
-    {
-      "title": "Cargo for Men Cotton Cargo Pants",
-      "price": 628,
-      "mrp": 4999,
-      "discount_pct": 87.0,
-      "saving": 4371,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GV7LBGBF?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4068,
-      "posted_at": "2026-12-13T12:39:23+05:30"
     },
     {
       "kind": "coupon",
