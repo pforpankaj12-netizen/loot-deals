@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T22:35:14+05:30",
+  "updated_at": "2026-12-14T22:52:10+05:30",
   "deals": [
+    {
+      "title": "Thar Die Cast Metal Toy Car 1:39 Scale",
+      "price": 167,
+      "mrp": 499,
+      "discount_pct": 66.0,
+      "saving": 332,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GSC1Z299?tag=lootkabhandar-21",
+      "image": "img/4185.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4185,
+      "posted_at": "2026-12-14T22:52:10+05:30"
+    },
+    {
+      "title": "Saffola Peanut Butter with Jaggery, Crunchy, 350g",
+      "price": 81,
+      "mrp": 170,
+      "discount_pct": 52.0,
+      "saving": 89,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B09V368KGJ?tag=lootkabhandar-21",
+      "image": "img/4184.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4184,
+      "posted_at": "2026-12-14T22:52:04+05:30"
+    },
     {
       "title": "Don't miss out on this amazing deal!Campus Sneakers Deal 🔥😍💥 Now only",
       "price": 899,
@@ -495,32 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4142,
       "posted_at": "2026-12-14T13:18:26+05:30"
-    },
-    {
-      "title": "Treo by Milton Opalware Aurelia Stria Dinner Set of 6",
-      "price": 409,
-      "mrp": 1199,
-      "discount_pct": 66.0,
-      "saving": 790,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0G813XR4L?tag=lootkabhandar-21",
-      "image": "img/4141.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4141,
-      "posted_at": "2026-12-14T13:06:59+05:30"
-    },
-    {
-      "title": "DNMX Men Mid-Wash Slim Fit Jeans💰 ₹455 ₹1,299 · 65% offDNMX Men Heavily Washed Loose Fit Jeans💰 ₹525 ₹1,499 · 65% off🛒 AJIO🔗",
-      "price": 455,
-      "mrp": 1299,
-      "discount_pct": 65.0,
-      "saving": 844,
-      "store": "Ajio",
-      "link": "https://ajiio.in/S0CH16d",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 4139,
-      "posted_at": "2026-12-14T12:50:16+05:30"
     },
     {
       "kind": "coupon",
