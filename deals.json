@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T21:18:33+05:30",
+  "updated_at": "2026-12-14T22:35:14+05:30",
   "deals": [
+    {
+      "title": "Don't miss out on this amazing deal!Campus Sneakers Deal 🔥😍💥 Now only",
+      "price": 899,
+      "mrp": 2999,
+      "discount_pct": 70.0,
+      "saving": 2100,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0G64V4FKR?tag=lootkabhandar-21",
+      "image": "img/4183.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4183,
+      "posted_at": "2026-12-14T22:35:14+05:30"
+    },
     {
       "title": "Doraemon Cotton Single Bedsheet Combo",
       "price": 249,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4139,
       "posted_at": "2026-12-14T12:50:16+05:30"
-    },
-    {
-      "title": "CELLO Amore Whiskey Rocks Glass Set of 6 Pcs, 325 ml",
-      "price": 298,
-      "mrp": 629,
-      "discount_pct": 53.0,
-      "saving": 331,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H4H6VSSN?tag=lootkabhandar-21",
-      "image": "img/4138.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4138,
-      "posted_at": "2026-12-14T12:22:46+05:30"
     },
     {
       "kind": "coupon",
