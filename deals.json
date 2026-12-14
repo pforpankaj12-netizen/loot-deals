@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T13:46:24+05:30",
+  "updated_at": "2026-12-14T14:07:38+05:30",
   "deals": [
+    {
+      "title": "NI NEW IDEA Chain Cleaning Brush Combo",
+      "price": 100,
+      "mrp": 899,
+      "discount_pct": 89.0,
+      "saving": 799,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HC7C1KJK?tag=lootkabhandar-21",
+      "image": "img/4149.jpg",
+      "category": "Jewellery",
+      "telegram_msg_id": 4149,
+      "posted_at": "2026-12-14T14:07:38+05:30"
+    },
     {
       "title": "Men Brand Print Boxy Fit Crew-Neck T-Shirt💰 ₹576 ~₹2,620~ · 78% offMen Printed Slim Fit Crew-Neck T-Shirt💰 ₹576 ~₹2,620~ · 78% offMen Geometric Print Regular Fit Crew-Neck T-Shirt💰 ₹576 ~₹2,620~ · 78% offStriped Slim Fit Crew-Neck T-Shirt💰 ₹576 ~₹2,620~ · 78% off🛒 AJIO🔗",
       "price": 576,
@@ -508,19 +521,6 @@
       "category": "Jewellery",
       "telegram_msg_id": 4102,
       "posted_at": "2026-12-13T20:16:57+05:30"
-    },
-    {
-      "title": "Panasonic Dura Saver 9W LED Bulb (Pack of 2)",
-      "price": 104,
-      "mrp": 340,
-      "discount_pct": 69.0,
-      "saving": 236,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CCL6ML79?tag=lootkabhandar-21",
-      "image": "img/4101.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4101,
-      "posted_at": "2026-12-13T19:51:02+05:30"
     },
     {
       "kind": "coupon",
