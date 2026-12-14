@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T20:22:04+05:30",
+  "updated_at": "2026-12-14T20:22:43+05:30",
   "deals": [
+    {
+      "title": "JK Copier Paper - A4, 75 GSM, 1 Ream, 500 Sheets",
+      "price": 209,
+      "mrp": 400,
+      "discount_pct": 48.0,
+      "saving": 191,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B00MVV81MK?tag=lootkabhandar-21",
+      "image": "img/4177.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4177,
+      "posted_at": "2026-12-14T20:22:43+05:30"
+    },
     {
       "title": "Nippon Paint n-Shield Chain Lubricant Spray, 150ml",
       "price": 149,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4134,
       "posted_at": "2026-12-14T12:19:33+05:30"
-    },
-    {
-      "title": "LG 43 L 3 Star Direct Cool Minibar Single Door Refrigerator",
-      "price": 9440,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GL7M6KT4?tag=lootkabhandar-21",
-      "image": "img/4133.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4133,
-      "posted_at": "2026-12-14T11:44:36+05:30"
     },
     {
       "kind": "coupon",
