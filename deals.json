@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T14:07:38+05:30",
+  "updated_at": "2026-12-14T14:19:05+05:30",
   "deals": [
+    {
+      "title": "Marwar Bites Chia Seeds 1kg",
+      "price": 299,
+      "mrp": 499,
+      "discount_pct": 40.0,
+      "saving": 200,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HSNWMV3F?tag=lootkabhandar-21",
+      "image": "img/4150.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4150,
+      "posted_at": "2026-12-14T14:19:05+05:30"
+    },
     {
       "title": "NI NEW IDEA Chain Cleaning Brush Combo",
       "price": 100,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4103,
       "posted_at": "2026-12-13T20:17:00+05:30"
-    },
-    {
-      "title": "MINUTIAE Solitare Diamond Dangling Clip On Austrian Zirconium Earring For Women And Girls",
-      "price": 199,
-      "mrp": 1999,
-      "discount_pct": 90.0,
-      "saving": 1800,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B08JJ8XKPP?tag=lootkabhandar-21",
-      "image": "img/4102.jpg",
-      "category": "Jewellery",
-      "telegram_msg_id": 4102,
-      "posted_at": "2026-12-13T20:16:57+05:30"
     },
     {
       "kind": "coupon",
