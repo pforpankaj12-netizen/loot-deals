@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T15:23:45+05:30",
+  "updated_at": "2026-12-14T15:50:29+05:30",
   "deals": [
+    {
+      "title": "Unibic Sugar Free Oats Cookies 225 Gm",
+      "price": 145,
+      "mrp": 290,
+      "discount_pct": 50.0,
+      "saving": 145,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CK2H2W9X?tag=lootkabhandar-21",
+      "image": "img/4156.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4156,
+      "posted_at": "2026-12-14T15:50:29+05:30"
+    },
     {
       "title": "Grab this before it's gone!Titan Watch Deal 🔥😍💥 Now only",
       "price": 5399,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4109,
       "posted_at": "2026-12-13T22:16:26+05:30"
-    },
-    {
-      "title": "Pigeon Favourite 7 Piece Gift Set Non-Stick Coated Comes with Fry Pan, Kadhai, Lid, Sauce Pan, Spatula, Tadka Pan and a Tawa - Gas Stove Compatible (Red)",
-      "price": 955,
-      "mrp": 3495,
-      "discount_pct": 73.0,
-      "saving": 2540,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B073316W2J?tag=lootkabhandar-21",
-      "image": "img/4108.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4108,
-      "posted_at": "2026-12-13T22:05:13+05:30"
     },
     {
       "kind": "coupon",
