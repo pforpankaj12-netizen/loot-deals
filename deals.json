@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T08:08:10+05:30",
+  "updated_at": "2026-12-14T08:14:27+05:30",
   "deals": [
+    {
+      "title": "Cocosutra Sugar Free Peppermint Drinking Chocolate Mix 200g",
+      "price": 106,
+      "mrp": 579,
+      "discount_pct": 82.0,
+      "saving": 473,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B09YYR9ZBN?tag=lootkabhandar-21",
+      "image": "img/4116.jpg",
+      "category": "Grocery & Food",
+      "telegram_msg_id": 4116,
+      "posted_at": "2026-12-14T08:14:27+05:30"
+    },
+    {
+      "title": "Safari Omega Large Laptop Backpack with Raincover",
+      "price": 325,
+      "mrp": 1999,
+      "discount_pct": 84.0,
+      "saving": 1674,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B097JJ2CK6?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Electronics",
+      "telegram_msg_id": 4115,
+      "posted_at": "2026-12-14T08:14:09+05:30"
+    },
     {
       "title": "Grab it before it's gone!Liberty Deal 🔥😍💥 Now only",
       "price": 679,
@@ -495,32 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4072,
       "posted_at": "2026-12-13T13:25:36+05:30"
-    },
-    {
-      "title": "Smart And Handsome Men Bright Charge Face Wash",
-      "price": 117,
-      "mrp": 199,
-      "discount_pct": 41.0,
-      "saving": 82,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0B4GYZ4FR?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4071,
-      "posted_at": "2026-12-13T13:02:58+05:30"
-    },
-    {
-      "title": "Unibic Swaadesi Bandhan Diwali Gifting 300G",
-      "price": 177,
-      "mrp": 470,
-      "discount_pct": 62.0,
-      "saving": 293,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0D9TSXL11?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4069,
-      "posted_at": "2026-12-13T12:45:28+05:30"
     },
     {
       "kind": "coupon",
