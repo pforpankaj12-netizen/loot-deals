@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T15:04:23+05:30",
+  "updated_at": "2026-12-15T15:20:45+05:30",
   "deals": [
+    {
+      "title": "Nike Honey and Rose Deodorant Combo for Women 2x200ml",
+      "price": 190,
+      "mrp": 499,
+      "discount_pct": 62.0,
+      "saving": 309,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HPTLM9LV?tag=lootkabhandar-21",
+      "image": "img/4227.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4227,
+      "posted_at": "2026-12-15T15:20:45+05:30"
+    },
     {
       "title": "Xiaomi 189 cm (75 Inches) X Pro Series QLED 4K UHD Smart Google TV ://www.amazon.in/dp/B0GLFVTCC7?tag=lootkabhandar-21Flat with HDFC EMI",
       "price": 72999,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4171,
       "posted_at": "2026-12-14T19:36:41+05:30"
-    },
-    {
-      "title": "Bhuvenika Dried Afghani Anjeer 1Kg",
-      "price": 444,
-      "mrp": 999,
-      "discount_pct": 56.0,
-      "saving": 555,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HG1TK71L?tag=lootkabhandar-21",
-      "image": "img/4170.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4170,
-      "posted_at": "2026-12-14T19:19:51+05:30"
     },
     {
       "kind": "coupon",
