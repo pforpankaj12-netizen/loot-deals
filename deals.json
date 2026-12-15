@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T23:58:49+05:30",
+  "updated_at": "2026-12-15T08:09:17+05:30",
   "deals": [
+    {
+      "title": "Don't miss out on this amazing deal!boAt Electronics Deal 🔥😍💥 Now just",
+      "price": 2899,
+      "mrp": 9499,
+      "discount_pct": 69.0,
+      "saving": 6600,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F4955HLQ?tag=lootkabhandar-21",
+      "image": "img/4195.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4195,
+      "posted_at": "2026-12-15T08:09:17+05:30"
+    },
+    {
+      "title": "Upgrade your backpack game now!Safari Forge 34L Laptop Backpack Deal 🔥😍💥 Now just",
+      "price": 1429,
+      "mrp": 4499,
+      "discount_pct": 68.0,
+      "saving": 3070,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B097B3HR97?tag=lootkabhandar-21",
+      "image": "img/4194.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4194,
+      "posted_at": "2026-12-15T08:09:10+05:30"
+    },
     {
       "title": "Blanket Clips for Duvet & Bedsheets (1 Piece) – Mushroom Shape Anti-Slip Quilt Fastener, Bed Sheet Holder Clip, Comforter Gripper Pins, Curtain & Sofa Cover Fixing Clips for Home Bedding",
       "price": 29,
@@ -495,32 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4148,
       "posted_at": "2026-12-14T13:46:24+05:30"
-    },
-    {
-      "title": "Titan Watch at ₹3,740",
-      "price": 3740,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Myntra",
-      "link": "https://myntr.it/Rb4pB2Q",
-      "image": "img/4146.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4146,
-      "posted_at": "2026-12-14T13:40:50+05:30"
-    },
-    {
-      "title": "Don't miss out on this stunning ceiling lamp!Orient Electric 12W CCT Recessed Panel Lamp Deal 🔥😍💥 Now only",
-      "price": 6301,
-      "mrp": 22000,
-      "discount_pct": 71.0,
-      "saving": 15699,
-      "store": "Flipkart",
-      "link": "https://fktr.in/bnb5Fwh",
-      "image": "img/4145.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4145,
-      "posted_at": "2026-12-14T13:40:45+05:30"
     },
     {
       "kind": "coupon",
