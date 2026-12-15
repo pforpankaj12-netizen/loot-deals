@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T16:26:57+05:30",
+  "updated_at": "2026-12-15T17:49:22+05:30",
   "deals": [
+    {
+      "title": "10 Meter Stainless Steel Clothesline Rope",
+      "price": 189,
+      "mrp": 599,
+      "discount_pct": 68.0,
+      "saving": 410,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HC8J82DC?tag=lootkabhandar-21",
+      "image": "img/4231.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4231,
+      "posted_at": "2026-12-15T17:49:22+05:30"
+    },
     {
       "title": "Black Box Premium Limited Edition Black Box X Shreyas Iyer Playing Cards Educational Board Game Marked Deck for Magic, Poker & Cardistry, for Adult",
       "price": 168,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4175,
       "posted_at": "2026-12-14T19:48:53+05:30"
-    },
-    {
-      "title": "Grab this before it's gone!ALCIS Heathered Slim Fit Crew-Neck T-shirt Deal 🔥😍💥 Now only",
-      "price": 352,
-      "mrp": 1699,
-      "discount_pct": 79.0,
-      "saving": 1347,
-      "store": "Ajio",
-      "link": "https://ajiio.in/MVxiq4a",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 4174,
-      "posted_at": "2026-12-14T19:43:13+05:30"
     },
     {
       "kind": "coupon",
