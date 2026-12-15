@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T20:51:53+05:30",
+  "updated_at": "2026-12-15T21:04:01+05:30",
   "deals": [
+    {
+      "title": "RR NUTS Premium Afghani Anjeer 1kg",
+      "price": 439,
+      "mrp": 999,
+      "discount_pct": 56.0,
+      "saving": 560,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HVTRP46P?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4250,
+      "posted_at": "2026-12-15T21:04:01+05:30"
+    },
     {
       "title": "Levi's 006 Classic Trunk for Men | Cotton Stretch Fabric",
       "price": 234,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4194,
       "posted_at": "2026-12-15T08:09:10+05:30"
-    },
-    {
-      "title": "Blanket Clips for Duvet & Bedsheets (1 Piece) – Mushroom Shape Anti-Slip Quilt Fastener, Bed Sheet Holder Clip, Comforter Gripper Pins, Curtain & Sofa Cover Fixing Clips for Home Bedding",
-      "price": 29,
-      "mrp": 99,
-      "discount_pct": 71.0,
-      "saving": 70,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HMVWN2PK?tag=lootkabhandar-21",
-      "image": "img/4188.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4188,
-      "posted_at": "2026-12-14T23:58:49+05:30"
     },
     {
       "kind": "coupon",
