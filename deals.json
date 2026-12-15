@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T21:21:45+05:30",
+  "updated_at": "2026-12-15T21:28:47+05:30",
   "deals": [
+    {
+      "title": "Apex Smart LED Light Bars (2 Pack) – Bar Light Lite RGBIC+W+CCT with Warm White, App Control, Music Sync & Scene Modes, Ambient Gaming Lights for TV Backlighting, PC Monitors & Desks | 1-Year Warrant",
+      "price": 799,
+      "mrp": 4999,
+      "discount_pct": 84.0,
+      "saving": 4200,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H6Q4W85L?tag=lootkabhandar-21",
+      "image": "img/4252.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4252,
+      "posted_at": "2026-12-15T21:28:47+05:30"
+    },
     {
       "title": "Belkin Magnetic Wireless Charger Stand",
       "price": 999,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4196,
       "posted_at": "2026-12-15T08:21:30+05:30"
-    },
-    {
-      "title": "Don't miss out on this amazing deal!boAt Electronics Deal 🔥😍💥 Now just",
-      "price": 2899,
-      "mrp": 9499,
-      "discount_pct": 69.0,
-      "saving": 6600,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F4955HLQ?tag=lootkabhandar-21",
-      "image": "img/4195.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4195,
-      "posted_at": "2026-12-15T08:09:17+05:30"
     },
     {
       "kind": "coupon",
