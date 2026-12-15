@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T08:23:29+05:30",
+  "updated_at": "2026-12-15T10:19:58+05:30",
   "deals": [
+    {
+      "title": "Brand - Jam & Honey Baby Pony Push On Ride On for Kids",
+      "price": 659,
+      "mrp": 2499,
+      "discount_pct": 74.0,
+      "saving": 1840,
+      "store": "Amazon",
+      "link": "https://amazon.in/dealsspy-com/s?k=Amazon+Brand+-+Jam&i=toys&rh=n%3A1378198031%2Cp_n_pct-off-with-tax%3A27060457031%2Cp_123%3A606242&s=price-asc-rank&rnid=91049095031&mcn=LEHLAH&ascsubtag=20261215clif856its1s&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4202,
+      "posted_at": "2026-12-15T10:19:58+05:30"
+    },
     {
       "title": "Amazon Brand - Jam & Honey Doctor Set for Kids | Pretend Playset for Boys and Girls Aged 3+ Years | Non-Toxic and Kids-Safe | Durable | Portable Suitcase | Multicolour",
       "price": 227,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4152,
       "posted_at": "2026-12-14T15:20:36+05:30"
-    },
-    {
-      "title": "Pigeon Amaze Plus Electric Kettle 1.5 L, 1300 Watt",
-      "price": 479,
-      "mrp": 1199,
-      "discount_pct": 60.0,
-      "saving": 720,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B07WMS7TWB?tag=lootkabhandar-21",
-      "image": "img/4151.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4151,
-      "posted_at": "2026-12-14T15:07:01+05:30"
     },
     {
       "kind": "coupon",
