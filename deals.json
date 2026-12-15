@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T23:03:48+05:30",
+  "updated_at": "2026-12-15T23:48:55+05:30",
   "deals": [
+    {
+      "title": "Nayasa Plastic Lacy Round Basket Set of 3",
+      "price": 127,
+      "mrp": 299,
+      "discount_pct": 57.0,
+      "saving": 172,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B01N4D3BHE?tag=lootkabhandar-21",
+      "image": "img/4260.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4260,
+      "posted_at": "2026-12-15T23:48:55+05:30"
+    },
     {
       "title": "Crompton SensoSmart 60cm Auto Clean Chimney",
       "price": 12090,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 4208,
       "posted_at": "2026-12-15T11:24:27+05:30"
-    },
-    {
-      "title": "Go well Hair Oil Applicator Comb, Refillable Scalp Massager & Liquid Dispenser with Storage Base, Even Oil Distribution Tool for All Hair Types & Growth Routines (pack of 1)",
-      "price": 199,
-      "mrp": 799,
-      "discount_pct": 75.0,
-      "saving": 600,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HK8NDJ2Z?tag=lootkabhandar-21",
-      "image": "img/4207.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4207,
-      "posted_at": "2026-12-15T11:24:24+05:30"
     },
     {
       "kind": "coupon",
