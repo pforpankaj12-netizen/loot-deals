@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T13:25:18+05:30",
+  "updated_at": "2026-12-15T14:26:06+05:30",
   "deals": [
+    {
+      "title": "Storio Birthday Party Return Gift Pack of 6 Penguin Plush Toys | Kanjak Gift for Girls Pack of 6 | Kanya Pujan Gifts Set of 6 | Navratri Gifts for Kanya Toy Set",
+      "price": 314,
+      "mrp": 1999,
+      "discount_pct": 84.0,
+      "saving": 1685,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FL2QJ6GV?tag=lootkabhandar-21",
+      "image": "img/4220.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4220,
+      "posted_at": "2026-12-15T14:26:06+05:30"
+    },
+    {
+      "title": "DSC Condor Winger Grade 4 English Willow Cricket Bat ( Size: 5, Ball_ type : Leather Ball, Playing Style : All-Round )",
+      "price": 6408,
+      "mrp": 11999,
+      "discount_pct": 47.0,
+      "saving": 5591,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B071L9F3WZ?tag=lootkabhandar-21",
+      "image": "img/4219.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4219,
+      "posted_at": "2026-12-15T14:26:03+05:30"
+    },
+    {
+      "title": "Balaji Red Premium Wet Dhoop (Pack of 4) (4 x 10Sticks =40Sticks)",
+      "price": 199,
+      "mrp": 399,
+      "discount_pct": 50.0,
+      "saving": 200,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FRB219CG?tag=lootkabhandar-21",
+      "image": "img/4218.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4218,
+      "posted_at": "2026-12-15T14:26:01+05:30"
+    },
     {
       "title": "BAUERFEIND Sports Compression Knee Support, Unisex-Adult Knee Support, Black, M",
       "price": 7754,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4164,
       "posted_at": "2026-12-14T17:34:23+05:30"
-    },
-    {
-      "title": "HP S1000 Mouse, 1600 DPI, 2.4Ghz Wireless Connection, Symmetrical Design for Smooth Scrolls, Black (7YA12PA)",
-      "price": 340,
-      "mrp": 899,
-      "discount_pct": 62.0,
-      "saving": 559,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0847MDVNB?tag=lootkabhandar-21",
-      "image": "img/4163.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4163,
-      "posted_at": "2026-12-14T17:21:27+05:30"
-    },
-    {
-      "title": "Grab it before it’s gone!Symbol Premium Deal 🔥😍💥 Now only",
-      "price": 669,
-      "mrp": 3099,
-      "discount_pct": 78.0,
-      "saving": 2430,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F6SZHM76?tag=lootkabhandar-21",
-      "image": "img/4162.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4162,
-      "posted_at": "2026-12-14T17:02:08+05:30"
-    },
-    {
-      "title": "Crompton Arno Plus 25L 5-Star Storage Water Heater",
-      "price": 8199,
-      "mrp": 17600,
-      "discount_pct": 53.0,
-      "saving": 9401,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H5WY9WNT?tag=lootkabhandar-21",
-      "image": "img/4161.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4161,
-      "posted_at": "2026-12-14T16:50:38+05:30"
     },
     {
       "kind": "coupon",
