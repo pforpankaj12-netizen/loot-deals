@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T20:21:45+05:30",
+  "updated_at": "2026-12-15T20:40:09+05:30",
   "deals": [
+    {
+      "title": "Puma Men Essentials Sweat-Wicking Woven Tracksuit ( from )",
+      "price": 2700,
+      "mrp": null,
+      "discount_pct": 55.0,
+      "saving": null,
+      "store": "Ajio",
+      "link": "https://ajiio.in/OQcexAk",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4247,
+      "posted_at": "2026-12-15T20:40:09+05:30"
+    },
     {
       "title": "PLANT STOREY Chia Seeds 500gm| Seeds for Eating | Premium Chia Seed | Seeeds for Weight Management | Good for Summer Hydration | Super Seeds for Smoothies, Oats & summer Drinks",
       "price": 199,
@@ -508,19 +521,6 @@
       "category": "Grocery & Food",
       "telegram_msg_id": 4186,
       "posted_at": "2026-12-14T23:03:33+05:30"
-    },
-    {
-      "title": "Thar Die Cast Metal Toy Car 1:39 Scale",
-      "price": 167,
-      "mrp": 499,
-      "discount_pct": 66.0,
-      "saving": 332,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GSC1Z299?tag=lootkabhandar-21",
-      "image": "img/4185.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4185,
-      "posted_at": "2026-12-14T22:52:10+05:30"
     },
     {
       "kind": "coupon",
