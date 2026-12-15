@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T19:41:13+05:30",
+  "updated_at": "2026-12-15T20:21:45+05:30",
   "deals": [
+    {
+      "title": "PLANT STOREY Chia Seeds 500gm| Seeds for Eating | Premium Chia Seed | Seeeds for Weight Management | Good for Summer Hydration | Super Seeds for Smoothies, Oats & summer Drinks",
+      "price": 199,
+      "mrp": 999,
+      "discount_pct": 80.0,
+      "saving": 800,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H94BQW5C?tag=lootkabhandar-21",
+      "image": "img/4245.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4245,
+      "posted_at": "2026-12-15T20:21:45+05:30"
+    },
     {
       "title": "FOSSIL Penrose Reptilian Pattern Crossboby Clutch ( from )",
       "price": 5998,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4185,
       "posted_at": "2026-12-14T22:52:10+05:30"
-    },
-    {
-      "title": "Saffola Peanut Butter with Jaggery, Crunchy, 350g",
-      "price": 81,
-      "mrp": 170,
-      "discount_pct": 52.0,
-      "saving": 89,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B09V368KGJ?tag=lootkabhandar-21",
-      "image": "img/4184.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4184,
-      "posted_at": "2026-12-14T22:52:04+05:30"
     },
     {
       "kind": "coupon",
