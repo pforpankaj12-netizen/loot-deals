@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T21:33:51+05:30",
+  "updated_at": "2026-12-15T22:02:03+05:30",
   "deals": [
+    {
+      "title": "Stainless Steel Clothesline 5 Meter with Locking Carabiner",
+      "price": 169,
+      "mrp": 499,
+      "discount_pct": 66.0,
+      "saving": 330,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H33VHBF8?tag=lootkabhandar-21",
+      "image": "img/4254.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4254,
+      "posted_at": "2026-12-15T22:02:03+05:30"
+    },
     {
       "title": "BEST : 🔴 LG 21 L Convection Microwave Oven • Code at Checkout ➡ LG500• 🔴 IFB 24L Solo Microwave Oven",
       "price": 11690,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4198,
       "posted_at": "2026-12-15T08:23:29+05:30"
-    },
-    {
-      "title": "Apple iPhone 16 128 GB: 5G Mobile Phone with Camera Con... ₹",
-      "price": 70900,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DGHZWBYB?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 4197,
-      "posted_at": "2026-12-15T08:22:02+05:30"
     },
     {
       "kind": "coupon",
