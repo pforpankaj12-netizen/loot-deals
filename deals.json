@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T14:26:06+05:30",
+  "updated_at": "2026-12-15T14:34:47+05:30",
   "deals": [
+    {
+      "title": "Crompton 8.5W Emergency LED Bulb",
+      "price": 198,
+      "mrp": 499,
+      "discount_pct": 60.0,
+      "saving": 301,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CTH393RZ?tag=lootkabhandar-21",
+      "image": "img/4222.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4222,
+      "posted_at": "2026-12-15T14:34:47+05:30"
+    },
+    {
+      "title": "10 Meter Stainless Steel Clothesline Rope with Carabiner Hooks | Heavy-Duty Rust-Resistant Cloth Drying Wire | Strong Hanging Dori for Balcony, Bathroom, Terrace, Indoor & Outdoor Use",
+      "price": 189,
+      "mrp": 599,
+      "discount_pct": 68.0,
+      "saving": 410,
+      "store": "Amazon",
+      "link": "https://amazon.in/clp/B0HC8J82DC?lv=shuf&social_share=cm_sw_r_cso_wa_apin_dp_1X9RXECVP97WMVG7DWC8&channelId=704&ascsubtag=20261215cl1s7b5omulx&tag=lootkabhandar-21",
+      "image": "img/4221.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4221,
+      "posted_at": "2026-12-15T14:34:41+05:30"
+    },
     {
       "title": "Storio Birthday Party Return Gift Pack of 6 Penguin Plush Toys | Kanjak Gift for Girls Pack of 6 | Kanya Pujan Gifts Set of 6 | Navratri Gifts for Kanya Toy Set",
       "price": 314,
@@ -495,32 +521,6 @@
       "category": "Jewellery",
       "telegram_msg_id": 4166,
       "posted_at": "2026-12-14T18:22:02+05:30"
-    },
-    {
-      "title": "Anjeer 1kg Figs (1 x 1 kg)Deal Price",
-      "price": 355,
-      "mrp": 1499,
-      "discount_pct": 76.3,
-      "saving": 1144,
-      "store": "Flipkart",
-      "link": "https://fktr.in/uXnAUsu",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4165,
-      "posted_at": "2026-12-14T18:18:00+05:30"
-    },
-    {
-      "title": "Signoraware Bake 'N' Serve Borosilicate Glass Dish Set 700ml + 500ml",
-      "price": 344,
-      "mrp": 1199,
-      "discount_pct": 71.0,
-      "saving": 855,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0F758VPXF?tag=lootkabhandar-21",
-      "image": "img/4164.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4164,
-      "posted_at": "2026-12-14T17:34:23+05:30"
     },
     {
       "kind": "coupon",
