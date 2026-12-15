@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T14:47:00+05:30",
+  "updated_at": "2026-12-15T14:52:43+05:30",
   "deals": [
+    {
+      "title": "FLiX USB to Type C Data Sync & Fast Charging Cable",
+      "price": 48,
+      "mrp": 199,
+      "discount_pct": 76.0,
+      "saving": 151,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B09NL4DJ2Z?tag=lootkabhandar-21",
+      "image": "img/4224.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4224,
+      "posted_at": "2026-12-15T14:52:43+05:30"
+    },
     {
       "title": "Analog 40 cm X 35 cm Wall Clock (Black, Without Glass, Stand...Deal Price",
       "price": 279,
@@ -508,19 +521,6 @@
       "category": "Jewellery",
       "telegram_msg_id": 4168,
       "posted_at": "2026-12-14T18:29:42+05:30"
-    },
-    {
-      "title": "Loot for Needy | 🔥 iFFALCON (75 Inches) 4K UHD Smart LED Google TV 🔥 TCL (43 inches) 4K Ultra HD Smart QLED Google TV + With Axis/",
-      "price": 58249,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GYD6YC2N?tag=lootkabhandar-21",
-      "image": "img/4167.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4167,
-      "posted_at": "2026-12-14T18:23:58+05:30"
     },
     {
       "kind": "coupon",
