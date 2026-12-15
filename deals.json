@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T15:20:45+05:30",
+  "updated_at": "2026-12-15T15:48:19+05:30",
   "deals": [
+    {
+      "title": "Cetaphil Baby Mild Cleansing Bar for Newborns & Babies 3 x 100 gm | With Shea Butter, Avocado Oil & Olive Oil | Gentle, Hypoallergenic, Pediatrician Recommended | Dry & Sensitive Skin (Pack of 3)",
+      "price": 414,
+      "mrp": 1428,
+      "discount_pct": 71.0,
+      "saving": 1014,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HG97GN9R?tag=lootkabhandar-21",
+      "image": "img/4228.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4228,
+      "posted_at": "2026-12-15T15:48:19+05:30"
+    },
     {
       "title": "Nike Honey and Rose Deodorant Combo for Women 2x200ml",
       "price": 190,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4172,
       "posted_at": "2026-12-14T19:43:08+05:30"
-    },
-    {
-      "title": "Kids Toothbrush Set - 4 Pack Bunny Toothbrushes",
-      "price": 499,
-      "mrp": 999,
-      "discount_pct": 50.0,
-      "saving": 500,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GVYP3SK7?tag=lootkabhandar-21",
-      "image": "img/4171.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4171,
-      "posted_at": "2026-12-14T19:36:41+05:30"
     },
     {
       "kind": "coupon",
