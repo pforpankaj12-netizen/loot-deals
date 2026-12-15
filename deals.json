@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T18:06:41+05:30",
+  "updated_at": "2026-12-15T19:04:29+05:30",
   "deals": [
+    {
+      "title": "Dot & Key Cica Calming Skincare Combo",
+      "price": 522,
+      "mrp": 1788,
+      "discount_pct": 71.0,
+      "saving": 1266,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HDNWB3QK?tag=lootkabhandar-21",
+      "image": "img/4233.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4233,
+      "posted_at": "2026-12-15T19:04:29+05:30"
+    },
     {
       "title": "Story 100% Tru Blackout Window Curtains 5 Feet",
       "price": 315,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4177,
       "posted_at": "2026-12-14T20:22:43+05:30"
-    },
-    {
-      "title": "Nippon Paint n-Shield Chain Lubricant Spray, 150ml",
-      "price": 149,
-      "mrp": 332,
-      "discount_pct": 55.0,
-      "saving": 183,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FPD153TS?tag=lootkabhandar-21",
-      "image": "img/4176.jpg",
-      "category": "Jewellery",
-      "telegram_msg_id": 4176,
-      "posted_at": "2026-12-14T20:22:04+05:30"
     },
     {
       "kind": "coupon",
