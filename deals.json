@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T08:09:17+05:30",
+  "updated_at": "2026-12-15T08:22:02+05:30",
   "deals": [
+    {
+      "title": "Apple iPhone 16 128 GB: 5G Mobile Phone with Camera Con... ₹",
+      "price": 70900,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DGHZWBYB?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 4197,
+      "posted_at": "2026-12-15T08:22:02+05:30"
+    },
+    {
+      "title": "MILTON Mini Fun Treat Super Hero Tiffin Box",
+      "price": 81,
+      "mrp": 199,
+      "discount_pct": 59.0,
+      "saving": 118,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B09ZBDX3PG?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4196,
+      "posted_at": "2026-12-15T08:21:30+05:30"
+    },
     {
       "title": "Don't miss out on this amazing deal!boAt Electronics Deal 🔥😍💥 Now just",
       "price": 2899,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4150,
       "posted_at": "2026-12-14T14:19:05+05:30"
-    },
-    {
-      "title": "NI NEW IDEA Chain Cleaning Brush Combo",
-      "price": 100,
-      "mrp": 899,
-      "discount_pct": 89.0,
-      "saving": 799,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HC7C1KJK?tag=lootkabhandar-21",
-      "image": "img/4149.jpg",
-      "category": "Jewellery",
-      "telegram_msg_id": 4149,
-      "posted_at": "2026-12-14T14:07:38+05:30"
-    },
-    {
-      "title": "Men Brand Print Boxy Fit Crew-Neck T-Shirt💰 ₹576 ~₹2,620~ · 78% offMen Printed Slim Fit Crew-Neck T-Shirt💰 ₹576 ~₹2,620~ · 78% offMen Geometric Print Regular Fit Crew-Neck T-Shirt💰 ₹576 ~₹2,620~ · 78% offStriped Slim Fit Crew-Neck T-Shirt💰 ₹576 ~₹2,620~ · 78% off🛒 AJIO🔗",
-      "price": 576,
-      "mrp": 2620,
-      "discount_pct": 78.0,
-      "saving": 2044,
-      "store": "Ajio",
-      "link": "https://ajiio.in/397MPE7",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 4148,
-      "posted_at": "2026-12-14T13:46:24+05:30"
     },
     {
       "kind": "coupon",
