@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T21:28:47+05:30",
+  "updated_at": "2026-12-15T21:33:51+05:30",
   "deals": [
+    {
+      "title": "BEST : 🔴 LG 21 L Convection Microwave Oven • Code at Checkout ➡ LG500• 🔴 IFB 24L Solo Microwave Oven",
+      "price": 11690,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B06XK8RY1Q?tag=lootkabhandar-21",
+      "image": "img/4253.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4253,
+      "posted_at": "2026-12-15T21:33:51+05:30"
+    },
     {
       "title": "Apex Smart LED Light Bars (2 Pack) – Bar Light Lite RGBIC+W+CCT with Warm White, App Control, Music Sync & Scene Modes, Ambient Gaming Lights for TV Backlighting, PC Monitors & Desks | 1-Year Warrant",
       "price": 799,
@@ -508,19 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 4197,
       "posted_at": "2026-12-15T08:22:02+05:30"
-    },
-    {
-      "title": "MILTON Mini Fun Treat Super Hero Tiffin Box",
-      "price": 81,
-      "mrp": 199,
-      "discount_pct": 59.0,
-      "saving": 118,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B09ZBDX3PG?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4196,
-      "posted_at": "2026-12-15T08:21:30+05:30"
     },
     {
       "kind": "coupon",
