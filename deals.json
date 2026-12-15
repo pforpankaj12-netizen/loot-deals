@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T11:47:59+05:30",
+  "updated_at": "2026-12-15T12:36:01+05:30",
   "deals": [
+    {
+      "title": "Giordano Multifunctional Men's Watch-R1209",
+      "price": 4296,
+      "mrp": 12990,
+      "discount_pct": 67.0,
+      "saving": 8694,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B07NQKQZY5?tag=lootkabhandar-21",
+      "image": "img/4210.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4210,
+      "posted_at": "2026-12-15T12:36:01+05:30"
+    },
     {
       "title": "English Nuts Mixed Nuts & Dry Fruits 1 Kg",
       "price": 399,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4157,
       "posted_at": "2026-12-14T16:28:19+05:30"
-    },
-    {
-      "title": "Unibic Sugar Free Oats Cookies 225 Gm",
-      "price": 145,
-      "mrp": 290,
-      "discount_pct": 50.0,
-      "saving": 145,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CK2H2W9X?tag=lootkabhandar-21",
-      "image": "img/4156.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4156,
-      "posted_at": "2026-12-14T15:50:29+05:30"
     },
     {
       "kind": "coupon",
