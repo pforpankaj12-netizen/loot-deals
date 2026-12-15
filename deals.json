@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T10:19:58+05:30",
+  "updated_at": "2026-12-15T11:24:27+05:30",
   "deals": [
+    {
+      "title": "Braun Series X beard trimmer/body groomer/electric razor men/professional hair clippers, 5 attachments for face and body, 45 min wireless run time, XT3200",
+      "price": 8647,
+      "mrp": 18679,
+      "discount_pct": 54.0,
+      "saving": 10032,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0BVG2JMFG?tag=lootkabhandar-21",
+      "image": "img/4208.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4208,
+      "posted_at": "2026-12-15T11:24:27+05:30"
+    },
+    {
+      "title": "Go well Hair Oil Applicator Comb, Refillable Scalp Massager & Liquid Dispenser with Storage Base, Even Oil Distribution Tool for All Hair Types & Growth Routines (pack of 1)",
+      "price": 199,
+      "mrp": 799,
+      "discount_pct": 75.0,
+      "saving": 600,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HK8NDJ2Z?tag=lootkabhandar-21",
+      "image": "img/4207.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4207,
+      "posted_at": "2026-12-15T11:24:24+05:30"
+    },
+    {
+      "title": "Pour Over Coffee Dripper Stand Convenient Accessories Espresso Machine Stand | Home & Garden | Kitchen, Dining & Bar | Small Kitchen Appliances | Coffee & Tea Makers",
+      "price": 2237,
+      "mrp": 7929,
+      "discount_pct": 72.0,
+      "saving": 5692,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GZ3858YX?tag=lootkabhandar-21",
+      "image": "img/4206.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 4206,
+      "posted_at": "2026-12-15T11:24:21+05:30"
+    },
     {
       "title": "Brand - Jam & Honey Baby Pony Push On Ride On for Kids",
       "price": 659,
@@ -482,45 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4155,
       "posted_at": "2026-12-14T15:23:45+05:30"
-    },
-    {
-      "title": "Boldfit Winter Slippers for Man & Woman Unisex Warm Plush Slides Anti Skid Soft Flip Flop Fluffy Sliders for Men & Women for Home, Bedroom & Indoor Use Polar Slides, Grey",
-      "price": 261,
-      "mrp": 799,
-      "discount_pct": 67.0,
-      "saving": 538,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HJD8JCD7?tag=lootkabhandar-21",
-      "image": "img/4154.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4154,
-      "posted_at": "2026-12-14T15:20:42+05:30"
-    },
-    {
-      "title": "Nayasa Lacy Plastic Round 3 Piece Basket Set, Beige, Peach and Chocolate",
-      "price": 137,
-      "mrp": 327,
-      "discount_pct": 58.0,
-      "saving": 190,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B01N4D3BHE?tag=lootkabhandar-21",
-      "image": "img/4153.jpg",
-      "category": "Grocery & Food",
-      "telegram_msg_id": 4153,
-      "posted_at": "2026-12-14T15:20:39+05:30"
-    },
-    {
-      "title": "Boldfit Puffer Jacket For Men Winter Wear Hooded Jackets For Men Full Sleeve Puffer Jacket for Mens Insulated Monsoon Winter Jackets",
-      "price": 599,
-      "mrp": 1999,
-      "discount_pct": 70.0,
-      "saving": 1400,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H4MCCKTB?tag=lootkabhandar-21",
-      "image": "img/4152.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4152,
-      "posted_at": "2026-12-14T15:20:36+05:30"
     },
     {
       "kind": "coupon",
