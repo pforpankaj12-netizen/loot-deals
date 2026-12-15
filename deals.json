@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T22:35:42+05:30",
+  "updated_at": "2026-12-15T23:03:48+05:30",
   "deals": [
+    {
+      "title": "Crompton SensoSmart 60cm Auto Clean Chimney",
+      "price": 12090,
+      "mrp": 37590,
+      "discount_pct": 68.0,
+      "saving": 25500,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0B65NQBQS?tag=lootkabhandar-21",
+      "image": "img/4258.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4258,
+      "posted_at": "2026-12-15T23:03:48+05:30"
+    },
     {
       "title": "Men Lightly Washed Slim Fit Jeans · Men Colourblock Relaxed Fit Jeans",
       "price": 470,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 4207,
       "posted_at": "2026-12-15T11:24:24+05:30"
-    },
-    {
-      "title": "Pour Over Coffee Dripper Stand Convenient Accessories Espresso Machine Stand | Home & Garden | Kitchen, Dining & Bar | Small Kitchen Appliances | Coffee & Tea Makers",
-      "price": 2237,
-      "mrp": 7929,
-      "discount_pct": 72.0,
-      "saving": 5692,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GZ3858YX?tag=lootkabhandar-21",
-      "image": "img/4206.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4206,
-      "posted_at": "2026-12-15T11:24:21+05:30"
     },
     {
       "kind": "coupon",
