@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T19:27:57+05:30",
+  "updated_at": "2026-12-15T19:34:42+05:30",
   "deals": [
+    {
+      "title": "DOCTOR HEALTH SUPER SOFT ( from )",
+      "price": 560,
+      "mrp": null,
+      "discount_pct": 78.0,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H7XBVDX8?tag=lootkabhandar-21",
+      "image": "img/4240.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4240,
+      "posted_at": "2026-12-15T19:34:42+05:30"
+    },
     {
       "title": "GUANCI Rocket Galaxy Projector Night Lamp, 360° Rotating, 5 Slides",
       "price": 999,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4180,
       "posted_at": "2026-12-14T21:12:53+05:30"
-    },
-    {
-      "title": "Lacoste 12.12 Ladies Qtz Basic Blue Round Dial Watch",
-      "price": 2204,
-      "mrp": 7600,
-      "discount_pct": 71.0,
-      "saving": 5396,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0B7MMYBFR?tag=lootkabhandar-21",
-      "image": "img/4179.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4179,
-      "posted_at": "2026-12-14T20:50:29+05:30"
     },
     {
       "kind": "coupon",
