@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T17:49:22+05:30",
+  "updated_at": "2026-12-15T18:06:41+05:30",
   "deals": [
+    {
+      "title": "Story 100% Tru Blackout Window Curtains 5 Feet",
+      "price": 315,
+      "mrp": 1599,
+      "discount_pct": 80.0,
+      "saving": 1284,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CG8VHM2Z?tag=lootkabhandar-21",
+      "image": "img/4232.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4232,
+      "posted_at": "2026-12-15T18:06:41+05:30"
+    },
     {
       "title": "10 Meter Stainless Steel Clothesline Rope",
       "price": 189,
@@ -508,19 +521,6 @@
       "category": "Jewellery",
       "telegram_msg_id": 4176,
       "posted_at": "2026-12-14T20:22:04+05:30"
-    },
-    {
-      "title": "Flavour Foodie Premium Dried Blueberries Plum 500gm",
-      "price": 249,
-      "mrp": 699,
-      "discount_pct": 64.0,
-      "saving": 450,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H3VXC8FR?tag=lootkabhandar-21",
-      "image": "img/4175.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4175,
-      "posted_at": "2026-12-14T19:48:53+05:30"
     },
     {
       "kind": "coupon",
