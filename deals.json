@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T22:18:55+05:30",
+  "updated_at": "2026-12-15T22:35:42+05:30",
   "deals": [
+    {
+      "title": "Men Lightly Washed Slim Fit Jeans · Men Colourblock Relaxed Fit Jeans",
+      "price": 470,
+      "mrp": 2349,
+      "discount_pct": 80.0,
+      "saving": 1879,
+      "store": "Ajio",
+      "link": "https://ajiio.in/xp3ge4b",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4257,
+      "posted_at": "2026-12-15T22:35:42+05:30"
+    },
     {
       "title": "Allen Cooper Men Checks Slim Fit Shirt💰 ₹840 ₹3,499 · 76% offAllen Cooper Men Slim Fit Shirt with Patch Pocket💰 ₹886 ₹2,999 · 70% off🛒 AJIO🔗",
       "price": 840,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 4206,
       "posted_at": "2026-12-15T11:24:21+05:30"
-    },
-    {
-      "title": "Brand - Jam & Honey Baby Pony Push On Ride On for Kids",
-      "price": 659,
-      "mrp": 2499,
-      "discount_pct": 74.0,
-      "saving": 1840,
-      "store": "Amazon",
-      "link": "https://amazon.in/dealsspy-com/s?k=Amazon+Brand+-+Jam&i=toys&rh=n%3A1378198031%2Cp_n_pct-off-with-tax%3A27060457031%2Cp_123%3A606242&s=price-asc-rank&rnid=91049095031&mcn=LEHLAH&ascsubtag=20261215clif856its1s&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4202,
-      "posted_at": "2026-12-15T10:19:58+05:30"
     },
     {
       "kind": "coupon",
