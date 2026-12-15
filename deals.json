@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T14:34:47+05:30",
+  "updated_at": "2026-12-15T14:47:00+05:30",
   "deals": [
+    {
+      "title": "Analog 40 cm X 35 cm Wall Clock (Black, Without Glass, Stand...Deal Price",
+      "price": 279,
+      "mrp": 2699,
+      "discount_pct": 89.7,
+      "saving": 2420,
+      "store": "Flipkart",
+      "link": "https://fktr.in/bb5eiKr",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4223,
+      "posted_at": "2026-12-15T14:47:00+05:30"
+    },
     {
       "title": "Crompton 8.5W Emergency LED Bulb",
       "price": 198,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4167,
       "posted_at": "2026-12-14T18:23:58+05:30"
-    },
-    {
-      "title": "Jaquar 5W + 2W Twilite Round COB Light for Ceiling | Natural White | 3-Way Mood Light with Ring Ambience | High Lumen Efficiency Spotlight for False Ceiling (Cutout - 55mm) | Pack of 4",
-      "price": 2124,
-      "mrp": 5700,
-      "discount_pct": 63.0,
-      "saving": 3576,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0G4QKQ8TV?tag=lootkabhandar-21",
-      "image": "img/4166.jpg",
-      "category": "Jewellery",
-      "telegram_msg_id": 4166,
-      "posted_at": "2026-12-14T18:22:02+05:30"
     },
     {
       "kind": "coupon",
