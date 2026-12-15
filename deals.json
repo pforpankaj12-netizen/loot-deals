@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T14:52:43+05:30",
+  "updated_at": "2026-12-15T15:04:23+05:30",
   "deals": [
+    {
+      "title": "Xiaomi 189 cm (75 Inches) X Pro Series QLED 4K UHD Smart Google TV ://www.amazon.in/dp/B0GLFVTCC7?tag=lootkabhandar-21Flat with HDFC EMI",
+      "price": 72999,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GLFVTCC7?tag=lootkabhandar-21",
+      "image": "img/4226.jpg",
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 4226,
+      "posted_at": "2026-12-15T15:04:23+05:30"
+    },
+    {
+      "title": "Kwality Corn Flakes 800g | Mega Saver Pack",
+      "price": 150,
+      "mrp": 250,
+      "discount_pct": 40.0,
+      "saving": 100,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B07G75YX15?tag=lootkabhandar-21",
+      "image": "img/4225.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4225,
+      "posted_at": "2026-12-15T15:04:05+05:30"
+    },
     {
       "title": "FLiX USB to Type C Data Sync & Fast Charging Cable",
       "price": 48,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4170,
       "posted_at": "2026-12-14T19:19:51+05:30"
-    },
-    {
-      "title": "tfv Women Top & Shorts Set - Floral Design",
-      "price": 200,
-      "mrp": 1499,
-      "discount_pct": 86.0,
-      "saving": 1299,
-      "store": "Flipkart",
-      "link": "https://fktr.in/AA7uWQb",
-      "image": "img/4169.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4169,
-      "posted_at": "2026-12-14T19:08:37+05:30"
-    },
-    {
-      "title": "ROSEWELL Belt Loop Vegan Leather Key Ring Keychain",
-      "price": 50,
-      "mrp": 599,
-      "discount_pct": 92.0,
-      "saving": 549,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0D796QCGS?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Jewellery",
-      "telegram_msg_id": 4168,
-      "posted_at": "2026-12-14T18:29:42+05:30"
     },
     {
       "kind": "coupon",
