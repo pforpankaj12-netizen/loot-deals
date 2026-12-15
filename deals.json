@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T20:40:09+05:30",
+  "updated_at": "2026-12-15T20:51:53+05:30",
   "deals": [
+    {
+      "title": "Levi's 006 Classic Trunk for Men | Cotton Stretch Fabric",
+      "price": 234,
+      "mrp": 499,
+      "discount_pct": 53.0,
+      "saving": 265,
+      "store": "Amazon",
+      "link": "https://amazon.in/s?k=levi%27s+innerwear&rh=n%3A1571271031%2Cp_89%3ALevi%27s%2Cp_6%3AA1WYWER0W24N8S%2Cp_n_pct-off-with-tax%3A2665401031&s=price-asc-rank&i=apparel&ascsubtag=20261215clwejmut3bvo&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4249,
+      "posted_at": "2026-12-15T20:51:53+05:30"
+    },
     {
       "title": "Puma Men Essentials Sweat-Wicking Woven Tracksuit ( from )",
       "price": 2700,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4188,
       "posted_at": "2026-12-14T23:58:49+05:30"
-    },
-    {
-      "title": "GreenFinity Regular Phool Makhana - 200g + 100g",
-      "price": 149,
-      "mrp": 249,
-      "discount_pct": 40.0,
-      "saving": 100,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0B66TTPWC?tag=lootkabhandar-21",
-      "image": "img/4186.jpg",
-      "category": "Grocery & Food",
-      "telegram_msg_id": 4186,
-      "posted_at": "2026-12-14T23:03:33+05:30"
     },
     {
       "kind": "coupon",
