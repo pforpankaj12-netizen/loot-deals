@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T22:02:03+05:30",
+  "updated_at": "2026-12-15T22:18:55+05:30",
   "deals": [
+    {
+      "title": "Allen Cooper Men Checks Slim Fit Shirt💰 ₹840 ₹3,499 · 76% offAllen Cooper Men Slim Fit Shirt with Patch Pocket💰 ₹886 ₹2,999 · 70% off🛒 AJIO🔗",
+      "price": 840,
+      "mrp": 3499,
+      "discount_pct": 76.0,
+      "saving": 2659,
+      "store": "Ajio",
+      "link": "https://ajiio.in/9zfP0G8",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4255,
+      "posted_at": "2026-12-15T22:18:55+05:30"
+    },
     {
       "title": "Stainless Steel Clothesline 5 Meter with Locking Carabiner",
       "price": 169,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4202,
       "posted_at": "2026-12-15T10:19:58+05:30"
-    },
-    {
-      "title": "Amazon Brand - Jam & Honey Doctor Set for Kids | Pretend Playset for Boys and Girls Aged 3+ Years | Non-Toxic and Kids-Safe | Durable | Portable Suitcase | Multicolour",
-      "price": 227,
-      "mrp": 1000,
-      "discount_pct": 77.0,
-      "saving": 773,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0B5VH437S?tag=lootkabhandar-21",
-      "image": "img/4198.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4198,
-      "posted_at": "2026-12-15T08:23:29+05:30"
     },
     {
       "kind": "coupon",
