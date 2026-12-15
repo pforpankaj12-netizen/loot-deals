@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T08:22:02+05:30",
+  "updated_at": "2026-12-15T08:23:29+05:30",
   "deals": [
+    {
+      "title": "Amazon Brand - Jam & Honey Doctor Set for Kids | Pretend Playset for Boys and Girls Aged 3+ Years | Non-Toxic and Kids-Safe | Durable | Portable Suitcase | Multicolour",
+      "price": 227,
+      "mrp": 1000,
+      "discount_pct": 77.0,
+      "saving": 773,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0B5VH437S?tag=lootkabhandar-21",
+      "image": "img/4198.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4198,
+      "posted_at": "2026-12-15T08:23:29+05:30"
+    },
     {
       "title": "Apple iPhone 16 128 GB: 5G Mobile Phone with Camera Con... ₹",
       "price": 70900,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 4151,
       "posted_at": "2026-12-14T15:07:01+05:30"
-    },
-    {
-      "title": "Marwar Bites Chia Seeds 1kg",
-      "price": 299,
-      "mrp": 499,
-      "discount_pct": 40.0,
-      "saving": 200,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HSNWMV3F?tag=lootkabhandar-21",
-      "image": "img/4150.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4150,
-      "posted_at": "2026-12-14T14:19:05+05:30"
     },
     {
       "kind": "coupon",
