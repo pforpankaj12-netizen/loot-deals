@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T11:24:27+05:30",
+  "updated_at": "2026-12-15T11:47:59+05:30",
   "deals": [
+    {
+      "title": "English Nuts Mixed Nuts & Dry Fruits 1 Kg",
+      "price": 399,
+      "mrp": 799,
+      "discount_pct": 50.0,
+      "saving": 400,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HC2YPLHB?tag=lootkabhandar-21",
+      "image": "img/4209.jpg",
+      "category": "Grocery & Food",
+      "telegram_msg_id": 4209,
+      "posted_at": "2026-12-15T11:47:59+05:30"
+    },
     {
       "title": "Braun Series X beard trimmer/body groomer/electric razor men/professional hair clippers, 5 attachments for face and body, 45 min wireless run time, XT3200",
       "price": 8647,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4156,
       "posted_at": "2026-12-14T15:50:29+05:30"
-    },
-    {
-      "title": "Grab this before it's gone!Titan Watch Deal 🔥😍💥 Now only",
-      "price": 5399,
-      "mrp": 13995,
-      "discount_pct": 61.0,
-      "saving": 8596,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CLR9LP6T?tag=lootkabhandar-21",
-      "image": "img/4155.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4155,
-      "posted_at": "2026-12-14T15:23:45+05:30"
     },
     {
       "kind": "coupon",
