@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T16:26:17+05:30",
+  "updated_at": "2026-12-15T16:26:57+05:30",
   "deals": [
+    {
+      "title": "Black Box Premium Limited Edition Black Box X Shreyas Iyer Playing Cards Educational Board Game Marked Deck for Magic, Poker & Cardistry, for Adult",
+      "price": 168,
+      "mrp": 999,
+      "discount_pct": 83.0,
+      "saving": 831,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F12SKXVK?tag=lootkabhandar-21",
+      "image": "img/4230.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4230,
+      "posted_at": "2026-12-15T16:26:57+05:30"
+    },
     {
       "title": "Noise ( from )",
       "price": 1499,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4174,
       "posted_at": "2026-12-14T19:43:13+05:30"
-    },
-    {
-      "title": "Grab this before it's gone!ARISTOCRAT Unisex Skyway Check-in Trolley Bag Deal 🔥😍💥 Now only",
-      "price": 4053,
-      "mrp": 11240,
-      "discount_pct": 64.0,
-      "saving": 7187,
-      "store": "Ajio",
-      "link": "https://ajiio.in/AG976If",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4173,
-      "posted_at": "2026-12-14T19:43:11+05:30"
     },
     {
       "kind": "coupon",
