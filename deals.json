@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T22:38:13+05:30",
+  "updated_at": "2026-12-16T23:35:08+05:30",
   "deals": [
+    {
+      "title": "Consistent 2.5\" 1 TB SSD, SATA III, 6Gb/s",
+      "price": 6549,
+      "mrp": 12600,
+      "discount_pct": 48.0,
+      "saving": 6051,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0C9J1QZ3B?tag=lootkabhandar-21",
+      "image": "img/4333.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4333,
+      "posted_at": "2026-12-16T23:35:08+05:30"
+    },
     {
       "title": "Dabur Red Gel Ayurvedic Toothpaste - 300g (150g x 2)",
       "price": 98,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4284,
       "posted_at": "2026-12-16T12:34:43+05:30"
-    },
-    {
-      "title": "Kidsmate 3-in-1 Table Tennis for Kids",
-      "price": 1899,
-      "mrp": 6999,
-      "discount_pct": 73.0,
-      "saving": 5100,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GNGGNYF7?tag=lootkabhandar-21",
-      "image": "img/4282.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4282,
-      "posted_at": "2026-12-16T12:17:56+05:30"
     },
     {
       "kind": "coupon",
