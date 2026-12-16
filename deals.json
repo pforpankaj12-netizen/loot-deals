@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T19:04:11+05:30",
+  "updated_at": "2026-12-16T19:16:13+05:30",
   "deals": [
+    {
+      "title": "Self Adhesive Wall Hooks - 20 Pcs Heavy Duty",
+      "price": 179,
+      "mrp": 499,
+      "discount_pct": 64.0,
+      "saving": 320,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HVXWXQFP?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4311,
+      "posted_at": "2026-12-16T19:16:13+05:30"
+    },
     {
       "title": "Haldiram's Kaju Katli Tin Gift Pack 400g",
       "price": 450,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4266,
       "posted_at": "2026-12-16T09:29:58+05:30"
-    },
-    {
-      "title": "EKAM Pack of 4 Shot Glass Scented Candles | Long Lasting | Each 10 Hr Burn | Home Decor, Relaxation & Aromatherapy | Lavender & Vanilla | Premium Gift Set",
-      "price": 299,
-      "mrp": 599,
-      "discount_pct": 50.0,
-      "saving": 300,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HFMPJP1N?tag=lootkabhandar-21",
-      "image": "img/4265.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4265,
-      "posted_at": "2026-12-16T08:29:23+05:30"
     },
     {
       "kind": "coupon",
