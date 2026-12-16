@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T10:50:37+05:30",
+  "updated_at": "2026-12-16T11:18:56+05:30",
   "deals": [
+    {
+      "title": "PHILIPS LED Candle Bulb SceneSwitch 5W | Pack of 2",
+      "price": 239,
+      "mrp": 1196,
+      "discount_pct": 80.0,
+      "saving": 957,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HBC4SMCX?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4277,
+      "posted_at": "2026-12-16T11:18:56+05:30"
+    },
     {
       "title": "Buda Jeans Co Men Relaxed Fit Cargo Pant💰 ₹284 ₹1,350 · 79% offBuda Jeans Co Men Relaxed Fit Cargo Pant💰 ₹284 ₹1,350 · 79% off🛒 AJIO🔗",
       "price": 284,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4225,
       "posted_at": "2026-12-15T15:04:05+05:30"
-    },
-    {
-      "title": "FLiX USB to Type C Data Sync & Fast Charging Cable",
-      "price": 48,
-      "mrp": 199,
-      "discount_pct": 76.0,
-      "saving": 151,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B09NL4DJ2Z?tag=lootkabhandar-21",
-      "image": "img/4224.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4224,
-      "posted_at": "2026-12-15T14:52:43+05:30"
     },
     {
       "kind": "coupon",
