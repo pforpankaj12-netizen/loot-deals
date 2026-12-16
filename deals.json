@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T18:51:51+05:30",
+  "updated_at": "2026-12-16T19:04:11+05:30",
   "deals": [
+    {
+      "title": "Haldiram's Kaju Katli Tin Gift Pack 400g",
+      "price": 450,
+      "mrp": null,
+      "discount_pct": 55.0,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HK86ZNR4?tag=lootkabhandar-21",
+      "image": "img/4310.jpg",
+      "category": "Grocery & Food",
+      "telegram_msg_id": 4310,
+      "posted_at": "2026-12-16T19:04:11+05:30"
+    },
     {
       "title": "Saffola Masala Oats Classic Masala 1Kg",
       "price": 99,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4265,
       "posted_at": "2026-12-16T08:29:23+05:30"
-    },
-    {
-      "title": "Delta Metal Handheld Showerhead",
-      "price": 1260,
-      "mrp": 7028,
-      "discount_pct": 82.0,
-      "saving": 5768,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B09CF16RTN?tag=lootkabhandar-21",
-      "image": "img/4264.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4264,
-      "posted_at": "2026-12-16T08:17:54+05:30"
     },
     {
       "kind": "coupon",
