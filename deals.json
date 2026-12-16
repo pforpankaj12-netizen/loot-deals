@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T18:02:30+05:30",
+  "updated_at": "2026-12-16T18:21:28+05:30",
   "deals": [
+    {
+      "title": "Whirlpool 411L 2 Star IntelliFresh Convertible Inverter Frost Free Double Door Refrigerator (IF INV CNV 455 GRAVITY BLACK(2S)-Y, 2026 Model)",
+      "price": 35865,
+      "mrp": 49990,
+      "discount_pct": 28.3,
+      "saving": 14125,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GMG7B9G8?tag=lootkabhandar-21",
+      "image": "img/4305.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4305,
+      "posted_at": "2026-12-16T18:21:28+05:30"
+    },
     {
       "title": "Lifelong Scooter for Kids 3+ Years - Foldable",
       "price": 949,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4257,
       "posted_at": "2026-12-15T22:35:42+05:30"
-    },
-    {
-      "title": "Allen Cooper Men Checks Slim Fit Shirt💰 ₹840 ₹3,499 · 76% offAllen Cooper Men Slim Fit Shirt with Patch Pocket💰 ₹886 ₹2,999 · 70% off🛒 AJIO🔗",
-      "price": 840,
-      "mrp": 3499,
-      "discount_pct": 76.0,
-      "saving": 2659,
-      "store": "Ajio",
-      "link": "https://ajiio.in/9zfP0G8",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 4255,
-      "posted_at": "2026-12-15T22:18:55+05:30"
     },
     {
       "kind": "coupon",
