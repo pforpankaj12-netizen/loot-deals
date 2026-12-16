@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T20:34:51+05:30",
+  "updated_at": "2026-12-16T20:37:09+05:30",
   "deals": [
+    {
+      "title": "Safari Thrive School Bag For Girls, Capacity - 36L, 2 Compartments Backpack For kids",
+      "price": 599,
+      "mrp": 1499,
+      "discount_pct": 60.0,
+      "saving": 900,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B097GCHTM4?tag=lootkabhandar-21",
+      "image": "img/4324.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4324,
+      "posted_at": "2026-12-16T20:37:09+05:30"
+    },
     {
       "title": "Red Net Curtains (Pack of 2) for Decoration, Red",
       "price": 94,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4276,
       "posted_at": "2026-12-16T10:50:37+05:30"
-    },
-    {
-      "title": "RED TAPE ETPU Casual Sneaker Shoes💰 ₹809 ₹6,299 · 87% offRED TAPE Lifestyle Casual Shoes for Men💰 ₹772 ₹6,399 · 87% offADIDAS CushUp M Walking Shoes💰 ₹826 ₹3,799 · 78% offADIDAS CushUp Walking Shoes for Men💰 ₹826 ₹3,799 · 78% off🛒 Flipkart🔗",
-      "price": 809,
-      "mrp": 6299,
-      "discount_pct": 87.0,
-      "saving": 5490,
-      "store": "Flipkart",
-      "link": "https://fktr.in/deD7o2f",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 4275,
-      "posted_at": "2026-12-16T10:39:20+05:30"
     },
     {
       "kind": "coupon",
