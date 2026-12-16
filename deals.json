@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T22:03:48+05:30",
+  "updated_at": "2026-12-16T22:32:32+05:30",
   "deals": [
+    {
+      "title": "Snag this deal before it's gone!Adidas Men Digital Wrist Watch Deal 🔥😍💥 Now only",
+      "price": 5941,
+      "mrp": 12495,
+      "discount_pct": 52.0,
+      "saving": 6554,
+      "store": "Ajio",
+      "link": "https://ajiio.in/If9wwkw",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4331,
+      "posted_at": "2026-12-16T22:32:32+05:30"
+    },
     {
       "title": "Festive Jewellery Under",
       "price": 299,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4281,
       "posted_at": "2026-12-16T11:31:10+05:30"
-    },
-    {
-      "title": "Stepladders Tie Rod Aluminum Fixed Support Hinge Connector Step Ladder Hinge 56cm",
-      "price": 635,
-      "mrp": 1719,
-      "discount_pct": 63.0,
-      "saving": 1084,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H6MBHZWK?tag=lootkabhandar-21",
-      "image": "img/4280.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4280,
-      "posted_at": "2026-12-16T11:31:08+05:30"
     },
     {
       "kind": "coupon",
