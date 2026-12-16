@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T22:32:32+05:30",
+  "updated_at": "2026-12-16T22:38:13+05:30",
   "deals": [
+    {
+      "title": "Dabur Red Gel Ayurvedic Toothpaste - 300g (150g x 2)",
+      "price": 98,
+      "mrp": 272,
+      "discount_pct": 64.0,
+      "saving": 174,
+      "store": "Amazon",
+      "link": "https://amazon.in/s?hidden-keywords=B0F4R4BG5G%7CB0BQC6B15R%7CB0BN45YSL5%7CB0F8Q5GVPK%7CB0F8W83DYC%7CB07FW8H9C1%7CB0BNHFJP1F%7CB0BNHFJP1F%7CB0BNHFJP1F&ascsubtag=20261216clzvgyhl646b&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4332,
+      "posted_at": "2026-12-16T22:38:13+05:30"
+    },
     {
       "title": "Snag this deal before it's gone!Adidas Men Digital Wrist Watch Deal 🔥😍💥 Now only",
       "price": 5941,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4282,
       "posted_at": "2026-12-16T12:17:56+05:30"
-    },
-    {
-      "title": "LuvLap 4 in 1 Baby Grooming Set with Cute Case, Baby Manicure Set with Nail Scissors, Nail Clipper, Nail File & Tweezers, Grooming Kit for New Born & Toddler, BPA Free, Compact & Easy to Carry, 0m+",
-      "price": 280,
-      "mrp": 495,
-      "discount_pct": 43.0,
-      "saving": 215,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0G6SKS41F?tag=lootkabhandar-21",
-      "image": "img/4281.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4281,
-      "posted_at": "2026-12-16T11:31:10+05:30"
     },
     {
       "kind": "coupon",
