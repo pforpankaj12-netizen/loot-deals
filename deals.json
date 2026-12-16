@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T21:34:42+05:30",
+  "updated_at": "2026-12-16T22:03:48+05:30",
   "deals": [
+    {
+      "title": "Festive Jewellery Under",
+      "price": 299,
+      "mrp": 699,
+      "discount_pct": 57.0,
+      "saving": 400,
+      "store": "Amazon",
+      "link": "https://amazon.in/s/?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Jewellery",
+      "telegram_msg_id": 4330,
+      "posted_at": "2026-12-16T22:03:48+05:30"
+    },
     {
       "title": "Himalaya Baby Gift Pack of 5",
       "price": 397,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4280,
       "posted_at": "2026-12-16T11:31:08+05:30"
-    },
-    {
-      "title": "Philips 16 Watt LED Bulb, Base B22,Cool Day Light, Pack of 1",
-      "price": 119,
-      "mrp": 325,
-      "discount_pct": 63.0,
-      "saving": 206,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B07PMQ84M1?tag=lootkabhandar-21",
-      "image": "img/4279.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4279,
-      "posted_at": "2026-12-16T11:31:06+05:30"
     },
     {
       "kind": "coupon",
