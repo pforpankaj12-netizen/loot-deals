@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T13:02:20+05:30",
+  "updated_at": "2026-12-16T13:31:53+05:30",
   "deals": [
+    {
+      "title": "Oral-B iO2 Electric Toothbrush for Adults, Night Black, with Travel Case",
+      "price": 8563,
+      "mrp": 18496,
+      "discount_pct": 54.0,
+      "saving": 9933,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F24ZVQSL?tag=lootkabhandar-21",
+      "image": "img/4287.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4287,
+      "posted_at": "2026-12-16T13:31:53+05:30"
+    },
     {
       "title": "ZEBRONICS BRO 3.5mm Wired Earphones, In-Line MIC",
       "price": 118,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4234,
       "posted_at": "2026-12-15T19:27:48+05:30"
-    },
-    {
-      "title": "Dot & Key Cica Calming Skincare Combo",
-      "price": 522,
-      "mrp": 1788,
-      "discount_pct": 71.0,
-      "saving": 1266,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HDNWB3QK?tag=lootkabhandar-21",
-      "image": "img/4233.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4233,
-      "posted_at": "2026-12-15T19:04:29+05:30"
     },
     {
       "kind": "coupon",
