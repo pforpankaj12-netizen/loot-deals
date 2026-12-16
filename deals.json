@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T15:03:05+05:30",
+  "updated_at": "2026-12-16T15:32:41+05:30",
   "deals": [
+    {
+      "title": "ASUS Vs207Df 19.5-Inch LCD Monitor, Black, Pack of 1",
+      "price": 5100,
+      "mrp": 25990,
+      "discount_pct": 80.0,
+      "saving": 20890,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B01NBDDEAQ?tag=lootkabhandar-21",
+      "image": "img/4296.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4296,
+      "posted_at": "2026-12-16T15:32:41+05:30"
+    },
+    {
+      "title": "ARAFAH 50W LED Ceiling Light | 3 Color Modes Warm/Cool/Natural, 97+ High CRI | Eye-Protect Soft Light, Long Life Energy Efficient Design | Modern Ceiling Lamp for Bedroom, Living Room, Hallway & More",
+      "price": 1499,
+      "mrp": 4999,
+      "discount_pct": 70.0,
+      "saving": 3500,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GTR28Z2G?tag=lootkabhandar-21",
+      "image": "img/4295.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4295,
+      "posted_at": "2026-12-16T15:32:38+05:30"
+    },
     {
       "title": "Upto On Water Heater",
       "price": 249,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4250,
       "posted_at": "2026-12-15T21:04:01+05:30"
-    },
-    {
-      "title": "Levi's 006 Classic Trunk for Men | Cotton Stretch Fabric",
-      "price": 234,
-      "mrp": 499,
-      "discount_pct": 53.0,
-      "saving": 265,
-      "store": "Amazon",
-      "link": "https://amazon.in/s?k=levi%27s+innerwear&rh=n%3A1571271031%2Cp_89%3ALevi%27s%2Cp_6%3AA1WYWER0W24N8S%2Cp_n_pct-off-with-tax%3A2665401031&s=price-asc-rank&i=apparel&ascsubtag=20261215clwejmut3bvo&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4249,
-      "posted_at": "2026-12-15T20:51:53+05:30"
-    },
-    {
-      "title": "Puma Men Essentials Sweat-Wicking Woven Tracksuit ( from )",
-      "price": 2700,
-      "mrp": null,
-      "discount_pct": 55.0,
-      "saving": null,
-      "store": "Ajio",
-      "link": "https://ajiio.in/OQcexAk",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4247,
-      "posted_at": "2026-12-15T20:40:09+05:30"
     },
     {
       "kind": "coupon",
