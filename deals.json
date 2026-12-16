@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T18:34:04+05:30",
+  "updated_at": "2026-12-16T18:51:51+05:30",
   "deals": [
+    {
+      "title": "Saffola Masala Oats Classic Masala 1Kg",
+      "price": 99,
+      "mrp": 449,
+      "discount_pct": 78.0,
+      "saving": 350,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B08MK7P8LC?tag=lootkabhandar-21",
+      "image": "img/4309.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4309,
+      "posted_at": "2026-12-16T18:51:51+05:30"
+    },
     {
       "title": "OPPO F33 Pro 5G 128GB 8GB Starry Blue -Without Offer",
       "price": 33550,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4264,
       "posted_at": "2026-12-16T08:17:54+05:30"
-    },
-    {
-      "title": "Rechargeable Torch Light - High Brightness, Aluminium Body",
-      "price": 418,
-      "mrp": 1000,
-      "discount_pct": 58.0,
-      "saving": 582,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HJ5P8TM5?tag=lootkabhandar-21",
-      "image": "img/4263.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4263,
-      "posted_at": "2026-12-16T08:17:48+05:30"
     },
     {
       "kind": "coupon",
