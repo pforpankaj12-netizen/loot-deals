@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T12:35:10+05:30",
+  "updated_at": "2026-12-16T13:02:20+05:30",
   "deals": [
+    {
+      "title": "ZEBRONICS BRO 3.5mm Wired Earphones, In-Line MIC",
+      "price": 118,
+      "mrp": 399,
+      "discount_pct": 70.0,
+      "saving": 281,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B09PV1DFNJ?tag=lootkabhandar-21",
+      "image": "img/4286.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4286,
+      "posted_at": "2026-12-16T13:02:20+05:30"
+    },
     {
       "title": "Grab it before it's gone!ORTHO JOY Deal 🔥😍💥 Now only",
       "price": 599,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 4233,
       "posted_at": "2026-12-15T19:04:29+05:30"
-    },
-    {
-      "title": "Story 100% Tru Blackout Window Curtains 5 Feet",
-      "price": 315,
-      "mrp": 1599,
-      "discount_pct": 80.0,
-      "saving": 1284,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CG8VHM2Z?tag=lootkabhandar-21",
-      "image": "img/4232.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4232,
-      "posted_at": "2026-12-15T18:06:41+05:30"
     },
     {
       "kind": "coupon",
