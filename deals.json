@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T18:33:32+05:30",
+  "updated_at": "2026-12-16T18:34:04+05:30",
   "deals": [
+    {
+      "title": "OPPO F33 Pro 5G 128GB 8GB Starry Blue -Without Offer",
+      "price": 33550,
+      "mrp": 55999,
+      "discount_pct": 40.0,
+      "saving": 22449,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GV3NYZD1?tag=lootkabhandar-21",
+      "image": "img/4308.jpg",
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 4308,
+      "posted_at": "2026-12-16T18:34:04+05:30"
+    },
+    {
+      "title": "Gesto 8W Solar Up Down Wall Light Outdoor | IP65 Waterproof Solar LED Wall Light for Home Exterior | Automatic Dusk to Dawn Sensor | 8 LED 2 Way Decorative Wall Lamp for Garden, Balcony - Pack of 2",
+      "price": 299,
+      "mrp": 1999,
+      "discount_pct": 85.0,
+      "saving": 1700,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GK1PWS6S?tag=lootkabhandar-21",
+      "image": "img/4307.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4307,
+      "posted_at": "2026-12-16T18:34:02+05:30"
+    },
     {
       "title": "HP M190 Wireless Mouse (AB3C6AA)",
       "price": 379,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4263,
       "posted_at": "2026-12-16T08:17:48+05:30"
-    },
-    {
-      "title": "Nayasa Plastic Lacy Round Basket Set of 3",
-      "price": 127,
-      "mrp": 299,
-      "discount_pct": 57.0,
-      "saving": 172,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B01N4D3BHE?tag=lootkabhandar-21",
-      "image": "img/4260.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4260,
-      "posted_at": "2026-12-15T23:48:55+05:30"
-    },
-    {
-      "title": "Crompton SensoSmart 60cm Auto Clean Chimney",
-      "price": 12090,
-      "mrp": 37590,
-      "discount_pct": 68.0,
-      "saving": 25500,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0B65NQBQS?tag=lootkabhandar-21",
-      "image": "img/4258.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4258,
-      "posted_at": "2026-12-15T23:03:48+05:30"
     },
     {
       "kind": "coupon",
