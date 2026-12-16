@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T10:39:20+05:30",
+  "updated_at": "2026-12-16T10:50:37+05:30",
   "deals": [
+    {
+      "title": "Buda Jeans Co Men Relaxed Fit Cargo Pant💰 ₹284 ₹1,350 · 79% offBuda Jeans Co Men Relaxed Fit Cargo Pant💰 ₹284 ₹1,350 · 79% off🛒 AJIO🔗",
+      "price": 284,
+      "mrp": 1350,
+      "discount_pct": 79.0,
+      "saving": 1066,
+      "store": "Ajio",
+      "link": "https://ajiio.in/aKRm5do",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4276,
+      "posted_at": "2026-12-16T10:50:37+05:30"
+    },
     {
       "title": "RED TAPE ETPU Casual Sneaker Shoes💰 ₹809 ₹6,299 · 87% offRED TAPE Lifestyle Casual Shoes for Men💰 ₹772 ₹6,399 · 87% offADIDAS CushUp M Walking Shoes💰 ₹826 ₹3,799 · 78% offADIDAS CushUp Walking Shoes for Men💰 ₹826 ₹3,799 · 78% off🛒 Flipkart🔗",
       "price": 809,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4224,
       "posted_at": "2026-12-15T14:52:43+05:30"
-    },
-    {
-      "title": "Analog 40 cm X 35 cm Wall Clock (Black, Without Glass, Stand...Deal Price",
-      "price": 279,
-      "mrp": 2699,
-      "discount_pct": 89.7,
-      "saving": 2420,
-      "store": "Flipkart",
-      "link": "https://fktr.in/bb5eiKr",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4223,
-      "posted_at": "2026-12-15T14:47:00+05:30"
     },
     {
       "kind": "coupon",
