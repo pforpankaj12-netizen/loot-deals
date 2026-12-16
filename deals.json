@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T09:30:08+05:30",
+  "updated_at": "2026-12-16T10:05:29+05:30",
   "deals": [
+    {
+      "title": "Aarika Girls Tunic Shirt - RANI, Size 11-12 Y",
+      "price": 104,
+      "mrp": 1879,
+      "discount_pct": 94.0,
+      "saving": 1775,
+      "store": "Amazon",
+      "link": "https://amazon.in/clp/B0B6JFXW33?lv=shuf&btn_type=ss&btn_ref=srctok-0651de4329cd965a&channelId=704&ascsubtag=20261216cl1npk84mse1&tag=lootkabhandar-21",
+      "image": "img/4272.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4272,
+      "posted_at": "2026-12-16T10:05:29+05:30"
+    },
     {
       "title": "MiniExplorer Cool Top Fusion Battle Spinning Tops for Kids, Battling Top Stadium Battle Set Toy for Boys & Girls, Multiplayer Indoor Board Game Spinner Toy for Kids",
       "price": 328,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4221,
       "posted_at": "2026-12-15T14:34:41+05:30"
-    },
-    {
-      "title": "Storio Birthday Party Return Gift Pack of 6 Penguin Plush Toys | Kanjak Gift for Girls Pack of 6 | Kanya Pujan Gifts Set of 6 | Navratri Gifts for Kanya Toy Set",
-      "price": 314,
-      "mrp": 1999,
-      "discount_pct": 84.0,
-      "saving": 1685,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FL2QJ6GV?tag=lootkabhandar-21",
-      "image": "img/4220.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4220,
-      "posted_at": "2026-12-15T14:26:06+05:30"
     },
     {
       "kind": "coupon",
