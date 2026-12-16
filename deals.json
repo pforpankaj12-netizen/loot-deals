@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T15:32:41+05:30",
+  "updated_at": "2026-12-16T15:42:19+05:30",
   "deals": [
+    {
+      "title": "adidas Mens Calicoz Sneaker M Sneaker",
+      "price": 2400,
+      "mrp": 5999,
+      "discount_pct": 60.0,
+      "saving": 3599,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GFN3F435?tag=lootkabhandar-21",
+      "image": "img/4300.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4300,
+      "posted_at": "2026-12-16T15:42:19+05:30"
+    },
     {
       "title": "ASUS Vs207Df 19.5-Inch LCD Monitor, Black, Pack of 1",
       "price": 5100,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4251,
       "posted_at": "2026-12-15T21:21:45+05:30"
-    },
-    {
-      "title": "RR NUTS Premium Afghani Anjeer 1kg",
-      "price": 439,
-      "mrp": 999,
-      "discount_pct": 56.0,
-      "saving": 560,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HVTRP46P?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4250,
-      "posted_at": "2026-12-15T21:04:01+05:30"
     },
     {
       "kind": "coupon",
