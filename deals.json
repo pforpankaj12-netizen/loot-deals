@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T14:46:28+05:30",
+  "updated_at": "2026-12-16T15:03:05+05:30",
   "deals": [
+    {
+      "title": "Upto On Water Heater",
+      "price": 249,
+      "mrp": 540,
+      "discount_pct": 60.0,
+      "saving": 291,
+      "store": "Amazon",
+      "link": "https://amazon.in/s?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4294,
+      "posted_at": "2026-12-16T15:03:05+05:30"
+    },
+    {
+      "title": "Reebok Mens Running Shoes - Stride Runner",
+      "price": 750,
+      "mrp": 2499,
+      "discount_pct": 70.0,
+      "saving": 1749,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B09SHVCTZF?tag=lootkabhandar-21",
+      "image": "img/4293.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4293,
+      "posted_at": "2026-12-16T15:03:02+05:30"
+    },
     {
       "title": "AJIO Loot : DNMX Clothing Starts @81.Men’s : T-Shirts :",
       "price": 81,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4247,
       "posted_at": "2026-12-15T20:40:09+05:30"
-    },
-    {
-      "title": "PLANT STOREY Chia Seeds 500gm| Seeds for Eating | Premium Chia Seed | Seeeds for Weight Management | Good for Summer Hydration | Super Seeds for Smoothies, Oats & summer Drinks",
-      "price": 199,
-      "mrp": 999,
-      "discount_pct": 80.0,
-      "saving": 800,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H94BQW5C?tag=lootkabhandar-21",
-      "image": "img/4245.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4245,
-      "posted_at": "2026-12-15T20:21:45+05:30"
-    },
-    {
-      "title": "FOSSIL Penrose Reptilian Pattern Crossboby Clutch ( from )",
-      "price": 5998,
-      "mrp": null,
-      "discount_pct": 50.0,
-      "saving": null,
-      "store": "Ajio",
-      "link": "https://ajiio.in/9bJWkEo",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4243,
-      "posted_at": "2026-12-15T19:41:13+05:30"
     },
     {
       "kind": "coupon",
