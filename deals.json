@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T10:05:29+05:30",
+  "updated_at": "2026-12-16T10:39:20+05:30",
   "deals": [
+    {
+      "title": "RED TAPE ETPU Casual Sneaker Shoes💰 ₹809 ₹6,299 · 87% offRED TAPE Lifestyle Casual Shoes for Men💰 ₹772 ₹6,399 · 87% offADIDAS CushUp M Walking Shoes💰 ₹826 ₹3,799 · 78% offADIDAS CushUp Walking Shoes for Men💰 ₹826 ₹3,799 · 78% off🛒 Flipkart🔗",
+      "price": 809,
+      "mrp": 6299,
+      "discount_pct": 87.0,
+      "saving": 5490,
+      "store": "Flipkart",
+      "link": "https://fktr.in/deD7o2f",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4275,
+      "posted_at": "2026-12-16T10:39:20+05:30"
+    },
+    {
+      "title": "XYXX Men Boxer - Navy Blue, Size L",
+      "price": 199,
+      "mrp": 499,
+      "discount_pct": 60.0,
+      "saving": 300,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0D1FMP6ZW?tag=lootkabhandar-21",
+      "image": "img/4274.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4274,
+      "posted_at": "2026-12-16T10:39:09+05:30"
+    },
     {
       "title": "Aarika Girls Tunic Shirt - RANI, Size 11-12 Y",
       "price": 104,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4223,
       "posted_at": "2026-12-15T14:47:00+05:30"
-    },
-    {
-      "title": "Crompton 8.5W Emergency LED Bulb",
-      "price": 198,
-      "mrp": 499,
-      "discount_pct": 60.0,
-      "saving": 301,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CTH393RZ?tag=lootkabhandar-21",
-      "image": "img/4222.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4222,
-      "posted_at": "2026-12-15T14:34:47+05:30"
-    },
-    {
-      "title": "10 Meter Stainless Steel Clothesline Rope with Carabiner Hooks | Heavy-Duty Rust-Resistant Cloth Drying Wire | Strong Hanging Dori for Balcony, Bathroom, Terrace, Indoor & Outdoor Use",
-      "price": 189,
-      "mrp": 599,
-      "discount_pct": 68.0,
-      "saving": 410,
-      "store": "Amazon",
-      "link": "https://amazon.in/clp/B0HC8J82DC?lv=shuf&social_share=cm_sw_r_cso_wa_apin_dp_1X9RXECVP97WMVG7DWC8&channelId=704&ascsubtag=20261215cl1s7b5omulx&tag=lootkabhandar-21",
-      "image": "img/4221.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4221,
-      "posted_at": "2026-12-15T14:34:41+05:30"
     },
     {
       "kind": "coupon",
