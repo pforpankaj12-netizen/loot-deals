@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T13:41:28+05:30",
+  "updated_at": "2026-12-16T14:46:28+05:30",
   "deals": [
+    {
+      "title": "AJIO Loot : DNMX Clothing Starts @81.Men’s : T-Shirts :",
+      "price": 81,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Ajio",
+      "link": "https://ajiio.in/S0CH16d",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4292,
+      "posted_at": "2026-12-16T14:46:28+05:30"
+    },
     {
       "title": "SHOWOFF Men Slim Fit Single-Breasted Blazer with Full… ( from )",
       "price": 1642,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4243,
       "posted_at": "2026-12-15T19:41:13+05:30"
-    },
-    {
-      "title": "ARISTOCRAT Unisex Solana Set of 2 Trolley Bag ( from )",
-      "price": 6081,
-      "mrp": null,
-      "discount_pct": 66.0,
-      "saving": null,
-      "store": "Ajio",
-      "link": "https://ajiio.in/iL9O1RN",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4242,
-      "posted_at": "2026-12-15T19:41:11+05:30"
     },
     {
       "kind": "coupon",
