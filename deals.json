@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T21:18:04+05:30",
+  "updated_at": "2026-12-16T21:34:42+05:30",
   "deals": [
+    {
+      "title": "Himalaya Baby Gift Pack of 5",
+      "price": 397,
+      "mrp": 1000,
+      "discount_pct": 60.0,
+      "saving": 603,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GNMH2XBH?tag=lootkabhandar-21",
+      "image": "img/4329.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4329,
+      "posted_at": "2026-12-16T21:34:42+05:30"
+    },
+    {
+      "title": "Stainless Steel Ear Wax Remover Tool Set",
+      "price": 102,
+      "mrp": 498,
+      "discount_pct": 80.0,
+      "saving": 396,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HKP9JL99?tag=lootkabhandar-21",
+      "image": "img/4328.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4328,
+      "posted_at": "2026-12-16T21:34:34+05:30"
+    },
     {
       "title": "Fytika Shilajit Gold & Silver Resin, 20g",
       "price": 899,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4279,
       "posted_at": "2026-12-16T11:31:06+05:30"
-    },
-    {
-      "title": "Gala Spin Mop with Stainless Steel Handle and Microfibre Head",
-      "price": 481,
-      "mrp": 810,
-      "discount_pct": 41.0,
-      "saving": 329,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HCCJS8XT?tag=lootkabhandar-21",
-      "image": "img/4278.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4278,
-      "posted_at": "2026-12-16T11:31:04+05:30"
-    },
-    {
-      "title": "PHILIPS LED Candle Bulb SceneSwitch 5W | Pack of 2",
-      "price": 239,
-      "mrp": 1196,
-      "discount_pct": 80.0,
-      "saving": 957,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HBC4SMCX?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4277,
-      "posted_at": "2026-12-16T11:18:56+05:30"
     },
     {
       "kind": "coupon",
