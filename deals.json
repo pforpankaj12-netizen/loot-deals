@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T08:17:54+05:30",
+  "updated_at": "2026-12-16T08:29:23+05:30",
   "deals": [
+    {
+      "title": "EKAM Pack of 4 Shot Glass Scented Candles | Long Lasting | Each 10 Hr Burn | Home Decor, Relaxation & Aromatherapy | Lavender & Vanilla | Premium Gift Set",
+      "price": 299,
+      "mrp": 599,
+      "discount_pct": 50.0,
+      "saving": 300,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HFMPJP1N?tag=lootkabhandar-21",
+      "image": "img/4265.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4265,
+      "posted_at": "2026-12-16T08:29:23+05:30"
+    },
     {
       "title": "Delta Metal Handheld Showerhead",
       "price": 1260,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4211,
       "posted_at": "2026-12-15T13:25:13+05:30"
-    },
-    {
-      "title": "Giordano Multifunctional Men's Watch-R1209",
-      "price": 4296,
-      "mrp": 12990,
-      "discount_pct": 67.0,
-      "saving": 8694,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B07NQKQZY5?tag=lootkabhandar-21",
-      "image": "img/4210.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4210,
-      "posted_at": "2026-12-15T12:36:01+05:30"
     },
     {
       "kind": "coupon",
