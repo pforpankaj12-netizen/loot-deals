@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T19:16:13+05:30",
+  "updated_at": "2026-12-16T19:22:04+05:30",
   "deals": [
+    {
+      "title": "Chimney & Kitchen Degreaser Spray 500g - ZUREXA",
+      "price": 169,
+      "mrp": 699,
+      "discount_pct": 76.0,
+      "saving": 530,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HSP5WTCL?tag=lootkabhandar-21",
+      "image": "img/4312.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 4312,
+      "posted_at": "2026-12-16T19:22:04+05:30"
+    },
     {
       "title": "Self Adhesive Wall Hooks - 20 Pcs Heavy Duty",
       "price": 179,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4267,
       "posted_at": "2026-12-16T09:30:00+05:30"
-    },
-    {
-      "title": "MiniExplorer RC Battle Car for Kids 3-12 Years, Remote Control Car with 2 Player Shooting Game, Rechargeable Toy Car with Flip Action, RC Cars for Boys Girls, Birthday Gift",
-      "price": 1421,
-      "mrp": 7499,
-      "discount_pct": 81.0,
-      "saving": 6078,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GVTCD4ZG?tag=lootkabhandar-21",
-      "image": "img/4266.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4266,
-      "posted_at": "2026-12-16T09:29:58+05:30"
     },
     {
       "kind": "coupon",
