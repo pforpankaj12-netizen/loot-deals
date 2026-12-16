@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T23:48:55+05:30",
+  "updated_at": "2026-12-16T08:17:54+05:30",
   "deals": [
+    {
+      "title": "Delta Metal Handheld Showerhead",
+      "price": 1260,
+      "mrp": 7028,
+      "discount_pct": 82.0,
+      "saving": 5768,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B09CF16RTN?tag=lootkabhandar-21",
+      "image": "img/4264.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4264,
+      "posted_at": "2026-12-16T08:17:54+05:30"
+    },
+    {
+      "title": "Rechargeable Torch Light - High Brightness, Aluminium Body",
+      "price": 418,
+      "mrp": 1000,
+      "discount_pct": 58.0,
+      "saving": 582,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HJ5P8TM5?tag=lootkabhandar-21",
+      "image": "img/4263.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4263,
+      "posted_at": "2026-12-16T08:17:48+05:30"
+    },
     {
       "title": "Nayasa Plastic Lacy Round Basket Set of 3",
       "price": 127,
@@ -495,32 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4210,
       "posted_at": "2026-12-15T12:36:01+05:30"
-    },
-    {
-      "title": "English Nuts Mixed Nuts & Dry Fruits 1 Kg",
-      "price": 399,
-      "mrp": 799,
-      "discount_pct": 50.0,
-      "saving": 400,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HC2YPLHB?tag=lootkabhandar-21",
-      "image": "img/4209.jpg",
-      "category": "Grocery & Food",
-      "telegram_msg_id": 4209,
-      "posted_at": "2026-12-15T11:47:59+05:30"
-    },
-    {
-      "title": "Braun Series X beard trimmer/body groomer/electric razor men/professional hair clippers, 5 attachments for face and body, 45 min wireless run time, XT3200",
-      "price": 8647,
-      "mrp": 18679,
-      "discount_pct": 54.0,
-      "saving": 10032,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BVG2JMFG?tag=lootkabhandar-21",
-      "image": "img/4208.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4208,
-      "posted_at": "2026-12-15T11:24:27+05:30"
     },
     {
       "kind": "coupon",
