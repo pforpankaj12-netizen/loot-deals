@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T15:42:19+05:30",
+  "updated_at": "2026-12-16T17:03:53+05:30",
   "deals": [
+    {
+      "title": "JBL Compatible Ultra Mini Wireless Bluetooth Speaker",
+      "price": 279,
+      "mrp": 799,
+      "discount_pct": 65.0,
+      "saving": 520,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HCLGR55X?tag=lootkabhandar-21",
+      "image": "img/4301.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4301,
+      "posted_at": "2026-12-16T17:03:53+05:30"
+    },
     {
       "title": "adidas Mens Calicoz Sneaker M Sneaker",
       "price": 2400,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4252,
       "posted_at": "2026-12-15T21:28:47+05:30"
-    },
-    {
-      "title": "Belkin Magnetic Wireless Charger Stand",
-      "price": 999,
-      "mrp": 2000,
-      "discount_pct": 50.0,
-      "saving": 1001,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B093Z55LPQ?tag=lootkabhandar-21",
-      "image": "img/4251.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4251,
-      "posted_at": "2026-12-15T21:21:45+05:30"
     },
     {
       "kind": "coupon",
