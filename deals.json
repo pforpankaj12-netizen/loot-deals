@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T18:21:28+05:30",
+  "updated_at": "2026-12-16T18:33:32+05:30",
   "deals": [
+    {
+      "title": "HP M190 Wireless Mouse (AB3C6AA)",
+      "price": 379,
+      "mrp": 650,
+      "discount_pct": 42.0,
+      "saving": 271,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DXNTYWHV?tag=lootkabhandar-21",
+      "image": "img/4306.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4306,
+      "posted_at": "2026-12-16T18:33:32+05:30"
+    },
     {
       "title": "Whirlpool 411L 2 Star IntelliFresh Convertible Inverter Frost Free Double Door Refrigerator (IF INV CNV 455 GRAVITY BLACK(2S)-Y, 2026 Model)",
       "price": 35865,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4258,
       "posted_at": "2026-12-15T23:03:48+05:30"
-    },
-    {
-      "title": "Men Lightly Washed Slim Fit Jeans · Men Colourblock Relaxed Fit Jeans",
-      "price": 470,
-      "mrp": 2349,
-      "discount_pct": 80.0,
-      "saving": 1879,
-      "store": "Ajio",
-      "link": "https://ajiio.in/xp3ge4b",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 4257,
-      "posted_at": "2026-12-15T22:35:42+05:30"
     },
     {
       "kind": "coupon",
