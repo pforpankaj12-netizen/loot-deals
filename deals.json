@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T17:03:53+05:30",
+  "updated_at": "2026-12-16T17:33:28+05:30",
   "deals": [
+    {
+      "title": "Braun Beard Trimmer Series 5, +5 Styling Tools, Ultra Sharp Blade, 120 Min Runtime, 40 Lengths, Waterproof, PrecisionWheel & Lock, BT5525, Grey",
+      "price": 7113,
+      "mrp": 15365,
+      "discount_pct": 54.0,
+      "saving": 8252,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DQWPZVY3?tag=lootkabhandar-21",
+      "image": "img/4302.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4302,
+      "posted_at": "2026-12-16T17:33:28+05:30"
+    },
     {
       "title": "JBL Compatible Ultra Mini Wireless Bluetooth Speaker",
       "price": 279,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4253,
       "posted_at": "2026-12-15T21:33:51+05:30"
-    },
-    {
-      "title": "Apex Smart LED Light Bars (2 Pack) – Bar Light Lite RGBIC+W+CCT with Warm White, App Control, Music Sync & Scene Modes, Ambient Gaming Lights for TV Backlighting, PC Monitors & Desks | 1-Year Warrant",
-      "price": 799,
-      "mrp": 4999,
-      "discount_pct": 84.0,
-      "saving": 4200,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H6Q4W85L?tag=lootkabhandar-21",
-      "image": "img/4252.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4252,
-      "posted_at": "2026-12-15T21:28:47+05:30"
     },
     {
       "kind": "coupon",
