@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T19:22:04+05:30",
+  "updated_at": "2026-12-16T19:33:44+05:30",
   "deals": [
+    {
+      "title": "Salt. Oral Care Aura Purple Color Corrector Serum 30ml",
+      "price": 299,
+      "mrp": 1050,
+      "discount_pct": 72.0,
+      "saving": 751,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CGV5H4RD?tag=lootkabhandar-21",
+      "image": "img/4313.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4313,
+      "posted_at": "2026-12-16T19:33:44+05:30"
+    },
     {
       "title": "Chimney & Kitchen Degreaser Spray 500g - ZUREXA",
       "price": 169,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4268,
       "posted_at": "2026-12-16T09:30:03+05:30"
-    },
-    {
-      "title": "The North Face Women&#39;s Borealis Commuter Laptop Backpack | Everyday Travel Bag with 16&#34; Laptop Sleeve, Pink Moss Dark Heather/Gardenia White-npf, One Size, Borealis Commuter Laptop Backpack | Everyday",
-      "price": 14979,
-      "mrp": 43641,
-      "discount_pct": 66.0,
-      "saving": 28662,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CN9TFFHQ?tag=lootkabhandar-21",
-      "image": "img/4267.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4267,
-      "posted_at": "2026-12-16T09:30:00+05:30"
     },
     {
       "kind": "coupon",
