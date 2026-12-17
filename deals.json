@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T17:03:19+05:30",
+  "updated_at": "2026-12-17T17:14:53+05:30",
   "deals": [
+    {
+      "title": "Loot : IFB 187L 5 Star Advanced Inverter Refrigerator • • Code at Checkout ➡ IFBSAVE1500",
+      "price": 14190,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GW2JYSDR?tag=lootkabhandar-21",
+      "image": "img/4373.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4373,
+      "posted_at": "2026-12-17T17:14:53+05:30"
+    },
     {
       "title": "Personal Touch C Byond Vitamin C Serum 30ml",
       "price": 149,
@@ -508,19 +521,6 @@
       "category": "Grocery & Food",
       "telegram_msg_id": 4321,
       "posted_at": "2026-12-16T20:34:46+05:30"
-    },
-    {
-      "title": "Badminton Serve Machine Sports Game Badminton Trainer for Adults Kids Indoor with 18 Badmintons",
-      "price": 9906,
-      "mrp": 15899,
-      "discount_pct": 38.0,
-      "saving": 5993,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FL2M8377?tag=lootkabhandar-21",
-      "image": "img/4320.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4320,
-      "posted_at": "2026-12-16T20:34:43+05:30"
     },
     {
       "kind": "coupon",
