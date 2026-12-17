@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T10:36:21+05:30",
+  "updated_at": "2026-12-17T11:07:40+05:30",
   "deals": [
+    {
+      "title": "Wipro 6W Alpha Downlight for Junction Box, Pack of 10",
+      "price": 560,
+      "mrp": 2900,
+      "discount_pct": 81.0,
+      "saving": 2340,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CVTPGTNJ?tag=lootkabhandar-21",
+      "image": "img/4346.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4346,
+      "posted_at": "2026-12-17T11:07:40+05:30"
+    },
     {
       "title": "Bajaj KTX 1.2 Litre DLX Electric Kettle | 1350W Kettle With Stainless Steel Body | Cordless Operation | Auto Shut-Off Mechanism | 2-Yr Warranty 【Silver & Black】",
       "price": 471,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4291,
       "posted_at": "2026-12-16T13:41:28+05:30"
-    },
-    {
-      "title": "SHINEFLY Modern Crystal Chandelier 600mm Black Gold… ( from )",
-      "price": 3670,
-      "mrp": null,
-      "discount_pct": 78.0,
-      "saving": null,
-      "store": "Flipkart",
-      "link": "https://fktr.in/Eo0Vwv7",
-      "image": "img/4290.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4290,
-      "posted_at": "2026-12-16T13:41:26+05:30"
     },
     {
       "kind": "coupon",
