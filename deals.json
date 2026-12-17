@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T17:36:59+05:30",
+  "updated_at": "2026-12-17T17:48:56+05:30",
   "deals": [
+    {
+      "title": "ATTRO Fun Bite Stainless Steel Lunch Box - 850ml",
+      "price": 263,
+      "mrp": 1399,
+      "discount_pct": 81.0,
+      "saving": 1136,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FJMNX8M5?tag=lootkabhandar-21",
+      "image": "img/4375.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 4375,
+      "posted_at": "2026-12-17T17:48:56+05:30"
+    },
     {
       "title": "French Connection Rose Gold Dial Watch for Women - FCN050B",
       "price": 789,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4323,
       "posted_at": "2026-12-16T20:34:51+05:30"
-    },
-    {
-      "title": "Portronics Toofan Mini Portable Rechargeable Fan with 3 Speed Modes, Upto 7800 RPM Max Speed, 2000 mAh Battery, Type C Charging Port, Magnetic Base for Stability(Green)",
-      "price": 459,
-      "mrp": 1499,
-      "discount_pct": 69.0,
-      "saving": 1040,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CBXGJ451?tag=lootkabhandar-21",
-      "image": "img/4322.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4322,
-      "posted_at": "2026-12-16T20:34:48+05:30"
     },
     {
       "kind": "coupon",
