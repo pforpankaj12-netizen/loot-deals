@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T16:07:00+05:30",
+  "updated_at": "2026-12-17T16:18:25+05:30",
   "deals": [
+    {
+      "title": "Leather Cleaner Spray 200ml, Cleaning Solution for Leather Shoes, Furniture, Bags, Jackets, Sofas at Home & Car Interior Detailing Cleanser",
+      "price": 179,
+      "mrp": 799,
+      "discount_pct": 78.0,
+      "saving": 620,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HCHZ1163?tag=lootkabhandar-21",
+      "image": "img/4366.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4366,
+      "posted_at": "2026-12-17T16:18:25+05:30"
+    },
     {
       "title": "iBall ClickSet 230 Wired Keyboard Mouse Combo, 104 Keys",
       "price": 699,
@@ -508,19 +521,6 @@
       "category": "Grocery & Food",
       "telegram_msg_id": 4310,
       "posted_at": "2026-12-16T19:04:11+05:30"
-    },
-    {
-      "title": "Saffola Masala Oats Classic Masala 1Kg",
-      "price": 99,
-      "mrp": 449,
-      "discount_pct": 78.0,
-      "saving": 350,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B08MK7P8LC?tag=lootkabhandar-21",
-      "image": "img/4309.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4309,
-      "posted_at": "2026-12-16T18:51:51+05:30"
     },
     {
       "kind": "coupon",
