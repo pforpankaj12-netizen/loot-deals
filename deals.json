@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T17:14:53+05:30",
+  "updated_at": "2026-12-17T17:36:59+05:30",
   "deals": [
+    {
+      "title": "French Connection Rose Gold Dial Watch for Women - FCN050B",
+      "price": 789,
+      "mrp": 6750,
+      "discount_pct": 88.0,
+      "saving": 5961,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DRK617PK?tag=lootkabhandar-21",
+      "image": "img/4374.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4374,
+      "posted_at": "2026-12-17T17:36:59+05:30"
+    },
     {
       "title": "Loot : IFB 187L 5 Star Advanced Inverter Refrigerator • • Code at Checkout ➡ IFBSAVE1500",
       "price": 14190,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4322,
       "posted_at": "2026-12-16T20:34:48+05:30"
-    },
-    {
-      "title": "Levista Strong Instant Coffee (Can) (50 Grams)",
-      "price": 89,
-      "mrp": 140,
-      "discount_pct": 36.0,
-      "saving": 51,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B07KZGR1YQ?tag=lootkabhandar-21",
-      "image": "img/4321.jpg",
-      "category": "Grocery & Food",
-      "telegram_msg_id": 4321,
-      "posted_at": "2026-12-16T20:34:46+05:30"
     },
     {
       "kind": "coupon",
