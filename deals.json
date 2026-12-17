@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T22:12:44+05:30",
+  "updated_at": "2026-12-17T22:30:20+05:30",
   "deals": [
+    {
+      "title": "AWG ALL WEATHER GEAR Men's Solid Hooded Sweatshirt",
+      "price": 999,
+      "mrp": 2999,
+      "discount_pct": 67.0,
+      "saving": 2000,
+      "store": "Amazon",
+      "link": "https://amazon.in/stores/page/preview?isPreview=1&isSlp=1&asins=B0HVY8DCGR&ascsubtag=20261217clnbjrkolpxr&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4411,
+      "posted_at": "2026-12-17T22:30:20+05:30"
+    },
     {
       "title": "Acer Iconia Tab11 with Stylus & Keyboard | 11.45\" | 2.2K IPS Display, 450 Nit | Quad Speakers | 8GB + 128GB (Expandable) | Wi-Fi + (Calling) | Fingerprint Reader| Slim Metal Body| Blue",
       "price": 25499,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4364,
       "posted_at": "2026-12-17T15:06:09+05:30"
-    },
-    {
-      "title": "XYXX Men's Micro Modal Trunks - Shuffle Underwear for Men",
-      "price": 375,
-      "mrp": 738,
-      "discount_pct": 49.0,
-      "saving": 363,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B07QLY31PJ?tag=lootkabhandar-21",
-      "image": "img/4362.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4362,
-      "posted_at": "2026-12-17T14:37:21+05:30"
     },
     {
       "kind": "coupon",
