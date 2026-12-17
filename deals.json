@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T13:59:53+05:30",
+  "updated_at": "2026-12-17T14:32:40+05:30",
   "deals": [
+    {
+      "title": "F Gear Ryto Grey 35L School Backpack",
+      "price": 355,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GYHWGFG6?tag=lootkabhandar-21",
+      "image": "img/4359.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4359,
+      "posted_at": "2026-12-17T14:32:40+05:30"
+    },
     {
       "title": "Amazon Now",
       "price": 54,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4304,
       "posted_at": "2026-12-16T18:02:30+05:30"
-    },
-    {
-      "title": "Puma Men Cricket HighRun Cricket Shoe",
-      "price": 1377,
-      "mrp": 4999,
-      "discount_pct": 72.0,
-      "saving": 3622,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0BVMB67NX?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4303,
-      "posted_at": "2026-12-16T18:02:01+05:30"
     },
     {
       "kind": "coupon",
