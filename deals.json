@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T09:36:25+05:30",
+  "updated_at": "2026-12-17T09:49:46+05:30",
   "deals": [
+    {
+      "title": "Wooden Coffee Table with Floral Design",
+      "price": 6213,
+      "mrp": 20000,
+      "discount_pct": 69.0,
+      "saving": 13787,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DGH1Q8FD?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Grocery & Food",
+      "telegram_msg_id": 4341,
+      "posted_at": "2026-12-17T09:49:46+05:30"
+    },
     {
       "title": "VFCollections Womens Fancy Cotton Saree | Rich Zari Woven Design | Bridal Saree | Unstitched Blouse Piece",
       "price": 449,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4288,
       "posted_at": "2026-12-16T13:41:19+05:30"
-    },
-    {
-      "title": "Oral-B iO2 Electric Toothbrush for Adults, Night Black, with Travel Case",
-      "price": 8563,
-      "mrp": 18496,
-      "discount_pct": 54.0,
-      "saving": 9933,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F24ZVQSL?tag=lootkabhandar-21",
-      "image": "img/4287.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4287,
-      "posted_at": "2026-12-16T13:31:53+05:30"
     },
     {
       "kind": "coupon",
