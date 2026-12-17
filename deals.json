@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T08:35:39+05:30",
+  "updated_at": "2026-12-17T09:36:25+05:30",
   "deals": [
+    {
+      "title": "VFCollections Womens Fancy Cotton Saree | Rich Zari Woven Design | Bridal Saree | Unstitched Blouse Piece",
+      "price": 449,
+      "mrp": 1199,
+      "discount_pct": 63.0,
+      "saving": 750,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CPC14TJT?tag=lootkabhandar-21",
+      "image": "img/4340.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4340,
+      "posted_at": "2026-12-17T09:36:25+05:30"
+    },
     {
       "title": "Drumstone 𝐄𝐱𝐜𝐥𝐮𝐬𝐢𝐯𝐞 𝐰𝐢𝐭𝐡 𝟏𝟓 𝐘𝐞𝐚𝐫𝐬 𝐖𝐚𝐫𝐫𝐚𝐧𝐭𝐲 Wireless Citrus Juicer Machine – USB-C Rechargeable Electric Orange, Grapefruit, Lemon Squeezer – Portable, Compact Design",
       "price": 949,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4287,
       "posted_at": "2026-12-16T13:31:53+05:30"
-    },
-    {
-      "title": "ZEBRONICS BRO 3.5mm Wired Earphones, In-Line MIC",
-      "price": 118,
-      "mrp": 399,
-      "discount_pct": 70.0,
-      "saving": 281,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B09PV1DFNJ?tag=lootkabhandar-21",
-      "image": "img/4286.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4286,
-      "posted_at": "2026-12-16T13:02:20+05:30"
     },
     {
       "kind": "coupon",
