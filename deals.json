@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T13:42:51+05:30",
+  "updated_at": "2026-12-17T13:59:53+05:30",
   "deals": [
+    {
+      "title": "Amazon Now",
+      "price": 54,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B01GRH8VIW?tag=lootkabhandar-21",
+      "image": "img/4358.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4358,
+      "posted_at": "2026-12-17T13:59:53+05:30"
+    },
     {
       "title": "Grab this stylish timepiece before it's gone!Adidas Unisex Analogue Watch Deal 🔥😍💥 Now only",
       "price": 4067,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4303,
       "posted_at": "2026-12-16T18:02:01+05:30"
-    },
-    {
-      "title": "Braun Beard Trimmer Series 5, +5 Styling Tools, Ultra Sharp Blade, 120 Min Runtime, 40 Lengths, Waterproof, PrecisionWheel & Lock, BT5525, Grey",
-      "price": 7113,
-      "mrp": 15365,
-      "discount_pct": 54.0,
-      "saving": 8252,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DQWPZVY3?tag=lootkabhandar-21",
-      "image": "img/4302.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4302,
-      "posted_at": "2026-12-16T17:33:28+05:30"
     },
     {
       "kind": "coupon",
