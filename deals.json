@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T11:30:26+05:30",
+  "updated_at": "2026-12-17T11:36:21+05:30",
   "deals": [
+    {
+      "title": "Kids Single Bed with Storage - Blue & Beige",
+      "price": 8999,
+      "mrp": 17999,
+      "discount_pct": 50.0,
+      "saving": 9000,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0C86SQ95B?tag=lootkabhandar-21",
+      "image": "img/4348.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4348,
+      "posted_at": "2026-12-17T11:36:21+05:30"
+    },
     {
       "title": "IFB 197L 5 Star Advanced Inverter Refrigerator • Code at Checkout ➡ IFBSAVE1500",
       "price": 13489,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4293,
       "posted_at": "2026-12-16T15:03:02+05:30"
-    },
-    {
-      "title": "AJIO Loot : DNMX Clothing Starts @81.Men’s : T-Shirts :",
-      "price": 81,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Ajio",
-      "link": "https://ajiio.in/S0CH16d",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 4292,
-      "posted_at": "2026-12-16T14:46:28+05:30"
     },
     {
       "kind": "coupon",
