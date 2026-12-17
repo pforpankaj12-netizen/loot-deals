@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T08:01:23+05:30",
+  "updated_at": "2026-12-17T08:35:39+05:30",
   "deals": [
+    {
+      "title": "Drumstone 𝐄𝐱𝐜𝐥𝐮𝐬𝐢𝐯𝐞 𝐰𝐢𝐭𝐡 𝟏𝟓 𝐘𝐞𝐚𝐫𝐬 𝐖𝐚𝐫𝐫𝐚𝐧𝐭𝐲 Wireless Citrus Juicer Machine – USB-C Rechargeable Electric Orange, Grapefruit, Lemon Squeezer – Portable, Compact Design",
+      "price": 949,
+      "mrp": 3999,
+      "discount_pct": 76.0,
+      "saving": 3050,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F4XY8G8Q?tag=lootkabhandar-21",
+      "image": "img/4338.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4338,
+      "posted_at": "2026-12-17T08:35:39+05:30"
+    },
     {
       "title": "240W USB-C to USB-C Holder Charging Cable",
       "price": 449,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4286,
       "posted_at": "2026-12-16T13:02:20+05:30"
-    },
-    {
-      "title": "Grab it before it's gone!ORTHO JOY Deal 🔥😍💥 Now only",
-      "price": 599,
-      "mrp": 2499,
-      "discount_pct": 76.0,
-      "saving": 1900,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DJCXJ11T?tag=lootkabhandar-21",
-      "image": "img/4285.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4285,
-      "posted_at": "2026-12-16T12:35:10+05:30"
     },
     {
       "kind": "coupon",
