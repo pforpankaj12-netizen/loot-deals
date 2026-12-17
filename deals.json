@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T18:51:32+05:30",
+  "updated_at": "2026-12-17T19:04:45+05:30",
   "deals": [
+    {
+      "title": "Nothing Phone (4a) -₹34999",
+      "price": 34999,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Flipkart",
+      "link": "https://fktr.in/A96fdeh",
+      "image": null,
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 4385,
+      "posted_at": "2026-12-17T19:04:45+05:30"
+    },
+    {
+      "title": "Lowest: Nothing Phone (4b) - ₹27999",
+      "price": 27999,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Flipkart",
+      "link": "https://fktr.in/z8dS7zl",
+      "image": null,
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 4384,
+      "posted_at": "2026-12-17T19:04:13+05:30"
+    },
+    {
+      "title": "Sony MDR-ZX110A On Ear Stereo Wired Headphones",
+      "price": 649,
+      "mrp": 1390,
+      "discount_pct": 53.0,
+      "saving": 741,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B00KGZZ824?tag=lootkabhandar-21",
+      "image": "img/4383.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4383,
+      "posted_at": "2026-12-17T19:03:27+05:30"
+    },
     {
       "title": "MILTON Cube 2 Lunch Box Set of 2, 300 ml, Red",
       "price": 275,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4338,
       "posted_at": "2026-12-17T08:35:39+05:30"
-    },
-    {
-      "title": "240W USB-C to USB-C Holder Charging Cable",
-      "price": 449,
-      "mrp": 899,
-      "discount_pct": 50.0,
-      "saving": 450,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H83TJV1B?tag=lootkabhandar-21",
-      "image": "img/4337.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4337,
-      "posted_at": "2026-12-17T08:01:23+05:30"
-    },
-    {
-      "title": "Consistent 2.5\" 1 TB SSD, SATA III, 6Gb/s",
-      "price": 6549,
-      "mrp": 12600,
-      "discount_pct": 48.0,
-      "saving": 6051,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0C9J1QZ3B?tag=lootkabhandar-21",
-      "image": "img/4333.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4333,
-      "posted_at": "2026-12-16T23:35:08+05:30"
-    },
-    {
-      "title": "Dabur Red Gel Ayurvedic Toothpaste - 300g (150g x 2)",
-      "price": 98,
-      "mrp": 272,
-      "discount_pct": 64.0,
-      "saving": 174,
-      "store": "Amazon",
-      "link": "https://amazon.in/s?hidden-keywords=B0F4R4BG5G%7CB0BQC6B15R%7CB0BN45YSL5%7CB0F8Q5GVPK%7CB0F8W83DYC%7CB07FW8H9C1%7CB0BNHFJP1F%7CB0BNHFJP1F%7CB0BNHFJP1F&ascsubtag=20261216clzvgyhl646b&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4332,
-      "posted_at": "2026-12-16T22:38:13+05:30"
     },
     {
       "kind": "coupon",
