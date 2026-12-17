@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T09:49:46+05:30",
+  "updated_at": "2026-12-17T10:01:23+05:30",
   "deals": [
+    {
+      "title": "iRony Litchi Juice with Nata de Coco, 200 ml | Refreshing Lychee Fruit Drink with Chewy Coconut Jelly | Ready to Drink Fruit Beverage | ₹10 Pack",
+      "price": 10,
+      "mrp": 350,
+      "discount_pct": 80.0,
+      "saving": 340,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HWDT525F?tag=lootkabhandar-21",
+      "image": "img/4342.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4342,
+      "posted_at": "2026-12-17T10:01:23+05:30"
+    },
     {
       "title": "Wooden Coffee Table with Floral Design",
       "price": 6213,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4289,
       "posted_at": "2026-12-16T13:41:21+05:30"
-    },
-    {
-      "title": "GUESS Analogue Watch with Stainless Steel Strap-U1491L1M ( from )",
-      "price": 8467,
-      "mrp": null,
-      "discount_pct": 50.0,
-      "saving": null,
-      "store": "Ajio",
-      "link": "https://ajiio.in/qUaauWt",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 4288,
-      "posted_at": "2026-12-16T13:41:19+05:30"
     },
     {
       "kind": "coupon",
