@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T16:18:25+05:30",
+  "updated_at": "2026-12-17T16:38:13+05:30",
   "deals": [
+    {
+      "title": "Drumstone (𝐒𝐩𝐞𝐜𝐢𝐚𝐥 𝟏𝟓 𝐘𝐞𝐚𝐫𝐬 𝐖𝐚𝐫𝐫𝐚𝐧𝐭𝐲) Mini Instant Water Geyser 1 Liter, Portable Electric Water Heater for Kitchen & Bathroom, Energy Saving, Shock Proof Hot Water Heater",
+      "price": 999,
+      "mrp": 3999,
+      "discount_pct": 75.0,
+      "saving": 3000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GDQNBDK2?tag=lootkabhandar-21",
+      "image": "img/4369.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 4369,
+      "posted_at": "2026-12-17T16:38:13+05:30"
+    },
+    {
+      "title": "Special 8 mm High Brightness 35 Feet Long LED Power Pixel Serial String Ladi Light, Bright Light in Bulb | Copper for Home Decoration, Diwali, Christmas (Cool White) (Pack of 2)",
+      "price": 299,
+      "mrp": 1499,
+      "discount_pct": 80.0,
+      "saving": 1200,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FZW71PT3?tag=lootkabhandar-21",
+      "image": "img/4368.jpg",
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 4368,
+      "posted_at": "2026-12-17T16:38:10+05:30"
+    },
+    {
+      "title": "JAAMSO ROYALS PVC Vinyl Multicolour 3D Butterfly Satin Paper Home Decor Wall Sticker (29.5 cm X 21 cm)",
+      "price": 129,
+      "mrp": 499,
+      "discount_pct": 74.0,
+      "saving": 370,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B076X69MWL?tag=lootkabhandar-21",
+      "image": "img/4367.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4367,
+      "posted_at": "2026-12-17T16:38:07+05:30"
+    },
     {
       "title": "Leather Cleaner Spray 200ml, Cleaning Solution for Leather Shoes, Furniture, Bags, Jackets, Sofas at Home & Car Interior Detailing Cleanser",
       "price": 179,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4313,
       "posted_at": "2026-12-16T19:33:44+05:30"
-    },
-    {
-      "title": "Chimney & Kitchen Degreaser Spray 500g - ZUREXA",
-      "price": 169,
-      "mrp": 699,
-      "discount_pct": 76.0,
-      "saving": 530,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HSP5WTCL?tag=lootkabhandar-21",
-      "image": "img/4312.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4312,
-      "posted_at": "2026-12-16T19:22:04+05:30"
-    },
-    {
-      "title": "Self Adhesive Wall Hooks - 20 Pcs Heavy Duty",
-      "price": 179,
-      "mrp": 499,
-      "discount_pct": 64.0,
-      "saving": 320,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HVXWXQFP?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4311,
-      "posted_at": "2026-12-16T19:16:13+05:30"
-    },
-    {
-      "title": "Haldiram's Kaju Katli Tin Gift Pack 400g",
-      "price": 450,
-      "mrp": null,
-      "discount_pct": 55.0,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HK86ZNR4?tag=lootkabhandar-21",
-      "image": "img/4310.jpg",
-      "category": "Grocery & Food",
-      "telegram_msg_id": 4310,
-      "posted_at": "2026-12-16T19:04:11+05:30"
     },
     {
       "kind": "coupon",
