@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T14:37:21+05:30",
+  "updated_at": "2026-12-17T15:06:09+05:30",
   "deals": [
+    {
+      "title": "15W Qi Fast Wireless Charging Pad (Effective)",
+      "price": 399,
+      "mrp": 2499,
+      "discount_pct": 84.0,
+      "saving": 2100,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0D964YPF8?tag=lootkabhandar-21",
+      "image": "img/4364.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4364,
+      "posted_at": "2026-12-17T15:06:09+05:30"
+    },
     {
       "title": "XYXX Men's Micro Modal Trunks - Shuffle Underwear for Men",
       "price": 375,
@@ -508,19 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 4308,
       "posted_at": "2026-12-16T18:34:04+05:30"
-    },
-    {
-      "title": "Gesto 8W Solar Up Down Wall Light Outdoor | IP65 Waterproof Solar LED Wall Light for Home Exterior | Automatic Dusk to Dawn Sensor | 8 LED 2 Way Decorative Wall Lamp for Garden, Balcony - Pack of 2",
-      "price": 299,
-      "mrp": 1999,
-      "discount_pct": 85.0,
-      "saving": 1700,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GK1PWS6S?tag=lootkabhandar-21",
-      "image": "img/4307.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4307,
-      "posted_at": "2026-12-16T18:34:02+05:30"
     },
     {
       "kind": "coupon",
