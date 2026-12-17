@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T22:51:16+05:30",
+  "updated_at": "2026-12-17T23:51:31+05:30",
   "deals": [
+    {
+      "title": "Samsung 65inch Neo QLED 4K Vision AI TV NQ4",
+      "price": 49990,
+      "mrp": 104990,
+      "discount_pct": 52.0,
+      "saving": 55000,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GXYXDZF1?tag=lootkabhandar-21",
+      "image": "img/4416.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4416,
+      "posted_at": "2026-12-17T23:51:31+05:30"
+    },
     {
       "title": "Eureka Forbes Aquaguard Aquasaver RO+UV+UF",
       "price": 7671,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4367,
       "posted_at": "2026-12-17T16:38:07+05:30"
-    },
-    {
-      "title": "Leather Cleaner Spray 200ml, Cleaning Solution for Leather Shoes, Furniture, Bags, Jackets, Sofas at Home & Car Interior Detailing Cleanser",
-      "price": 179,
-      "mrp": 799,
-      "discount_pct": 78.0,
-      "saving": 620,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HCHZ1163?tag=lootkabhandar-21",
-      "image": "img/4366.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4366,
-      "posted_at": "2026-12-17T16:18:25+05:30"
     },
     {
       "kind": "coupon",
