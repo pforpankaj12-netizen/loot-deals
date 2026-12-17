@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T19:42:36+05:30",
+  "updated_at": "2026-12-17T19:49:20+05:30",
   "deals": [
+    {
+      "title": "Flipkart Loot | Upto - TFV Women Night Suits 🔥🔥Starting",
+      "price": 200,
+      "mrp": null,
+      "discount_pct": 90.0,
+      "saving": null,
+      "store": "Flipkart",
+      "link": "https://fktr.in/AA7uWQb",
+      "image": "img/4396.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4396,
+      "posted_at": "2026-12-17T19:49:20+05:30"
+    },
     {
       "title": "Unbelievable price drop!Samsung Galaxy S25 5G (Navy, 128 GB)💥 Now only",
       "price": 57999,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4348,
       "posted_at": "2026-12-17T11:36:21+05:30"
-    },
-    {
-      "title": "IFB 197L 5 Star Advanced Inverter Refrigerator • Code at Checkout ➡ IFBSAVE1500",
-      "price": 13489,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GW2YHFCX?tag=lootkabhandar-21",
-      "image": "img/4347.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4347,
-      "posted_at": "2026-12-17T11:30:26+05:30"
     },
     {
       "kind": "coupon",
