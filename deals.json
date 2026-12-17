@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T20:36:21+05:30",
+  "updated_at": "2026-12-17T20:40:04+05:30",
   "deals": [
+    {
+      "title": "XP-PEN ACJ08 Carry Protective Bag Portable Protective Case Suitable for Any 7x4 inch Tablet Including XP-PEN Deco Fun S, Deco mini7, Star G640S, Star G640",
+      "price": 800,
+      "mrp": 2999,
+      "discount_pct": 73.0,
+      "saving": 2199,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0B5F626M5?tag=lootkabhandar-21",
+      "image": "img/4401.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4401,
+      "posted_at": "2026-12-17T20:40:04+05:30"
+    },
+    {
+      "title": "DailyObjects Loop Qi2 Certified 20000 Mah Mag-Safe Compatible Aluminium Wireless Power Bank|Fast Charging| Compatible with Samsung/OnePlus/iPhone 12/13/14/15/16/17/Pro Max | Pocket Size - Blue",
+      "price": 4999,
+      "mrp": 9999,
+      "discount_pct": 50.0,
+      "saving": 5000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FY6LQM9S?tag=lootkabhandar-21",
+      "image": "img/4400.jpg",
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 4400,
+      "posted_at": "2026-12-17T20:40:00+05:30"
+    },
     {
       "title": "VAS COLLECTIONS Premium Plush Single Blanket 300 GSM",
       "price": 549,
@@ -495,32 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4354,
       "posted_at": "2026-12-17T13:42:40+05:30"
-    },
-    {
-      "title": "Get ready to travel in style!ARISTOCRAT Unisex Harbor Check-in Trolley Bag Deal 🔥😍💥 Now only",
-      "price": 3413,
-      "mrp": 13230,
-      "discount_pct": 74.0,
-      "saving": 9817,
-      "store": "Ajio",
-      "link": "https://ajiio.in/H5Tfik5",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4353,
-      "posted_at": "2026-12-17T13:42:38+05:30"
-    },
-    {
-      "title": "French Connection Steelora | Quartz Dated Display | Green Dial | Rose Gold Stainless Steel Strap | Watch for Men - FCN0210NRGM",
-      "price": 2730,
-      "mrp": 9100,
-      "discount_pct": 70.0,
-      "saving": 6370,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GQGFWH7N?tag=lootkabhandar-21",
-      "image": "img/4352.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4352,
-      "posted_at": "2026-12-17T13:42:13+05:30"
     },
     {
       "kind": "coupon",
