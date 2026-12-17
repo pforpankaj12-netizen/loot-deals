@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T17:48:56+05:30",
+  "updated_at": "2026-12-17T18:34:06+05:30",
   "deals": [
+    {
+      "title": "CELLO Beatle 700 ml Stainless Steel Hot and Cold Flask Red",
+      "price": 599,
+      "mrp": 1198,
+      "discount_pct": 50.0,
+      "saving": 599,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0797WFKXK?tag=lootkabhandar-21",
+      "image": "img/4376.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4376,
+      "posted_at": "2026-12-17T18:34:06+05:30"
+    },
     {
       "title": "ATTRO Fun Bite Stainless Steel Lunch Box - 850ml",
       "price": 263,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4324,
       "posted_at": "2026-12-16T20:37:09+05:30"
-    },
-    {
-      "title": "Red Net Curtains (Pack of 2) for Decoration, Red",
-      "price": 94,
-      "mrp": 499,
-      "discount_pct": 81.0,
-      "saving": 405,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H9M2M9DC?tag=lootkabhandar-21",
-      "image": "img/4323.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4323,
-      "posted_at": "2026-12-16T20:34:51+05:30"
     },
     {
       "kind": "coupon",
