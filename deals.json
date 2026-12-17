@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T21:48:00+05:30",
+  "updated_at": "2026-12-17T22:00:11+05:30",
   "deals": [
+    {
+      "title": "ArtzFolio Elephant Pattern D3 Backpack",
+      "price": 369,
+      "mrp": 929,
+      "discount_pct": 60.0,
+      "saving": 560,
+      "store": "Amazon",
+      "link": "https://amazon.in/l/223459887031?ascsubtag=20261217clh5bsu2e976&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4409,
+      "posted_at": "2026-12-17T22:00:11+05:30"
+    },
     {
       "title": "ATTRO Gym Pro Water Bottle 1300ml Purple",
       "price": 216,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4361,
       "posted_at": "2026-12-17T14:37:18+05:30"
-    },
-    {
-      "title": "MAJORITY Bowfell Axis Dolby Atmos Soundbar, 200 W 2.1 with Subwoofer",
-      "price": 33528,
-      "mrp": 72421,
-      "discount_pct": 54.0,
-      "saving": 38893,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GF9MQC57?tag=lootkabhandar-21",
-      "image": "img/4360.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4360,
-      "posted_at": "2026-12-17T14:37:16+05:30"
     },
     {
       "kind": "coupon",
