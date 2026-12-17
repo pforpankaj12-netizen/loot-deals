@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T16:52:02+05:30",
+  "updated_at": "2026-12-17T17:03:19+05:30",
   "deals": [
+    {
+      "title": "Personal Touch C Byond Vitamin C Serum 30ml",
+      "price": 149,
+      "mrp": 499,
+      "discount_pct": 70.0,
+      "saving": 350,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GZVCFR1B?tag=lootkabhandar-21",
+      "image": "img/4372.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4372,
+      "posted_at": "2026-12-17T17:03:19+05:30"
+    },
     {
       "title": "MILTON Sherry Tiffin Lunch Box 520 ml, Yellow",
       "price": 88,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4320,
       "posted_at": "2026-12-16T20:34:43+05:30"
-    },
-    {
-      "title": "Step up your style game!Campus Women Low Lace-Ups Casual Shoes Deal 🔥😍💥 Now only",
-      "price": 990,
-      "mrp": 2999,
-      "discount_pct": 67.0,
-      "saving": 2009,
-      "store": "Ajio",
-      "link": "https://ajiio.in/64tUDii",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 4319,
-      "posted_at": "2026-12-16T19:41:22+05:30"
     },
     {
       "kind": "coupon",
