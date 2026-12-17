@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T20:06:45+05:30",
+  "updated_at": "2026-12-17T20:19:07+05:30",
   "deals": [
+    {
+      "title": "MATT LOOK Hold My Lips Matte Crayon Lipstick 1.5g",
+      "price": 132,
+      "mrp": 249,
+      "discount_pct": 47.0,
+      "saving": 117,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H36C5VKQ?tag=lootkabhandar-21",
+      "image": "img/4398.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4398,
+      "posted_at": "2026-12-17T20:19:07+05:30"
+    },
     {
       "title": "Car Knee Cushion Pad - Universal Car Armrest Protector",
       "price": 199,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 4351,
       "posted_at": "2026-12-17T13:19:22+05:30"
-    },
-    {
-      "title": "RR Signature Vento Fresh Luxura 150 mm Exhaust Fan @ 949 Oats - 1 kg @ 164",
-      "price": 949,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DK9WVY8C?tag=lootkabhandar-21",
-      "image": "img/4350.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4350,
-      "posted_at": "2026-12-17T11:48:48+05:30"
     },
     {
       "kind": "coupon",
