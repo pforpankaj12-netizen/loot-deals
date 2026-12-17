@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T21:07:06+05:30",
+  "updated_at": "2026-12-17T21:48:00+05:30",
   "deals": [
+    {
+      "title": "ATTRO Gym Pro Water Bottle 1300ml Purple",
+      "price": 216,
+      "mrp": 549,
+      "discount_pct": 61.0,
+      "saving": 333,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HF48CNZZ?tag=lootkabhandar-21",
+      "image": "img/4408.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4408,
+      "posted_at": "2026-12-17T21:48:00+05:30"
+    },
+    {
+      "title": "WildHorn Leather Wallet Keychain & Pen Combo",
+      "price": 599,
+      "mrp": 1999,
+      "discount_pct": 70.0,
+      "saving": 1400,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B08JCC41K1?tag=lootkabhandar-21",
+      "image": "img/4407.jpg",
+      "category": "Jewellery",
+      "telegram_msg_id": 4407,
+      "posted_at": "2026-12-17T21:47:51+05:30"
+    },
     {
       "title": "John Players Men Slim Fit Polo T-Shirt💰 ₹300 ₹999 · 70% offJohn Players Men Embossed Slim Fit Crew-Neck T-Shirt💰 ₹240 ₹599 · 60% off🛒 AJIO🔗",
       "price": 300,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4360,
       "posted_at": "2026-12-17T14:37:16+05:30"
-    },
-    {
-      "title": "F Gear Ryto Grey 35L School Backpack",
-      "price": 355,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GYHWGFG6?tag=lootkabhandar-21",
-      "image": "img/4359.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4359,
-      "posted_at": "2026-12-17T14:32:40+05:30"
-    },
-    {
-      "title": "Amazon Now",
-      "price": 54,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B01GRH8VIW?tag=lootkabhandar-21",
-      "image": "img/4358.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4358,
-      "posted_at": "2026-12-17T13:59:53+05:30"
     },
     {
       "kind": "coupon",
