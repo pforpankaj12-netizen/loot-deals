@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T20:48:53+05:30",
+  "updated_at": "2026-12-17T21:07:06+05:30",
   "deals": [
+    {
+      "title": "John Players Men Slim Fit Polo T-Shirt💰 ₹300 ₹999 · 70% offJohn Players Men Embossed Slim Fit Crew-Neck T-Shirt💰 ₹240 ₹599 · 60% off🛒 AJIO🔗",
+      "price": 300,
+      "mrp": 999,
+      "discount_pct": 70.0,
+      "saving": 699,
+      "store": "Ajio",
+      "link": "https://ajiio.in/gTm7jeF",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4406,
+      "posted_at": "2026-12-17T21:07:06+05:30"
+    },
     {
       "title": "Fytika Horse Shakti Capsules 60 Capsules",
       "price": 599,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4358,
       "posted_at": "2026-12-17T13:59:53+05:30"
-    },
-    {
-      "title": "Grab this stylish timepiece before it's gone!Adidas Unisex Analogue Watch Deal 🔥😍💥 Now only",
-      "price": 4067,
-      "mrp": 8995,
-      "discount_pct": 55.0,
-      "saving": 4928,
-      "store": "Ajio",
-      "link": "https://ajiio.in/6V5rLcI",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 4357,
-      "posted_at": "2026-12-17T13:42:51+05:30"
     },
     {
       "kind": "coupon",
