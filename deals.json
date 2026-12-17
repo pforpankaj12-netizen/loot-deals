@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T19:04:45+05:30",
+  "updated_at": "2026-12-17T19:12:25+05:30",
   "deals": [
+    {
+      "title": "Samsung A36 @29,999:",
+      "price": 29999,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Flipkart",
+      "link": "https://fktr.in/iHEOMu0",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4388,
+      "posted_at": "2026-12-17T19:12:25+05:30"
+    },
+    {
+      "title": "Samsung S25 FE @49,999:",
+      "price": 49999,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Flipkart",
+      "link": "https://fktr.in/exoIC1Z",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4387,
+      "posted_at": "2026-12-17T19:11:53+05:30"
+    },
+    {
+      "title": "Lowest: Samsung S25 @57,999",
+      "price": 57999,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Flipkart",
+      "link": "https://fktr.in/2tbn5Vd",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4386,
+      "posted_at": "2026-12-17T19:11:21+05:30"
+    },
     {
       "title": "Nothing Phone (4a) -₹34999",
       "price": 34999,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4342,
       "posted_at": "2026-12-17T10:01:23+05:30"
-    },
-    {
-      "title": "Wooden Coffee Table with Floral Design",
-      "price": 6213,
-      "mrp": 20000,
-      "discount_pct": 69.0,
-      "saving": 13787,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DGH1Q8FD?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Grocery & Food",
-      "telegram_msg_id": 4341,
-      "posted_at": "2026-12-17T09:49:46+05:30"
-    },
-    {
-      "title": "VFCollections Womens Fancy Cotton Saree | Rich Zari Woven Design | Bridal Saree | Unstitched Blouse Piece",
-      "price": 449,
-      "mrp": 1199,
-      "discount_pct": 63.0,
-      "saving": 750,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CPC14TJT?tag=lootkabhandar-21",
-      "image": "img/4340.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4340,
-      "posted_at": "2026-12-17T09:36:25+05:30"
-    },
-    {
-      "title": "Drumstone 𝐄𝐱𝐜𝐥𝐮𝐬𝐢𝐯𝐞 𝐰𝐢𝐭𝐡 𝟏𝟓 𝐘𝐞𝐚𝐫𝐬 𝐖𝐚𝐫𝐫𝐚𝐧𝐭𝐲 Wireless Citrus Juicer Machine – USB-C Rechargeable Electric Orange, Grapefruit, Lemon Squeezer – Portable, Compact Design",
-      "price": 949,
-      "mrp": 3999,
-      "discount_pct": 76.0,
-      "saving": 3050,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F4XY8G8Q?tag=lootkabhandar-21",
-      "image": "img/4338.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4338,
-      "posted_at": "2026-12-17T08:35:39+05:30"
     },
     {
       "kind": "coupon",
