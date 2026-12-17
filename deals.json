@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T11:07:40+05:30",
+  "updated_at": "2026-12-17T11:30:26+05:30",
   "deals": [
+    {
+      "title": "IFB 197L 5 Star Advanced Inverter Refrigerator • Code at Checkout ➡ IFBSAVE1500",
+      "price": 13489,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GW2YHFCX?tag=lootkabhandar-21",
+      "image": "img/4347.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4347,
+      "posted_at": "2026-12-17T11:30:26+05:30"
+    },
     {
       "title": "Wipro 6W Alpha Downlight for Junction Box, Pack of 10",
       "price": 560,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4292,
       "posted_at": "2026-12-16T14:46:28+05:30"
-    },
-    {
-      "title": "SHOWOFF Men Slim Fit Single-Breasted Blazer with Full… ( from )",
-      "price": 1642,
-      "mrp": null,
-      "discount_pct": 69.0,
-      "saving": null,
-      "store": "Ajio",
-      "link": "https://ajiio.in/yy1znjF",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 4291,
-      "posted_at": "2026-12-16T13:41:28+05:30"
     },
     {
       "kind": "coupon",
