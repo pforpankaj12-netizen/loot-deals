@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T19:23:58+05:30",
+  "updated_at": "2026-12-17T19:35:45+05:30",
   "deals": [
+    {
+      "title": "Zavoure Men's Chronograph Watch, Gold, 30M Water Resistant",
+      "price": 1799,
+      "mrp": 17999,
+      "discount_pct": 90.0,
+      "saving": 16200,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H7KGMDXB?tag=lootkabhandar-21",
+      "image": "img/4390.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4390,
+      "posted_at": "2026-12-17T19:35:45+05:30"
+    },
     {
       "title": "IFB 206L 5 Star Advanced Inverter Refrigerator • • Code at Checkout ➡ IFBSAVE1500",
       "price": 15990,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4346,
       "posted_at": "2026-12-17T11:07:40+05:30"
-    },
-    {
-      "title": "Bajaj KTX 1.2 Litre DLX Electric Kettle | 1350W Kettle With Stainless Steel Body | Cordless Operation | Auto Shut-Off Mechanism | 2-Yr Warranty 【Silver & Black】",
-      "price": 471,
-      "mrp": 1950,
-      "discount_pct": 76.0,
-      "saving": 1479,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BLHQG59L?tag=lootkabhandar-21",
-      "image": "img/4344.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4344,
-      "posted_at": "2026-12-17T10:36:21+05:30"
     },
     {
       "kind": "coupon",
