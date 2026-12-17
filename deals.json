@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T23:35:08+05:30",
+  "updated_at": "2026-12-17T08:01:23+05:30",
   "deals": [
+    {
+      "title": "240W USB-C to USB-C Holder Charging Cable",
+      "price": 449,
+      "mrp": 899,
+      "discount_pct": 50.0,
+      "saving": 450,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H83TJV1B?tag=lootkabhandar-21",
+      "image": "img/4337.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4337,
+      "posted_at": "2026-12-17T08:01:23+05:30"
+    },
     {
       "title": "Consistent 2.5\" 1 TB SSD, SATA III, 6Gb/s",
       "price": 6549,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4285,
       "posted_at": "2026-12-16T12:35:10+05:30"
-    },
-    {
-      "title": "PUMA Unisex Popcat 20 Slide",
-      "price": 800,
-      "mrp": 1999,
-      "discount_pct": 60.0,
-      "saving": 1199,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0BN67BZYR?tag=lootkabhandar-21",
-      "image": "img/4284.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4284,
-      "posted_at": "2026-12-16T12:34:43+05:30"
     },
     {
       "kind": "coupon",
