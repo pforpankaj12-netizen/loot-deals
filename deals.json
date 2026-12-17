@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T14:32:40+05:30",
+  "updated_at": "2026-12-17T14:37:21+05:30",
   "deals": [
+    {
+      "title": "XYXX Men's Micro Modal Trunks - Shuffle Underwear for Men",
+      "price": 375,
+      "mrp": 738,
+      "discount_pct": 49.0,
+      "saving": 363,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B07QLY31PJ?tag=lootkabhandar-21",
+      "image": "img/4362.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4362,
+      "posted_at": "2026-12-17T14:37:21+05:30"
+    },
+    {
+      "title": "Bose SoundLink Micro Portable Bluetooth Speaker (2nd Gen), Wireless Outdoor Speaker, Up to 12 Hours Battery Life, Waterproof and Dustproof, Dewdrop Mint - Limited Edition Color",
+      "price": 9900,
+      "mrp": 15900,
+      "discount_pct": 38.0,
+      "saving": 6000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H262GRNS?tag=lootkabhandar-21",
+      "image": "img/4361.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4361,
+      "posted_at": "2026-12-17T14:37:18+05:30"
+    },
+    {
+      "title": "MAJORITY Bowfell Axis Dolby Atmos Soundbar, 200 W 2.1 with Subwoofer",
+      "price": 33528,
+      "mrp": 72421,
+      "discount_pct": 54.0,
+      "saving": 38893,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GF9MQC57?tag=lootkabhandar-21",
+      "image": "img/4360.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4360,
+      "posted_at": "2026-12-17T14:37:16+05:30"
+    },
     {
       "title": "F Gear Ryto Grey 35L School Backpack",
       "price": 355,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4307,
       "posted_at": "2026-12-16T18:34:02+05:30"
-    },
-    {
-      "title": "HP M190 Wireless Mouse (AB3C6AA)",
-      "price": 379,
-      "mrp": 650,
-      "discount_pct": 42.0,
-      "saving": 271,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DXNTYWHV?tag=lootkabhandar-21",
-      "image": "img/4306.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4306,
-      "posted_at": "2026-12-16T18:33:32+05:30"
-    },
-    {
-      "title": "Whirlpool 411L 2 Star IntelliFresh Convertible Inverter Frost Free Double Door Refrigerator (IF INV CNV 455 GRAVITY BLACK(2S)-Y, 2026 Model)",
-      "price": 35865,
-      "mrp": 49990,
-      "discount_pct": 28.3,
-      "saving": 14125,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GMG7B9G8?tag=lootkabhandar-21",
-      "image": "img/4305.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4305,
-      "posted_at": "2026-12-16T18:21:28+05:30"
-    },
-    {
-      "title": "Lifelong Scooter for Kids 3+ Years - Foldable",
-      "price": 949,
-      "mrp": 4999,
-      "discount_pct": 76.0,
-      "saving": 4050,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HSV97SW4?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4304,
-      "posted_at": "2026-12-16T18:02:30+05:30"
     },
     {
       "kind": "coupon",
