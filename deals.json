@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T20:19:07+05:30",
+  "updated_at": "2026-12-17T20:36:21+05:30",
   "deals": [
+    {
+      "title": "VAS COLLECTIONS Premium Plush Single Blanket 300 GSM",
+      "price": 549,
+      "mrp": 1499,
+      "discount_pct": 63.0,
+      "saving": 950,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0BS451P43?tag=lootkabhandar-21",
+      "image": "img/4399.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4399,
+      "posted_at": "2026-12-17T20:36:21+05:30"
+    },
     {
       "title": "MATT LOOK Hold My Lips Matte Crayon Lipstick 1.5g",
       "price": 132,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4352,
       "posted_at": "2026-12-17T13:42:13+05:30"
-    },
-    {
-      "title": "ATTRO Prime Treat Time Lunch Box with Sipstar Bottle",
-      "price": 318,
-      "mrp": 999,
-      "discount_pct": 68.0,
-      "saving": 681,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H79Y1558?tag=lootkabhandar-21",
-      "image": "img/4351.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4351,
-      "posted_at": "2026-12-17T13:19:22+05:30"
     },
     {
       "kind": "coupon",
