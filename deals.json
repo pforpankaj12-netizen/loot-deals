@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T22:00:11+05:30",
+  "updated_at": "2026-12-17T22:12:44+05:30",
   "deals": [
+    {
+      "title": "Acer Iconia Tab11 with Stylus & Keyboard | 11.45\" | 2.2K IPS Display, 450 Nit | Quad Speakers | 8GB + 128GB (Expandable) | Wi-Fi + (Calling) | Fingerprint Reader| Slim Metal Body| Blue",
+      "price": 25499,
+      "mrp": 43990,
+      "discount_pct": 42.0,
+      "saving": 18491,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H9KQJTZX?tag=lootkabhandar-21",
+      "image": "img/4410.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4410,
+      "posted_at": "2026-12-17T22:12:44+05:30"
+    },
     {
       "title": "ArtzFolio Elephant Pattern D3 Backpack",
       "price": 369,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4362,
       "posted_at": "2026-12-17T14:37:21+05:30"
-    },
-    {
-      "title": "Bose SoundLink Micro Portable Bluetooth Speaker (2nd Gen), Wireless Outdoor Speaker, Up to 12 Hours Battery Life, Waterproof and Dustproof, Dewdrop Mint - Limited Edition Color",
-      "price": 9900,
-      "mrp": 15900,
-      "discount_pct": 38.0,
-      "saving": 6000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H262GRNS?tag=lootkabhandar-21",
-      "image": "img/4361.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4361,
-      "posted_at": "2026-12-17T14:37:18+05:30"
     },
     {
       "kind": "coupon",
