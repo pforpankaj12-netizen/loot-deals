@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T22:30:20+05:30",
+  "updated_at": "2026-12-17T22:51:16+05:30",
   "deals": [
+    {
+      "title": "Eureka Forbes Aquaguard Aquasaver RO+UV+UF",
+      "price": 7671,
+      "mrp": 12999,
+      "discount_pct": 41.0,
+      "saving": 5328,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0F5PXXWM9?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4413,
+      "posted_at": "2026-12-17T22:51:16+05:30"
+    },
+    {
+      "title": "Puma Mens X-ray Grilion Sneaker",
+      "price": 1799,
+      "mrp": 5999,
+      "discount_pct": 70.0,
+      "saving": 4200,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CLXZCLHG?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4412,
+      "posted_at": "2026-12-17T22:50:47+05:30"
+    },
     {
       "title": "AWG ALL WEATHER GEAR Men's Solid Hooded Sweatshirt",
       "price": 999,
@@ -495,32 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4366,
       "posted_at": "2026-12-17T16:18:25+05:30"
-    },
-    {
-      "title": "iBall ClickSet 230 Wired Keyboard Mouse Combo, 104 Keys",
-      "price": 699,
-      "mrp": 2399,
-      "discount_pct": 71.0,
-      "saving": 1700,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HSSL5KJS?tag=lootkabhandar-21",
-      "image": "img/4365.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4365,
-      "posted_at": "2026-12-17T16:07:00+05:30"
-    },
-    {
-      "title": "15W Qi Fast Wireless Charging Pad (Effective)",
-      "price": 399,
-      "mrp": 2499,
-      "discount_pct": 84.0,
-      "saving": 2100,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0D964YPF8?tag=lootkabhandar-21",
-      "image": "img/4364.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4364,
-      "posted_at": "2026-12-17T15:06:09+05:30"
     },
     {
       "kind": "coupon",
