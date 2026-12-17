@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T11:48:48+05:30",
+  "updated_at": "2026-12-17T13:19:22+05:30",
   "deals": [
+    {
+      "title": "ATTRO Prime Treat Time Lunch Box with Sipstar Bottle",
+      "price": 318,
+      "mrp": 999,
+      "discount_pct": 68.0,
+      "saving": 681,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H79Y1558?tag=lootkabhandar-21",
+      "image": "img/4351.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 4351,
+      "posted_at": "2026-12-17T13:19:22+05:30"
+    },
     {
       "title": "RR Signature Vento Fresh Luxura 150 mm Exhaust Fan @ 949 Oats - 1 kg @ 164",
       "price": 949,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4295,
       "posted_at": "2026-12-16T15:32:38+05:30"
-    },
-    {
-      "title": "Upto On Water Heater",
-      "price": 249,
-      "mrp": 540,
-      "discount_pct": 60.0,
-      "saving": 291,
-      "store": "Amazon",
-      "link": "https://amazon.in/s?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4294,
-      "posted_at": "2026-12-16T15:03:05+05:30"
     },
     {
       "kind": "coupon",
