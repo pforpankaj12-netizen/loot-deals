@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T11:36:21+05:30",
+  "updated_at": "2026-12-17T11:48:48+05:30",
   "deals": [
+    {
+      "title": "RR Signature Vento Fresh Luxura 150 mm Exhaust Fan @ 949 Oats - 1 kg @ 164",
+      "price": 949,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DK9WVY8C?tag=lootkabhandar-21",
+      "image": "img/4350.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4350,
+      "posted_at": "2026-12-17T11:48:48+05:30"
+    },
     {
       "title": "Kids Single Bed with Storage - Blue & Beige",
       "price": 8999,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4294,
       "posted_at": "2026-12-16T15:03:05+05:30"
-    },
-    {
-      "title": "Reebok Mens Running Shoes - Stride Runner",
-      "price": 750,
-      "mrp": 2499,
-      "discount_pct": 70.0,
-      "saving": 1749,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B09SHVCTZF?tag=lootkabhandar-21",
-      "image": "img/4293.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4293,
-      "posted_at": "2026-12-16T15:03:02+05:30"
     },
     {
       "kind": "coupon",
