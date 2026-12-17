@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T20:40:04+05:30",
+  "updated_at": "2026-12-17T20:48:53+05:30",
   "deals": [
+    {
+      "title": "Fytika Horse Shakti Capsules 60 Capsules",
+      "price": 599,
+      "mrp": 2999,
+      "discount_pct": 80.0,
+      "saving": 2400,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GDQV9S3F?tag=lootkabhandar-21",
+      "image": "img/4404.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4404,
+      "posted_at": "2026-12-17T20:48:53+05:30"
+    },
     {
       "title": "XP-PEN ACJ08 Carry Protective Bag Portable Protective Case Suitable for Any 7x4 inch Tablet Including XP-PEN Deco Fun S, Deco mini7, Star G640S, Star G640",
       "price": 800,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4357,
       "posted_at": "2026-12-17T13:42:51+05:30"
-    },
-    {
-      "title": "Elevate your style with this stunning kurta!Hritika Ethnic Wear Embroidery Kurta Set Deal 🔥😍💥 Now only",
-      "price": 702,
-      "mrp": 2699,
-      "discount_pct": 74.0,
-      "saving": 1997,
-      "store": "Ajio",
-      "link": "https://ajiio.in/fiq57b3",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 4354,
-      "posted_at": "2026-12-17T13:42:40+05:30"
     },
     {
       "kind": "coupon",
