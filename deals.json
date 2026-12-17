@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T16:38:13+05:30",
+  "updated_at": "2026-12-17T16:52:02+05:30",
   "deals": [
+    {
+      "title": "MILTON Sherry Tiffin Lunch Box 520 ml, Yellow",
+      "price": 88,
+      "mrp": 250,
+      "discount_pct": 65.0,
+      "saving": 162,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FH6N8GRZ?tag=lootkabhandar-21",
+      "image": "img/4370.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 4370,
+      "posted_at": "2026-12-17T16:52:02+05:30"
+    },
     {
       "title": "Drumstone (𝐒𝐩𝐞𝐜𝐢𝐚𝐥 𝟏𝟓 𝐘𝐞𝐚𝐫𝐬 𝐖𝐚𝐫𝐫𝐚𝐧𝐭𝐲) Mini Instant Water Geyser 1 Liter, Portable Electric Water Heater for Kitchen & Bathroom, Energy Saving, Shock Proof Hot Water Heater",
       "price": 999,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4319,
       "posted_at": "2026-12-16T19:41:22+05:30"
-    },
-    {
-      "title": "Salt. Oral Care Aura Purple Color Corrector Serum 30ml",
-      "price": 299,
-      "mrp": 1050,
-      "discount_pct": 72.0,
-      "saving": 751,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CGV5H4RD?tag=lootkabhandar-21",
-      "image": "img/4313.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4313,
-      "posted_at": "2026-12-16T19:33:44+05:30"
     },
     {
       "kind": "coupon",
