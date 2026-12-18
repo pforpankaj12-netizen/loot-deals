@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T11:03:35+05:30",
+  "updated_at": "2026-12-18T11:09:51+05:30",
   "deals": [
+    {
+      "title": "Loot : Whirlpool 235 L Inverter Double Door Refrigerator @ 17,990https://www.amazon.in/dp/B0GHMQSFB8?tag=lootkabhandar-21Flat With HDFC CC",
+      "price": 25490,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GHMQSFB8?tag=lootkabhandar-21",
+      "image": "img/4431.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4431,
+      "posted_at": "2026-12-18T11:09:51+05:30"
+    },
     {
       "title": "Vedhira A2 Desi Cow Ghee 1000ml",
       "price": 999,
@@ -508,19 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 4377,
       "posted_at": "2026-12-17T18:38:59+05:30"
-    },
-    {
-      "title": "CELLO Beatle 700 ml Stainless Steel Hot and Cold Flask Red",
-      "price": 599,
-      "mrp": 1198,
-      "discount_pct": 50.0,
-      "saving": 599,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0797WFKXK?tag=lootkabhandar-21",
-      "image": "img/4376.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4376,
-      "posted_at": "2026-12-17T18:34:06+05:30"
     },
     {
       "kind": "coupon",
