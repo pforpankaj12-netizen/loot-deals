@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T23:51:31+05:30",
+  "updated_at": "2026-12-18T08:17:48+05:30",
   "deals": [
+    {
+      "title": "Amazon Brand - Solimo Kids Study Table and Chair Set with Built-in Reading Stand & Cup Holder | Wooden Legs | Red",
+      "price": 2314,
+      "mrp": 9999,
+      "discount_pct": 74.0,
+      "saving": 7685,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DSWCGVDG?tag=lootkabhandar-21",
+      "image": "img/4420.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4420,
+      "posted_at": "2026-12-18T08:17:48+05:30"
+    },
     {
       "title": "Samsung 65inch Neo QLED 4K Vision AI TV NQ4",
       "price": 49990,
@@ -508,19 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 4368,
       "posted_at": "2026-12-17T16:38:10+05:30"
-    },
-    {
-      "title": "JAAMSO ROYALS PVC Vinyl Multicolour 3D Butterfly Satin Paper Home Decor Wall Sticker (29.5 cm X 21 cm)",
-      "price": 129,
-      "mrp": 499,
-      "discount_pct": 74.0,
-      "saving": 370,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B076X69MWL?tag=lootkabhandar-21",
-      "image": "img/4367.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4367,
-      "posted_at": "2026-12-17T16:38:07+05:30"
     },
     {
       "kind": "coupon",
