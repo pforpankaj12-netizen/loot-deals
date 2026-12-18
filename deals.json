@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T10:35:28+05:30",
+  "updated_at": "2026-12-18T11:03:35+05:30",
   "deals": [
+    {
+      "title": "Vedhira A2 Desi Cow Ghee 1000ml",
+      "price": 999,
+      "mrp": 3999,
+      "discount_pct": 75.0,
+      "saving": 3000,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HP9Y6F6B?tag=lootkabhandar-21",
+      "image": "img/4430.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4430,
+      "posted_at": "2026-12-18T11:03:35+05:30"
+    },
     {
       "title": "Puma Men Scorch Runner V2 Running Shoe",
       "price": 1699,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4376,
       "posted_at": "2026-12-17T18:34:06+05:30"
-    },
-    {
-      "title": "ATTRO Fun Bite Stainless Steel Lunch Box - 850ml",
-      "price": 263,
-      "mrp": 1399,
-      "discount_pct": 81.0,
-      "saving": 1136,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FJMNX8M5?tag=lootkabhandar-21",
-      "image": "img/4375.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4375,
-      "posted_at": "2026-12-17T17:48:56+05:30"
     },
     {
       "kind": "coupon",
