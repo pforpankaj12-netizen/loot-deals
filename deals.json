@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T18:24:28+05:30",
+  "updated_at": "2026-12-18T18:35:50+05:30",
   "deals": [
+    {
+      "title": "Tokyo Talkies Women's Jeans",
+      "price": 999,
+      "mrp": 2025,
+      "discount_pct": 51.0,
+      "saving": 1026,
+      "store": "Amazon",
+      "link": "https://amazon.in/s?k=Tokyo+Talkies&i=apparel&rh=n%3A1571271031&ascsubtag=20261218clxwmpks47mn&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4462,
+      "posted_at": "2026-12-18T18:35:50+05:30"
+    },
     {
       "title": "LINSO GRYND PulseKick™ 1200W Blender Mixer Grinder",
       "price": 4999,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4412,
       "posted_at": "2026-12-17T22:50:47+05:30"
-    },
-    {
-      "title": "AWG ALL WEATHER GEAR Men's Solid Hooded Sweatshirt",
-      "price": 999,
-      "mrp": 2999,
-      "discount_pct": 67.0,
-      "saving": 2000,
-      "store": "Amazon",
-      "link": "https://amazon.in/stores/page/preview?isPreview=1&isSlp=1&asins=B0HVY8DCGR&ascsubtag=20261217clnbjrkolpxr&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 4411,
-      "posted_at": "2026-12-17T22:30:20+05:30"
     },
     {
       "kind": "coupon",
