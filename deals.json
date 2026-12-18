@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T21:46:57+05:30",
+  "updated_at": "2026-12-18T22:19:46+05:30",
   "deals": [
+    {
+      "title": "Don't miss out on this amazing deal!Highlander💥 Now only",
+      "price": 650,
+      "mrp": 2599,
+      "discount_pct": 75.0,
+      "saving": 1949,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F2T8KC5V?tag=lootkabhandar-21",
+      "image": "img/4488.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4488,
+      "posted_at": "2026-12-18T22:19:46+05:30"
+    },
+    {
+      "title": "Men Slides Style SL2401",
+      "price": 249,
+      "mrp": 999,
+      "discount_pct": 75.0,
+      "saving": 750,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0F47X9GNR?tag=lootkabhandar-21",
+      "image": "img/4487.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4487,
+      "posted_at": "2026-12-18T22:19:12+05:30"
+    },
+    {
+      "title": "Silicone Heel Repair Socks - Supadaa, Anti-Slip",
+      "price": 159,
+      "mrp": 899,
+      "discount_pct": 82.0,
+      "saving": 740,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HSLL3DN7?tag=lootkabhandar-21",
+      "image": "img/4486.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4486,
+      "posted_at": "2026-12-18T22:19:05+05:30"
+    },
     {
       "title": "Spotzero By Milton Spin Mop Refill Set of 3 I 2-in-1 Mop Bucket for Cleaning & Drying I 360° Spin Mechanism I High Absorbent Microfiber Refills,Compatible with Prime, E-Elite, Classic, Wave, Ace Mops",
       "price": 250,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4443,
       "posted_at": "2026-12-18T14:21:54+05:30"
-    },
-    {
-      "title": "Don't miss out on this incredible deal!Timex Unisex Smart Neo Watch 🔥😍💥 Now only",
-      "price": 4852,
-      "mrp": 9995,
-      "discount_pct": 51.0,
-      "saving": 5143,
-      "store": "Ajio",
-      "link": "https://ajiio.in/0dzV6pi",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 4440,
-      "posted_at": "2026-12-18T13:43:45+05:30"
-    },
-    {
-      "title": "Upgrade your home decor with this stunning light!HALONIX Horizon 400MM Crystal Chandelier Deal 🔥😍💥 Now only",
-      "price": 2420,
-      "mrp": 5799,
-      "discount_pct": 58.0,
-      "saving": 3379,
-      "store": "Flipkart",
-      "link": "https://fktr.in/35iHNp2",
-      "image": "img/4439.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4439,
-      "posted_at": "2026-12-18T13:43:41+05:30"
-    },
-    {
-      "title": "GLUN® Baby Proof Socket Cover, Child Safety Socket Protector with Removal",
-      "price": 96,
-      "mrp": 499,
-      "discount_pct": 81.0,
-      "saving": 403,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FF1MW9HR?tag=lootkabhandar-21",
-      "image": "img/4438.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4438,
-      "posted_at": "2026-12-18T13:43:25+05:30"
     },
     {
       "kind": "coupon",
