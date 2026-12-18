@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T18:05:57+05:30",
+  "updated_at": "2026-12-18T18:18:39+05:30",
   "deals": [
+    {
+      "title": "MILTON Super Sherry Tiffin Lunch Box 780ml",
+      "price": 104,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FKMF7L6Z?tag=lootkabhandar-21",
+      "image": "img/4460.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 4460,
+      "posted_at": "2026-12-18T18:18:39+05:30"
+    },
+    {
+      "title": "AI+ Pulse 2 – ₹9,299",
+      "price": 9299,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Flipkart",
+      "link": "https://fktr.in/Efz0vMu",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4459,
+      "posted_at": "2026-12-18T18:18:27+05:30"
+    },
+    {
+      "title": "Lowest: AI+ Nova 2 Pro – ₹14,999",
+      "price": 14999,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Flipkart",
+      "link": "https://fktr.in/ixugsgz",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4458,
+      "posted_at": "2026-12-18T18:17:55+05:30"
+    },
     {
       "title": "GM G+ 24W Dual-Tone Fast Charger with 60W USB-C Cable",
       "price": 499,
@@ -482,45 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4410,
       "posted_at": "2026-12-17T22:12:44+05:30"
-    },
-    {
-      "title": "ArtzFolio Elephant Pattern D3 Backpack",
-      "price": 369,
-      "mrp": 929,
-      "discount_pct": 60.0,
-      "saving": 560,
-      "store": "Amazon",
-      "link": "https://amazon.in/l/223459887031?ascsubtag=20261217clh5bsu2e976&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4409,
-      "posted_at": "2026-12-17T22:00:11+05:30"
-    },
-    {
-      "title": "ATTRO Gym Pro Water Bottle 1300ml Purple",
-      "price": 216,
-      "mrp": 549,
-      "discount_pct": 61.0,
-      "saving": 333,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HF48CNZZ?tag=lootkabhandar-21",
-      "image": "img/4408.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4408,
-      "posted_at": "2026-12-17T21:48:00+05:30"
-    },
-    {
-      "title": "WildHorn Leather Wallet Keychain & Pen Combo",
-      "price": 599,
-      "mrp": 1999,
-      "discount_pct": 70.0,
-      "saving": 1400,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B08JCC41K1?tag=lootkabhandar-21",
-      "image": "img/4407.jpg",
-      "category": "Jewellery",
-      "telegram_msg_id": 4407,
-      "posted_at": "2026-12-17T21:47:51+05:30"
     },
     {
       "kind": "coupon",
