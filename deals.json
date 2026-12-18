@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T17:45:17+05:30",
+  "updated_at": "2026-12-18T17:55:02+05:30",
   "deals": [
+    {
+      "title": "Boys Roundneck T Shirt",
+      "price": 99,
+      "mrp": 299,
+      "discount_pct": 67.0,
+      "saving": 200,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HTT8ZCVL?tag=lootkabhandar-21",
+      "image": "img/4456.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4456,
+      "posted_at": "2026-12-18T17:55:02+05:30"
+    },
     {
       "title": "Spotzero By Milton Fresh Flow Square Mop with Bucket 3 L, Flexible Kitchen tap Flat Squeeze Mop Bucket System Cleaning Supplies, Mop Head,Pocha for Floor Cleaning with 2 Reusable Pads Clean",
       "price": 699,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4406,
       "posted_at": "2026-12-17T21:07:06+05:30"
-    },
-    {
-      "title": "Fytika Horse Shakti Capsules 60 Capsules",
-      "price": 599,
-      "mrp": 2999,
-      "discount_pct": 80.0,
-      "saving": 2400,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GDQV9S3F?tag=lootkabhandar-21",
-      "image": "img/4404.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4404,
-      "posted_at": "2026-12-17T20:48:53+05:30"
     },
     {
       "kind": "coupon",
