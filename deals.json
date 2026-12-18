@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T14:21:54+05:30",
+  "updated_at": "2026-12-18T14:44:02+05:30",
   "deals": [
+    {
+      "title": "SGF11 Women's Soft Cotton Linen Silk Saree With Blouse Piece",
+      "price": 499,
+      "mrp": 5999,
+      "discount_pct": 92.0,
+      "saving": 5500,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CRV425WD?tag=lootkabhandar-21",
+      "image": "img/4444.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4444,
+      "posted_at": "2026-12-18T14:44:02+05:30"
+    },
     {
       "title": "Interio by Godrej Squadro Queen Size Engineered Wood Bed Coupon + With Indian Bank CChttps://www.amazon.in/dp/B0DTJ3WSYY?tag=lootkabhandar-21",
       "price": 69190,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4388,
       "posted_at": "2026-12-17T19:12:25+05:30"
-    },
-    {
-      "title": "Samsung S25 FE @49,999:",
-      "price": 49999,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Flipkart",
-      "link": "https://fktr.in/exoIC1Z",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4387,
-      "posted_at": "2026-12-17T19:11:53+05:30"
     },
     {
       "kind": "coupon",
