@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T13:43:45+05:30",
+  "updated_at": "2026-12-18T14:21:54+05:30",
   "deals": [
+    {
+      "title": "Interio by Godrej Squadro Queen Size Engineered Wood Bed Coupon + With Indian Bank CChttps://www.amazon.in/dp/B0DTJ3WSYY?tag=lootkabhandar-21",
+      "price": 69190,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DTJ3WSYY?tag=lootkabhandar-21",
+      "image": "img/4443.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4443,
+      "posted_at": "2026-12-18T14:21:54+05:30"
+    },
     {
       "title": "Don't miss out on this incredible deal!Timex Unisex Smart Neo Watch 🔥😍💥 Now only",
       "price": 4852,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4387,
       "posted_at": "2026-12-17T19:11:53+05:30"
-    },
-    {
-      "title": "Lowest: Samsung S25 @57,999",
-      "price": 57999,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Flipkart",
-      "link": "https://fktr.in/2tbn5Vd",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4386,
-      "posted_at": "2026-12-17T19:11:21+05:30"
     },
     {
       "kind": "coupon",
