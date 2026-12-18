@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T13:16:41+05:30",
+  "updated_at": "2026-12-18T13:43:25+05:30",
   "deals": [
+    {
+      "title": "GLUN® Baby Proof Socket Cover, Child Safety Socket Protector with Removal",
+      "price": 96,
+      "mrp": 499,
+      "discount_pct": 81.0,
+      "saving": 403,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FF1MW9HR?tag=lootkabhandar-21",
+      "image": "img/4438.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4438,
+      "posted_at": "2026-12-18T13:43:25+05:30"
+    },
     {
       "title": "WROGN Men's Lace-up Sneakers | Steady Support Design",
       "price": 1457,
@@ -508,19 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 4384,
       "posted_at": "2026-12-17T19:04:13+05:30"
-    },
-    {
-      "title": "Sony MDR-ZX110A On Ear Stereo Wired Headphones",
-      "price": 649,
-      "mrp": 1390,
-      "discount_pct": 53.0,
-      "saving": 741,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B00KGZZ824?tag=lootkabhandar-21",
-      "image": "img/4383.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4383,
-      "posted_at": "2026-12-17T19:03:27+05:30"
     },
     {
       "kind": "coupon",
