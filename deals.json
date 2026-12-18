@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T21:21:06+05:30",
+  "updated_at": "2026-12-18T21:38:03+05:30",
   "deals": [
+    {
+      "title": "Self Adhesive Wall Hooks | Heavy Duty Nail-Free",
+      "price": 71,
+      "mrp": 199,
+      "discount_pct": 64.0,
+      "saving": 128,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H3BJ1DBL?tag=lootkabhandar-21",
+      "image": "img/4481.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4481,
+      "posted_at": "2026-12-18T21:38:03+05:30"
+    },
     {
       "title": "LOOT FAST🔥: Perfume @ Add 1 Qty : 1 Qty : 1 Get 1 + Extra 15% at Checkout More BOGO Deals",
       "price": 69,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4434,
       "posted_at": "2026-12-18T11:46:08+05:30"
-    },
-    {
-      "title": "Jack & Jones Men's Cotton Baseball Cap",
-      "price": 599,
-      "mrp": 1199,
-      "discount_pct": 50.0,
-      "saving": 600,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DF2XHX48?tag=lootkabhandar-21",
-      "image": "img/4433.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4433,
-      "posted_at": "2026-12-18T11:42:10+05:30"
     },
     {
       "kind": "coupon",
