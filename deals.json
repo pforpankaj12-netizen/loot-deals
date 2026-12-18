@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T12:19:19+05:30",
+  "updated_at": "2026-12-18T13:16:41+05:30",
   "deals": [
+    {
+      "title": "WROGN Men's Lace-up Sneakers | Steady Support Design",
+      "price": 1457,
+      "mrp": 4799,
+      "discount_pct": 70.0,
+      "saving": 3342,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GWZR13Q2?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4437,
+      "posted_at": "2026-12-18T13:16:41+05:30"
+    },
     {
       "title": "Wrist Potli Bag",
       "price": 499,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4383,
       "posted_at": "2026-12-17T19:03:27+05:30"
-    },
-    {
-      "title": "MILTON Cube 2 Lunch Box Set of 2, 300 ml, Red",
-      "price": 275,
-      "mrp": 785,
-      "discount_pct": 65.0,
-      "saving": 510,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B07SZWX22P?tag=lootkabhandar-21",
-      "image": "img/4382.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4382,
-      "posted_at": "2026-12-17T18:51:32+05:30"
     },
     {
       "kind": "coupon",
