@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T15:44:35+05:30",
+  "updated_at": "2026-12-18T16:37:05+05:30",
   "deals": [
+    {
+      "title": "R3SET Japanese Marine Collagen Type-1",
+      "price": 299,
+      "mrp": 799,
+      "discount_pct": 63.0,
+      "saving": 500,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H1CNPL86?tag=lootkabhandar-21",
+      "image": "img/4450.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4450,
+      "posted_at": "2026-12-18T16:37:05+05:30"
+    },
     {
       "title": "VarEesha Hand-Made Wooden Handles Stainless Steel 6 Pc Spoons Set | Elegant Lead Free Stainless Steel Table Spoons for Dinner| Flatware for Dining Table| Cutlery for Gifting",
       "price": 899,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4397,
       "posted_at": "2026-12-17T20:06:45+05:30"
-    },
-    {
-      "title": "Flipkart Loot | Upto - TFV Women Night Suits 🔥🔥Starting",
-      "price": 200,
-      "mrp": null,
-      "discount_pct": 90.0,
-      "saving": null,
-      "store": "Flipkart",
-      "link": "https://fktr.in/AA7uWQb",
-      "image": "img/4396.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4396,
-      "posted_at": "2026-12-17T19:49:20+05:30"
     },
     {
       "kind": "coupon",
