@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T19:15:25+05:30",
+  "updated_at": "2026-12-18T19:21:20+05:30",
   "deals": [
+    {
+      "title": "NATURALTEIN Pro Strength Max Omega 3 Fish Oil 60 Softgels",
+      "price": 499,
+      "mrp": 1500,
+      "discount_pct": 67.0,
+      "saving": 1001,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HRZPYC1B?tag=lootkabhandar-21",
+      "image": "img/4465.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4465,
+      "posted_at": "2026-12-18T19:21:20+05:30"
+    },
     {
       "title": "SleepyHug Ortho Spinex Plus | Aircell Technology | 5 inch HR Foam Mattress",
       "price": 7532,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 4420,
       "posted_at": "2026-12-18T08:17:48+05:30"
-    },
-    {
-      "title": "Samsung 65inch Neo QLED 4K Vision AI TV NQ4",
-      "price": 49990,
-      "mrp": 104990,
-      "discount_pct": 52.0,
-      "saving": 55000,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GXYXDZF1?tag=lootkabhandar-21",
-      "image": "img/4416.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4416,
-      "posted_at": "2026-12-17T23:51:31+05:30"
     },
     {
       "kind": "coupon",
