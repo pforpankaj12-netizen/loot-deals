@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T22:19:46+05:30",
+  "updated_at": "2026-12-18T22:42:47+05:30",
   "deals": [
+    {
+      "title": "BEST : Whirlpool 308 L Inverter Double Door Refrigerator",
+      "price": 31365,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GHMSLMML?tag=lootkabhandar-21",
+      "image": "img/4489.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4489,
+      "posted_at": "2026-12-18T22:42:47+05:30"
+    },
     {
       "title": "Don't miss out on this amazing deal!Highlander💥 Now only",
       "price": 650,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4444,
       "posted_at": "2026-12-18T14:44:02+05:30"
-    },
-    {
-      "title": "Interio by Godrej Squadro Queen Size Engineered Wood Bed Coupon + With Indian Bank CChttps://www.amazon.in/dp/B0DTJ3WSYY?tag=lootkabhandar-21",
-      "price": 69190,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DTJ3WSYY?tag=lootkabhandar-21",
-      "image": "img/4443.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4443,
-      "posted_at": "2026-12-18T14:21:54+05:30"
     },
     {
       "kind": "coupon",
