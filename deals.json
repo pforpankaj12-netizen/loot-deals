@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T17:33:56+05:30",
+  "updated_at": "2026-12-18T17:45:17+05:30",
   "deals": [
+    {
+      "title": "Spotzero By Milton Fresh Flow Square Mop with Bucket 3 L, Flexible Kitchen tap Flat Squeeze Mop Bucket System Cleaning Supplies, Mop Head,Pocha for Floor Cleaning with 2 Reusable Pads Clean",
+      "price": 699,
+      "mrp": 3400,
+      "discount_pct": 79.0,
+      "saving": 2701,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DX79G98Z?tag=lootkabhandar-21",
+      "image": "img/4455.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 4455,
+      "posted_at": "2026-12-18T17:45:17+05:30"
+    },
     {
       "title": "Grab this now!ARISTOCRAT Unisex Endeavour Cabin Trolley Bag Deal 🔥😍💥 Now only",
       "price": 2176,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4404,
       "posted_at": "2026-12-17T20:48:53+05:30"
-    },
-    {
-      "title": "XP-PEN ACJ08 Carry Protective Bag Portable Protective Case Suitable for Any 7x4 inch Tablet Including XP-PEN Deco Fun S, Deco mini7, Star G640S, Star G640",
-      "price": 800,
-      "mrp": 2999,
-      "discount_pct": 73.0,
-      "saving": 2199,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0B5F626M5?tag=lootkabhandar-21",
-      "image": "img/4401.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4401,
-      "posted_at": "2026-12-17T20:40:04+05:30"
     },
     {
       "kind": "coupon",
