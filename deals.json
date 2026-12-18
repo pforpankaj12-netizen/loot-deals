@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T19:50:00+05:30",
+  "updated_at": "2026-12-18T19:57:03+05:30",
   "deals": [
+    {
+      "title": "Don't miss out on this power boost!Belkin Power Bank 26000mAh Fast Charging Deal 🔥😍💥 Now only",
+      "price": 3999,
+      "mrp": 8999,
+      "discount_pct": 56.0,
+      "saving": 5000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CRGZQ4MN?tag=lootkabhandar-21",
+      "image": "img/4476.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4476,
+      "posted_at": "2026-12-18T19:57:03+05:30"
+    },
+    {
+      "title": "Bosch 335L Triple Door Maxflex Refrigerator",
+      "price": 30590,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GMPXF2SY?tag=lootkabhandar-21",
+      "image": "img/4475.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4475,
+      "posted_at": "2026-12-18T19:56:25+05:30"
+    },
     {
       "title": "Panasonic 5 Watt Deep Junction Downlighter, Red",
       "price": 145,
@@ -495,32 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4431,
       "posted_at": "2026-12-18T11:09:51+05:30"
-    },
-    {
-      "title": "Vedhira A2 Desi Cow Ghee 1000ml",
-      "price": 999,
-      "mrp": 3999,
-      "discount_pct": 75.0,
-      "saving": 3000,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HP9Y6F6B?tag=lootkabhandar-21",
-      "image": "img/4430.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4430,
-      "posted_at": "2026-12-18T11:03:35+05:30"
-    },
-    {
-      "title": "Puma Men Scorch Runner V2 Running Shoe",
-      "price": 1699,
-      "mrp": 4999,
-      "discount_pct": 66.0,
-      "saving": 3300,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BVMCGXBP?tag=lootkabhandar-21",
-      "image": "img/4428.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4428,
-      "posted_at": "2026-12-18T10:35:28+05:30"
     },
     {
       "kind": "coupon",
