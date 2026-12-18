@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T22:42:47+05:30",
+  "updated_at": "2026-12-18T22:48:53+05:30",
   "deals": [
+    {
+      "title": "Flora Planet Artificial Flower Set of 2",
+      "price": 129,
+      "mrp": 499,
+      "discount_pct": 74.0,
+      "saving": 370,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HS4RF19N?tag=lootkabhandar-21",
+      "image": "img/4490.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4490,
+      "posted_at": "2026-12-18T22:48:53+05:30"
+    },
     {
       "title": "BEST : Whirlpool 308 L Inverter Double Door Refrigerator",
       "price": 31365,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4445,
       "posted_at": "2026-12-18T14:49:18+05:30"
-    },
-    {
-      "title": "SGF11 Women's Soft Cotton Linen Silk Saree With Blouse Piece",
-      "price": 499,
-      "mrp": 5999,
-      "discount_pct": 92.0,
-      "saving": 5500,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CRV425WD?tag=lootkabhandar-21",
-      "image": "img/4444.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4444,
-      "posted_at": "2026-12-18T14:44:02+05:30"
     },
     {
       "kind": "coupon",
