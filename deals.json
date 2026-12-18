@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T09:41:31+05:30",
+  "updated_at": "2026-12-18T10:18:05+05:30",
   "deals": [
+    {
+      "title": "Lakme Absolute White Wet & Dry Compact Powder",
+      "price": 308,
+      "mrp": null,
+      "discount_pct": 68.0,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B008KH3RH8?tag=lootkabhandar-21",
+      "image": "img/4427.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4427,
+      "posted_at": "2026-12-18T10:18:05+05:30"
+    },
+    {
+      "title": "Solimo Stainless Steel Insulated Flask 1000 ml",
+      "price": 459,
+      "mrp": 1199,
+      "discount_pct": 62.0,
+      "saving": 740,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B08FXNP7CH?tag=lootkabhandar-21",
+      "image": "img/4425.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4425,
+      "posted_at": "2026-12-18T10:17:40+05:30"
+    },
     {
       "title": "ZOOMELLA Universal Phone Cooler Pad Heatsink Cooling Black Games Holder Sticker",
       "price": 196,
@@ -495,32 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4374,
       "posted_at": "2026-12-17T17:36:59+05:30"
-    },
-    {
-      "title": "Loot : IFB 187L 5 Star Advanced Inverter Refrigerator • • Code at Checkout ➡ IFBSAVE1500",
-      "price": 14190,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GW2JYSDR?tag=lootkabhandar-21",
-      "image": "img/4373.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4373,
-      "posted_at": "2026-12-17T17:14:53+05:30"
-    },
-    {
-      "title": "Personal Touch C Byond Vitamin C Serum 30ml",
-      "price": 149,
-      "mrp": 499,
-      "discount_pct": 70.0,
-      "saving": 350,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GZVCFR1B?tag=lootkabhandar-21",
-      "image": "img/4372.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4372,
-      "posted_at": "2026-12-17T17:03:19+05:30"
     },
     {
       "kind": "coupon",
