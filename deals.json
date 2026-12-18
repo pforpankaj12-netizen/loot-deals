@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T17:55:02+05:30",
+  "updated_at": "2026-12-18T18:05:57+05:30",
   "deals": [
+    {
+      "title": "GM G+ 24W Dual-Tone Fast Charger with 60W USB-C Cable",
+      "price": 499,
+      "mrp": 1299,
+      "discount_pct": 62.0,
+      "saving": 800,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FYQBH5YL?tag=lootkabhandar-21",
+      "image": "img/4457.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4457,
+      "posted_at": "2026-12-18T18:05:57+05:30"
+    },
     {
       "title": "Boys Roundneck T Shirt",
       "price": 99,
@@ -508,19 +521,6 @@
       "category": "Jewellery",
       "telegram_msg_id": 4407,
       "posted_at": "2026-12-17T21:47:51+05:30"
-    },
-    {
-      "title": "John Players Men Slim Fit Polo T-Shirt💰 ₹300 ₹999 · 70% offJohn Players Men Embossed Slim Fit Crew-Neck T-Shirt💰 ₹240 ₹599 · 60% off🛒 AJIO🔗",
-      "price": 300,
-      "mrp": 999,
-      "discount_pct": 70.0,
-      "saving": 699,
-      "store": "Ajio",
-      "link": "https://ajiio.in/gTm7jeF",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 4406,
-      "posted_at": "2026-12-17T21:07:06+05:30"
     },
     {
       "kind": "coupon",
