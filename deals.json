@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T17:22:05+05:30",
+  "updated_at": "2026-12-18T17:33:56+05:30",
   "deals": [
+    {
+      "title": "Grab this now!ARISTOCRAT Unisex Endeavour Cabin Trolley Bag Deal 🔥😍💥 Now only",
+      "price": 2176,
+      "mrp": 7770,
+      "discount_pct": 72.0,
+      "saving": 5594,
+      "store": "Ajio",
+      "link": "https://ajiio.in/MhJCKd2",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4454,
+      "posted_at": "2026-12-18T17:33:56+05:30"
+    },
     {
       "title": "BAYTORA Oil Spray Bottle for Cooking, 200 ML",
       "price": 185,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4401,
       "posted_at": "2026-12-17T20:40:04+05:30"
-    },
-    {
-      "title": "DailyObjects Loop Qi2 Certified 20000 Mah Mag-Safe Compatible Aluminium Wireless Power Bank|Fast Charging| Compatible with Samsung/OnePlus/iPhone 12/13/14/15/16/17/Pro Max | Pocket Size - Blue",
-      "price": 4999,
-      "mrp": 9999,
-      "discount_pct": 50.0,
-      "saving": 5000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FY6LQM9S?tag=lootkabhandar-21",
-      "image": "img/4400.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 4400,
-      "posted_at": "2026-12-17T20:40:00+05:30"
     },
     {
       "kind": "coupon",
