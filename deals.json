@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T11:42:10+05:30",
+  "updated_at": "2026-12-18T11:46:08+05:30",
   "deals": [
+    {
+      "title": "IFB 197L 5 Star Advanced Inverter Refrigerator",
+      "price": 690,
+      "mrp": 3000,
+      "discount_pct": 77.0,
+      "saving": 2310,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GW2YHFCX?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4434,
+      "posted_at": "2026-12-18T11:46:08+05:30"
+    },
     {
       "title": "Jack & Jones Men's Cotton Baseball Cap",
       "price": 599,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4380,
       "posted_at": "2026-12-17T18:39:13+05:30"
-    },
-    {
-      "title": "Russell Hobbs QuickMixie 300ml Portable Blender | Magnetic Levitation Stirring | Cordless & Rechargeable | One-Touch Operation | Quiet High-Speed Mixing | Travel-Friendly Personal Blender",
-      "price": 1829,
-      "mrp": 182900,
-      "discount_pct": 99.0,
-      "saving": 181071,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GXPLXX4L?tag=lootkabhandar-21",
-      "image": "img/4379.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4379,
-      "posted_at": "2026-12-17T18:39:11+05:30"
     },
     {
       "kind": "coupon",
