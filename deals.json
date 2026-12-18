@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T08:17:48+05:30",
+  "updated_at": "2026-12-18T08:40:55+05:30",
   "deals": [
+    {
+      "title": "Nivia Air Strike Goalkeeper Gloves for Men & Women, PU Latex Gloves, Football Hand Gloves, (Black/Green) Large",
+      "price": 263,
+      "mrp": 475,
+      "discount_pct": 45.0,
+      "saving": 212,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B07SP1L4NM?tag=lootkabhandar-21",
+      "image": "img/4422.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4422,
+      "posted_at": "2026-12-18T08:40:55+05:30"
+    },
+    {
+      "title": "SWAGR Multipack Men's Super Combed Cotton Underwear Briefs | Classic TruComfort Fit | ZincShield Anti-Bacterial | Aerflo Breathable | 4-Way FlexStretch | SOXCO Style SG03",
+      "price": 139,
+      "mrp": 299,
+      "discount_pct": 54.0,
+      "saving": 160,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H1DZT8DV?tag=lootkabhandar-21",
+      "image": "img/4421.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4421,
+      "posted_at": "2026-12-18T08:40:52+05:30"
+    },
     {
       "title": "Amazon Brand - Solimo Kids Study Table and Chair Set with Built-in Reading Stand & Cup Holder | Wooden Legs | Red",
       "price": 2314,
@@ -495,32 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 4370,
       "posted_at": "2026-12-17T16:52:02+05:30"
-    },
-    {
-      "title": "Drumstone (𝐒𝐩𝐞𝐜𝐢𝐚𝐥 𝟏𝟓 𝐘𝐞𝐚𝐫𝐬 𝐖𝐚𝐫𝐫𝐚𝐧𝐭𝐲) Mini Instant Water Geyser 1 Liter, Portable Electric Water Heater for Kitchen & Bathroom, Energy Saving, Shock Proof Hot Water Heater",
-      "price": 999,
-      "mrp": 3999,
-      "discount_pct": 75.0,
-      "saving": 3000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GDQNBDK2?tag=lootkabhandar-21",
-      "image": "img/4369.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4369,
-      "posted_at": "2026-12-17T16:38:13+05:30"
-    },
-    {
-      "title": "Special 8 mm High Brightness 35 Feet Long LED Power Pixel Serial String Ladi Light, Bright Light in Bulb | Copper for Home Decoration, Diwali, Christmas (Cool White) (Pack of 2)",
-      "price": 299,
-      "mrp": 1499,
-      "discount_pct": 80.0,
-      "saving": 1200,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FZW71PT3?tag=lootkabhandar-21",
-      "image": "img/4368.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 4368,
-      "posted_at": "2026-12-17T16:38:10+05:30"
     },
     {
       "kind": "coupon",
