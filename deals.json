@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T11:09:51+05:30",
+  "updated_at": "2026-12-18T11:33:42+05:30",
   "deals": [
+    {
+      "title": "Lifelong LLSM120G Sandwich Griller 750 W",
+      "price": 899,
+      "mrp": 1999,
+      "discount_pct": 55.0,
+      "saving": 1100,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B08LVVTGZK?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4432,
+      "posted_at": "2026-12-18T11:33:42+05:30"
+    },
     {
       "title": "Loot : Whirlpool 235 L Inverter Double Door Refrigerator @ 17,990https://www.amazon.in/dp/B0GHMQSFB8?tag=lootkabhandar-21Flat With HDFC CC",
       "price": 25490,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4378,
       "posted_at": "2026-12-17T18:39:02+05:30"
-    },
-    {
-      "title": "STORIX Micro SD Card 128GB Class 10 U1 SDXC Memory Card 140MB/s R, 5Y Warranty, for Smartphones, CCTV, Drones",
-      "price": 999,
-      "mrp": 2299,
-      "discount_pct": 57.0,
-      "saving": 1300,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H7PVZJW1?tag=lootkabhandar-21",
-      "image": "img/4377.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 4377,
-      "posted_at": "2026-12-17T18:38:59+05:30"
     },
     {
       "kind": "coupon",
