@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T11:33:42+05:30",
+  "updated_at": "2026-12-18T11:42:10+05:30",
   "deals": [
+    {
+      "title": "Jack & Jones Men's Cotton Baseball Cap",
+      "price": 599,
+      "mrp": 1199,
+      "discount_pct": 50.0,
+      "saving": 600,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DF2XHX48?tag=lootkabhandar-21",
+      "image": "img/4433.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4433,
+      "posted_at": "2026-12-18T11:42:10+05:30"
+    },
     {
       "title": "Lifelong LLSM120G Sandwich Griller 750 W",
       "price": 899,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4379,
       "posted_at": "2026-12-17T18:39:11+05:30"
-    },
-    {
-      "title": "Woodsify 3D Wooden World Map Wall Decor Office Wall Decoration Items, Corporate Gift, Office Wall Decor, Living Room Wall Decoration, Travel Map Diwali Gift, Home Decor- Medium 43&#34;*24&#34;",
-      "price": 2999,
-      "mrp": 7999,
-      "discount_pct": 63.0,
-      "saving": 5000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B09N9S1JKV?tag=lootkabhandar-21",
-      "image": "img/4378.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4378,
-      "posted_at": "2026-12-17T18:39:02+05:30"
     },
     {
       "kind": "coupon",
