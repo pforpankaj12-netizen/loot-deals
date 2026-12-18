@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T08:40:55+05:30",
+  "updated_at": "2026-12-18T09:41:31+05:30",
   "deals": [
+    {
+      "title": "ZOOMELLA Universal Phone Cooler Pad Heatsink Cooling Black Games Holder Sticker",
+      "price": 196,
+      "mrp": 399,
+      "discount_pct": 51.0,
+      "saving": 203,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FWKFPSG8?tag=lootkabhandar-21",
+      "image": "img/4424.jpg",
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 4424,
+      "posted_at": "2026-12-18T09:41:31+05:30"
+    },
     {
       "title": "Nivia Air Strike Goalkeeper Gloves for Men & Women, PU Latex Gloves, Football Hand Gloves, (Black/Green) Large",
       "price": 263,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4372,
       "posted_at": "2026-12-17T17:03:19+05:30"
-    },
-    {
-      "title": "MILTON Sherry Tiffin Lunch Box 520 ml, Yellow",
-      "price": 88,
-      "mrp": 250,
-      "discount_pct": 65.0,
-      "saving": 162,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FH6N8GRZ?tag=lootkabhandar-21",
-      "image": "img/4370.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4370,
-      "posted_at": "2026-12-17T16:52:02+05:30"
     },
     {
       "kind": "coupon",
