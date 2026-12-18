@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T11:52:40+05:30",
+  "updated_at": "2026-12-18T12:19:19+05:30",
   "deals": [
+    {
+      "title": "Wrist Potli Bag",
+      "price": 499,
+      "mrp": 1299,
+      "discount_pct": 62.0,
+      "saving": 800,
+      "store": "Amazon",
+      "link": "https://amazon.in/l/223459905031?ascsubtag=20261218cly6serdqbk3&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4436,
+      "posted_at": "2026-12-18T12:19:19+05:30"
+    },
     {
       "title": "Don't miss out on this fantastic steal!PUMA Sneaker Deal 🔥😍💥 Now only",
       "price": 4319,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 4382,
       "posted_at": "2026-12-17T18:51:32+05:30"
-    },
-    {
-      "title": "Zebronics 8-in-1 Type-C Multiport Hub, 100W PD Support, 5Gbps Data Transfer, HDMI 1.4 (4K@30Hz) with On/Off Button, USB, SD, mSD, RJ45, Metal Body, LED Display (CT81 Plus)",
-      "price": 899,
-      "mrp": 2899,
-      "discount_pct": 69.0,
-      "saving": 2000,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GL8NJLM2?tag=lootkabhandar-21",
-      "image": "img/4381.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4381,
-      "posted_at": "2026-12-17T18:51:24+05:30"
     },
     {
       "kind": "coupon",
