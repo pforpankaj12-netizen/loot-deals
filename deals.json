@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T11:46:08+05:30",
+  "updated_at": "2026-12-18T11:52:40+05:30",
   "deals": [
+    {
+      "title": "Don't miss out on this fantastic steal!PUMA Sneaker Deal 🔥😍💥 Now only",
+      "price": 4319,
+      "mrp": 8999,
+      "discount_pct": 52.0,
+      "saving": 4680,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HF7GN9YV?tag=lootkabhandar-21",
+      "image": "img/4435.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4435,
+      "posted_at": "2026-12-18T11:52:40+05:30"
+    },
     {
       "title": "IFB 197L 5 Star Advanced Inverter Refrigerator",
       "price": 690,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4381,
       "posted_at": "2026-12-17T18:51:24+05:30"
-    },
-    {
-      "title": "Lifelong Stainless Steel 300 Watts Hand Blender | Low Noise | Anti-Splash (Llhb04, White)",
-      "price": 515,
-      "mrp": 1600,
-      "discount_pct": 68.0,
-      "saving": 1085,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B08629ZD2J?tag=lootkabhandar-21",
-      "image": "img/4380.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4380,
-      "posted_at": "2026-12-17T18:39:13+05:30"
     },
     {
       "kind": "coupon",
