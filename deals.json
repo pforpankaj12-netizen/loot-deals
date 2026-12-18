@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T19:57:03+05:30",
+  "updated_at": "2026-12-18T20:35:46+05:30",
   "deals": [
+    {
+      "title": "Multipurpose PVC Refrigerator Drawer Mat Set of 3 Pcs (12 X 17-inches, Multicolour)-CC051",
+      "price": 97,
+      "mrp": 299,
+      "discount_pct": 67.0,
+      "saving": 202,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DR556GVQ?tag=lootkabhandar-21",
+      "image": "img/4477.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4477,
+      "posted_at": "2026-12-18T20:35:46+05:30"
+    },
     {
       "title": "Don't miss out on this power boost!Belkin Power Bank 26000mAh Fast Charging Deal 🔥😍💥 Now only",
       "price": 3999,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4432,
       "posted_at": "2026-12-18T11:33:42+05:30"
-    },
-    {
-      "title": "Loot : Whirlpool 235 L Inverter Double Door Refrigerator @ 17,990https://www.amazon.in/dp/B0GHMQSFB8?tag=lootkabhandar-21Flat With HDFC CC",
-      "price": 25490,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GHMQSFB8?tag=lootkabhandar-21",
-      "image": "img/4431.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4431,
-      "posted_at": "2026-12-18T11:09:51+05:30"
     },
     {
       "kind": "coupon",
