@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T16:37:05+05:30",
+  "updated_at": "2026-12-18T16:48:24+05:30",
   "deals": [
+    {
+      "title": "Portronics Luxcell B 10K 10000 mAh 22.5W Fast Charging Power Bank, Ultra Slim Power Bank with Mach USB-A Output, Type C PD Output, Type C Input, Wake Up Button(Green)",
+      "price": 880,
+      "mrp": 1799,
+      "discount_pct": 51.0,
+      "saving": 919,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CQK537RQ?tag=lootkabhandar-21",
+      "image": "img/4451.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4451,
+      "posted_at": "2026-12-18T16:48:24+05:30"
+    },
     {
       "title": "R3SET Japanese Marine Collagen Type-1",
       "price": 299,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4398,
       "posted_at": "2026-12-17T20:19:07+05:30"
-    },
-    {
-      "title": "Car Knee Cushion Pad - Universal Car Armrest Protector",
-      "price": 199,
-      "mrp": 809,
-      "discount_pct": 78.0,
-      "saving": 610,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GN391NFN?tag=lootkabhandar-21",
-      "image": "img/4397.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4397,
-      "posted_at": "2026-12-17T20:06:45+05:30"
     },
     {
       "kind": "coupon",
