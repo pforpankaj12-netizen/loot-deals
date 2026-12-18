@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T22:48:53+05:30",
+  "updated_at": "2026-12-18T23:18:50+05:30",
   "deals": [
+    {
+      "title": "Homes Fitted Flannel Double Bedsheet Dark Green",
+      "price": 699,
+      "mrp": 2099,
+      "discount_pct": 77.0,
+      "saving": 1400,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HWLD1JVS?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4491,
+      "posted_at": "2026-12-18T23:18:50+05:30"
+    },
     {
       "title": "Flora Planet Artificial Flower Set of 2",
       "price": 129,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4447,
       "posted_at": "2026-12-18T15:32:58+05:30"
-    },
-    {
-      "title": "Zebronics 200HB USB 3.0 4 Port hub with Hi Speed Data Transfer, Aluminum + ABS Body, 15cm Cable, Sleek Design and Plug Play Usage",
-      "price": 199,
-      "mrp": 999,
-      "discount_pct": 80.0,
-      "saving": 800,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0BBQK41CV?tag=lootkabhandar-21",
-      "image": "img/4445.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4445,
-      "posted_at": "2026-12-18T14:49:18+05:30"
     },
     {
       "kind": "coupon",
