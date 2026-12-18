@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T13:43:25+05:30",
+  "updated_at": "2026-12-18T13:43:45+05:30",
   "deals": [
+    {
+      "title": "Don't miss out on this incredible deal!Timex Unisex Smart Neo Watch 🔥😍💥 Now only",
+      "price": 4852,
+      "mrp": 9995,
+      "discount_pct": 51.0,
+      "saving": 5143,
+      "store": "Ajio",
+      "link": "https://ajiio.in/0dzV6pi",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4440,
+      "posted_at": "2026-12-18T13:43:45+05:30"
+    },
+    {
+      "title": "Upgrade your home decor with this stunning light!HALONIX Horizon 400MM Crystal Chandelier Deal 🔥😍💥 Now only",
+      "price": 2420,
+      "mrp": 5799,
+      "discount_pct": 58.0,
+      "saving": 3379,
+      "store": "Flipkart",
+      "link": "https://fktr.in/35iHNp2",
+      "image": "img/4439.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4439,
+      "posted_at": "2026-12-18T13:43:41+05:30"
+    },
     {
       "title": "GLUN® Baby Proof Socket Cover, Child Safety Socket Protector with Removal",
       "price": 96,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4386,
       "posted_at": "2026-12-17T19:11:21+05:30"
-    },
-    {
-      "title": "Nothing Phone (4a) -₹34999",
-      "price": 34999,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Flipkart",
-      "link": "https://fktr.in/A96fdeh",
-      "image": null,
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 4385,
-      "posted_at": "2026-12-17T19:04:45+05:30"
-    },
-    {
-      "title": "Lowest: Nothing Phone (4b) - ₹27999",
-      "price": 27999,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Flipkart",
-      "link": "https://fktr.in/z8dS7zl",
-      "image": null,
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 4384,
-      "posted_at": "2026-12-17T19:04:13+05:30"
     },
     {
       "kind": "coupon",
