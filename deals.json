@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T19:21:20+05:30",
+  "updated_at": "2026-12-18T19:38:55+05:30",
   "deals": [
+    {
+      "title": "Ready to elevate your style?Hritika Ethnic Wear Embroidery Kurta Set Deal 🔥😍💥 Now only",
+      "price": 750,
+      "mrp": 2999,
+      "discount_pct": 75.0,
+      "saving": 2249,
+      "store": "Ajio",
+      "link": "https://ajiio.in/29HiT4l",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4468,
+      "posted_at": "2026-12-18T19:38:55+05:30"
+    },
     {
       "title": "NATURALTEIN Pro Strength Max Omega 3 Fish Oil 60 Softgels",
       "price": 499,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4421,
       "posted_at": "2026-12-18T08:40:52+05:30"
-    },
-    {
-      "title": "Amazon Brand - Solimo Kids Study Table and Chair Set with Built-in Reading Stand & Cup Holder | Wooden Legs | Red",
-      "price": 2314,
-      "mrp": 9999,
-      "discount_pct": 74.0,
-      "saving": 7685,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DSWCGVDG?tag=lootkabhandar-21",
-      "image": "img/4420.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4420,
-      "posted_at": "2026-12-18T08:17:48+05:30"
     },
     {
       "kind": "coupon",
