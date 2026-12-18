@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T14:49:18+05:30",
+  "updated_at": "2026-12-18T15:32:58+05:30",
   "deals": [
+    {
+      "title": "Grab this deal before it’s gone!Highlander Deal 🔥😍💥 Now just",
+      "price": 545,
+      "mrp": 2099,
+      "discount_pct": 74.0,
+      "saving": 1554,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F2T9F4T7?tag=lootkabhandar-21",
+      "image": "img/4447.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4447,
+      "posted_at": "2026-12-18T15:32:58+05:30"
+    },
     {
       "title": "Zebronics 200HB USB 3.0 4 Port hub with Hi Speed Data Transfer, Aluminum + ABS Body, 15cm Cable, Sleek Design and Plug Play Usage",
       "price": 199,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4390,
       "posted_at": "2026-12-17T19:35:45+05:30"
-    },
-    {
-      "title": "IFB 206L 5 Star Advanced Inverter Refrigerator • • Code at Checkout ➡ IFBSAVE1500",
-      "price": 15990,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GW345QCM?tag=lootkabhandar-21",
-      "image": "img/4389.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4389,
-      "posted_at": "2026-12-17T19:23:58+05:30"
     },
     {
       "kind": "coupon",
