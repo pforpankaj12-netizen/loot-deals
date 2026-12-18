@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T18:35:50+05:30",
+  "updated_at": "2026-12-18T19:03:42+05:30",
   "deals": [
+    {
+      "title": "MILTON Impulse 1000 2-in-1 Sip or Gulp Lid Tumbler 1L",
+      "price": 495,
+      "mrp": 990,
+      "discount_pct": 50.0,
+      "saving": 495,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GTL8JQZS?tag=lootkabhandar-21",
+      "image": "img/4463.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4463,
+      "posted_at": "2026-12-18T19:03:42+05:30"
+    },
     {
       "title": "Tokyo Talkies Women's Jeans",
       "price": 999,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4413,
       "posted_at": "2026-12-17T22:51:16+05:30"
-    },
-    {
-      "title": "Puma Mens X-ray Grilion Sneaker",
-      "price": 1799,
-      "mrp": 5999,
-      "discount_pct": 70.0,
-      "saving": 4200,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CLXZCLHG?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4412,
-      "posted_at": "2026-12-17T22:50:47+05:30"
     },
     {
       "kind": "coupon",
