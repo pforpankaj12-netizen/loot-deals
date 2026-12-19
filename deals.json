@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T19:04:51+05:30",
+  "updated_at": "2026-12-19T19:22:04+05:30",
   "deals": [
+    {
+      "title": "Orient Electric Enamour Classic Pro Geyser 15L",
+      "price": 5699,
+      "mrp": 10999,
+      "discount_pct": 48.0,
+      "saving": 5300,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0C81SZTSF?tag=lootkabhandar-21",
+      "image": "img/4544.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4544,
+      "posted_at": "2026-12-19T19:22:04+05:30"
+    },
     {
       "title": "XERGY Solar Lights Dancing Fire Mashaal Flame Torch Pack of 4",
       "price": 4363,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4499,
       "posted_at": "2026-12-19T08:45:57+05:30"
-    },
-    {
-      "title": "Boldfit Walking Pad for Home Treadmill for Home 3.5 HP Peak Brushless Motor Speed 8 Km/hr LED Display for Speed, Time, Distance, Calorie 110kg Capacity DayWalk 1Year Warranty",
-      "price": 7999,
-      "mrp": 32999,
-      "discount_pct": 76.0,
-      "saving": 25000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HJZVN6ZP?tag=lootkabhandar-21",
-      "image": "img/4498.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4498,
-      "posted_at": "2026-12-19T08:12:49+05:30"
     },
     {
       "kind": "coupon",
