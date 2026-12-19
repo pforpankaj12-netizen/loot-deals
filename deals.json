@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T08:45:57+05:30",
+  "updated_at": "2026-12-19T08:47:40+05:30",
   "deals": [
+    {
+      "title": "Hario VDCR-02R V60 02 Coffee Dripper Ceramic Red Coffee Drip for 1-4 Cups",
+      "price": 3350,
+      "mrp": 7551,
+      "discount_pct": 56.0,
+      "saving": 4201,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0BWH3K9Z9?tag=lootkabhandar-21",
+      "image": "img/4500.jpg",
+      "category": "Grocery & Food",
+      "telegram_msg_id": 4500,
+      "posted_at": "2026-12-19T08:47:40+05:30"
+    },
     {
       "title": "Aashirvaad Pure Cow Ghee, 200ml",
       "price": 64,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4451,
       "posted_at": "2026-12-18T16:48:24+05:30"
-    },
-    {
-      "title": "R3SET Japanese Marine Collagen Type-1",
-      "price": 299,
-      "mrp": 799,
-      "discount_pct": 63.0,
-      "saving": 500,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H1CNPL86?tag=lootkabhandar-21",
-      "image": "img/4450.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4450,
-      "posted_at": "2026-12-18T16:37:05+05:30"
     },
     {
       "kind": "coupon",
