@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T19:39:56+05:30",
+  "updated_at": "2026-12-19T20:52:13+05:30",
   "deals": [
+    {
+      "title": "NZXT Kraken Plus 240 RGB - 240mm AIO CPU Cooler, LCD - White",
+      "price": 15990,
+      "mrp": 29999,
+      "discount_pct": 47.0,
+      "saving": 14009,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F5SNTBNC?tag=lootkabhandar-21",
+      "image": "img/4548.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4548,
+      "posted_at": "2026-12-19T20:52:13+05:30"
+    },
     {
       "title": "Grab this Skybags Check-in Trolley Bag before it’s gone!Skybags Unisex Streax Check-in Trolley Bag Deal 🔥😍💥 Now only",
       "price": 3040,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4504,
       "posted_at": "2026-12-19T09:48:19+05:30"
-    },
-    {
-      "title": "Customized Genuine Leather Flip Wallet for Men, Personalized Wallet with Name, Slim Vertical Men&#39;s Wallet, Custom Name Gift for Men (Customized Wallet)",
-      "price": 299,
-      "mrp": 899,
-      "discount_pct": 67.0,
-      "saving": 600,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H4ZMRYNS?tag=lootkabhandar-21",
-      "image": "img/4503.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4503,
-      "posted_at": "2026-12-19T09:48:17+05:30"
     },
     {
       "kind": "coupon",
