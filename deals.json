@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T18:19:08+05:30",
+  "updated_at": "2026-12-19T18:36:48+05:30",
   "deals": [
+    {
+      "title": "Yellow RC Car Rock Crawler Remote Control Car with LED Headlight, Rechargeable Battery High Speed Off Road RC Car, Monster Truck Toy Car for Kids & Boys 7-14 Years | Remote Control Car Toy Gift",
+      "price": 599,
+      "mrp": null,
+      "discount_pct": 85.0,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GPDCZXMP?tag=lootkabhandar-21",
+      "image": "img/4538.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4538,
+      "posted_at": "2026-12-19T18:36:48+05:30"
+    },
+    {
+      "title": "Garbage Bags Medium 90 Count 30 Bags X 3 Rolls",
+      "price": 80,
+      "mrp": 399,
+      "discount_pct": 80.0,
+      "saving": 319,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HQ12JT15?tag=lootkabhandar-21",
+      "image": "img/4537.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4537,
+      "posted_at": "2026-12-19T18:36:17+05:30"
+    },
+    {
+      "title": "SHIENZY Women’s Embroidered Kurta Pant Set with Dupatta | Straight Kurta Set for Women | Ethnic Kurta Set for Women, Kurta Set",
+      "price": 499,
+      "mrp": 1299,
+      "discount_pct": 62.0,
+      "saving": 800,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HSJVBLF9?tag=lootkabhandar-21",
+      "image": "img/4536.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4536,
+      "posted_at": "2026-12-19T18:35:59+05:30"
+    },
     {
       "title": "AI+ Pulse 2 – ₹9,299",
       "price": 9299,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4488,
       "posted_at": "2026-12-18T22:19:46+05:30"
-    },
-    {
-      "title": "Men Slides Style SL2401",
-      "price": 249,
-      "mrp": 999,
-      "discount_pct": 75.0,
-      "saving": 750,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0F47X9GNR?tag=lootkabhandar-21",
-      "image": "img/4487.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4487,
-      "posted_at": "2026-12-18T22:19:12+05:30"
-    },
-    {
-      "title": "Silicone Heel Repair Socks - Supadaa, Anti-Slip",
-      "price": 159,
-      "mrp": 899,
-      "discount_pct": 82.0,
-      "saving": 740,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HSLL3DN7?tag=lootkabhandar-21",
-      "image": "img/4486.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4486,
-      "posted_at": "2026-12-18T22:19:05+05:30"
-    },
-    {
-      "title": "Spotzero By Milton Spin Mop Refill Set of 3 I 2-in-1 Mop Bucket for Cleaning & Drying I 360° Spin Mechanism I High Absorbent Microfiber Refills,Compatible with Prime, E-Elite, Classic, Wave, Ace Mops",
-      "price": 250,
-      "mrp": 499,
-      "discount_pct": 50.0,
-      "saving": 249,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B082X2MGHV?tag=lootkabhandar-21",
-      "image": "img/4485.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4485,
-      "posted_at": "2026-12-18T21:46:57+05:30"
     },
     {
       "kind": "coupon",
