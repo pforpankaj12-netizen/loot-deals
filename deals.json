@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T17:09:47+05:30",
+  "updated_at": "2026-12-19T18:05:15+05:30",
   "deals": [
+    {
+      "title": "DNMX Women Typographic Print Round-Neck T-Shirt💰 ₹124 ₹399 · 69% offTeamspirit Women Ribbed Relaxed Fit Half-Zip Top💰 ₹155 ₹499 · 69% offDNMX Women Floral Print Boxy Fit Crew-Neck T-Shirt💰 ₹124 ₹399 · 69% off🛒 AJIO🔗",
+      "price": 124,
+      "mrp": 399,
+      "discount_pct": 69.0,
+      "saving": 275,
+      "store": "Ajio",
+      "link": "https://ajiio.in/F7FTz62",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4531,
+      "posted_at": "2026-12-19T18:05:15+05:30"
+    },
     {
       "title": "IFB 187L 5 Star Advanced Inverter Refrigerator • • Code at Checkout ➡ IFBSAVE1500",
       "price": 13190,
@@ -508,19 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 4482,
       "posted_at": "2026-12-18T21:46:49+05:30"
-    },
-    {
-      "title": "Self Adhesive Wall Hooks | Heavy Duty Nail-Free",
-      "price": 71,
-      "mrp": 199,
-      "discount_pct": 64.0,
-      "saving": 128,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H3BJ1DBL?tag=lootkabhandar-21",
-      "image": "img/4481.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4481,
-      "posted_at": "2026-12-18T21:38:03+05:30"
     },
     {
       "kind": "coupon",
