@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T16:36:34+05:30",
+  "updated_at": "2026-12-19T16:47:39+05:30",
   "deals": [
+    {
+      "title": "Renix Study Table",
+      "price": 2218,
+      "mrp": 8249,
+      "discount_pct": 73.0,
+      "saving": 6031,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GPCVBP9R?tag=lootkabhandar-21",
+      "image": "img/4527.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4527,
+      "posted_at": "2026-12-19T16:47:39+05:30"
+    },
     {
       "title": "Stay ahead with this stunning smartwatch!boAt Wave Sigma 3 Curv Smartwatch Deal 🔥😍💥 Now only",
       "price": 1499,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4476,
       "posted_at": "2026-12-18T19:57:03+05:30"
-    },
-    {
-      "title": "Bosch 335L Triple Door Maxflex Refrigerator",
-      "price": 30590,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GMPXF2SY?tag=lootkabhandar-21",
-      "image": "img/4475.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4475,
-      "posted_at": "2026-12-18T19:56:25+05:30"
     },
     {
       "kind": "coupon",
