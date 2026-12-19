@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T12:07:45+05:30",
+  "updated_at": "2026-12-19T13:43:42+05:30",
   "deals": [
+    {
+      "title": "Time to elevate your loungewear game!Zivame Light Jaspe Knit Poly Loungewear Set 🔥😍💥 Now just",
+      "price": 899,
+      "mrp": 2995,
+      "discount_pct": 70.0,
+      "saving": 2096,
+      "store": "Ajio",
+      "link": "https://ajiio.in/81jsbGv",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4518,
+      "posted_at": "2026-12-19T13:43:42+05:30"
+    },
+    {
+      "title": "Fashion alert - don't miss out!Panchiraj Women Shirt Maroon, White Midi Dress💥 Now just",
+      "price": 433,
+      "mrp": 1499,
+      "discount_pct": 71.0,
+      "saving": 1066,
+      "store": "Flipkart",
+      "link": "https://fktr.in/Qpyoc7V",
+      "image": "img/4517.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4517,
+      "posted_at": "2026-12-19T13:43:40+05:30"
+    },
     {
       "title": "Redmi Watch Strap Mint Green",
       "price": 93,
@@ -495,32 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4468,
       "posted_at": "2026-12-18T19:38:55+05:30"
-    },
-    {
-      "title": "NATURALTEIN Pro Strength Max Omega 3 Fish Oil 60 Softgels",
-      "price": 499,
-      "mrp": 1500,
-      "discount_pct": 67.0,
-      "saving": 1001,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HRZPYC1B?tag=lootkabhandar-21",
-      "image": "img/4465.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4465,
-      "posted_at": "2026-12-18T19:21:20+05:30"
-    },
-    {
-      "title": "SleepyHug Ortho Spinex Plus | Aircell Technology | 5 inch HR Foam Mattress",
-      "price": 7532,
-      "mrp": 15999,
-      "discount_pct": 53.0,
-      "saving": 8467,
-      "store": "Amazon",
-      "link": "https://amazon.in/s?hidden-keywords=B0CJF4R7CD%7CB0FF4SJX5M%7CB0CMX13DVD&ascsubtag=20261218clp1g6emimoa&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4464,
-      "posted_at": "2026-12-18T19:15:25+05:30"
     },
     {
       "kind": "coupon",
