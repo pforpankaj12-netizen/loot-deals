@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T22:41:49+05:30",
+  "updated_at": "2026-12-19T23:38:44+05:30",
   "deals": [
+    {
+      "title": "Unmissable deal for your home!HomeTown Acacia Wood Chest of Drawers💥 Now only",
+      "price": 31920,
+      "mrp": 145000,
+      "discount_pct": 78.0,
+      "saving": 113080,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CR6CHN1W?tag=lootkabhandar-21",
+      "image": "img/4553.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4553,
+      "posted_at": "2026-12-19T23:38:44+05:30"
+    },
     {
       "title": "Don't miss out on this epic sound experience!Noise Buds N1 Truly Wireless Earbuds Deal 🔥😍💥 Now only",
       "price": 999,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4511,
       "posted_at": "2026-12-19T11:24:58+05:30"
-    },
-    {
-      "title": "🌟Parachute Advansed Coconut Hair | Apply : :",
-      "price": 99,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H4WMSQZZ?tag=lootkabhandar-21",
-      "image": "img/4510.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4510,
-      "posted_at": "2026-12-19T11:00:51+05:30"
     },
     {
       "kind": "coupon",
