@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T13:43:42+05:30",
+  "updated_at": "2026-12-19T13:49:37+05:30",
   "deals": [
+    {
+      "title": "Whirlpool 308 L Convertible Inverter Double Door Refrigerator",
+      "price": 30365,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GHM1BBF3?tag=lootkabhandar-21",
+      "image": "img/4519.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4519,
+      "posted_at": "2026-12-19T13:49:37+05:30"
+    },
     {
       "title": "Time to elevate your loungewear game!Zivame Light Jaspe Knit Poly Loungewear Set 🔥😍💥 Now just",
       "price": 899,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4470,
       "posted_at": "2026-12-18T19:45:55+05:30"
-    },
-    {
-      "title": "Ready to elevate your style?Hritika Ethnic Wear Embroidery Kurta Set Deal 🔥😍💥 Now only",
-      "price": 750,
-      "mrp": 2999,
-      "discount_pct": 75.0,
-      "saving": 2249,
-      "store": "Ajio",
-      "link": "https://ajiio.in/29HiT4l",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 4468,
-      "posted_at": "2026-12-18T19:38:55+05:30"
     },
     {
       "kind": "coupon",
