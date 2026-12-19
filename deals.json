@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T20:52:13+05:30",
+  "updated_at": "2026-12-19T21:04:12+05:30",
   "deals": [
+    {
+      "title": "F Y V Womens Cotton Ankle Length Thumb Toe Socks",
+      "price": 104,
+      "mrp": 299,
+      "discount_pct": 65.0,
+      "saving": 195,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DY7MMZLQ?tag=lootkabhandar-21",
+      "image": "img/4549.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4549,
+      "posted_at": "2026-12-19T21:04:12+05:30"
+    },
     {
       "title": "NZXT Kraken Plus 240 RGB - 240mm AIO CPU Cooler, LCD - White",
       "price": 15990,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4505,
       "posted_at": "2026-12-19T09:48:22+05:30"
-    },
-    {
-      "title": "ZEBRONICS UTS100 USB 3.0 to SATA Adapter for 2.5 HDD/SSD with Plug & Play, Durable Material, Super Fast Transfer, Upto 5 Gbps, Black",
-      "price": 206,
-      "mrp": 999,
-      "discount_pct": 79.0,
-      "saving": 793,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CQPDWP6R?tag=lootkabhandar-21",
-      "image": "img/4504.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4504,
-      "posted_at": "2026-12-19T09:48:19+05:30"
     },
     {
       "kind": "coupon",
