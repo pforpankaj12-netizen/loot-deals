@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T11:00:51+05:30",
+  "updated_at": "2026-12-19T11:24:58+05:30",
   "deals": [
+    {
+      "title": "Dabur Fem Fruity Squash Handwash 1500ml",
+      "price": 118,
+      "mrp": 199,
+      "discount_pct": 41.0,
+      "saving": 81,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0D314FYDY?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4511,
+      "posted_at": "2026-12-19T11:24:58+05:30"
+    },
     {
       "title": "🌟Parachute Advansed Coconut Hair | Apply : :",
       "price": 99,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4459,
       "posted_at": "2026-12-18T18:18:27+05:30"
-    },
-    {
-      "title": "Lowest: AI+ Nova 2 Pro – ₹14,999",
-      "price": 14999,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Flipkart",
-      "link": "https://fktr.in/ixugsgz",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4458,
-      "posted_at": "2026-12-18T18:17:55+05:30"
     },
     {
       "kind": "coupon",
