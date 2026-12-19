@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T19:33:17+05:30",
+  "updated_at": "2026-12-19T19:39:56+05:30",
   "deals": [
+    {
+      "title": "Grab this Skybags Check-in Trolley Bag before it’s gone!Skybags Unisex Streax Check-in Trolley Bag Deal 🔥😍💥 Now only",
+      "price": 3040,
+      "mrp": 9000,
+      "discount_pct": 66.0,
+      "saving": 5960,
+      "store": "Ajio",
+      "link": "https://ajiio.in/Nrs1ujg",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4547,
+      "posted_at": "2026-12-19T19:39:56+05:30"
+    },
+    {
+      "title": "GUESS Norom 18 In 8-Wheeler Small Trolley Bag",
+      "price": 10750,
+      "mrp": 21500,
+      "discount_pct": 50.0,
+      "saving": 10750,
+      "store": "Ajio",
+      "link": "https://ajiio.in/nvVxo5a",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4546,
+      "posted_at": "2026-12-19T19:39:12+05:30"
+    },
     {
       "title": "Classic Mosquito Net for King Size Bed | 30 GSM Polyester",
       "price": 999,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4503,
       "posted_at": "2026-12-19T09:48:17+05:30"
-    },
-    {
-      "title": "Spotzero By Milton Non Stick Utensil Scrubber",
-      "price": 16,
-      "mrp": 35,
-      "discount_pct": 54.0,
-      "saving": 19,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CDBXJ2HQ?tag=lootkabhandar-21",
-      "image": "img/4501.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4501,
-      "posted_at": "2026-12-19T09:02:28+05:30"
-    },
-    {
-      "title": "Hario VDCR-02R V60 02 Coffee Dripper Ceramic Red Coffee Drip for 1-4 Cups",
-      "price": 3350,
-      "mrp": 7551,
-      "discount_pct": 56.0,
-      "saving": 4201,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BWH3K9Z9?tag=lootkabhandar-21",
-      "image": "img/4500.jpg",
-      "category": "Grocery & Food",
-      "telegram_msg_id": 4500,
-      "posted_at": "2026-12-19T08:47:40+05:30"
     },
     {
       "kind": "coupon",
