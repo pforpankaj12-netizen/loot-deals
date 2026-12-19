@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T13:49:37+05:30",
+  "updated_at": "2026-12-19T13:49:57+05:30",
   "deals": [
+    {
+      "title": "Moxie Beauty Hyaluronic Acid Silicone Free Conditioner 120 ml",
+      "price": 240,
+      "mrp": 445,
+      "discount_pct": 46.0,
+      "saving": 205,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DXLQJCBG?tag=lootkabhandar-21",
+      "image": "img/4520.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4520,
+      "posted_at": "2026-12-19T13:49:57+05:30"
+    },
     {
       "title": "Whirlpool 308 L Convertible Inverter Double Door Refrigerator",
       "price": 30365,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4471,
       "posted_at": "2026-12-18T19:45:57+05:30"
-    },
-    {
-      "title": "ARAFAH 50W LED Ceiling Light | 3 Color Modes Warm/Cool/Natural, 97+ High CRI | Eye-Protect Soft Light, Long Life Energy Efficient Design | Modern Ceiling Lamp for Bedroom, Living Room, Hallway & More",
-      "price": 999,
-      "mrp": 4999,
-      "discount_pct": 80.0,
-      "saving": 4000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GTRF3ZJ7?tag=lootkabhandar-21",
-      "image": "img/4470.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4470,
-      "posted_at": "2026-12-18T19:45:55+05:30"
     },
     {
       "kind": "coupon",
