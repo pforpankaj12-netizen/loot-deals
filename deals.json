@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T14:44:59+05:30",
+  "updated_at": "2026-12-19T15:24:36+05:30",
   "deals": [
+    {
+      "title": "Gear Arise 40L Water Resistant School Bag (Pink)",
+      "price": 999,
+      "mrp": 2999,
+      "discount_pct": 67.0,
+      "saving": 2000,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0BZWLM3ML?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4522,
+      "posted_at": "2026-12-19T15:24:36+05:30"
+    },
     {
       "title": "SIBY Women Canvas Tote Bag with Rope Handle",
       "price": 699,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4473,
       "posted_at": "2026-12-18T19:46:08+05:30"
-    },
-    {
-      "title": "Smartcam M33 2.4G Wireless Game Stick Handheld Game with 4K 3D TV Output, 45 Emulators, 30, 000+ Games, 360° Universal Rocker, 2 Gamepads, Black",
-      "price": 1996,
-      "mrp": 199600,
-      "discount_pct": 99.0,
-      "saving": 197604,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GDXBXLZW?tag=lootkabhandar-21",
-      "image": "img/4472.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4472,
-      "posted_at": "2026-12-18T19:46:06+05:30"
     },
     {
       "kind": "coupon",
