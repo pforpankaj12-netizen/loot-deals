@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T13:49:57+05:30",
+  "updated_at": "2026-12-19T14:44:59+05:30",
   "deals": [
+    {
+      "title": "SIBY Women Canvas Tote Bag with Rope Handle",
+      "price": 699,
+      "mrp": 2999,
+      "discount_pct": 77.0,
+      "saving": 2300,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CRTWXS2R?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4521,
+      "posted_at": "2026-12-19T14:44:59+05:30"
+    },
     {
       "title": "Moxie Beauty Hyaluronic Acid Silicone Free Conditioner 120 ml",
       "price": 240,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4472,
       "posted_at": "2026-12-18T19:46:06+05:30"
-    },
-    {
-      "title": "DOCTOR EXTRA SOFT Women's Classic Ultra Soft Sliders/Slippers With Cushion Footbed For Adult|Comfortable & Light Weight|Stylish & Anti-Skid|Waterproof & Everyday Flip Flops For Ladies & Girls D-508",
-      "price": 399,
-      "mrp": 1799,
-      "discount_pct": 78.0,
-      "saving": 1400,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CTXM19CC?tag=lootkabhandar-21",
-      "image": "img/4471.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4471,
-      "posted_at": "2026-12-18T19:45:57+05:30"
     },
     {
       "kind": "coupon",
