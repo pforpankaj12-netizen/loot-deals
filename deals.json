@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T08:12:49+05:30",
+  "updated_at": "2026-12-19T08:45:57+05:30",
   "deals": [
+    {
+      "title": "Aashirvaad Pure Cow Ghee, 200ml",
+      "price": 64,
+      "mrp": 459,
+      "discount_pct": 86.0,
+      "saving": 395,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B01GRH8VIW?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4499,
+      "posted_at": "2026-12-19T08:45:57+05:30"
+    },
     {
       "title": "Boldfit Walking Pad for Home Treadmill for Home 3.5 HP Peak Brushless Motor Speed 8 Km/hr LED Display for Speed, Time, Distance, Calorie 110kg Capacity DayWalk 1Year Warranty",
       "price": 7999,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4450,
       "posted_at": "2026-12-18T16:37:05+05:30"
-    },
-    {
-      "title": "VarEesha Hand-Made Wooden Handles Stainless Steel 6 Pc Spoons Set | Elegant Lead Free Stainless Steel Table Spoons for Dinner| Flatware for Dining Table| Cutlery for Gifting",
-      "price": 899,
-      "mrp": 2149,
-      "discount_pct": 58.0,
-      "saving": 1250,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B08FZMG5KJ?tag=lootkabhandar-21",
-      "image": "img/4449.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4449,
-      "posted_at": "2026-12-18T15:44:35+05:30"
     },
     {
       "kind": "coupon",
