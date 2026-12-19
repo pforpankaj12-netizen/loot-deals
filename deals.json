@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T19:22:04+05:30",
+  "updated_at": "2026-12-19T19:33:17+05:30",
   "deals": [
+    {
+      "title": "Classic Mosquito Net for King Size Bed | 30 GSM Polyester",
+      "price": 999,
+      "mrp": 1999,
+      "discount_pct": 50.0,
+      "saving": 1000,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B00JD8EA1U?tag=lootkabhandar-21",
+      "image": "img/4545.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4545,
+      "posted_at": "2026-12-19T19:33:17+05:30"
+    },
     {
       "title": "Orient Electric Enamour Classic Pro Geyser 15L",
       "price": 5699,
@@ -508,19 +521,6 @@
       "category": "Grocery & Food",
       "telegram_msg_id": 4500,
       "posted_at": "2026-12-19T08:47:40+05:30"
-    },
-    {
-      "title": "Aashirvaad Pure Cow Ghee, 200ml",
-      "price": 64,
-      "mrp": 459,
-      "discount_pct": 86.0,
-      "saving": 395,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B01GRH8VIW?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4499,
-      "posted_at": "2026-12-19T08:45:57+05:30"
     },
     {
       "kind": "coupon",
