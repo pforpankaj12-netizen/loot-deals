@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T16:47:39+05:30",
+  "updated_at": "2026-12-19T16:50:48+05:30",
   "deals": [
+    {
+      "title": "Ratna's Magnetic Snakes and Ladders with Ludo Board Game for Kids and Family Fun",
+      "price": 203,
+      "mrp": 490,
+      "discount_pct": 59.0,
+      "saving": 287,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B07VZ75X3V?tag=lootkabhandar-21",
+      "image": "img/4529.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4529,
+      "posted_at": "2026-12-19T16:50:48+05:30"
+    },
+    {
+      "title": "GO DESi Dates Dry Fruit Barfi - 200 grams | 93% Dry Fruits | No Added Sugar | Sweets | Burfi",
+      "price": 113,
+      "mrp": 250,
+      "discount_pct": 55.0,
+      "saving": 137,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CS3QLZRD?tag=lootkabhandar-21",
+      "image": "img/4528.jpg",
+      "category": "Grocery & Food",
+      "telegram_msg_id": 4528,
+      "posted_at": "2026-12-19T16:50:46+05:30"
+    },
     {
       "title": "Renix Study Table",
       "price": 2218,
@@ -495,32 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 4480,
       "posted_at": "2026-12-18T21:21:06+05:30"
-    },
-    {
-      "title": "Multipurpose PVC Refrigerator Drawer Mat Set of 3 Pcs (12 X 17-inches, Multicolour)-CC051",
-      "price": 97,
-      "mrp": 299,
-      "discount_pct": 67.0,
-      "saving": 202,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DR556GVQ?tag=lootkabhandar-21",
-      "image": "img/4477.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4477,
-      "posted_at": "2026-12-18T20:35:46+05:30"
-    },
-    {
-      "title": "Don't miss out on this power boost!Belkin Power Bank 26000mAh Fast Charging Deal 🔥😍💥 Now only",
-      "price": 3999,
-      "mrp": 8999,
-      "discount_pct": 56.0,
-      "saving": 5000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CRGZQ4MN?tag=lootkabhandar-21",
-      "image": "img/4476.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4476,
-      "posted_at": "2026-12-18T19:57:03+05:30"
     },
     {
       "kind": "coupon",
