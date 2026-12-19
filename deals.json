@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T18:51:33+05:30",
+  "updated_at": "2026-12-19T19:04:51+05:30",
   "deals": [
+    {
+      "title": "XERGY Solar Lights Dancing Fire Mashaal Flame Torch Pack of 4",
+      "price": 4363,
+      "mrp": 9999,
+      "discount_pct": 56.0,
+      "saving": 5636,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B07S83N33V?tag=lootkabhandar-21",
+      "image": "img/4543.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4543,
+      "posted_at": "2026-12-19T19:04:51+05:30"
+    },
+    {
+      "title": "Rodent Repellent Tablets Pack of 10",
+      "price": 139,
+      "mrp": 499,
+      "discount_pct": 72.0,
+      "saving": 360,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HTDB3CS7?tag=lootkabhandar-21",
+      "image": "img/4542.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4542,
+      "posted_at": "2026-12-19T19:04:45+05:30"
+    },
     {
       "title": "MILTON Senior Flatmate Tiffin Box Steel Kids Lunch Box, Inner Stainless Steel Insulated Containers with Clip Lock Lid, 700ml, Airtight Leakproof Kids Lunch Box, for School, Picnic, Yellow",
       "price": 445,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4498,
       "posted_at": "2026-12-19T08:12:49+05:30"
-    },
-    {
-      "title": "Ant Esports MK1720 Pro Wired Transparent Gaming Keyboard | 104 Keys Membrane Keyboard | Black & White Keycaps | Rainbow LED Backlight | USB Plug & Play |10M Click Lifespan for PC, Laptop, Mac* & Linux",
-      "price": 699,
-      "mrp": 1999,
-      "discount_pct": 65.0,
-      "saving": 1300,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0G2573N5L?tag=lootkabhandar-21",
-      "image": "img/4495.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4495,
-      "posted_at": "2026-12-19T08:05:51+05:30"
-    },
-    {
-      "title": "Homes Fitted Flannel Double Bedsheet Dark Green",
-      "price": 699,
-      "mrp": 2099,
-      "discount_pct": 77.0,
-      "saving": 1400,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HWLD1JVS?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4491,
-      "posted_at": "2026-12-18T23:18:50+05:30"
     },
     {
       "kind": "coupon",
