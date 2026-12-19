@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T11:31:38+05:30",
+  "updated_at": "2026-12-19T11:49:12+05:30",
   "deals": [
+    {
+      "title": "Drumstone (𝐒𝐩𝐞𝐜𝐢𝐚𝐥 𝟏𝟓 𝐘𝐞𝐚𝐫𝐬 𝐖𝐚𝐫𝐫𝐚𝐧𝐭𝐲) USB Powered Personal Air Cooler with Misting, 3 Speeds & Timers, 360° Airflow, Silver Ion Filter, LED Light, Compact Fan for Desk, Room,",
+      "price": 999,
+      "mrp": 2999,
+      "discount_pct": 67.0,
+      "saving": 2000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0G4H6VF1Q?tag=lootkabhandar-21",
+      "image": "img/4515.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4515,
+      "posted_at": "2026-12-19T11:49:12+05:30"
+    },
+    {
+      "title": "Plantex Space Aluminium Napkin Holder for Wash Basin/Towel Hanger for Bathroom/Towel Rings for Bathroom/Bathroom Accessories (Black - Powder Coated)",
+      "price": 214,
+      "mrp": 1790,
+      "discount_pct": 88.0,
+      "saving": 1576,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0BWR5BG6L?tag=lootkabhandar-21",
+      "image": "img/4514.jpg",
+      "category": "Jewellery",
+      "telegram_msg_id": 4514,
+      "posted_at": "2026-12-19T11:49:10+05:30"
+    },
+    {
+      "title": "MILTON Thermosteel Elfin 500 Bottle, (Steel Plain, Silver)",
+      "price": 423,
+      "mrp": 775,
+      "discount_pct": 45.0,
+      "saving": 352,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B00W9EKWC6?tag=lootkabhandar-21",
+      "image": "img/4513.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4513,
+      "posted_at": "2026-12-19T11:49:07+05:30"
+    },
     {
       "title": "Tommy Hilfiger Men's V-Neck Sweater",
       "price": 499,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4463,
       "posted_at": "2026-12-18T19:03:42+05:30"
-    },
-    {
-      "title": "Tokyo Talkies Women's Jeans",
-      "price": 999,
-      "mrp": 2025,
-      "discount_pct": 51.0,
-      "saving": 1026,
-      "store": "Amazon",
-      "link": "https://amazon.in/s?k=Tokyo+Talkies&i=apparel&rh=n%3A1571271031&ascsubtag=20261218clxwmpks47mn&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 4462,
-      "posted_at": "2026-12-18T18:35:50+05:30"
-    },
-    {
-      "title": "LINSO GRYND PulseKick™ 1200W Blender Mixer Grinder",
-      "price": 4999,
-      "mrp": 8499,
-      "discount_pct": 29.0,
-      "saving": 3500,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HTBQVKKV?tag=lootkabhandar-21",
-      "image": "img/4461.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4461,
-      "posted_at": "2026-12-18T18:24:28+05:30"
-    },
-    {
-      "title": "MILTON Super Sherry Tiffin Lunch Box 780ml",
-      "price": 104,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FKMF7L6Z?tag=lootkabhandar-21",
-      "image": "img/4460.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4460,
-      "posted_at": "2026-12-18T18:18:39+05:30"
     },
     {
       "kind": "coupon",
