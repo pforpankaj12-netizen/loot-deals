@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T15:24:36+05:30",
+  "updated_at": "2026-12-19T16:30:24+05:30",
   "deals": [
+    {
+      "title": "MILTON Vitro PET Canister Set of 24",
+      "price": 449,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B07N6J9WV3?tag=lootkabhandar-21",
+      "image": "img/4525.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4525,
+      "posted_at": "2026-12-19T16:30:24+05:30"
+    },
     {
       "title": "Gear Arise 40L Water Resistant School Bag (Pink)",
       "price": 999,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4474,
       "posted_at": "2026-12-18T19:50:00+05:30"
-    },
-    {
-      "title": "New World Hall Effect 3D Analog Stick For PS5 Controller , Hall Effect 3D Analog Sensor Joystick Module Replacement for PS5 Analog, Software calibration required after Installation",
-      "price": 254,
-      "mrp": 599,
-      "discount_pct": 58.0,
-      "saving": 345,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DF6G9ZTM?tag=lootkabhandar-21",
-      "image": "img/4473.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4473,
-      "posted_at": "2026-12-18T19:46:08+05:30"
     },
     {
       "kind": "coupon",
