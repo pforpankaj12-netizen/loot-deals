@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T08:47:40+05:30",
+  "updated_at": "2026-12-19T09:02:28+05:30",
   "deals": [
+    {
+      "title": "Spotzero By Milton Non Stick Utensil Scrubber",
+      "price": 16,
+      "mrp": 35,
+      "discount_pct": 54.0,
+      "saving": 19,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CDBXJ2HQ?tag=lootkabhandar-21",
+      "image": "img/4501.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4501,
+      "posted_at": "2026-12-19T09:02:28+05:30"
+    },
     {
       "title": "Hario VDCR-02R V60 02 Coffee Dripper Ceramic Red Coffee Drip for 1-4 Cups",
       "price": 3350,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4452,
       "posted_at": "2026-12-18T17:21:58+05:30"
-    },
-    {
-      "title": "Portronics Luxcell B 10K 10000 mAh 22.5W Fast Charging Power Bank, Ultra Slim Power Bank with Mach USB-A Output, Type C PD Output, Type C Input, Wake Up Button(Green)",
-      "price": 880,
-      "mrp": 1799,
-      "discount_pct": 51.0,
-      "saving": 919,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CQK537RQ?tag=lootkabhandar-21",
-      "image": "img/4451.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4451,
-      "posted_at": "2026-12-18T16:48:24+05:30"
     },
     {
       "kind": "coupon",
