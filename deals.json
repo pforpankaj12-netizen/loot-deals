@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T23:18:50+05:30",
+  "updated_at": "2026-12-19T08:05:51+05:30",
   "deals": [
+    {
+      "title": "Ant Esports MK1720 Pro Wired Transparent Gaming Keyboard | 104 Keys Membrane Keyboard | Black & White Keycaps | Rainbow LED Backlight | USB Plug & Play |10M Click Lifespan for PC, Laptop, Mac* & Linux",
+      "price": 699,
+      "mrp": 1999,
+      "discount_pct": 65.0,
+      "saving": 1300,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0G2573N5L?tag=lootkabhandar-21",
+      "image": "img/4495.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4495,
+      "posted_at": "2026-12-19T08:05:51+05:30"
+    },
     {
       "title": "Homes Fitted Flannel Double Bedsheet Dark Green",
       "price": 699,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4448,
       "posted_at": "2026-12-18T15:44:32+05:30"
-    },
-    {
-      "title": "Grab this deal before it’s gone!Highlander Deal 🔥😍💥 Now just",
-      "price": 545,
-      "mrp": 2099,
-      "discount_pct": 74.0,
-      "saving": 1554,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F2T9F4T7?tag=lootkabhandar-21",
-      "image": "img/4447.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4447,
-      "posted_at": "2026-12-18T15:32:58+05:30"
     },
     {
       "kind": "coupon",
