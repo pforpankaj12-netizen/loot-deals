@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T16:50:48+05:30",
+  "updated_at": "2026-12-19T17:09:47+05:30",
   "deals": [
+    {
+      "title": "IFB 187L 5 Star Advanced Inverter Refrigerator • • Code at Checkout ➡ IFBSAVE1500",
+      "price": 13190,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GW2JYSDR?tag=lootkabhandar-21",
+      "image": "img/4530.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4530,
+      "posted_at": "2026-12-19T17:09:47+05:30"
+    },
     {
       "title": "Ratna's Magnetic Snakes and Ladders with Ludo Board Game for Kids and Family Fun",
       "price": 203,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4481,
       "posted_at": "2026-12-18T21:38:03+05:30"
-    },
-    {
-      "title": "LOOT FAST🔥: Perfume @ Add 1 Qty : 1 Qty : 1 Get 1 + Extra 15% at Checkout More BOGO Deals",
-      "price": 69,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/s/?keywords=perfume+for+man&ie=UTF8&field-asin=B0HLGF4QP3&rh=i%3Aaps%2Cssx%3Arelevance&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4480,
-      "posted_at": "2026-12-18T21:21:06+05:30"
     },
     {
       "kind": "coupon",
