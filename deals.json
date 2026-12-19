@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T08:05:51+05:30",
+  "updated_at": "2026-12-19T08:12:49+05:30",
   "deals": [
+    {
+      "title": "Boldfit Walking Pad for Home Treadmill for Home 3.5 HP Peak Brushless Motor Speed 8 Km/hr LED Display for Speed, Time, Distance, Calorie 110kg Capacity DayWalk 1Year Warranty",
+      "price": 7999,
+      "mrp": 32999,
+      "discount_pct": 76.0,
+      "saving": 25000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HJZVN6ZP?tag=lootkabhandar-21",
+      "image": "img/4498.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4498,
+      "posted_at": "2026-12-19T08:12:49+05:30"
+    },
     {
       "title": "Ant Esports MK1720 Pro Wired Transparent Gaming Keyboard | 104 Keys Membrane Keyboard | Black & White Keycaps | Rainbow LED Backlight | USB Plug & Play |10M Click Lifespan for PC, Laptop, Mac* & Linux",
       "price": 699,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4449,
       "posted_at": "2026-12-18T15:44:35+05:30"
-    },
-    {
-      "title": "PW CBSE 15 Sample Question Papers Class 10 Social Science For 2027 Board Exam (New Pattern) | CBSE Like Question Booklet and Answer Sheets, Marking Stickers, Mind Maps, Most Probable Questions",
-      "price": 215,
-      "mrp": 425,
-      "discount_pct": 49.0,
-      "saving": 210,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/9378189326?tag=lootkabhandar-21",
-      "image": "img/4448.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4448,
-      "posted_at": "2026-12-18T15:44:32+05:30"
     },
     {
       "kind": "coupon",
