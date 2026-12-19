@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T11:49:12+05:30",
+  "updated_at": "2026-12-19T12:07:45+05:30",
   "deals": [
+    {
+      "title": "Redmi Watch Strap Mint Green",
+      "price": 93,
+      "mrp": 299,
+      "discount_pct": 69.0,
+      "saving": 206,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DG5XH3RW?tag=lootkabhandar-21",
+      "image": "img/4516.jpg",
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 4516,
+      "posted_at": "2026-12-19T12:07:45+05:30"
+    },
     {
       "title": "Drumstone (𝐒𝐩𝐞𝐜𝐢𝐚𝐥 𝟏𝟓 𝐘𝐞𝐚𝐫𝐬 𝐖𝐚𝐫𝐫𝐚𝐧𝐭𝐲) USB Powered Personal Air Cooler with Misting, 3 Speeds & Timers, 360° Airflow, Silver Ion Filter, LED Light, Compact Fan for Desk, Room,",
       "price": 999,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4464,
       "posted_at": "2026-12-18T19:15:25+05:30"
-    },
-    {
-      "title": "MILTON Impulse 1000 2-in-1 Sip or Gulp Lid Tumbler 1L",
-      "price": 495,
-      "mrp": 990,
-      "discount_pct": 50.0,
-      "saving": 495,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GTL8JQZS?tag=lootkabhandar-21",
-      "image": "img/4463.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4463,
-      "posted_at": "2026-12-18T19:03:42+05:30"
     },
     {
       "kind": "coupon",
