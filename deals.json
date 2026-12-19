@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T16:30:24+05:30",
+  "updated_at": "2026-12-19T16:36:34+05:30",
   "deals": [
+    {
+      "title": "Stay ahead with this stunning smartwatch!boAt Wave Sigma 3 Curv Smartwatch Deal 🔥😍💥 Now only",
+      "price": 1499,
+      "mrp": 6499,
+      "discount_pct": 77.0,
+      "saving": 5000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GPDRBRBX?tag=lootkabhandar-21",
+      "image": "img/4526.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4526,
+      "posted_at": "2026-12-19T16:36:34+05:30"
+    },
     {
       "title": "MILTON Vitro PET Canister Set of 24",
       "price": 449,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4475,
       "posted_at": "2026-12-18T19:56:25+05:30"
-    },
-    {
-      "title": "Panasonic 5 Watt Deep Junction Downlighter, Red",
-      "price": 145,
-      "mrp": 760,
-      "discount_pct": 81.0,
-      "saving": 615,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0F3XGCQ4Z?tag=lootkabhandar-21",
-      "image": "img/4474.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4474,
-      "posted_at": "2026-12-18T19:50:00+05:30"
     },
     {
       "kind": "coupon",
