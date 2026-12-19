@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T11:24:58+05:30",
+  "updated_at": "2026-12-19T11:31:38+05:30",
   "deals": [
+    {
+      "title": "Tommy Hilfiger Men's V-Neck Sweater",
+      "price": 499,
+      "mrp": 999,
+      "discount_pct": 50.0,
+      "saving": 500,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0BQ6J478T?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4512,
+      "posted_at": "2026-12-19T11:31:38+05:30"
+    },
     {
       "title": "Dabur Fem Fruity Squash Handwash 1500ml",
       "price": 118,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 4460,
       "posted_at": "2026-12-18T18:18:39+05:30"
-    },
-    {
-      "title": "AI+ Pulse 2 – ₹9,299",
-      "price": 9299,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Flipkart",
-      "link": "https://fktr.in/Efz0vMu",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4459,
-      "posted_at": "2026-12-18T18:18:27+05:30"
     },
     {
       "kind": "coupon",
