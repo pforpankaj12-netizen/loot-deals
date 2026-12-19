@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T18:36:48+05:30",
+  "updated_at": "2026-12-19T18:51:33+05:30",
   "deals": [
+    {
+      "title": "MILTON Senior Flatmate Tiffin Box Steel Kids Lunch Box, Inner Stainless Steel Insulated Containers with Clip Lock Lid, 700ml, Airtight Leakproof Kids Lunch Box, for School, Picnic, Yellow",
+      "price": 445,
+      "mrp": 890,
+      "discount_pct": 50.0,
+      "saving": 445,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B08YF5TWNM?tag=lootkabhandar-21",
+      "image": "img/4541.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 4541,
+      "posted_at": "2026-12-19T18:51:33+05:30"
+    },
+    {
+      "title": "MILTON Plato Pack Small Stainless Steel Lunch Box (2 X 340 ml containers) with Jacket | Leak Proof, Food Grade I Lightweight, Odour Proof | 1 Year Warranty I Ideal for Office, School, Travel, Black",
+      "price": 310,
+      "mrp": 620,
+      "discount_pct": 50.0,
+      "saving": 310,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FPBVK361?tag=lootkabhandar-21",
+      "image": "img/4540.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 4540,
+      "posted_at": "2026-12-19T18:51:31+05:30"
+    },
+    {
+      "title": "Oral-B Gentle Care Replacement Brushes, Pack of 8, Black",
+      "price": 10174,
+      "mrp": 21976,
+      "discount_pct": 54.0,
+      "saving": 11802,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DQPWN3R3?tag=lootkabhandar-21",
+      "image": "img/4539.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4539,
+      "posted_at": "2026-12-19T18:51:28+05:30"
+    },
     {
       "title": "Yellow RC Car Rock Crawler Remote Control Car with LED Headlight, Rechargeable Battery High Speed Off Road RC Car, Monster Truck Toy Car for Kids & Boys 7-14 Years | Remote Control Car Toy Gift",
       "price": 599,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4491,
       "posted_at": "2026-12-18T23:18:50+05:30"
-    },
-    {
-      "title": "Flora Planet Artificial Flower Set of 2",
-      "price": 129,
-      "mrp": 499,
-      "discount_pct": 74.0,
-      "saving": 370,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HS4RF19N?tag=lootkabhandar-21",
-      "image": "img/4490.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4490,
-      "posted_at": "2026-12-18T22:48:53+05:30"
-    },
-    {
-      "title": "BEST : Whirlpool 308 L Inverter Double Door Refrigerator",
-      "price": 31365,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GHMSLMML?tag=lootkabhandar-21",
-      "image": "img/4489.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4489,
-      "posted_at": "2026-12-18T22:42:47+05:30"
-    },
-    {
-      "title": "Don't miss out on this amazing deal!Highlander💥 Now only",
-      "price": 650,
-      "mrp": 2599,
-      "discount_pct": 75.0,
-      "saving": 1949,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F2T8KC5V?tag=lootkabhandar-21",
-      "image": "img/4488.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4488,
-      "posted_at": "2026-12-18T22:19:46+05:30"
     },
     {
       "kind": "coupon",
