@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T18:05:15+05:30",
+  "updated_at": "2026-12-19T18:19:08+05:30",
   "deals": [
+    {
+      "title": "AI+ Pulse 2 – ₹9,299",
+      "price": 9299,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Flipkart",
+      "link": "https://fktr.in/Efz0vMu",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4535,
+      "posted_at": "2026-12-19T18:19:08+05:30"
+    },
+    {
+      "title": "Lowest: AI+ Nova 2 Pro – ₹14,999",
+      "price": 14999,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Flipkart",
+      "link": "https://fktr.in/ixugsgz",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4534,
+      "posted_at": "2026-12-19T18:18:36+05:30"
+    },
+    {
+      "title": "STRIDERS 2 PCS BTS Set in Gift Box PAW Patrol",
+      "price": 120,
+      "mrp": 300,
+      "discount_pct": 60.0,
+      "saving": 180,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FZKCBWSZ?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4533,
+      "posted_at": "2026-12-19T18:17:41+05:30"
+    },
     {
       "title": "DNMX Women Typographic Print Round-Neck T-Shirt💰 ₹124 ₹399 · 69% offTeamspirit Women Ribbed Relaxed Fit Half-Zip Top💰 ₹155 ₹499 · 69% offDNMX Women Floral Print Boxy Fit Crew-Neck T-Shirt💰 ₹124 ₹399 · 69% off🛒 AJIO🔗",
       "price": 124,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4485,
       "posted_at": "2026-12-18T21:46:57+05:30"
-    },
-    {
-      "title": "DOCTOR EXTRA SOFT Women's Ultra Lightweight Slippers/Flip-Flops with Memory Foam Cushion | Stylish & Comfortable | Casual & Fashion| Diabetic & Orthopedic Synthetic Slip-on Sandals Ladies/Girls D-621",
-      "price": 999,
-      "mrp": 3999,
-      "discount_pct": 75.0,
-      "saving": 3000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F89BQWZ8?tag=lootkabhandar-21",
-      "image": "img/4484.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4484,
-      "posted_at": "2026-12-18T21:46:55+05:30"
-    },
-    {
-      "title": "HASTHIP® Christmas Garlands, 70'' Artificial Norfolk Pine Garlands, Real Touch Artificial Faux Greenery Garland for Christmas Trees, Dining Tables, Indoor Decorations",
-      "price": 999,
-      "mrp": 2052,
-      "discount_pct": 51.0,
-      "saving": 1053,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FHVC8QY9?tag=lootkabhandar-21",
-      "image": "img/4483.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4483,
-      "posted_at": "2026-12-18T21:46:52+05:30"
-    },
-    {
-      "title": "Special 8 mm High Brightness 58 Feet Long LED Power Pixel Serial String Ladi Light, Bright Light in Bulb | Copper for Home Decoration, Diwali, Christmas (Warm White) (Pack of 2)",
-      "price": 299,
-      "mrp": 1499,
-      "discount_pct": 80.0,
-      "saving": 1200,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FZWFPKZR?tag=lootkabhandar-21",
-      "image": "img/4482.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 4482,
-      "posted_at": "2026-12-18T21:46:49+05:30"
     },
     {
       "kind": "coupon",
