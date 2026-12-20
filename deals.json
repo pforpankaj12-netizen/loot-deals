@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T12:10:36+05:30",
+  "updated_at": "2026-12-20T12:40:27+05:30",
   "deals": [
+    {
+      "title": "Santa Costume Set for Kids",
+      "price": 1099,
+      "mrp": 6000,
+      "discount_pct": 82.0,
+      "saving": 4901,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B09N1QN565?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4575,
+      "posted_at": "2026-12-20T12:40:27+05:30"
+    },
     {
       "title": "Fire-Boltt Terra AMOLED Smartwatch 390x390 Pixels",
       "price": 934,
@@ -508,19 +521,6 @@
       "category": "Grocery & Food",
       "telegram_msg_id": 4528,
       "posted_at": "2026-12-19T16:50:46+05:30"
-    },
-    {
-      "title": "Renix Study Table",
-      "price": 2218,
-      "mrp": 8249,
-      "discount_pct": 73.0,
-      "saving": 6031,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GPCVBP9R?tag=lootkabhandar-21",
-      "image": "img/4527.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4527,
-      "posted_at": "2026-12-19T16:47:39+05:30"
     },
     {
       "kind": "coupon",
