@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T10:02:24+05:30",
+  "updated_at": "2026-12-20T10:08:37+05:30",
   "deals": [
+    {
+      "title": "Loot For Needy | Whirlpool 235 L Inverter Double Door Refrigerator Flat",
+      "price": 20740,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GHMQSFB8?tag=lootkabhandar-21",
+      "image": "img/4566.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4566,
+      "posted_at": "2026-12-20T10:08:37+05:30"
+    },
     {
       "title": "VANS Slide Sandals",
       "price": 386,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4519,
       "posted_at": "2026-12-19T13:49:37+05:30"
-    },
-    {
-      "title": "Time to elevate your loungewear game!Zivame Light Jaspe Knit Poly Loungewear Set 🔥😍💥 Now just",
-      "price": 899,
-      "mrp": 2995,
-      "discount_pct": 70.0,
-      "saving": 2096,
-      "store": "Ajio",
-      "link": "https://ajiio.in/81jsbGv",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4518,
-      "posted_at": "2026-12-19T13:43:42+05:30"
     },
     {
       "kind": "coupon",
