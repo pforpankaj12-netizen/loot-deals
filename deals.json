@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T22:29:39+05:30",
+  "updated_at": "2026-12-20T22:52:20+05:30",
   "deals": [
+    {
+      "title": "BeastLife Performance Yeast Protein Powder 2.5Kg + Creatine 50g",
+      "price": 2999,
+      "mrp": 7599,
+      "discount_pct": 61.0,
+      "saving": 4600,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HJ8QN2YX?tag=lootkabhandar-21",
+      "image": "img/4624.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4624,
+      "posted_at": "2026-12-20T22:52:20+05:30"
+    },
     {
       "title": "BEST : Whirlpool 308 L Inverter Double Door Refrigerator",
       "price": 31365,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4579,
       "posted_at": "2026-12-20T13:02:42+05:30"
-    },
-    {
-      "title": "Van Heusen Mens Cool It Regular Fit Vest Pack of 2|100% Combed Cotton|Keeps You 3degrees Cooler|N9 Cool It Technology|Doesnt Lose Shape, Moisture Activated Heat Reduction|Super Soft|Scoop Neck",
-      "price": 247,
-      "mrp": 558,
-      "discount_pct": 56.0,
-      "saving": 311,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0894LBW34?tag=lootkabhandar-21",
-      "image": "img/4578.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4578,
-      "posted_at": "2026-12-20T12:56:07+05:30"
     },
     {
       "kind": "coupon",
