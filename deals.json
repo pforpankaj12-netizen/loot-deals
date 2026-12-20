@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T14:56:59+05:30",
+  "updated_at": "2026-12-20T15:02:32+05:30",
   "deals": [
+    {
+      "title": "MILTON Breeze 1000 Stainless Steel Water Bottle 1000 ml",
+      "price": 225,
+      "mrp": 500,
+      "discount_pct": 55.0,
+      "saving": 275,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CBX9HPZC?tag=lootkabhandar-21",
+      "image": "img/4595.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4595,
+      "posted_at": "2026-12-20T15:02:32+05:30"
+    },
     {
       "title": "Huawei FreeBuds SE 4, Wireless Earbuds,Multi-Mode Active Noise Cancelling, 50 Hour Long Battery Life, 4.3g Lightweight Earphones, Bluetooth 5.4, Clear Calling, IP54",
       "price": 3899,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4545,
       "posted_at": "2026-12-19T19:33:17+05:30"
-    },
-    {
-      "title": "Orient Electric Enamour Classic Pro Geyser 15L",
-      "price": 5699,
-      "mrp": 10999,
-      "discount_pct": 48.0,
-      "saving": 5300,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0C81SZTSF?tag=lootkabhandar-21",
-      "image": "img/4544.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4544,
-      "posted_at": "2026-12-19T19:22:04+05:30"
     },
     {
       "kind": "coupon",
