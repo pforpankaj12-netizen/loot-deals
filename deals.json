@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T11:05:03+05:30",
+  "updated_at": "2026-12-20T12:10:36+05:30",
   "deals": [
+    {
+      "title": "Fire-Boltt Terra AMOLED Smartwatch 390x390 Pixels",
+      "price": 934,
+      "mrp": 2999,
+      "discount_pct": 69.0,
+      "saving": 2065,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B09F6SWGFT?tag=lootkabhandar-21",
+      "image": "img/4573.jpg",
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 4573,
+      "posted_at": "2026-12-20T12:10:36+05:30"
+    },
     {
       "title": "Loot : IFB 197L 5 Star Advanced Inverter Refrigerator • Code at Checkout ➡ IFBSAVE1500",
       "price": 12690,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4527,
       "posted_at": "2026-12-19T16:47:39+05:30"
-    },
-    {
-      "title": "Stay ahead with this stunning smartwatch!boAt Wave Sigma 3 Curv Smartwatch Deal 🔥😍💥 Now only",
-      "price": 1499,
-      "mrp": 6499,
-      "discount_pct": 77.0,
-      "saving": 5000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GPDRBRBX?tag=lootkabhandar-21",
-      "image": "img/4526.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4526,
-      "posted_at": "2026-12-19T16:36:34+05:30"
     },
     {
       "kind": "coupon",
