@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T12:56:07+05:30",
+  "updated_at": "2026-12-20T13:02:42+05:30",
   "deals": [
+    {
+      "title": "Lifelong Bunny Manual Push Ride-On Toy Car",
+      "price": 849,
+      "mrp": 1999,
+      "discount_pct": 57.0,
+      "saving": 1150,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FPCJ25SR?tag=lootkabhandar-21",
+      "image": "img/4579.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4579,
+      "posted_at": "2026-12-20T13:02:42+05:30"
+    },
     {
       "title": "Van Heusen Mens Cool It Regular Fit Vest Pack of 2|100% Combed Cotton|Keeps You 3degrees Cooler|N9 Cool It Technology|Doesnt Lose Shape, Moisture Activated Heat Reduction|Super Soft|Scoop Neck",
       "price": 247,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4533,
       "posted_at": "2026-12-19T18:17:41+05:30"
-    },
-    {
-      "title": "DNMX Women Typographic Print Round-Neck T-Shirt💰 ₹124 ₹399 · 69% offTeamspirit Women Ribbed Relaxed Fit Half-Zip Top💰 ₹155 ₹499 · 69% offDNMX Women Floral Print Boxy Fit Crew-Neck T-Shirt💰 ₹124 ₹399 · 69% off🛒 AJIO🔗",
-      "price": 124,
-      "mrp": 399,
-      "discount_pct": 69.0,
-      "saving": 275,
-      "store": "Ajio",
-      "link": "https://ajiio.in/F7FTz62",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 4531,
-      "posted_at": "2026-12-19T18:05:15+05:30"
     },
     {
       "kind": "coupon",
