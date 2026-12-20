@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T14:05:56+05:30",
+  "updated_at": "2026-12-20T14:17:51+05:30",
   "deals": [
+    {
+      "title": "Zebronics Smart Finder Tag (Android Only)",
+      "price": 599,
+      "mrp": 1299,
+      "discount_pct": 54.0,
+      "saving": 700,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HDC8FJ1K?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4587,
+      "posted_at": "2026-12-20T14:17:51+05:30"
+    },
     {
       "title": "Aqueria Jumbo 200ml Face Wash For De-Tan & Brightening Vitamin C | With Lactic Acid & Niacinamide | Deep Cleansing Face Cleanser for Tan Removal, Pigmentation, Dark Spots, Dull & Uneven Skin Tone | Brightens Skin & Gently Exfoliates | Non-Drying Formula for All Skin Types | 3 Month Pack | Men & Women Gentle Cleanser",
       "price": 68,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4538,
       "posted_at": "2026-12-19T18:36:48+05:30"
-    },
-    {
-      "title": "Garbage Bags Medium 90 Count 30 Bags X 3 Rolls",
-      "price": 80,
-      "mrp": 399,
-      "discount_pct": 80.0,
-      "saving": 319,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HQ12JT15?tag=lootkabhandar-21",
-      "image": "img/4537.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4537,
-      "posted_at": "2026-12-19T18:36:17+05:30"
     },
     {
       "kind": "coupon",
