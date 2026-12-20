@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T10:32:11+05:30",
+  "updated_at": "2026-12-20T10:55:14+05:30",
   "deals": [
+    {
+      "title": "EKTA Housie 48 Reusable Cards & Tile Fixable Board Game (Multicolour)",
+      "price": 241,
+      "mrp": 440,
+      "discount_pct": 45.0,
+      "saving": 199,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B00KPZAOCY?tag=lootkabhandar-21",
+      "image": "img/4571.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4571,
+      "posted_at": "2026-12-20T10:55:14+05:30"
+    },
+    {
+      "title": "Lapras 𝟏𝟓-𝐘𝐞𝐚𝐫 𝐋𝐨𝐧𝐠-𝐋𝐢𝐟𝐞 𝐖𝐚𝐫𝐫𝐚𝐧𝐭𝐲, Rechargeable Mini Air Conditioner Fan with Remote USB Type C Personal Air Cooler Double Airflow Mist Spray Desk Fan, Water Tank, Only for Desk",
+      "price": 999,
+      "mrp": 3999,
+      "discount_pct": 75.0,
+      "saving": 3000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GYZ7TWS1?tag=lootkabhandar-21",
+      "image": "img/4570.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4570,
+      "posted_at": "2026-12-20T10:55:11+05:30"
+    },
+    {
+      "title": "Drumstoneᴬˢᴰ 𝟮𝟬𝟮𝟲 𝗣𝗿𝗲𝗺𝗶𝘂𝗺 𝗤𝘂𝗮𝗹𝗶𝘁𝘆 | 𝟓 𝗬𝗲𝗮𝗿 𝗪𝗮𝗿𝗿𝗮𝗻𝘁𝘆 Portable TV Soundbar with Wireless Bluetooth Connectivity, Powerful Bass, Clear Audio Output, Compact Speaker System",
+      "price": 999,
+      "mrp": 2999,
+      "discount_pct": 67.0,
+      "saving": 2000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HPK73GR9?tag=lootkabhandar-21",
+      "image": "img/4569.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4569,
+      "posted_at": "2026-12-20T10:55:09+05:30"
+    },
     {
       "title": "Tide Plus Deep Clean Detergent 10kg",
       "price": 899,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4525,
       "posted_at": "2026-12-19T16:30:24+05:30"
-    },
-    {
-      "title": "Gear Arise 40L Water Resistant School Bag (Pink)",
-      "price": 999,
-      "mrp": 2999,
-      "discount_pct": 67.0,
-      "saving": 2000,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0BZWLM3ML?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4522,
-      "posted_at": "2026-12-19T15:24:36+05:30"
-    },
-    {
-      "title": "SIBY Women Canvas Tote Bag with Rope Handle",
-      "price": 699,
-      "mrp": 2999,
-      "discount_pct": 77.0,
-      "saving": 2300,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CRTWXS2R?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4521,
-      "posted_at": "2026-12-19T14:44:59+05:30"
-    },
-    {
-      "title": "Moxie Beauty Hyaluronic Acid Silicone Free Conditioner 120 ml",
-      "price": 240,
-      "mrp": 445,
-      "discount_pct": 46.0,
-      "saving": 205,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DXLQJCBG?tag=lootkabhandar-21",
-      "image": "img/4520.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4520,
-      "posted_at": "2026-12-19T13:49:57+05:30"
     },
     {
       "kind": "coupon",
