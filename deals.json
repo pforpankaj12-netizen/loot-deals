@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T13:48:44+05:30",
+  "updated_at": "2026-12-20T14:05:56+05:30",
   "deals": [
+    {
+      "title": "Aqueria Jumbo 200ml Face Wash For De-Tan & Brightening Vitamin C | With Lactic Acid & Niacinamide | Deep Cleansing Face Cleanser for Tan Removal, Pigmentation, Dark Spots, Dull & Uneven Skin Tone | Brightens Skin & Gently Exfoliates | Non-Drying Formula for All Skin Types | 3 Month Pack | Men & Women Gentle Cleanser",
+      "price": 68,
+      "mrp": 137,
+      "discount_pct": 50.0,
+      "saving": 68,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H62G2T4X?tag=lootkabhandar-21",
+      "image": "img/4586.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4586,
+      "posted_at": "2026-12-20T14:05:56+05:30"
+    },
     {
       "title": "SHOOGR Essential Shoe & Sneaker Cleaning Kit",
       "price": 379,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4537,
       "posted_at": "2026-12-19T18:36:17+05:30"
-    },
-    {
-      "title": "SHIENZY Women’s Embroidered Kurta Pant Set with Dupatta | Straight Kurta Set for Women | Ethnic Kurta Set for Women, Kurta Set",
-      "price": 499,
-      "mrp": 1299,
-      "discount_pct": 62.0,
-      "saving": 800,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HSJVBLF9?tag=lootkabhandar-21",
-      "image": "img/4536.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4536,
-      "posted_at": "2026-12-19T18:35:59+05:30"
     },
     {
       "kind": "coupon",
