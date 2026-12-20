@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T10:08:37+05:30",
+  "updated_at": "2026-12-20T10:32:11+05:30",
   "deals": [
+    {
+      "title": "Tide Plus Deep Clean Detergent 10kg",
+      "price": 899,
+      "mrp": 1999,
+      "discount_pct": 55.0,
+      "saving": 1100,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B07ZQDFG9R?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4568,
+      "posted_at": "2026-12-20T10:32:11+05:30"
+    },
     {
       "title": "Loot For Needy | Whirlpool 235 L Inverter Double Door Refrigerator Flat",
       "price": 20740,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4520,
       "posted_at": "2026-12-19T13:49:57+05:30"
-    },
-    {
-      "title": "Whirlpool 308 L Convertible Inverter Double Door Refrigerator",
-      "price": 30365,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GHM1BBF3?tag=lootkabhandar-21",
-      "image": "img/4519.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4519,
-      "posted_at": "2026-12-19T13:49:37+05:30"
     },
     {
       "kind": "coupon",
