@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T18:04:23+05:30",
+  "updated_at": "2026-12-20T18:22:52+05:30",
   "deals": [
+    {
+      "title": "AI+ Pulse 2 – ₹9,299",
+      "price": 9299,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Flipkart",
+      "link": "https://fktr.in/Efz0vMu",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4605,
+      "posted_at": "2026-12-20T18:22:52+05:30"
+    },
+    {
+      "title": "Lowest: AI+ Nova 2 Pro – ₹14,999",
+      "price": 14999,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Flipkart",
+      "link": "https://fktr.in/ixugsgz",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4604,
+      "posted_at": "2026-12-20T18:22:20+05:30"
+    },
     {
       "title": "Pigeon Imperi Cast Iron Fry Pan/Skillet, Free Silicone Grip, Pre-Seasoned,100% Healthy & Toxin-Free, Naturally Nonstick Frying Pan, Makes Food Tastier, Strong & Durable, Gas & Induction, Frypan 22cm",
       "price": 642,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4559,
       "posted_at": "2026-12-20T08:21:09+05:30"
-    },
-    {
-      "title": "CELLO Aluminium Nonstick 12 Cavity Appam Patra",
-      "price": 318,
-      "mrp": 1200,
-      "discount_pct": 65.0,
-      "saving": 882,
-      "store": "Amazon",
-      "link": "https://amazon.in/s?hidden-keywords=B07F5QVYN8+%7C+B01BYBU24W+%7C+B07YQ5SN4H+%7C+B0DB2BH12K+%7C+B07JQ1FFYB+%7C+B00N3KJTOW+%7C+B0C24HSYDW+%7C+B0DQPRCH4J+%7C+B0BPCQBCNP+%7C+B07SFZP6QB+%7C+B0C24H5DKJ+%7C+B07YCK2NW9+%7C+B0B391DNSY+%7C+B092R6DSLN+%7C+B0DQPT1FKZ+%7C+B083FV83LW+%7C+B0FGXYTVJ8+%7C+B07G3MC5ZY+%7C+B0BQWBXMD9+%7C+B092R2BD2D+%7C+B0D949C2RM+%7C+B0F2TB2D6D+%7C+B0DF2628YT+%7C+B09W281YYN+%7C+B01NBRLB69+%7C+B07N8V64JQ+%7C+B083GFY4K2+%7C+B0BQWBXMDF+%7C+B0DQPVK2F1+%7C+B0DZCZ1QVP+%7C+B0FQNM7VHZ+%7C+B00N3KJSHK+%7C+B0DQPVJSJ5+%7C+B07SLNFPD7+%7C+B0F2TCWG8J+%7C+B07YZBV7XG+%7C+B0B31845GD+%7C+B0H3P8W2LZ+%7C+B0DQPTWB6D+%7C+B0DZCYKNPV+%7C+B0BQWGFHJH+%7C+B0DZCVRTM7+%7C+B0FGXR3BWZ+%7C+B0BS96WZZL+%7C+B08W9PM5N9+%7C+B07YZC6676+%7C+B0BC3Q8RGZ+%7C+B097PFSXSQ+%7C+B08W8QHG1D+%7C+B097PG9JPD+%7C+B0DQPV1G6B+%7C+B0BS94ZP5X+%7C+B097PD45DZ+%7C+B07Q2VQ1Z4+%7C+B0DF2C6W5R+%7C+B0835F6RHL+%7C+B07JPC93DR+%7C+B07F3DCST3+%7C+B0HCNWVKCD+%7C+B0H6QQ65QM+%7C+B0H6QGKYHR+%7C+B0H7XFM2DQ+%7C+B0H7XCFS6P+%7C+B0H6QFTFFL+%7C+B0H7X9R5L9+%7C+B0H7X59RT2+%7C+B0H6QNRBK6+%7C+B0H6QNLB28+%7C+B0H4H6VSSN+%7C+B0H4GY7JV9+%7C+B0H5R6NDDM+%7C+B0H5QX1NSW+%7C+B0H4H9V57Q+%7C+B0H4GYXZWY+%7C+B0H4GYVRJ8+%7C+B0H4GY9PB6+%7C+B0FSSMHJCZ+%7C+B0GHYSHN8T+%7C+B0HDCML729+%7C+B0GGGD2R29+%7C+B0GGGZLQJR+%7C+B0HB58QD82+%7C+B0GGBHY7RR+%7C+B0HGQN3QZ2+%7C+B0HKNLZZL1+%7C+B0HGRMPR2W+%7C+B0HLDDXDR2+%7C+B0H26KPHVD+%7C+B0HB53BQS9+%7C+B07PXH9VS2+%7C+B01LY9W8AF+%7C+B01KXQ8C3M+%7C+B01LZWE64A+%7C+B01KXQ8E8U+%7C+B078G7S7X3+%7C+B0CYH6KTMJ+%7C+B078H7ZGHS+%7C+B0FG34VR4L+%7C+B07THY63Y8+%7C+B0F6N34L2H+%7C+B0H3PJTY5G+%7C+B0BM3ZWR6H+%7C+B07H6MGWJG+%7C+B097PD8HSY+%7C+B08LZFBHMB+%7C+B0CNXGLDN8+%7C+B0GMWMF962+%7C+B0BTVTG2WH+%7C+B0DBJ19XZG+%7C+B0DXPS2LP2+%7C+B07Q1GZ3PX+%7C+B0GL2Z9Z6V+%7C+B07TGJYD5Z+%7C+B073V4XQKX+%7C+B0CWRZXX6L+%7C+B0F6KH3T7P+%7C+B09795N25D+%7C+B077Z6LG57+%7C+B0FQNPLC1X+%7C+B0DXP56PMZ+%7C+B0H4LH4KS1+%7C+B07PYJK5PH+%7C+B0FQNHTVTT+%7C+B0H4W5STYL+%7C+B0H4VW8T7B&ascsubtag=20261220cl42m25noeij&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4557,
-      "posted_at": "2026-12-20T08:00:55+05:30"
-    },
-    {
-      "title": "Unmissable deal for your home!HomeTown Acacia Wood Chest of Drawers💥 Now only",
-      "price": 31920,
-      "mrp": 145000,
-      "discount_pct": 78.0,
-      "saving": 113080,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CR6CHN1W?tag=lootkabhandar-21",
-      "image": "img/4553.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4553,
-      "posted_at": "2026-12-19T23:38:44+05:30"
     },
     {
       "kind": "coupon",
