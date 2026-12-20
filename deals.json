@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T08:00:55+05:30",
+  "updated_at": "2026-12-20T08:21:09+05:30",
   "deals": [
+    {
+      "title": "Cetaphil Moisturising Lotion 59ml",
+      "price": 161,
+      "mrp": 399,
+      "discount_pct": 60.0,
+      "saving": 238,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GHXYQ318?tag=lootkabhandar-21",
+      "image": "img/4559.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4559,
+      "posted_at": "2026-12-20T08:21:09+05:30"
+    },
     {
       "title": "CELLO Aluminium Nonstick 12 Cavity Appam Patra",
       "price": 318,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4513,
       "posted_at": "2026-12-19T11:49:07+05:30"
-    },
-    {
-      "title": "Tommy Hilfiger Men's V-Neck Sweater",
-      "price": 499,
-      "mrp": 999,
-      "discount_pct": 50.0,
-      "saving": 500,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0BQ6J478T?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4512,
-      "posted_at": "2026-12-19T11:31:38+05:30"
     },
     {
       "kind": "coupon",
