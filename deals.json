@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T15:02:32+05:30",
+  "updated_at": "2026-12-20T15:51:36+05:30",
   "deals": [
+    {
+      "title": "Best deal Buy Fast : Halonix 10W LED Bulb (Pack Of 10) .Effective Price 43/Pc (Pack Of 10)",
+      "price": 429,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CZLLLPK1?tag=lootkabhandar-21",
+      "image": "img/4596.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4596,
+      "posted_at": "2026-12-20T15:51:36+05:30"
+    },
     {
       "title": "MILTON Breeze 1000 Stainless Steel Water Bottle 1000 ml",
       "price": 225,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4546,
       "posted_at": "2026-12-19T19:39:12+05:30"
-    },
-    {
-      "title": "Classic Mosquito Net for King Size Bed | 30 GSM Polyester",
-      "price": 999,
-      "mrp": 1999,
-      "discount_pct": 50.0,
-      "saving": 1000,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B00JD8EA1U?tag=lootkabhandar-21",
-      "image": "img/4545.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4545,
-      "posted_at": "2026-12-19T19:33:17+05:30"
     },
     {
       "kind": "coupon",
