@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T12:40:27+05:30",
+  "updated_at": "2026-12-20T12:56:07+05:30",
   "deals": [
+    {
+      "title": "Van Heusen Mens Cool It Regular Fit Vest Pack of 2|100% Combed Cotton|Keeps You 3degrees Cooler|N9 Cool It Technology|Doesnt Lose Shape, Moisture Activated Heat Reduction|Super Soft|Scoop Neck",
+      "price": 247,
+      "mrp": 558,
+      "discount_pct": 56.0,
+      "saving": 311,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0894LBW34?tag=lootkabhandar-21",
+      "image": "img/4578.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4578,
+      "posted_at": "2026-12-20T12:56:07+05:30"
+    },
+    {
+      "title": "MEEDEN Ceramic Watercolor Palette: 33-Well Large Paint Palette with Lid",
+      "price": 1749,
+      "mrp": 20598,
+      "discount_pct": 92.0,
+      "saving": 18849,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0BBV67SRJ?tag=lootkabhandar-21",
+      "image": "img/4577.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4577,
+      "posted_at": "2026-12-20T12:56:05+05:30"
+    },
+    {
+      "title": "Amazon Basics NBR Yoga & Exercise Mat with Carrying Strap | 15 mm Extra Thick Cushioned Support | Non-Slip Textured Surface | Durable & Comfortable Foam Rubber Material | Floor Protection | Ideal for Yoga, Pilates & Home Workouts | 183 x 61 cm | Blue",
+      "price": 729,
+      "mrp": 2160,
+      "discount_pct": 66.0,
+      "saving": 1431,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0G6DKT3XN?tag=lootkabhandar-21",
+      "image": "img/4576.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4576,
+      "posted_at": "2026-12-20T12:55:58+05:30"
+    },
     {
       "title": "Santa Costume Set for Kids",
       "price": 1099,
@@ -482,45 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4531,
       "posted_at": "2026-12-19T18:05:15+05:30"
-    },
-    {
-      "title": "IFB 187L 5 Star Advanced Inverter Refrigerator • • Code at Checkout ➡ IFBSAVE1500",
-      "price": 13190,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GW2JYSDR?tag=lootkabhandar-21",
-      "image": "img/4530.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4530,
-      "posted_at": "2026-12-19T17:09:47+05:30"
-    },
-    {
-      "title": "Ratna's Magnetic Snakes and Ladders with Ludo Board Game for Kids and Family Fun",
-      "price": 203,
-      "mrp": 490,
-      "discount_pct": 59.0,
-      "saving": 287,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B07VZ75X3V?tag=lootkabhandar-21",
-      "image": "img/4529.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4529,
-      "posted_at": "2026-12-19T16:50:48+05:30"
-    },
-    {
-      "title": "GO DESi Dates Dry Fruit Barfi - 200 grams | 93% Dry Fruits | No Added Sugar | Sweets | Burfi",
-      "price": 113,
-      "mrp": 250,
-      "discount_pct": 55.0,
-      "saving": 137,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CS3QLZRD?tag=lootkabhandar-21",
-      "image": "img/4528.jpg",
-      "category": "Grocery & Food",
-      "telegram_msg_id": 4528,
-      "posted_at": "2026-12-19T16:50:46+05:30"
     },
     {
       "kind": "coupon",
