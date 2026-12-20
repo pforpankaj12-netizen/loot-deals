@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T19:22:20+05:30",
+  "updated_at": "2026-12-20T19:33:59+05:30",
   "deals": [
+    {
+      "title": "Unbeatable price alert!BIBA Kurtas Deal 🔥😍💥 Now just",
+      "price": 1650,
+      "mrp": 4999,
+      "discount_pct": 67.0,
+      "saving": 3349,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DJJRPF25?tag=lootkabhandar-21",
+      "image": "img/4613.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4613,
+      "posted_at": "2026-12-20T19:33:59+05:30"
+    },
     {
       "title": "Ceptics Portable Power Station 300W, Generator for home electricity, 10 Year Life, Fast Charging, 256Wh LiFePO4 Battery, Power 6 Appliances at once, 230V-50Hz Voltage, for Home Backup & Outdoor Use",
       "price": 19898,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4569,
       "posted_at": "2026-12-20T10:55:09+05:30"
-    },
-    {
-      "title": "Tide Plus Deep Clean Detergent 10kg",
-      "price": 899,
-      "mrp": 1999,
-      "discount_pct": 55.0,
-      "saving": 1100,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B07ZQDFG9R?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4568,
-      "posted_at": "2026-12-20T10:32:11+05:30"
     },
     {
       "kind": "coupon",
