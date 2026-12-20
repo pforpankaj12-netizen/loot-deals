@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T22:07:16+05:30",
+  "updated_at": "2026-12-20T22:29:39+05:30",
   "deals": [
+    {
+      "title": "BEST : Whirlpool 308 L Inverter Double Door Refrigerator",
+      "price": 31365,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GHMSLMML?tag=lootkabhandar-21",
+      "image": "img/4623.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4623,
+      "posted_at": "2026-12-20T22:29:39+05:30"
+    },
     {
       "title": "Beardo Ultraglow Face Wash 100g",
       "price": 101,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4578,
       "posted_at": "2026-12-20T12:56:07+05:30"
-    },
-    {
-      "title": "MEEDEN Ceramic Watercolor Palette: 33-Well Large Paint Palette with Lid",
-      "price": 1749,
-      "mrp": 20598,
-      "discount_pct": 92.0,
-      "saving": 18849,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BBV67SRJ?tag=lootkabhandar-21",
-      "image": "img/4577.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4577,
-      "posted_at": "2026-12-20T12:56:05+05:30"
     },
     {
       "kind": "coupon",
