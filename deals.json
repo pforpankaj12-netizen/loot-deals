@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T21:59:09+05:30",
+  "updated_at": "2026-12-20T22:07:16+05:30",
   "deals": [
+    {
+      "title": "Beardo Ultraglow Face Wash 100g",
+      "price": 101,
+      "mrp": 299,
+      "discount_pct": 66.0,
+      "saving": 198,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B082WT7CP6?tag=lootkabhandar-21",
+      "image": "img/4622.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4622,
+      "posted_at": "2026-12-20T22:07:16+05:30"
+    },
     {
       "title": "Beardo De-tan Har Roz Kit For Men (Set of 3) | Detan Face Wash & Detan Scrub & Detan Body Wash with Powerful Coffee Extract for Tan Removal | Hydrates & Exfoliates Men's Skin for Oil Control",
       "price": 282,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4577,
       "posted_at": "2026-12-20T12:56:05+05:30"
-    },
-    {
-      "title": "Amazon Basics NBR Yoga & Exercise Mat with Carrying Strap | 15 mm Extra Thick Cushioned Support | Non-Slip Textured Surface | Durable & Comfortable Foam Rubber Material | Floor Protection | Ideal for Yoga, Pilates & Home Workouts | 183 x 61 cm | Blue",
-      "price": 729,
-      "mrp": 2160,
-      "discount_pct": 66.0,
-      "saving": 1431,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0G6DKT3XN?tag=lootkabhandar-21",
-      "image": "img/4576.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4576,
-      "posted_at": "2026-12-20T12:55:58+05:30"
     },
     {
       "kind": "coupon",
