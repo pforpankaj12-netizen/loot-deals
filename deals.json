@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T21:55:53+05:30",
+  "updated_at": "2026-12-20T21:59:09+05:30",
   "deals": [
+    {
+      "title": "Beardo De-tan Har Roz Kit For Men (Set of 3) | Detan Face Wash & Detan Scrub & Detan Body Wash with Powerful Coffee Extract for Tan Removal | Hydrates & Exfoliates Men's Skin for Oil Control",
+      "price": 282,
+      "mrp": 973,
+      "discount_pct": 71.0,
+      "saving": 691,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FBJCZR6L?tag=lootkabhandar-21",
+      "image": "img/4621.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4621,
+      "posted_at": "2026-12-20T21:59:09+05:30"
+    },
     {
       "title": "Adjustable Foldable Metal Laptop Stand",
       "price": 240,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4576,
       "posted_at": "2026-12-20T12:55:58+05:30"
-    },
-    {
-      "title": "Santa Costume Set for Kids",
-      "price": 1099,
-      "mrp": 6000,
-      "discount_pct": 82.0,
-      "saving": 4901,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B09N1QN565?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4575,
-      "posted_at": "2026-12-20T12:40:27+05:30"
     },
     {
       "kind": "coupon",
