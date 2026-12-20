@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T19:10:53+05:30",
+  "updated_at": "2026-12-20T19:22:20+05:30",
   "deals": [
+    {
+      "title": "Ceptics Portable Power Station 300W, Generator for home electricity, 10 Year Life, Fast Charging, 256Wh LiFePO4 Battery, Power 6 Appliances at once, 230V-50Hz Voltage, for Home Backup & Outdoor Use",
+      "price": 19898,
+      "mrp": 44999,
+      "discount_pct": 56.0,
+      "saving": 25101,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GD7HC1PM?tag=lootkabhandar-21",
+      "image": "img/4612.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4612,
+      "posted_at": "2026-12-20T19:22:20+05:30"
+    },
     {
       "title": "IFB 206L 5 Star Advanced Inverter Refrigerator • • Code at Checkout ➡ IFBSAVE1500",
       "price": 15990,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4568,
       "posted_at": "2026-12-20T10:32:11+05:30"
-    },
-    {
-      "title": "Loot For Needy | Whirlpool 235 L Inverter Double Door Refrigerator Flat",
-      "price": 20740,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GHMQSFB8?tag=lootkabhandar-21",
-      "image": "img/4566.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4566,
-      "posted_at": "2026-12-20T10:08:37+05:30"
     },
     {
       "kind": "coupon",
