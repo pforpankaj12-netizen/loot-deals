@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T15:57:26+05:30",
+  "updated_at": "2026-12-20T16:03:16+05:30",
   "deals": [
+    {
+      "title": "Saffola Millet Muesli 650g with Crunchy Pops",
+      "price": 225,
+      "mrp": 470,
+      "discount_pct": 52.0,
+      "saving": 245,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H1JMCXHF?tag=lootkabhandar-21",
+      "image": "img/4598.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4598,
+      "posted_at": "2026-12-20T16:03:16+05:30"
+    },
     {
       "title": "Wembley Magnetic Tiles 16-Piece STEM Kit",
       "price": 499,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4548,
       "posted_at": "2026-12-19T20:52:13+05:30"
-    },
-    {
-      "title": "Grab this Skybags Check-in Trolley Bag before it’s gone!Skybags Unisex Streax Check-in Trolley Bag Deal 🔥😍💥 Now only",
-      "price": 3040,
-      "mrp": 9000,
-      "discount_pct": 66.0,
-      "saving": 5960,
-      "store": "Ajio",
-      "link": "https://ajiio.in/Nrs1ujg",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4547,
-      "posted_at": "2026-12-19T19:39:56+05:30"
     },
     {
       "kind": "coupon",
