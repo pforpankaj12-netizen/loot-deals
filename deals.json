@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T09:33:41+05:30",
+  "updated_at": "2026-12-20T10:02:24+05:30",
   "deals": [
+    {
+      "title": "VANS Slide Sandals",
+      "price": 386,
+      "mrp": 1930,
+      "discount_pct": 80.0,
+      "saving": 1544,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GV4FF8J9?tag=lootkabhandar-21",
+      "image": "img/4565.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4565,
+      "posted_at": "2026-12-20T10:02:24+05:30"
+    },
     {
       "title": "Apple 2026 MacBook Neo 13″ Laptop with A18 Pro chip: Built for AI and Apple Intelligence, Liquid Retina Display, 8GB Unified Memory, 256GB SSD Storage, 1080p FaceTime HD Camera; Indigo",
       "price": 64990,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4518,
       "posted_at": "2026-12-19T13:43:42+05:30"
-    },
-    {
-      "title": "Fashion alert - don't miss out!Panchiraj Women Shirt Maroon, White Midi Dress💥 Now just",
-      "price": 433,
-      "mrp": 1499,
-      "discount_pct": 71.0,
-      "saving": 1066,
-      "store": "Flipkart",
-      "link": "https://fktr.in/Qpyoc7V",
-      "image": "img/4517.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4517,
-      "posted_at": "2026-12-19T13:43:40+05:30"
     },
     {
       "kind": "coupon",
