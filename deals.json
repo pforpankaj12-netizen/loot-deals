@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T10:55:14+05:30",
+  "updated_at": "2026-12-20T11:05:03+05:30",
   "deals": [
+    {
+      "title": "Loot : IFB 197L 5 Star Advanced Inverter Refrigerator • Code at Checkout ➡ IFBSAVE1500",
+      "price": 12690,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GW2YHFCX?tag=lootkabhandar-21",
+      "image": "img/4572.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4572,
+      "posted_at": "2026-12-20T11:05:03+05:30"
+    },
     {
       "title": "EKTA Housie 48 Reusable Cards & Tile Fixable Board Game (Multicolour)",
       "price": 241,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4526,
       "posted_at": "2026-12-19T16:36:34+05:30"
-    },
-    {
-      "title": "MILTON Vitro PET Canister Set of 24",
-      "price": 449,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B07N6J9WV3?tag=lootkabhandar-21",
-      "image": "img/4525.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4525,
-      "posted_at": "2026-12-19T16:30:24+05:30"
     },
     {
       "kind": "coupon",
