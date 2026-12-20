@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T08:21:09+05:30",
+  "updated_at": "2026-12-20T08:53:53+05:30",
   "deals": [
+    {
+      "title": "Ugaoo Aqua Grip Quick Connector 0.5 Inch | Snap-On Garden Hose Connector | Auto Water Stop | Easy-Grip Twist Lock | Strong ABS with Rubber Grip",
+      "price": 129,
+      "mrp": 199,
+      "discount_pct": 35.0,
+      "saving": 70,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HP28L5YZ?tag=lootkabhandar-21",
+      "image": "img/4560.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4560,
+      "posted_at": "2026-12-20T08:53:53+05:30"
+    },
     {
       "title": "Cetaphil Moisturising Lotion 59ml",
       "price": 161,
@@ -508,19 +521,6 @@
       "category": "Jewellery",
       "telegram_msg_id": 4514,
       "posted_at": "2026-12-19T11:49:10+05:30"
-    },
-    {
-      "title": "MILTON Thermosteel Elfin 500 Bottle, (Steel Plain, Silver)",
-      "price": 423,
-      "mrp": 775,
-      "discount_pct": 45.0,
-      "saving": 352,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B00W9EKWC6?tag=lootkabhandar-21",
-      "image": "img/4513.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4513,
-      "posted_at": "2026-12-19T11:49:07+05:30"
     },
     {
       "kind": "coupon",
