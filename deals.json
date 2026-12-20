@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T19:58:27+05:30",
+  "updated_at": "2026-12-20T20:36:57+05:30",
   "deals": [
+    {
+      "title": "Freecultr Unisex Premium Beanie Cap",
+      "price": 219,
+      "mrp": 450,
+      "discount_pct": 51.0,
+      "saving": 231,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CQ2H8WRW?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4617,
+      "posted_at": "2026-12-20T20:36:57+05:30"
+    },
     {
       "title": "Golden Sand Rugged Frosted Back Cover Case for Nothing Phone 3 5G – Semi Transparent,Shockproof, Slim Profile, Matte Grip (Ivory Grey, TPU+PC)",
       "price": 499,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4571,
       "posted_at": "2026-12-20T10:55:14+05:30"
-    },
-    {
-      "title": "Lapras 𝟏𝟓-𝐘𝐞𝐚𝐫 𝐋𝐨𝐧𝐠-𝐋𝐢𝐟𝐞 𝐖𝐚𝐫𝐫𝐚𝐧𝐭𝐲, Rechargeable Mini Air Conditioner Fan with Remote USB Type C Personal Air Cooler Double Airflow Mist Spray Desk Fan, Water Tank, Only for Desk",
-      "price": 999,
-      "mrp": 3999,
-      "discount_pct": 75.0,
-      "saving": 3000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GYZ7TWS1?tag=lootkabhandar-21",
-      "image": "img/4570.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4570,
-      "posted_at": "2026-12-20T10:55:11+05:30"
     },
     {
       "kind": "coupon",
