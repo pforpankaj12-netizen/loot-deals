@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T15:51:36+05:30",
+  "updated_at": "2026-12-20T15:57:26+05:30",
   "deals": [
+    {
+      "title": "Wembley Magnetic Tiles 16-Piece STEM Kit",
+      "price": 499,
+      "mrp": 1399,
+      "discount_pct": 64.0,
+      "saving": 900,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0C1K89MR2?tag=lootkabhandar-21",
+      "image": "img/4597.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4597,
+      "posted_at": "2026-12-20T15:57:26+05:30"
+    },
     {
       "title": "Best deal Buy Fast : Halonix 10W LED Bulb (Pack Of 10) .Effective Price 43/Pc (Pack Of 10)",
       "price": 429,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4547,
       "posted_at": "2026-12-19T19:39:56+05:30"
-    },
-    {
-      "title": "GUESS Norom 18 In 8-Wheeler Small Trolley Bag",
-      "price": 10750,
-      "mrp": 21500,
-      "discount_pct": 50.0,
-      "saving": 10750,
-      "store": "Ajio",
-      "link": "https://ajiio.in/nvVxo5a",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4546,
-      "posted_at": "2026-12-19T19:39:12+05:30"
     },
     {
       "kind": "coupon",
