@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T19:04:07+05:30",
+  "updated_at": "2026-12-20T19:10:53+05:30",
   "deals": [
+    {
+      "title": "IFB 206L 5 Star Advanced Inverter Refrigerator • • Code at Checkout ➡ IFBSAVE1500",
+      "price": 15990,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GW345QCM?tag=lootkabhandar-21",
+      "image": "img/4611.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4611,
+      "posted_at": "2026-12-20T19:10:53+05:30"
+    },
     {
       "title": "DRY-SLEEP Overnight Adult Diaper Pants, S",
       "price": 320,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4566,
       "posted_at": "2026-12-20T10:08:37+05:30"
-    },
-    {
-      "title": "VANS Slide Sandals",
-      "price": 386,
-      "mrp": 1930,
-      "discount_pct": 80.0,
-      "saving": 1544,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GV4FF8J9?tag=lootkabhandar-21",
-      "image": "img/4565.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4565,
-      "posted_at": "2026-12-20T10:02:24+05:30"
     },
     {
       "kind": "coupon",
