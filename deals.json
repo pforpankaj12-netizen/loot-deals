@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T17:19:57+05:30",
+  "updated_at": "2026-12-20T17:36:45+05:30",
   "deals": [
+    {
+      "title": "Zest 4 Toyz Santa Claus Dress for Kids - Red",
+      "price": 329,
+      "mrp": 1099,
+      "discount_pct": 84.0,
+      "saving": 770,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B09N1Q77MP?tag=lootkabhandar-21",
+      "image": "img/4602.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4602,
+      "posted_at": "2026-12-20T17:36:45+05:30"
+    },
     {
       "title": "SARKAR Parfume Gift Set for Men & Women Luxury Scent with Long Lasting Fragrance, 20 x 4 ml",
       "price": 999,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4552,
       "posted_at": "2026-12-19T22:41:49+05:30"
-    },
-    {
-      "title": "Ramam 6 in 1 Mix Roasted Seeds 250g + Trail Mix 500g",
-      "price": 399,
-      "mrp": 1048,
-      "discount_pct": 62.0,
-      "saving": 649,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FHBVH794?tag=lootkabhandar-21",
-      "image": "img/4551.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4551,
-      "posted_at": "2026-12-19T22:17:53+05:30"
     },
     {
       "kind": "coupon",
