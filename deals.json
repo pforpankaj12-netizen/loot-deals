@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T17:36:45+05:30",
+  "updated_at": "2026-12-20T18:04:23+05:30",
   "deals": [
+    {
+      "title": "Pigeon Imperi Cast Iron Fry Pan/Skillet, Free Silicone Grip, Pre-Seasoned,100% Healthy & Toxin-Free, Naturally Nonstick Frying Pan, Makes Food Tastier, Strong & Durable, Gas & Induction, Frypan 22cm",
+      "price": 642,
+      "mrp": 3795,
+      "discount_pct": 83.0,
+      "saving": 3153,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CZTPS5G2?tag=lootkabhandar-21",
+      "image": "img/4603.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 4603,
+      "posted_at": "2026-12-20T18:04:23+05:30"
+    },
     {
       "title": "Zest 4 Toyz Santa Claus Dress for Kids - Red",
       "price": 329,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4553,
       "posted_at": "2026-12-19T23:38:44+05:30"
-    },
-    {
-      "title": "Don't miss out on this epic sound experience!Noise Buds N1 Truly Wireless Earbuds Deal 🔥😍💥 Now only",
-      "price": 999,
-      "mrp": null,
-      "discount_pct": 71.0,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CQJZD55X?tag=lootkabhandar-21",
-      "image": "img/4552.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4552,
-      "posted_at": "2026-12-19T22:41:49+05:30"
     },
     {
       "kind": "coupon",
