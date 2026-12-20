@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T18:22:52+05:30",
+  "updated_at": "2026-12-20T18:28:42+05:30",
   "deals": [
+    {
+      "title": "LUXE HAVEN Soft Velvet Electric Rechargeable Hot Water Bag",
+      "price": 199,
+      "mrp": 599,
+      "discount_pct": 67.0,
+      "saving": 400,
+      "store": "Amazon",
+      "link": "https://amazon.in/clp/B0HQN6YPX3?lv=shuf&social_share=cm_sw_r_cso_cp_apan_dp_RCB2BWMSG2KBXPFE8VV3&channelId=704&ref_=cm_sw_r_cso_cp_apan_dp_RCB2BWMSG2KBXPFE8VV3&tag=lootkabhandar-21",
+      "image": "img/4606.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4606,
+      "posted_at": "2026-12-20T18:28:42+05:30"
+    },
     {
       "title": "AI+ Pulse 2 – ₹9,299",
       "price": 9299,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4560,
       "posted_at": "2026-12-20T08:53:53+05:30"
-    },
-    {
-      "title": "Cetaphil Moisturising Lotion 59ml",
-      "price": 161,
-      "mrp": 399,
-      "discount_pct": 60.0,
-      "saving": 238,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GHXYQ318?tag=lootkabhandar-21",
-      "image": "img/4559.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4559,
-      "posted_at": "2026-12-20T08:21:09+05:30"
     },
     {
       "kind": "coupon",
