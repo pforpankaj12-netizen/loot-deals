@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T20:36:57+05:30",
+  "updated_at": "2026-12-20T20:43:08+05:30",
   "deals": [
+    {
+      "title": "Van Heusen Mens Cool It Regular Fit Vest Pack of 2",
+      "price": 247,
+      "mrp": 558,
+      "discount_pct": 56.0,
+      "saving": 311,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0894LQBPL?tag=lootkabhandar-21",
+      "image": "img/4618.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4618,
+      "posted_at": "2026-12-20T20:43:08+05:30"
+    },
     {
       "title": "Freecultr Unisex Premium Beanie Cap",
       "price": 219,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4572,
       "posted_at": "2026-12-20T11:05:03+05:30"
-    },
-    {
-      "title": "EKTA Housie 48 Reusable Cards & Tile Fixable Board Game (Multicolour)",
-      "price": 241,
-      "mrp": 440,
-      "discount_pct": 45.0,
-      "saving": 199,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B00KPZAOCY?tag=lootkabhandar-21",
-      "image": "img/4571.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4571,
-      "posted_at": "2026-12-20T10:55:14+05:30"
     },
     {
       "kind": "coupon",
