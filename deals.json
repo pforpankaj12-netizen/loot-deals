@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T08:54:22+05:30",
+  "updated_at": "2026-12-20T09:33:41+05:30",
   "deals": [
+    {
+      "title": "Apple 2026 MacBook Neo 13″ Laptop with A18 Pro chip: Built for AI and Apple Intelligence, Liquid Retina Display, 8GB Unified Memory, 256GB SSD Storage, 1080p FaceTime HD Camera; Indigo",
+      "price": 64990,
+      "mrp": 71990,
+      "discount_pct": 9.7,
+      "saving": 7000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GR64G4H6?tag=lootkabhandar-21",
+      "image": "img/4563.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4563,
+      "posted_at": "2026-12-20T09:33:41+05:30"
+    },
+    {
+      "title": "Bosch 7 kg 5 Star Front Load Fully-Automatic Washing Machine",
+      "price": 28990,
+      "mrp": 49990,
+      "discount_pct": 42.0,
+      "saving": 21000,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CFFPLZXJ?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4562,
+      "posted_at": "2026-12-20T09:33:30+05:30"
+    },
     {
       "title": "Don't miss out on this fashion steal!PUMA Sneakers Deal 🔥😍💥 Now only",
       "price": 2099,
@@ -495,32 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4517,
       "posted_at": "2026-12-19T13:43:40+05:30"
-    },
-    {
-      "title": "Redmi Watch Strap Mint Green",
-      "price": 93,
-      "mrp": 299,
-      "discount_pct": 69.0,
-      "saving": 206,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DG5XH3RW?tag=lootkabhandar-21",
-      "image": "img/4516.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 4516,
-      "posted_at": "2026-12-19T12:07:45+05:30"
-    },
-    {
-      "title": "Drumstone (𝐒𝐩𝐞𝐜𝐢𝐚𝐥 𝟏𝟓 𝐘𝐞𝐚𝐫𝐬 𝐖𝐚𝐫𝐫𝐚𝐧𝐭𝐲) USB Powered Personal Air Cooler with Misting, 3 Speeds & Timers, 360° Airflow, Silver Ion Filter, LED Light, Compact Fan for Desk, Room,",
-      "price": 999,
-      "mrp": 2999,
-      "discount_pct": 67.0,
-      "saving": 2000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0G4H6VF1Q?tag=lootkabhandar-21",
-      "image": "img/4515.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4515,
-      "posted_at": "2026-12-19T11:49:12+05:30"
     },
     {
       "kind": "coupon",
