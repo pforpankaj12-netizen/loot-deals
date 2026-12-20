@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T18:28:42+05:30",
+  "updated_at": "2026-12-20T18:35:17+05:30",
   "deals": [
+    {
+      "title": "T2F Girls Sweatshirt",
+      "price": 249,
+      "mrp": 1200,
+      "discount_pct": 79.0,
+      "saving": 951,
+      "store": "Amazon",
+      "link": "https://amazon.in/s?i=fashion&srs=220688496031&bbn=220688496031&rh=n%3A220688496031&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4608,
+      "posted_at": "2026-12-20T18:35:17+05:30"
+    },
+    {
+      "title": "Robustt Portable Charcoal BBQ Grill Set",
+      "price": 849,
+      "mrp": 1999,
+      "discount_pct": 58.0,
+      "saving": 1150,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HPTSBLCC?tag=lootkabhandar-21",
+      "image": "img/4607.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4607,
+      "posted_at": "2026-12-20T18:34:47+05:30"
+    },
     {
       "title": "LUXE HAVEN Soft Velvet Electric Rechargeable Hot Water Bag",
       "price": 199,
@@ -495,32 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4562,
       "posted_at": "2026-12-20T09:33:30+05:30"
-    },
-    {
-      "title": "Don't miss out on this fashion steal!PUMA Sneakers Deal 🔥😍💥 Now only",
-      "price": 2099,
-      "mrp": 5999,
-      "discount_pct": 65.0,
-      "saving": 3900,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CWR3J2DG?tag=lootkabhandar-21",
-      "image": "img/4561.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4561,
-      "posted_at": "2026-12-20T08:54:22+05:30"
-    },
-    {
-      "title": "Ugaoo Aqua Grip Quick Connector 0.5 Inch | Snap-On Garden Hose Connector | Auto Water Stop | Easy-Grip Twist Lock | Strong ABS with Rubber Grip",
-      "price": 129,
-      "mrp": 199,
-      "discount_pct": 35.0,
-      "saving": 70,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HP28L5YZ?tag=lootkabhandar-21",
-      "image": "img/4560.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4560,
-      "posted_at": "2026-12-20T08:53:53+05:30"
     },
     {
       "kind": "coupon",
