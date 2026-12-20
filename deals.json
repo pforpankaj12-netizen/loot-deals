@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T18:57:47+05:30",
+  "updated_at": "2026-12-20T19:04:07+05:30",
   "deals": [
+    {
+      "title": "DRY-SLEEP Overnight Adult Diaper Pants, S",
+      "price": 320,
+      "mrp": 1000,
+      "discount_pct": 68.0,
+      "saving": 680,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H4VQPG8Z?tag=lootkabhandar-21",
+      "image": "img/4610.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4610,
+      "posted_at": "2026-12-20T19:04:07+05:30"
+    },
     {
       "title": "Drumstone (First TIME in India with 15 Years Warranty) Grater & Slicer (7 in 1 Vegetable Cutter(4 Cutting Blade,2 in 1 Peeler,1 Chopper))",
       "price": 999,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4565,
       "posted_at": "2026-12-20T10:02:24+05:30"
-    },
-    {
-      "title": "Apple 2026 MacBook Neo 13″ Laptop with A18 Pro chip: Built for AI and Apple Intelligence, Liquid Retina Display, 8GB Unified Memory, 256GB SSD Storage, 1080p FaceTime HD Camera; Indigo",
-      "price": 64990,
-      "mrp": 71990,
-      "discount_pct": 9.7,
-      "saving": 7000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GR64G4H6?tag=lootkabhandar-21",
-      "image": "img/4563.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4563,
-      "posted_at": "2026-12-20T09:33:41+05:30"
     },
     {
       "kind": "coupon",
