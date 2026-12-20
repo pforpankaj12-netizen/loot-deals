@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T14:17:51+05:30",
+  "updated_at": "2026-12-20T14:40:15+05:30",
   "deals": [
+    {
+      "title": "Cello Melamine Mug Set of 4, Multicolor, 200ml",
+      "price": 286,
+      "mrp": 719,
+      "discount_pct": 60.0,
+      "saving": 433,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B07XY4XQPD?tag=lootkabhandar-21",
+      "image": "img/4588.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4588,
+      "posted_at": "2026-12-20T14:40:15+05:30"
+    },
     {
       "title": "Zebronics Smart Finder Tag (Android Only)",
       "price": 599,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4539,
       "posted_at": "2026-12-19T18:51:28+05:30"
-    },
-    {
-      "title": "Yellow RC Car Rock Crawler Remote Control Car with LED Headlight, Rechargeable Battery High Speed Off Road RC Car, Monster Truck Toy Car for Kids & Boys 7-14 Years | Remote Control Car Toy Gift",
-      "price": 599,
-      "mrp": null,
-      "discount_pct": 85.0,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GPDCZXMP?tag=lootkabhandar-21",
-      "image": "img/4538.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4538,
-      "posted_at": "2026-12-19T18:36:48+05:30"
     },
     {
       "kind": "coupon",
