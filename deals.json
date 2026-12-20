@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T08:53:53+05:30",
+  "updated_at": "2026-12-20T08:54:22+05:30",
   "deals": [
+    {
+      "title": "Don't miss out on this fashion steal!PUMA Sneakers Deal 🔥😍💥 Now only",
+      "price": 2099,
+      "mrp": 5999,
+      "discount_pct": 65.0,
+      "saving": 3900,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CWR3J2DG?tag=lootkabhandar-21",
+      "image": "img/4561.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4561,
+      "posted_at": "2026-12-20T08:54:22+05:30"
+    },
     {
       "title": "Ugaoo Aqua Grip Quick Connector 0.5 Inch | Snap-On Garden Hose Connector | Auto Water Stop | Easy-Grip Twist Lock | Strong ABS with Rubber Grip",
       "price": 129,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4515,
       "posted_at": "2026-12-19T11:49:12+05:30"
-    },
-    {
-      "title": "Plantex Space Aluminium Napkin Holder for Wash Basin/Towel Hanger for Bathroom/Towel Rings for Bathroom/Bathroom Accessories (Black - Powder Coated)",
-      "price": 214,
-      "mrp": 1790,
-      "discount_pct": 88.0,
-      "saving": 1576,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BWR5BG6L?tag=lootkabhandar-21",
-      "image": "img/4514.jpg",
-      "category": "Jewellery",
-      "telegram_msg_id": 4514,
-      "posted_at": "2026-12-19T11:49:10+05:30"
     },
     {
       "kind": "coupon",
