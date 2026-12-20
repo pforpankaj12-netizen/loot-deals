@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T19:33:59+05:30",
+  "updated_at": "2026-12-20T19:58:27+05:30",
   "deals": [
+    {
+      "title": "Golden Sand Rugged Frosted Back Cover Case for Nothing Phone 3 5G – Semi Transparent,Shockproof, Slim Profile, Matte Grip (Ivory Grey, TPU+PC)",
+      "price": 499,
+      "mrp": 1999,
+      "discount_pct": 75.0,
+      "saving": 1500,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0G1T5GJTV?tag=lootkabhandar-21",
+      "image": "img/4616.jpg",
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 4616,
+      "posted_at": "2026-12-20T19:58:27+05:30"
+    },
     {
       "title": "Unbeatable price alert!BIBA Kurtas Deal 🔥😍💥 Now just",
       "price": 1650,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4570,
       "posted_at": "2026-12-20T10:55:11+05:30"
-    },
-    {
-      "title": "Drumstoneᴬˢᴰ 𝟮𝟬𝟮𝟲 𝗣𝗿𝗲𝗺𝗶𝘂𝗺 𝗤𝘂𝗮𝗹𝗶𝘁𝘆 | 𝟓 𝗬𝗲𝗮𝗿 𝗪𝗮𝗿𝗿𝗮𝗻𝘁𝘆 Portable TV Soundbar with Wireless Bluetooth Connectivity, Powerful Bass, Clear Audio Output, Compact Speaker System",
-      "price": 999,
-      "mrp": 2999,
-      "discount_pct": 67.0,
-      "saving": 2000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HPK73GR9?tag=lootkabhandar-21",
-      "image": "img/4569.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4569,
-      "posted_at": "2026-12-20T10:55:09+05:30"
     },
     {
       "kind": "coupon",
