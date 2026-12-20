@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T16:03:16+05:30",
+  "updated_at": "2026-12-20T17:19:57+05:30",
   "deals": [
+    {
+      "title": "SARKAR Parfume Gift Set for Men & Women Luxury Scent with Long Lasting Fragrance, 20 x 4 ml",
+      "price": 999,
+      "mrp": 1999,
+      "discount_pct": 50.0,
+      "saving": 1000,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HH4V183P?tag=lootkabhandar-21",
+      "image": "img/4601.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4601,
+      "posted_at": "2026-12-20T17:19:57+05:30"
+    },
+    {
+      "title": "6 in 1 Professional Car Detailing & Wash Set - Scratch-Free Extendable Wash Mop with Pole, Foam Shampoo, Plush Microfiber Towel, Washing Mitt & Interior Air Vent Soft Brushes",
+      "price": 749,
+      "mrp": 1599,
+      "discount_pct": 53.0,
+      "saving": 850,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HQZXX83W?tag=lootkabhandar-21",
+      "image": "img/4600.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4600,
+      "posted_at": "2026-12-20T17:19:51+05:30"
+    },
+    {
+      "title": "Car Race Track Adventure Toy Set",
+      "price": 899,
+      "mrp": 1999,
+      "discount_pct": 55.0,
+      "saving": 1100,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B097ZQY31L?tag=lootkabhandar-21",
+      "image": "img/4599.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4599,
+      "posted_at": "2026-12-20T16:58:05+05:30"
+    },
     {
       "title": "Saffola Millet Muesli 650g with Crunchy Pops",
       "price": 225,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4551,
       "posted_at": "2026-12-19T22:17:53+05:30"
-    },
-    {
-      "title": "Women Abstract Vertical Stripe Crepe Kurti",
-      "price": 168,
-      "mrp": 1199,
-      "discount_pct": 86.0,
-      "saving": 1031,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GHFPJ3Y7?tag=lootkabhandar-21",
-      "image": "img/4550.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4550,
-      "posted_at": "2026-12-19T22:05:49+05:30"
-    },
-    {
-      "title": "F Y V Womens Cotton Ankle Length Thumb Toe Socks",
-      "price": 104,
-      "mrp": 299,
-      "discount_pct": 65.0,
-      "saving": 195,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DY7MMZLQ?tag=lootkabhandar-21",
-      "image": "img/4549.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4549,
-      "posted_at": "2026-12-19T21:04:12+05:30"
-    },
-    {
-      "title": "NZXT Kraken Plus 240 RGB - 240mm AIO CPU Cooler, LCD - White",
-      "price": 15990,
-      "mrp": 29999,
-      "discount_pct": 47.0,
-      "saving": 14009,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F5SNTBNC?tag=lootkabhandar-21",
-      "image": "img/4548.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4548,
-      "posted_at": "2026-12-19T20:52:13+05:30"
     },
     {
       "kind": "coupon",
