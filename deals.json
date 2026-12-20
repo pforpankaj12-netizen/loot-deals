@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T13:24:47+05:30",
+  "updated_at": "2026-12-20T13:48:44+05:30",
   "deals": [
+    {
+      "title": "SHOOGR Essential Shoe & Sneaker Cleaning Kit",
+      "price": 379,
+      "mrp": 999,
+      "discount_pct": 62.0,
+      "saving": 620,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B09LYMHT22?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4585,
+      "posted_at": "2026-12-20T13:48:44+05:30"
+    },
     {
       "title": "Puma Mens Galaxis Pro Running Shoe",
       "price": 2659,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4536,
       "posted_at": "2026-12-19T18:35:59+05:30"
-    },
-    {
-      "title": "AI+ Pulse 2 – ₹9,299",
-      "price": 9299,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Flipkart",
-      "link": "https://fktr.in/Efz0vMu",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4535,
-      "posted_at": "2026-12-19T18:19:08+05:30"
     },
     {
       "kind": "coupon",
