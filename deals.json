@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T21:44:15+05:30",
+  "updated_at": "2026-12-20T21:55:53+05:30",
   "deals": [
+    {
+      "title": "Adjustable Foldable Metal Laptop Stand",
+      "price": 240,
+      "mrp": 420,
+      "discount_pct": 43.0,
+      "saving": 180,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GVSHTNG1?tag=lootkabhandar-21",
+      "image": "img/4620.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4620,
+      "posted_at": "2026-12-20T21:55:53+05:30"
+    },
     {
       "title": "Alluring Cotton Single Bedsheet Set with One Pillow Cover Ethnic Motif Design Soft Comfortable Summer Use White",
       "price": 210,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4575,
       "posted_at": "2026-12-20T12:40:27+05:30"
-    },
-    {
-      "title": "Fire-Boltt Terra AMOLED Smartwatch 390x390 Pixels",
-      "price": 934,
-      "mrp": 2999,
-      "discount_pct": 69.0,
-      "saving": 2065,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B09F6SWGFT?tag=lootkabhandar-21",
-      "image": "img/4573.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 4573,
-      "posted_at": "2026-12-20T12:10:36+05:30"
     },
     {
       "kind": "coupon",
