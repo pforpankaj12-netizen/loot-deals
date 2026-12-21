@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T10:47:18+05:30",
+  "updated_at": "2026-12-21T10:54:18+05:30",
   "deals": [
+    {
+      "title": "Larah by Borosil Opalware Dinner Set, 33-Pieces",
+      "price": 1544,
+      "mrp": 4780,
+      "discount_pct": 68.0,
+      "saving": 3236,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B07TL3DTD3?tag=lootkabhandar-21",
+      "image": "img/4645.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 4645,
+      "posted_at": "2026-12-21T10:54:18+05:30"
+    },
+    {
+      "title": "Beardo Whisky Smoke Lip Balm 4g",
+      "price": 101,
+      "mrp": 349,
+      "discount_pct": 71.0,
+      "saving": 248,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CKRJND48?tag=lootkabhandar-21",
+      "image": "img/4644.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4644,
+      "posted_at": "2026-12-21T10:54:01+05:30"
+    },
     {
       "title": "WROGN Men's Anti-slip Sliders | Lightweight EVA Sole",
       "price": 388,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4598,
       "posted_at": "2026-12-20T16:03:16+05:30"
-    },
-    {
-      "title": "Wembley Magnetic Tiles 16-Piece STEM Kit",
-      "price": 499,
-      "mrp": 1399,
-      "discount_pct": 64.0,
-      "saving": 900,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0C1K89MR2?tag=lootkabhandar-21",
-      "image": "img/4597.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4597,
-      "posted_at": "2026-12-20T15:57:26+05:30"
-    },
-    {
-      "title": "Best deal Buy Fast : Halonix 10W LED Bulb (Pack Of 10) .Effective Price 43/Pc (Pack Of 10)",
-      "price": 429,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CZLLLPK1?tag=lootkabhandar-21",
-      "image": "img/4596.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4596,
-      "posted_at": "2026-12-20T15:51:36+05:30"
     },
     {
       "kind": "coupon",
