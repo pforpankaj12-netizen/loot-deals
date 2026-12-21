@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T11:17:36+05:30",
+  "updated_at": "2026-12-21T11:23:40+05:30",
   "deals": [
+    {
+      "title": "Milton Flora Jr Set Insulated Inner Steel Casserole",
+      "price": 474,
+      "mrp": 1199,
+      "discount_pct": 60.0,
+      "saving": 725,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DZ219VL4?tag=lootkabhandar-21",
+      "image": "img/4647.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4647,
+      "posted_at": "2026-12-21T11:23:40+05:30"
+    },
     {
       "title": "Hair & Care Almond, Vitamin E & B5 Non-Sticky Hair Oil - 500ml | Up to 90% Less Hair Fall | Frizz Control | Smooth & Glossy Hair",
       "price": 94,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 4600,
       "posted_at": "2026-12-20T17:19:51+05:30"
-    },
-    {
-      "title": "Car Race Track Adventure Toy Set",
-      "price": 899,
-      "mrp": 1999,
-      "discount_pct": 55.0,
-      "saving": 1100,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B097ZQY31L?tag=lootkabhandar-21",
-      "image": "img/4599.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4599,
-      "posted_at": "2026-12-20T16:58:05+05:30"
     },
     {
       "kind": "coupon",
