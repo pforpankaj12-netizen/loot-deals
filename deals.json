@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T16:37:19+05:30",
+  "updated_at": "2026-12-21T16:43:36+05:30",
   "deals": [
+    {
+      "title": "Noise Twist Round dial Smart Watch with Bluetooth Calling, 1.38\" TFT Display, up-to 7 Days Battery, 100+ Watch Faces, IP68, Heart Rate Monitor, Sleep Tracking (Jet Black)",
+      "price": 1299,
+      "mrp": 4999,
+      "discount_pct": 74.0,
+      "saving": 3700,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0BJ72WZQ7?tag=lootkabhandar-21",
+      "image": "img/4676.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4676,
+      "posted_at": "2026-12-21T16:43:36+05:30"
+    },
     {
       "title": "Giordano Analog Watch for Men - Dual-Tone Stainless Steel",
       "price": 2999,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4632,
       "posted_at": "2026-12-21T09:59:58+05:30"
-    },
-    {
-      "title": "Judge by Prestige Ace Aluminium Non-Stick Cookware Set - Kadai 20 cm, Fry Pan 20 cm, Omni Tawa 25 cm",
-      "price": 812,
-      "mrp": 2165,
-      "discount_pct": 62.0,
-      "saving": 1353,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DG8M74Z8?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Kitchen",
-      "telegram_msg_id": 4630,
-      "posted_at": "2026-12-21T09:13:46+05:30"
     },
     {
       "kind": "coupon",
