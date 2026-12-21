@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T23:04:47+05:30",
+  "updated_at": "2026-12-21T23:33:48+05:30",
   "deals": [
+    {
+      "title": "Grab this before it’s gone!Safari Forge 34L Laptop Backpack Deal 🔥😍💥 Now only",
+      "price": 1429,
+      "mrp": 4499,
+      "discount_pct": 68.0,
+      "saving": 3070,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B097B3HR97?tag=lootkabhandar-21",
+      "image": "img/4710.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4710,
+      "posted_at": "2026-12-21T23:33:48+05:30"
+    },
+    {
+      "title": "WROGN Men's Mesh & Microfibre Sneakers",
+      "price": 834,
+      "mrp": 2199,
+      "discount_pct": 62.0,
+      "saving": 1365,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GTVG5YPX?tag=lootkabhandar-21",
+      "image": "img/4709.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4709,
+      "posted_at": "2026-12-21T23:33:00+05:30"
+    },
     {
       "title": "Cutwork Flower PVC Placemat, 1 Piece, Champagne Gold & Ivory",
       "price": 69,
@@ -495,32 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4667,
       "posted_at": "2026-12-21T15:36:08+05:30"
-    },
-    {
-      "title": "Havells All New Greta Pro 25L Storage Water Heater",
-      "price": 9949,
-      "mrp": 19790,
-      "discount_pct": 50.0,
-      "saving": 9841,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FBLX5RFL?tag=lootkabhandar-21",
-      "image": "img/4665.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4665,
-      "posted_at": "2026-12-21T14:36:47+05:30"
-    },
-    {
-      "title": "SNA Herbal Honey & Lemon Juice Shampoo 210ml Pack of 4",
-      "price": 87,
-      "mrp": 300,
-      "discount_pct": 71.0,
-      "saving": 213,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0742F5HDQ?tag=lootkabhandar-21",
-      "image": "img/4664.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4664,
-      "posted_at": "2026-12-21T14:20:22+05:30"
     },
     {
       "kind": "coupon",
