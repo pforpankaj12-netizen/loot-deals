@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T11:35:28+05:30",
+  "updated_at": "2026-12-21T12:01:46+05:30",
   "deals": [
+    {
+      "title": "USB to DC 5V Power Cord, USB-A to 5.5mm x 2.1mm Barrel Jack Cable 1M",
+      "price": 199,
+      "mrp": 499,
+      "discount_pct": 60.0,
+      "saving": 300,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HK7MF11X?tag=lootkabhandar-21",
+      "image": "img/4650.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4650,
+      "posted_at": "2026-12-21T12:01:46+05:30"
+    },
+    {
+      "title": "Baidyanath Ayurved Himalayan Shilajit Resin 20g | Rich in Fulvic Acid|For Strength, Power & Stamina",
+      "price": 390,
+      "mrp": 1217,
+      "discount_pct": 68.0,
+      "saving": 827,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DJSGGX3C?tag=lootkabhandar-21",
+      "image": "img/4649.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4649,
+      "posted_at": "2026-12-21T12:01:44+05:30"
+    },
     {
       "title": "Hot deal alert!HP 15 Ryzen 3 Laptop Deal 🔥😍💥 Now only",
       "price": 43240,
@@ -495,32 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 4603,
       "posted_at": "2026-12-20T18:04:23+05:30"
-    },
-    {
-      "title": "Zest 4 Toyz Santa Claus Dress for Kids - Red",
-      "price": 329,
-      "mrp": 1099,
-      "discount_pct": 84.0,
-      "saving": 770,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B09N1Q77MP?tag=lootkabhandar-21",
-      "image": "img/4602.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4602,
-      "posted_at": "2026-12-20T17:36:45+05:30"
-    },
-    {
-      "title": "SARKAR Parfume Gift Set for Men & Women Luxury Scent with Long Lasting Fragrance, 20 x 4 ml",
-      "price": 999,
-      "mrp": 1999,
-      "discount_pct": 50.0,
-      "saving": 1000,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HH4V183P?tag=lootkabhandar-21",
-      "image": "img/4601.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4601,
-      "posted_at": "2026-12-20T17:19:57+05:30"
     },
     {
       "kind": "coupon",
