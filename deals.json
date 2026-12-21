@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T17:45:22+05:30",
+  "updated_at": "2026-12-21T17:51:08+05:30",
   "deals": [
+    {
+      "title": "SHITHI Toothbrush Travel Case (Pack of 4)",
+      "price": 299,
+      "mrp": 599,
+      "discount_pct": 50.0,
+      "saving": 300,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GX34MXB5?tag=lootkabhandar-21",
+      "image": "img/4685.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4685,
+      "posted_at": "2026-12-21T17:51:08+05:30"
+    },
     {
       "title": "AJIO: Unisex T-Shirts Starts  From ₹81 Women :",
       "price": 81,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4641,
       "posted_at": "2026-12-21T10:41:30+05:30"
-    },
-    {
-      "title": "Bata womens Daisy Sneaker",
-      "price": 164,
-      "mrp": 549,
-      "discount_pct": 70.0,
-      "saving": 385,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B09WDYX9GC?tag=lootkabhandar-21",
-      "image": "img/4639.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4639,
-      "posted_at": "2026-12-21T10:03:06+05:30"
     },
     {
       "kind": "coupon",
