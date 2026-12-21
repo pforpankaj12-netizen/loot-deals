@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T22:35:54+05:30",
+  "updated_at": "2026-12-21T23:04:47+05:30",
   "deals": [
+    {
+      "title": "Cutwork Flower PVC Placemat, 1 Piece, Champagne Gold & Ivory",
+      "price": 69,
+      "mrp": 199,
+      "discount_pct": 65.0,
+      "saving": 130,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HGS444VZ?tag=lootkabhandar-21",
+      "image": "img/4708.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4708,
+      "posted_at": "2026-12-21T23:04:47+05:30"
+    },
     {
       "title": "KASHIVAL Gold Finish Floral Stainless Steel Coffee Spoons Set of 4",
       "price": 109,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 4664,
       "posted_at": "2026-12-21T14:20:22+05:30"
-    },
-    {
-      "title": "OXSAM Wireless Doorbell - Long Range, 32 Rings",
-      "price": 284,
-      "mrp": 899,
-      "discount_pct": 68.0,
-      "saving": 615,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CCJ1PCST?tag=lootkabhandar-21",
-      "image": "img/4663.jpg",
-      "category": "Jewellery",
-      "telegram_msg_id": 4663,
-      "posted_at": "2026-12-21T14:09:10+05:30"
     },
     {
       "kind": "coupon",
