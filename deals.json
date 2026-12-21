@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T19:52:06+05:30",
+  "updated_at": "2026-12-21T20:19:45+05:30",
   "deals": [
+    {
+      "title": "HAI NATH Anjeer 1kg | Naturally Sweet Dried Fig Fruit",
+      "price": 379,
+      "mrp": 1895,
+      "discount_pct": 80.0,
+      "saving": 1516,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HWLCV9TG?tag=lootkabhandar-21",
+      "image": "img/4698.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4698,
+      "posted_at": "2026-12-21T20:19:45+05:30"
+    },
     {
       "title": "Rexona Lotus Flower & Shea Butter Roll-On",
       "price": 110,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4654,
       "posted_at": "2026-12-21T13:18:12+05:30"
-    },
-    {
-      "title": "Glam21 Lip Drizzle Peptide Lip Tint 10g",
-      "price": 167,
-      "mrp": 499,
-      "discount_pct": 66.0,
-      "saving": 332,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GZGMTK7R?tag=lootkabhandar-21",
-      "image": "img/4652.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4652,
-      "posted_at": "2026-12-21T12:50:14+05:30"
     },
     {
       "kind": "coupon",
