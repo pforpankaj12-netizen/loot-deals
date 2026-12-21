@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T20:58:55+05:30",
+  "updated_at": "2026-12-21T21:06:00+05:30",
   "deals": [
+    {
+      "title": "Thermalright Assassin X120 Refined SE ARGB CPU Air Cooler, 4 Heat Pipes, TL-C12C-S PWM Fan, Aluminium Heatsink Cover, AGHP Technology, for AMD AM4/Intel LGA 1150/1151/1155/1156/1200/1700 (SE ARGB)",
+      "price": 1682,
+      "mrp": 8999,
+      "discount_pct": 81.0,
+      "saving": 7317,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09LHLS4V4?tag=lootkabhandar-21",
+      "image": "img/4702.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4702,
+      "posted_at": "2026-12-21T21:06:00+05:30"
+    },
     {
       "title": "LOOT FAST @74 : SPF 50 Lip Balm & Vitamin C Serum74 : :",
       "price": 548,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4657,
       "posted_at": "2026-12-21T13:40:59+05:30"
-    },
-    {
-      "title": "Get ready for a fashion upgrade!PUMA Classic Shoes Deal 🔥😍💥 Now only",
-      "price": 2099,
-      "mrp": 5999,
-      "discount_pct": 65.0,
-      "saving": 3900,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CWR844HK?tag=lootkabhandar-21",
-      "image": "img/4656.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4656,
-      "posted_at": "2026-12-21T13:35:09+05:30"
     },
     {
       "kind": "coupon",
