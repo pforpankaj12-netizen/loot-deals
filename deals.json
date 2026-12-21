@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T17:34:00+05:30",
+  "updated_at": "2026-12-21T17:45:22+05:30",
   "deals": [
+    {
+      "title": "AJIO: Unisex T-Shirts Starts  From ₹81 Women :",
+      "price": 81,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Ajio",
+      "link": "https://ajiio.in/wbQgncr",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4683,
+      "posted_at": "2026-12-21T17:45:22+05:30"
+    },
     {
       "title": "ATTRO Prime Gymtron Plastic Water Bottle Set of 2",
       "price": 247,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4639,
       "posted_at": "2026-12-21T10:03:06+05:30"
-    },
-    {
-      "title": "Staze Triple Treat Stacked 3-in-1 Face Palette | Concealer, Blush & Highlighter | Creamy Finish | Highly Pigmented & Blendable | Long-Lasting Full Face Makeup Kit | Travel friendly | 01 Main Character",
-      "price": 179,
-      "mrp": 499,
-      "discount_pct": 64.0,
-      "saving": 320,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F8J9RZ3Y?tag=lootkabhandar-21",
-      "image": "img/4638.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4638,
-      "posted_at": "2026-12-21T10:00:12+05:30"
     },
     {
       "kind": "coupon",
