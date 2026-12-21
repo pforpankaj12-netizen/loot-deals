@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T10:03:06+05:30",
+  "updated_at": "2026-12-21T10:41:30+05:30",
   "deals": [
+    {
+      "title": "Sumeet Thermo1000 Stainless Steel Vacuum Flask 1000ml, Silver",
+      "price": 579,
+      "mrp": 1560,
+      "discount_pct": 63.0,
+      "saving": 981,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0913GX9PW?tag=lootkabhandar-21",
+      "image": "img/4641.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4641,
+      "posted_at": "2026-12-21T10:41:30+05:30"
+    },
     {
       "title": "Bata womens Daisy Sneaker",
       "price": 164,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4595,
       "posted_at": "2026-12-20T15:02:32+05:30"
-    },
-    {
-      "title": "Huawei FreeBuds SE 4, Wireless Earbuds,Multi-Mode Active Noise Cancelling, 50 Hour Long Battery Life, 4.3g Lightweight Earphones, Bluetooth 5.4, Clear Calling, IP54",
-      "price": 3899,
-      "mrp": 7999,
-      "discount_pct": 51.0,
-      "saving": 4100,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FK9YWMWJ?tag=lootkabhandar-21",
-      "image": "img/4594.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4594,
-      "posted_at": "2026-12-20T14:56:59+05:30"
     },
     {
       "kind": "coupon",
