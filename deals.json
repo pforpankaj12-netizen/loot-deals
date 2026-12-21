@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T10:00:12+05:30",
+  "updated_at": "2026-12-21T10:03:06+05:30",
   "deals": [
+    {
+      "title": "Bata womens Daisy Sneaker",
+      "price": 164,
+      "mrp": 549,
+      "discount_pct": 70.0,
+      "saving": 385,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B09WDYX9GC?tag=lootkabhandar-21",
+      "image": "img/4639.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4639,
+      "posted_at": "2026-12-21T10:03:06+05:30"
+    },
     {
       "title": "Staze Triple Treat Stacked 3-in-1 Face Palette | Concealer, Blush & Highlighter | Creamy Finish | Highly Pigmented & Blendable | Long-Lasting Full Face Makeup Kit | Travel friendly | 01 Main Character",
       "price": 179,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4594,
       "posted_at": "2026-12-20T14:56:59+05:30"
-    },
-    {
-      "title": "E-COSMOS® Professional 3-Piece Kitchen Knife Set - High Carbon Stainless Steel Chef, Utility & Santoku Knives with Ergonomic Blue Handles (3 Pc Knife Set)",
-      "price": 173,
-      "mrp": 499,
-      "discount_pct": 65.0,
-      "saving": 326,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F53KVZ7X?tag=lootkabhandar-21",
-      "image": "img/4593.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4593,
-      "posted_at": "2026-12-20T14:56:57+05:30"
     },
     {
       "kind": "coupon",
