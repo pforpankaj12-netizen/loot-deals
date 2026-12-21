@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T20:52:47+05:30",
+  "updated_at": "2026-12-21T20:58:55+05:30",
   "deals": [
+    {
+      "title": "LOOT FAST @74 : SPF 50 Lip Balm & Vitamin C Serum74 : :",
+      "price": 548,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/s/?keywords=vitamin+c+serum+for+glowing+skin&ie=UTF8&field-asin=B0GN27GQYP&rh=i%3Aaps%2Cssx%3Arelevance&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4701,
+      "posted_at": "2026-12-21T20:58:55+05:30"
+    },
     {
       "title": "Faram Microfiber Cleaning Cloth Roll 20 Pcs",
       "price": 299,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4656,
       "posted_at": "2026-12-21T13:35:09+05:30"
-    },
-    {
-      "title": "Kenneth Cole Reaction Watch for Men's At Regular",
-      "price": 2739,
-      "mrp": null,
-      "discount_pct": 77.0,
-      "saving": null,
-      "store": "Flipkart",
-      "link": "https://fktr.in/jfs4H5t",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 4655,
-      "posted_at": "2026-12-21T13:18:43+05:30"
     },
     {
       "kind": "coupon",
