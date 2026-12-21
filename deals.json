@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T16:20:41+05:30",
+  "updated_at": "2026-12-21T16:37:19+05:30",
   "deals": [
+    {
+      "title": "Giordano Analog Watch for Men - Dual-Tone Stainless Steel",
+      "price": 2999,
+      "mrp": 7950,
+      "discount_pct": 62.0,
+      "saving": 4951,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FFBCK5MB?tag=lootkabhandar-21",
+      "image": "img/4675.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4675,
+      "posted_at": "2026-12-21T16:37:19+05:30"
+    },
+    {
+      "title": "Besquestix 25 Pack Multi-Purpose Dishcloths",
+      "price": 149,
+      "mrp": 497,
+      "discount_pct": 70.0,
+      "saving": 348,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HN2YVHZB?tag=lootkabhandar-21",
+      "image": "img/4674.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4674,
+      "posted_at": "2026-12-21T16:37:12+05:30"
+    },
     {
       "title": "Frooti Mango Drink 600ml x6 Gift Pack",
       "price": 130,
@@ -495,32 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 4630,
       "posted_at": "2026-12-21T09:13:46+05:30"
-    },
-    {
-      "title": "Milton Prudent 350 Thermosteel Bottle, 360 ml",
-      "price": 399,
-      "mrp": 830,
-      "discount_pct": 52.0,
-      "saving": 431,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0F1T97J26?tag=lootkabhandar-21",
-      "image": "img/4629.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4629,
-      "posted_at": "2026-12-21T08:19:01+05:30"
-    },
-    {
-      "title": "Crompton Twist - T Lamp, 10W (Cool Day Light) Pack of 4",
-      "price": 327,
-      "mrp": 1200,
-      "discount_pct": 73.0,
-      "saving": 873,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DPQMPBL4?tag=lootkabhandar-21",
-      "image": "img/4625.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4625,
-      "posted_at": "2026-12-20T23:04:10+05:30"
     },
     {
       "kind": "coupon",
