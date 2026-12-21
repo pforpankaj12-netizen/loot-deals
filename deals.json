@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T14:09:10+05:30",
+  "updated_at": "2026-12-21T14:20:22+05:30",
   "deals": [
+    {
+      "title": "SNA Herbal Honey & Lemon Juice Shampoo 210ml Pack of 4",
+      "price": 87,
+      "mrp": 300,
+      "discount_pct": 71.0,
+      "saving": 213,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0742F5HDQ?tag=lootkabhandar-21",
+      "image": "img/4664.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4664,
+      "posted_at": "2026-12-21T14:20:22+05:30"
+    },
     {
       "title": "OXSAM Wireless Doorbell - Long Range, 32 Rings",
       "price": 284,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4617,
       "posted_at": "2026-12-20T20:36:57+05:30"
-    },
-    {
-      "title": "Golden Sand Rugged Frosted Back Cover Case for Nothing Phone 3 5G – Semi Transparent,Shockproof, Slim Profile, Matte Grip (Ivory Grey, TPU+PC)",
-      "price": 499,
-      "mrp": 1999,
-      "discount_pct": 75.0,
-      "saving": 1500,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0G1T5GJTV?tag=lootkabhandar-21",
-      "image": "img/4616.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 4616,
-      "posted_at": "2026-12-20T19:58:27+05:30"
     },
     {
       "kind": "coupon",
