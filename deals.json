@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T22:12:38+05:30",
+  "updated_at": "2026-12-21T22:18:27+05:30",
   "deals": [
+    {
+      "title": "PUMA unisex-adult Shibui Clog V1 Sandal",
+      "price": 1512,
+      "mrp": 8999,
+      "discount_pct": 83.0,
+      "saving": 7487,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HF1S2KWY?tag=lootkabhandar-21",
+      "image": "img/4706.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4706,
+      "posted_at": "2026-12-21T22:18:27+05:30"
+    },
     {
       "title": "GRAB : Adhesive Wall Hooks @71.https://www.amazon.in/dp/B0H3BJ1DBL?tag=lootkabhandar-21",
       "price": 129,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4662,
       "posted_at": "2026-12-21T14:02:30+05:30"
-    },
-    {
-      "title": "Lee Cooper Watch - Chronograph Blue Dial",
-      "price": 1950,
-      "mrp": 9300,
-      "discount_pct": 79.0,
-      "saving": 7350,
-      "store": "Amazon",
-      "link": "https://amazon.in/s?k=Lee+Cooper&rh=n%3A15723937031&ascsubtag=20261221clnguzip3v7e&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 4661,
-      "posted_at": "2026-12-21T13:58:24+05:30"
     },
     {
       "kind": "coupon",
