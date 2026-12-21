@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T13:35:09+05:30",
+  "updated_at": "2026-12-21T13:41:03+05:30",
   "deals": [
+    {
+      "title": "Mega Deals Under ₹700Fashion & Lifestyle -",
+      "price": 700,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Ajio",
+      "link": "https://ajiio.in/cIDY2MQ",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4659,
+      "posted_at": "2026-12-21T13:41:03+05:30"
+    },
+    {
+      "title": "Grab this now before it’s gone!Adidas Men Wrist Watch Deal 🔥😍💥 Now only",
+      "price": 7144,
+      "mrp": 17995,
+      "discount_pct": 60.0,
+      "saving": 10851,
+      "store": "Ajio",
+      "link": "https://ajiio.in/u1uEwbw",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4658,
+      "posted_at": "2026-12-21T13:41:01+05:30"
+    },
+    {
+      "title": "Upgrade your shoe storage game now!Sasimo 12-Shelf Plastic Cubort Shoe Rack Deal 🔥😍💥 Now only",
+      "price": 2812,
+      "mrp": 9999,
+      "discount_pct": 72.0,
+      "saving": 7187,
+      "store": "Flipkart",
+      "link": "https://fktr.in/qPj227V",
+      "image": "img/4657.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4657,
+      "posted_at": "2026-12-21T13:40:59+05:30"
+    },
     {
       "title": "Get ready for a fashion upgrade!PUMA Classic Shoes Deal 🔥😍💥 Now only",
       "price": 2099,
@@ -482,45 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4611,
       "posted_at": "2026-12-20T19:10:53+05:30"
-    },
-    {
-      "title": "DRY-SLEEP Overnight Adult Diaper Pants, S",
-      "price": 320,
-      "mrp": 1000,
-      "discount_pct": 68.0,
-      "saving": 680,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H4VQPG8Z?tag=lootkabhandar-21",
-      "image": "img/4610.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4610,
-      "posted_at": "2026-12-20T19:04:07+05:30"
-    },
-    {
-      "title": "Drumstone (First TIME in India with 15 Years Warranty) Grater & Slicer (7 in 1 Vegetable Cutter(4 Cutting Blade,2 in 1 Peeler,1 Chopper))",
-      "price": 999,
-      "mrp": 2999,
-      "discount_pct": 67.0,
-      "saving": 2000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BJ8SF7TX?tag=lootkabhandar-21",
-      "image": "img/4609.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4609,
-      "posted_at": "2026-12-20T18:57:47+05:30"
-    },
-    {
-      "title": "T2F Girls Sweatshirt",
-      "price": 249,
-      "mrp": 1200,
-      "discount_pct": 79.0,
-      "saving": 951,
-      "store": "Amazon",
-      "link": "https://amazon.in/s?i=fashion&srs=220688496031&bbn=220688496031&rh=n%3A220688496031&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 4608,
-      "posted_at": "2026-12-20T18:35:17+05:30"
     },
     {
       "kind": "coupon",
