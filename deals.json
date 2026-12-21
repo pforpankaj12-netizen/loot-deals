@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T21:06:00+05:30",
+  "updated_at": "2026-12-21T21:20:21+05:30",
   "deals": [
+    {
+      "title": "Giordano Premium Analog Watch for Men",
+      "price": 3299,
+      "mrp": 9890,
+      "discount_pct": 67.0,
+      "saving": 6591,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FN7TXF9D?tag=lootkabhandar-21",
+      "image": "img/4703.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4703,
+      "posted_at": "2026-12-21T21:20:21+05:30"
+    },
     {
       "title": "Thermalright Assassin X120 Refined SE ARGB CPU Air Cooler, 4 Heat Pipes, TL-C12C-S PWM Fan, Aluminium Heatsink Cover, AGHP Technology, for AMD AM4/Intel LGA 1150/1151/1155/1156/1200/1700 (SE ARGB)",
       "price": 1682,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4658,
       "posted_at": "2026-12-21T13:41:01+05:30"
-    },
-    {
-      "title": "Upgrade your shoe storage game now!Sasimo 12-Shelf Plastic Cubort Shoe Rack Deal 🔥😍💥 Now only",
-      "price": 2812,
-      "mrp": 9999,
-      "discount_pct": 72.0,
-      "saving": 7187,
-      "store": "Flipkart",
-      "link": "https://fktr.in/qPj227V",
-      "image": "img/4657.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4657,
-      "posted_at": "2026-12-21T13:40:59+05:30"
     },
     {
       "kind": "coupon",
