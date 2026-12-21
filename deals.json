@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T16:43:36+05:30",
+  "updated_at": "2026-12-21T16:49:30+05:30",
   "deals": [
+    {
+      "title": "Bajaj Pulsar 150 SD Single Seat Black @97,153Apply + With Indian Bank Credit Cardhttps://www.amazon.in/dp/B0HKCVMJXP?tag=lootkabhandar-21",
+      "price": 116018,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HKCVMJXP?tag=lootkabhandar-21",
+      "image": "img/4677.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4677,
+      "posted_at": "2026-12-21T16:49:30+05:30"
+    },
     {
       "title": "Noise Twist Round dial Smart Watch with Bluetooth Calling, 1.38\" TFT Display, up-to 7 Days Battery, 100+ Watch Faces, IP68, Heart Rate Monitor, Sleep Tracking (Jet Black)",
       "price": 1299,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4633,
       "posted_at": "2026-12-21T10:00:00+05:30"
-    },
-    {
-      "title": "PHILIPS 2.8W LED Frosted Candle Bulb | Cool White 6500K | E27 Base | Energy Efficient Decorative LED Light | Long Life & Instant Brightness | Pack of 10",
-      "price": 359,
-      "mrp": 1600,
-      "discount_pct": 78.0,
-      "saving": 1241,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GHP9R3C9?tag=lootkabhandar-21",
-      "image": "img/4632.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4632,
-      "posted_at": "2026-12-21T09:59:58+05:30"
     },
     {
       "kind": "coupon",
