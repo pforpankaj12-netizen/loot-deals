@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T17:04:15+05:30",
+  "updated_at": "2026-12-21T17:05:59+05:30",
   "deals": [
+    {
+      "title": "Togo Adult Cat Food 1kg",
+      "price": 99,
+      "mrp": 599,
+      "discount_pct": 83.0,
+      "saving": 500,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HDJFQFCZ?tag=lootkabhandar-21",
+      "image": "img/4680.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4680,
+      "posted_at": "2026-12-21T17:05:59+05:30"
+    },
     {
       "title": "Dropcut & Juicy Groove Pro Styler Trimmer Men|All In One Body Trimmer|90 Min Charge Time|140 Mins Run Time|22 Length Setting Trimme|Type C Charging (Black)",
       "price": 399,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4636,
       "posted_at": "2026-12-21T10:00:08+05:30"
-    },
-    {
-      "title": "Drumstone (𝐒𝐩𝐞𝐜𝐢𝐚𝐥 𝟏𝟓 𝐘𝐞𝐚𝐫𝐬 𝐖𝐚𝐫𝐫𝐚𝐧𝐭𝐲 Compact Wireless Bluetooth Soundbar Portable HiFi Stereo Sound Speaker HandsFree Calling BuiltIn Microphone USB Bass Music",
-      "price": 999,
-      "mrp": 2999,
-      "discount_pct": 67.0,
-      "saving": 2000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HR63S36N?tag=lootkabhandar-21",
-      "image": "img/4635.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4635,
-      "posted_at": "2026-12-21T10:00:05+05:30"
     },
     {
       "kind": "coupon",
