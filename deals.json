@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T08:19:01+05:30",
+  "updated_at": "2026-12-21T09:13:46+05:30",
   "deals": [
+    {
+      "title": "Judge by Prestige Ace Aluminium Non-Stick Cookware Set - Kadai 20 cm, Fry Pan 20 cm, Omni Tawa 25 cm",
+      "price": 812,
+      "mrp": 2165,
+      "discount_pct": 62.0,
+      "saving": 1353,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DG8M74Z8?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Kitchen",
+      "telegram_msg_id": 4630,
+      "posted_at": "2026-12-21T09:13:46+05:30"
+    },
     {
       "title": "Milton Prudent 350 Thermosteel Bottle, 360 ml",
       "price": 399,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4585,
       "posted_at": "2026-12-20T13:48:44+05:30"
-    },
-    {
-      "title": "Puma Mens Galaxis Pro Running Shoe",
-      "price": 2659,
-      "mrp": 6999,
-      "discount_pct": 62.0,
-      "saving": 4340,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DW9B3QDY?tag=lootkabhandar-21",
-      "image": "img/4581.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4581,
-      "posted_at": "2026-12-20T13:24:47+05:30"
     },
     {
       "kind": "coupon",
