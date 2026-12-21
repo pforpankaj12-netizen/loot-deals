@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T17:51:08+05:30",
+  "updated_at": "2026-12-21T18:07:45+05:30",
   "deals": [
+    {
+      "title": "Stainless Steel Towel Ring - Chrome Finish",
+      "price": 99,
+      "mrp": 699,
+      "discount_pct": 86.0,
+      "saving": 600,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B09NWFNC81?tag=lootkabhandar-21",
+      "image": "img/4686.jpg",
+      "category": "Jewellery",
+      "telegram_msg_id": 4686,
+      "posted_at": "2026-12-21T18:07:45+05:30"
+    },
     {
       "title": "SHITHI Toothbrush Travel Case (Pack of 4)",
       "price": 299,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4642,
       "posted_at": "2026-12-21T10:47:18+05:30"
-    },
-    {
-      "title": "Sumeet Thermo1000 Stainless Steel Vacuum Flask 1000ml, Silver",
-      "price": 579,
-      "mrp": 1560,
-      "discount_pct": 63.0,
-      "saving": 981,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0913GX9PW?tag=lootkabhandar-21",
-      "image": "img/4641.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4641,
-      "posted_at": "2026-12-21T10:41:30+05:30"
     },
     {
       "kind": "coupon",
