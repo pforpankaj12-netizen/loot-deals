@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T12:33:50+05:30",
+  "updated_at": "2026-12-21T12:50:14+05:30",
   "deals": [
+    {
+      "title": "Glam21 Lip Drizzle Peptide Lip Tint 10g",
+      "price": 167,
+      "mrp": 499,
+      "discount_pct": 66.0,
+      "saving": 332,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GZGMTK7R?tag=lootkabhandar-21",
+      "image": "img/4652.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4652,
+      "posted_at": "2026-12-21T12:50:14+05:30"
+    },
     {
       "title": "KOTTY Women's High-Waisted Full Length Leggings",
       "price": 279,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4605,
       "posted_at": "2026-12-20T18:22:52+05:30"
-    },
-    {
-      "title": "Lowest: AI+ Nova 2 Pro – ₹14,999",
-      "price": 14999,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Flipkart",
-      "link": "https://fktr.in/ixugsgz",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4604,
-      "posted_at": "2026-12-20T18:22:20+05:30"
     },
     {
       "kind": "coupon",
