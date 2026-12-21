@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T16:49:30+05:30",
+  "updated_at": "2026-12-21T17:04:15+05:30",
   "deals": [
+    {
+      "title": "Dropcut & Juicy Groove Pro Styler Trimmer Men|All In One Body Trimmer|90 Min Charge Time|140 Mins Run Time|22 Length Setting Trimme|Type C Charging (Black)",
+      "price": 399,
+      "mrp": 1999,
+      "discount_pct": 80.0,
+      "saving": 1600,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H21SKX4R?tag=lootkabhandar-21",
+      "image": "img/4679.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4679,
+      "posted_at": "2026-12-21T17:04:15+05:30"
+    },
+    {
+      "title": "CELLO Tiffy Unicorn Gift Set Insulated Lunch Box & Water Bottle for Kids | Tiffin Box 460 ml, Water Bottle 400 ml, Pink & Grey | Leak Proof | Easy to Clean | Ideal for School, Picnic",
+      "price": 260,
+      "mrp": 479,
+      "discount_pct": 46.0,
+      "saving": 219,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CCSDVXXL?tag=lootkabhandar-21",
+      "image": "img/4678.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 4678,
+      "posted_at": "2026-12-21T17:04:12+05:30"
+    },
     {
       "title": "Bajaj Pulsar 150 SD Single Seat Black @97,153Apply + With Indian Bank Credit Cardhttps://www.amazon.in/dp/B0HKCVMJXP?tag=lootkabhandar-21",
       "price": 116018,
@@ -495,32 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4635,
       "posted_at": "2026-12-21T10:00:05+05:30"
-    },
-    {
-      "title": "MILTON Venice Double Walled Inner Stainless Steel Serving Casserole Set of 3 (450 ml, 850 ml, 1350ml), PU Insulated Kitchen Hot Pot, Keeps Food hot & Fresh for Roti, Biryani, Grey",
-      "price": 899,
-      "mrp": 1795,
-      "discount_pct": 50.0,
-      "saving": 896,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B09J14QVLW?tag=lootkabhandar-21",
-      "image": "img/4634.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4634,
-      "posted_at": "2026-12-21T10:00:03+05:30"
-    },
-    {
-      "title": "Bicycle Standard Rider Back Playing Cards, Red & Blue for All Ages,Pack of 1",
-      "price": 129,
-      "mrp": 349,
-      "discount_pct": 63.0,
-      "saving": 220,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BBLW2LLM?tag=lootkabhandar-21",
-      "image": "img/4633.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4633,
-      "posted_at": "2026-12-21T10:00:00+05:30"
     },
     {
       "kind": "coupon",
