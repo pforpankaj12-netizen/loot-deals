@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T16:03:32+05:30",
+  "updated_at": "2026-12-21T16:04:08+05:30",
   "deals": [
+    {
+      "title": "Bella Vita Luxury CEO Man 100ml | Long Lasting EDP | Perfume for Man | with Lemon, Lavender, Tonka, Mandarin & Vetiver | Premium Fragrance | Secret Santa Gifts for Men",
+      "price": 399,
+      "mrp": 899,
+      "discount_pct": 56.0,
+      "saving": 500,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B08H26SHRP?tag=lootkabhandar-21",
+      "image": "img/4672.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4672,
+      "posted_at": "2026-12-21T16:04:08+05:30"
+    },
     {
       "title": "Amazon Basics Portable Hand Blender for Smoothies and Juices | USB Rechargeable | 6 Stainless Steel Blades | 600 ml Food Grade Jar | 1 year Warranty | 2x2000 mAh Batteries (Sage Green)",
       "price": 1456,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4624,
       "posted_at": "2026-12-20T22:52:20+05:30"
-    },
-    {
-      "title": "BEST : Whirlpool 308 L Inverter Double Door Refrigerator",
-      "price": 31365,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GHMSLMML?tag=lootkabhandar-21",
-      "image": "img/4623.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4623,
-      "posted_at": "2026-12-20T22:29:39+05:30"
     },
     {
       "kind": "coupon",
