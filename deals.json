@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T14:02:30+05:30",
+  "updated_at": "2026-12-21T14:09:10+05:30",
   "deals": [
+    {
+      "title": "OXSAM Wireless Doorbell - Long Range, 32 Rings",
+      "price": 284,
+      "mrp": 899,
+      "discount_pct": 68.0,
+      "saving": 615,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CCJ1PCST?tag=lootkabhandar-21",
+      "image": "img/4663.jpg",
+      "category": "Jewellery",
+      "telegram_msg_id": 4663,
+      "posted_at": "2026-12-21T14:09:10+05:30"
+    },
     {
       "title": "Braun Series 7 All-in-One Trimmer, 18-Piece, Grey, AIO7585",
       "price": 13145,
@@ -508,19 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 4616,
       "posted_at": "2026-12-20T19:58:27+05:30"
-    },
-    {
-      "title": "Unbeatable price alert!BIBA Kurtas Deal 🔥😍💥 Now just",
-      "price": 1650,
-      "mrp": 4999,
-      "discount_pct": 67.0,
-      "saving": 3349,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DJJRPF25?tag=lootkabhandar-21",
-      "image": "img/4613.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4613,
-      "posted_at": "2026-12-20T19:33:59+05:30"
     },
     {
       "kind": "coupon",
