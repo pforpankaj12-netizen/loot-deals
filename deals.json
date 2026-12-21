@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T15:42:26+05:30",
+  "updated_at": "2026-12-21T16:03:32+05:30",
   "deals": [
+    {
+      "title": "Amazon Basics Portable Hand Blender for Smoothies and Juices | USB Rechargeable | 6 Stainless Steel Blades | 600 ml Food Grade Jar | 1 year Warranty | 2x2000 mAh Batteries (Sage Green)",
+      "price": 1456,
+      "mrp": 5999,
+      "discount_pct": 76.0,
+      "saving": 4543,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DSF7PWG7?tag=lootkabhandar-21",
+      "image": "img/4671.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4671,
+      "posted_at": "2026-12-21T16:03:32+05:30"
+    },
+    {
+      "title": "DOCTOR EXTRA SOFT Women's Classic Casual Clogs/Sandals with Adjustable Back Strap for Adult|Comfortable & Light Weight|Stylish & Anti-Skid|Waterproof & Everyday Use Mules for Girls & Ladies D-512",
+      "price": 499,
+      "mrp": 3299,
+      "discount_pct": 85.0,
+      "saving": 2800,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0D3FH5QH5?tag=lootkabhandar-21",
+      "image": "img/4670.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4670,
+      "posted_at": "2026-12-21T16:03:30+05:30"
+    },
+    {
+      "title": "DesiDiya® 35 Feet Long LED Power Pixel Serial String Light, 360 Degree Light in Bulb | Copper Led Pixel String Light for Home Decoration,Diwali,Christmas(Warm White) Pack of 1",
+      "price": 87,
+      "mrp": 999,
+      "discount_pct": 91.0,
+      "saving": 912,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0C9ZSWK3Y?tag=lootkabhandar-21",
+      "image": "img/4669.jpg",
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 4669,
+      "posted_at": "2026-12-21T16:03:27+05:30"
+    },
     {
       "title": "boAt Chrome Horizon, Premium Metal Body, Video Watch Faces, 1.51”(3.83cm) AMOLED Round Display, HRV & VO2 Max, Auto-Activity Detection, ASAP Charge, HRV Smartwatch for Men & Women (Coco Brown)",
       "price": 3199,
@@ -482,45 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4623,
       "posted_at": "2026-12-20T22:29:39+05:30"
-    },
-    {
-      "title": "Beardo Ultraglow Face Wash 100g",
-      "price": 101,
-      "mrp": 299,
-      "discount_pct": 66.0,
-      "saving": 198,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B082WT7CP6?tag=lootkabhandar-21",
-      "image": "img/4622.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4622,
-      "posted_at": "2026-12-20T22:07:16+05:30"
-    },
-    {
-      "title": "Beardo De-tan Har Roz Kit For Men (Set of 3) | Detan Face Wash & Detan Scrub & Detan Body Wash with Powerful Coffee Extract for Tan Removal | Hydrates & Exfoliates Men's Skin for Oil Control",
-      "price": 282,
-      "mrp": 973,
-      "discount_pct": 71.0,
-      "saving": 691,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FBJCZR6L?tag=lootkabhandar-21",
-      "image": "img/4621.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4621,
-      "posted_at": "2026-12-20T21:59:09+05:30"
-    },
-    {
-      "title": "Adjustable Foldable Metal Laptop Stand",
-      "price": 240,
-      "mrp": 420,
-      "discount_pct": 43.0,
-      "saving": 180,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GVSHTNG1?tag=lootkabhandar-21",
-      "image": "img/4620.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4620,
-      "posted_at": "2026-12-20T21:55:53+05:30"
     },
     {
       "kind": "coupon",
