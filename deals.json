@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T19:18:13+05:30",
+  "updated_at": "2026-12-21T19:52:06+05:30",
   "deals": [
+    {
+      "title": "Rexona Lotus Flower & Shea Butter Roll-On",
+      "price": 110,
+      "mrp": 299,
+      "discount_pct": 63.0,
+      "saving": 189,
+      "store": "Amazon",
+      "link": "https://amazon.in/s?k=Rexona&rh=n%3A1355016031%2Cp_123%3A533051%2Cp_6%3AA15APWRK6P7LBV%2Cp_n_pct-off-with-tax%3A27060456031&s=price-asc-rank&i=beauty&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4697,
+      "posted_at": "2026-12-21T19:52:06+05:30"
+    },
+    {
+      "title": "MILTON Vintage 2000 Water Jug Plastic, 1.9 Ltr",
+      "price": 119,
+      "mrp": 340,
+      "discount_pct": 65.0,
+      "saving": 221,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GC5WHGBG?tag=lootkabhandar-21",
+      "image": "img/4696.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4696,
+      "posted_at": "2026-12-21T19:52:02+05:30"
+    },
+    {
+      "title": "Giordano Analog Stylish Multi-Functional Watch for Men",
+      "price": 3799,
+      "mrp": 11395,
+      "discount_pct": 67.0,
+      "saving": 7596,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CH16T3Y6?tag=lootkabhandar-21",
+      "image": "img/4695.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4695,
+      "posted_at": "2026-12-21T19:51:56+05:30"
+    },
     {
       "title": "Dollar Mens Cotton Rich Boxer (Pack of 3)",
       "price": 267,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4652,
       "posted_at": "2026-12-21T12:50:14+05:30"
-    },
-    {
-      "title": "KOTTY Women's High-Waisted Full Length Leggings",
-      "price": 279,
-      "mrp": 1199,
-      "discount_pct": 77.0,
-      "saving": 920,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0C7BWCDD4?tag=lootkabhandar-21",
-      "image": "img/4651.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4651,
-      "posted_at": "2026-12-21T12:33:50+05:30"
-    },
-    {
-      "title": "USB to DC 5V Power Cord, USB-A to 5.5mm x 2.1mm Barrel Jack Cable 1M",
-      "price": 199,
-      "mrp": 499,
-      "discount_pct": 60.0,
-      "saving": 300,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HK7MF11X?tag=lootkabhandar-21",
-      "image": "img/4650.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4650,
-      "posted_at": "2026-12-21T12:01:46+05:30"
-    },
-    {
-      "title": "Baidyanath Ayurved Himalayan Shilajit Resin 20g | Rich in Fulvic Acid|For Strength, Power & Stamina",
-      "price": 390,
-      "mrp": 1217,
-      "discount_pct": 68.0,
-      "saving": 827,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DJSGGX3C?tag=lootkabhandar-21",
-      "image": "img/4649.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4649,
-      "posted_at": "2026-12-21T12:01:44+05:30"
     },
     {
       "kind": "coupon",
