@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T12:01:46+05:30",
+  "updated_at": "2026-12-21T12:33:50+05:30",
   "deals": [
+    {
+      "title": "KOTTY Women's High-Waisted Full Length Leggings",
+      "price": 279,
+      "mrp": 1199,
+      "discount_pct": 77.0,
+      "saving": 920,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0C7BWCDD4?tag=lootkabhandar-21",
+      "image": "img/4651.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4651,
+      "posted_at": "2026-12-21T12:33:50+05:30"
+    },
     {
       "title": "USB to DC 5V Power Cord, USB-A to 5.5mm x 2.1mm Barrel Jack Cable 1M",
       "price": 199,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4604,
       "posted_at": "2026-12-20T18:22:20+05:30"
-    },
-    {
-      "title": "Pigeon Imperi Cast Iron Fry Pan/Skillet, Free Silicone Grip, Pre-Seasoned,100% Healthy & Toxin-Free, Naturally Nonstick Frying Pan, Makes Food Tastier, Strong & Durable, Gas & Induction, Frypan 22cm",
-      "price": 642,
-      "mrp": 3795,
-      "discount_pct": 83.0,
-      "saving": 3153,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CZTPS5G2?tag=lootkabhandar-21",
-      "image": "img/4603.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4603,
-      "posted_at": "2026-12-20T18:04:23+05:30"
     },
     {
       "kind": "coupon",
