@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T10:41:30+05:30",
+  "updated_at": "2026-12-21T10:47:18+05:30",
   "deals": [
+    {
+      "title": "WROGN Men's Anti-slip Sliders | Lightweight EVA Sole",
+      "price": 388,
+      "mrp": 1699,
+      "discount_pct": 77.0,
+      "saving": 1311,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GVFJ8XL6?tag=lootkabhandar-21",
+      "image": "img/4642.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4642,
+      "posted_at": "2026-12-21T10:47:18+05:30"
+    },
     {
       "title": "Sumeet Thermo1000 Stainless Steel Vacuum Flask 1000ml, Silver",
       "price": 579,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4596,
       "posted_at": "2026-12-20T15:51:36+05:30"
-    },
-    {
-      "title": "MILTON Breeze 1000 Stainless Steel Water Bottle 1000 ml",
-      "price": 225,
-      "mrp": 500,
-      "discount_pct": 55.0,
-      "saving": 275,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CBX9HPZC?tag=lootkabhandar-21",
-      "image": "img/4595.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4595,
-      "posted_at": "2026-12-20T15:02:32+05:30"
     },
     {
       "kind": "coupon",
