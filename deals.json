@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T21:26:24+05:30",
+  "updated_at": "2026-12-21T22:12:38+05:30",
   "deals": [
+    {
+      "title": "GRAB : Adhesive Wall Hooks @71.https://www.amazon.in/dp/B0H3BJ1DBL?tag=lootkabhandar-21",
+      "price": 129,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H3BJ1DBL?tag=lootkabhandar-21",
+      "image": "img/4705.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4705,
+      "posted_at": "2026-12-21T22:12:38+05:30"
+    },
     {
       "title": "iFFALCON 189 cm (75 Inches) 4K UHD Smart LED Google TV | 144Hz VRR | 3GB RAM | Dolby Vision & Atmos | Game Master | 75U75",
       "price": 57249,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4661,
       "posted_at": "2026-12-21T13:58:24+05:30"
-    },
-    {
-      "title": "Mega Deals Under ₹700Fashion & Lifestyle -",
-      "price": 700,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Ajio",
-      "link": "https://ajiio.in/cIDY2MQ",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4659,
-      "posted_at": "2026-12-21T13:41:03+05:30"
     },
     {
       "kind": "coupon",
