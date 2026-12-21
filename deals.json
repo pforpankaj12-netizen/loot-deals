@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T16:04:08+05:30",
+  "updated_at": "2026-12-21T16:20:41+05:30",
   "deals": [
+    {
+      "title": "Frooti Mango Drink 600ml x6 Gift Pack",
+      "price": 130,
+      "mrp": 250,
+      "discount_pct": 48.0,
+      "saving": 120,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HB4PM1C1?tag=lootkabhandar-21",
+      "image": "img/4673.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4673,
+      "posted_at": "2026-12-21T16:20:41+05:30"
+    },
     {
       "title": "Bella Vita Luxury CEO Man 100ml | Long Lasting EDP | Perfume for Man | with Lemon, Lavender, Tonka, Mandarin & Vetiver | Premium Fragrance | Secret Santa Gifts for Men",
       "price": 399,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4625,
       "posted_at": "2026-12-20T23:04:10+05:30"
-    },
-    {
-      "title": "BeastLife Performance Yeast Protein Powder 2.5Kg + Creatine 50g",
-      "price": 2999,
-      "mrp": 7599,
-      "discount_pct": 61.0,
-      "saving": 4600,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HJ8QN2YX?tag=lootkabhandar-21",
-      "image": "img/4624.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4624,
-      "posted_at": "2026-12-20T22:52:20+05:30"
     },
     {
       "kind": "coupon",
