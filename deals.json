@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T21:20:21+05:30",
+  "updated_at": "2026-12-21T21:26:24+05:30",
   "deals": [
+    {
+      "title": "iFFALCON 189 cm (75 Inches) 4K UHD Smart LED Google TV | 144Hz VRR | 3GB RAM | Dolby Vision & Atmos | Game Master | 75U75",
+      "price": 57249,
+      "mrp": 69999,
+      "discount_pct": 18.2,
+      "saving": 12750,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GYD6YC2N?tag=lootkabhandar-21",
+      "image": "img/4704.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4704,
+      "posted_at": "2026-12-21T21:26:24+05:30"
+    },
     {
       "title": "Giordano Premium Analog Watch for Men",
       "price": 3299,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4659,
       "posted_at": "2026-12-21T13:41:03+05:30"
-    },
-    {
-      "title": "Grab this now before it’s gone!Adidas Men Wrist Watch Deal 🔥😍💥 Now only",
-      "price": 7144,
-      "mrp": 17995,
-      "discount_pct": 60.0,
-      "saving": 10851,
-      "store": "Ajio",
-      "link": "https://ajiio.in/u1uEwbw",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 4658,
-      "posted_at": "2026-12-21T13:41:01+05:30"
     },
     {
       "kind": "coupon",
