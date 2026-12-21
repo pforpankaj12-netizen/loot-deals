@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T13:18:43+05:30",
+  "updated_at": "2026-12-21T13:35:09+05:30",
   "deals": [
+    {
+      "title": "Get ready for a fashion upgrade!PUMA Classic Shoes Deal 🔥😍💥 Now only",
+      "price": 2099,
+      "mrp": 5999,
+      "discount_pct": 65.0,
+      "saving": 3900,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CWR844HK?tag=lootkabhandar-21",
+      "image": "img/4656.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4656,
+      "posted_at": "2026-12-21T13:35:09+05:30"
+    },
     {
       "title": "Kenneth Cole Reaction Watch for Men's At Regular",
       "price": 2739,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4608,
       "posted_at": "2026-12-20T18:35:17+05:30"
-    },
-    {
-      "title": "Robustt Portable Charcoal BBQ Grill Set",
-      "price": 849,
-      "mrp": 1999,
-      "discount_pct": 58.0,
-      "saving": 1150,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HPTSBLCC?tag=lootkabhandar-21",
-      "image": "img/4607.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4607,
-      "posted_at": "2026-12-20T18:34:47+05:30"
     },
     {
       "kind": "coupon",
