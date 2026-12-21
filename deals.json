@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T17:05:59+05:30",
+  "updated_at": "2026-12-21T17:17:24+05:30",
   "deals": [
+    {
+      "title": "Set Wet Signature Ice Perfume for Men, 100ml",
+      "price": 175,
+      "mrp": 499,
+      "discount_pct": 65.0,
+      "saving": 324,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CM3FCQ2B?tag=lootkabhandar-21",
+      "image": "img/4681.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4681,
+      "posted_at": "2026-12-21T17:17:24+05:30"
+    },
     {
       "title": "Togo Adult Cat Food 1kg",
       "price": 99,
@@ -508,19 +521,6 @@
       "category": "Grocery & Food",
       "telegram_msg_id": 4637,
       "posted_at": "2026-12-21T10:00:10+05:30"
-    },
-    {
-      "title": "DOCTOR EXTRA SOFT Women's Classic Ultra Soft Sliders/Slippers With Cushion Footbed For Adult|Comfortable & Light Weight|Stylish & Anti-Skid|Waterproof & Everyday Flip Flops For Ladies & Girls D-508",
-      "price": 399,
-      "mrp": 1799,
-      "discount_pct": 78.0,
-      "saving": 1400,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CTXMKGX7?tag=lootkabhandar-21",
-      "image": "img/4636.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4636,
-      "posted_at": "2026-12-21T10:00:08+05:30"
     },
     {
       "kind": "coupon",
