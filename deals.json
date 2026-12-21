@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T17:17:24+05:30",
+  "updated_at": "2026-12-21T17:34:00+05:30",
   "deals": [
+    {
+      "title": "ATTRO Prime Gymtron Plastic Water Bottle Set of 2",
+      "price": 247,
+      "mrp": 999,
+      "discount_pct": 75.0,
+      "saving": 752,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H7B3LW73?tag=lootkabhandar-21",
+      "image": "img/4682.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 4682,
+      "posted_at": "2026-12-21T17:34:00+05:30"
+    },
     {
       "title": "Set Wet Signature Ice Perfume for Men, 100ml",
       "price": 175,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 4638,
       "posted_at": "2026-12-21T10:00:12+05:30"
-    },
-    {
-      "title": "Nostalgia Classic Retro 10 Cup Coffee Maker, Red",
-      "price": 11257,
-      "mrp": 34776,
-      "discount_pct": 68.0,
-      "saving": 23519,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GGLXLZJZ?tag=lootkabhandar-21",
-      "image": "img/4637.jpg",
-      "category": "Grocery & Food",
-      "telegram_msg_id": 4637,
-      "posted_at": "2026-12-21T10:00:10+05:30"
     },
     {
       "kind": "coupon",
