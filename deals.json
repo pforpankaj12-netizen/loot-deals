@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T23:04:10+05:30",
+  "updated_at": "2026-12-21T08:19:01+05:30",
   "deals": [
+    {
+      "title": "Milton Prudent 350 Thermosteel Bottle, 360 ml",
+      "price": 399,
+      "mrp": 830,
+      "discount_pct": 52.0,
+      "saving": 431,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0F1T97J26?tag=lootkabhandar-21",
+      "image": "img/4629.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4629,
+      "posted_at": "2026-12-21T08:19:01+05:30"
+    },
     {
       "title": "Crompton Twist - T Lamp, 10W (Cool Day Light) Pack of 4",
       "price": 327,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4581,
       "posted_at": "2026-12-20T13:24:47+05:30"
-    },
-    {
-      "title": "The Element 2% Salicylic Acid + Niacinamide Face Wash 300ml (Pack of 3)",
-      "price": 499,
-      "mrp": 1047,
-      "discount_pct": 52.0,
-      "saving": 548,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HW6R72MX?tag=lootkabhandar-21",
-      "image": "img/4580.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4580,
-      "posted_at": "2026-12-20T13:24:21+05:30"
     },
     {
       "kind": "coupon",
