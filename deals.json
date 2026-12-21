@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T15:36:08+05:30",
+  "updated_at": "2026-12-21T15:42:26+05:30",
   "deals": [
+    {
+      "title": "boAt Chrome Horizon, Premium Metal Body, Video Watch Faces, 1.51”(3.83cm) AMOLED Round Display, HRV & VO2 Max, Auto-Activity Detection, ASAP Charge, HRV Smartwatch for Men & Women (Coco Brown)",
+      "price": 3199,
+      "mrp": 9499,
+      "discount_pct": 66.0,
+      "saving": 6300,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F4955HLQ?tag=lootkabhandar-21",
+      "image": "img/4668.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4668,
+      "posted_at": "2026-12-21T15:42:26+05:30"
+    },
     {
       "title": "FRONTECH Dual-Mode Wireless Mouse MS-0121W",
       "price": 279,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4620,
       "posted_at": "2026-12-20T21:55:53+05:30"
-    },
-    {
-      "title": "Alluring Cotton Single Bedsheet Set with One Pillow Cover Ethnic Motif Design Soft Comfortable Summer Use White",
-      "price": 210,
-      "mrp": 499,
-      "discount_pct": 58.0,
-      "saving": 289,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GPNB5SFT?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4619,
-      "posted_at": "2026-12-20T21:44:15+05:30"
     },
     {
       "kind": "coupon",
