@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T11:23:40+05:30",
+  "updated_at": "2026-12-21T11:35:28+05:30",
   "deals": [
+    {
+      "title": "Hot deal alert!HP 15 Ryzen 3 Laptop Deal 🔥😍💥 Now only",
+      "price": 43240,
+      "mrp": 111790,
+      "discount_pct": 61.0,
+      "saving": 68550,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GY75ZCZS?tag=lootkabhandar-21",
+      "image": "img/4648.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4648,
+      "posted_at": "2026-12-21T11:35:28+05:30"
+    },
     {
       "title": "Milton Flora Jr Set Insulated Inner Steel Casserole",
       "price": 474,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4601,
       "posted_at": "2026-12-20T17:19:57+05:30"
-    },
-    {
-      "title": "6 in 1 Professional Car Detailing & Wash Set - Scratch-Free Extendable Wash Mop with Pole, Foam Shampoo, Plush Microfiber Towel, Washing Mitt & Interior Air Vent Soft Brushes",
-      "price": 749,
-      "mrp": 1599,
-      "discount_pct": 53.0,
-      "saving": 850,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HQZXX83W?tag=lootkabhandar-21",
-      "image": "img/4600.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4600,
-      "posted_at": "2026-12-20T17:19:51+05:30"
     },
     {
       "kind": "coupon",
