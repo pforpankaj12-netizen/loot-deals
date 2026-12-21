@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T14:20:22+05:30",
+  "updated_at": "2026-12-21T14:36:47+05:30",
   "deals": [
+    {
+      "title": "Havells All New Greta Pro 25L Storage Water Heater",
+      "price": 9949,
+      "mrp": 19790,
+      "discount_pct": 50.0,
+      "saving": 9841,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FBLX5RFL?tag=lootkabhandar-21",
+      "image": "img/4665.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4665,
+      "posted_at": "2026-12-21T14:36:47+05:30"
+    },
     {
       "title": "SNA Herbal Honey & Lemon Juice Shampoo 210ml Pack of 4",
       "price": 87,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4618,
       "posted_at": "2026-12-20T20:43:08+05:30"
-    },
-    {
-      "title": "Freecultr Unisex Premium Beanie Cap",
-      "price": 219,
-      "mrp": 450,
-      "discount_pct": 51.0,
-      "saving": 231,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CQ2H8WRW?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4617,
-      "posted_at": "2026-12-20T20:36:57+05:30"
     },
     {
       "kind": "coupon",
