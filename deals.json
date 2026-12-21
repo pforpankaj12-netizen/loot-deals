@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T13:41:03+05:30",
+  "updated_at": "2026-12-21T13:58:24+05:30",
   "deals": [
+    {
+      "title": "Lee Cooper Watch - Chronograph Blue Dial",
+      "price": 1950,
+      "mrp": 9300,
+      "discount_pct": 79.0,
+      "saving": 7350,
+      "store": "Amazon",
+      "link": "https://amazon.in/s?k=Lee+Cooper&rh=n%3A15723937031&ascsubtag=20261221clnguzip3v7e&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4661,
+      "posted_at": "2026-12-21T13:58:24+05:30"
+    },
     {
       "title": "Mega Deals Under ₹700Fashion & Lifestyle -",
       "price": 700,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4612,
       "posted_at": "2026-12-20T19:22:20+05:30"
-    },
-    {
-      "title": "IFB 206L 5 Star Advanced Inverter Refrigerator • • Code at Checkout ➡ IFBSAVE1500",
-      "price": 15990,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GW345QCM?tag=lootkabhandar-21",
-      "image": "img/4611.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4611,
-      "posted_at": "2026-12-20T19:10:53+05:30"
     },
     {
       "kind": "coupon",
