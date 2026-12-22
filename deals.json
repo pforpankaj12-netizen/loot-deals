@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T20:12:25+05:30",
+  "updated_at": "2026-12-22T20:19:19+05:30",
   "deals": [
+    {
+      "title": "7 Horses Wooden Key Holder",
+      "price": 94,
+      "mrp": 199,
+      "discount_pct": 53.0,
+      "saving": 105,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HSY717HF?tag=lootkabhandar-21",
+      "image": "img/4778.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4778,
+      "posted_at": "2026-12-22T20:19:19+05:30"
+    },
     {
       "title": "HASTHIP® 6FT Artificial Christmas Tree 6 Ft Pre-Decorated",
       "price": 3299,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4738,
       "posted_at": "2026-12-22T11:08:06+05:30"
-    },
-    {
-      "title": "Saffola 21g High Protein Oats | 1kg | High fibre | Instant rolled oats | Soft & Creamy",
-      "price": 149,
-      "mrp": 299,
-      "discount_pct": 50.2,
-      "saving": 150,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HGQS1PD6?tag=lootkabhandar-21",
-      "image": "img/4737.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4737,
-      "posted_at": "2026-12-22T11:02:30+05:30"
     },
     {
       "kind": "coupon",
