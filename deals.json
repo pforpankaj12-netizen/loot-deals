@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T15:13:51+05:30",
+  "updated_at": "2026-12-22T16:02:53+05:30",
   "deals": [
+    {
+      "title": "Loot : 54-Piece Wooden Jenga at Selling",
+      "price": 387,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H7MFWLV1?tag=lootkabhandar-21",
+      "image": "img/4756.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4756,
+      "posted_at": "2026-12-22T16:02:53+05:30"
+    },
+    {
+      "title": "Frendo Remote Control Drift Stunt Car 4WD",
+      "price": 899,
+      "mrp": 3999,
+      "discount_pct": 78.0,
+      "saving": 3100,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FYWTYXNW?tag=lootkabhandar-21",
+      "image": "img/4755.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4755,
+      "posted_at": "2026-12-22T16:02:31+05:30"
+    },
     {
       "title": "Parachute Advansed Anti-Dandruff Shampoo at . 38%",
       "price": 119,
@@ -495,32 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4710,
       "posted_at": "2026-12-21T23:33:48+05:30"
-    },
-    {
-      "title": "WROGN Men's Mesh & Microfibre Sneakers",
-      "price": 834,
-      "mrp": 2199,
-      "discount_pct": 62.0,
-      "saving": 1365,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GTVG5YPX?tag=lootkabhandar-21",
-      "image": "img/4709.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4709,
-      "posted_at": "2026-12-21T23:33:00+05:30"
-    },
-    {
-      "title": "Cutwork Flower PVC Placemat, 1 Piece, Champagne Gold & Ivory",
-      "price": 69,
-      "mrp": 199,
-      "discount_pct": 65.0,
-      "saving": 130,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HGS444VZ?tag=lootkabhandar-21",
-      "image": "img/4708.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4708,
-      "posted_at": "2026-12-21T23:04:47+05:30"
     },
     {
       "kind": "coupon",
