@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T18:11:37+05:30",
+  "updated_at": "2026-12-22T18:35:50+05:30",
   "deals": [
+    {
+      "title": "PW CBSE 15 Sample Question Papers Class 10 Social Science For 2027 Board Exam (New Pattern) | CBSE Like Question Booklet and Answer Sheets, Marking Stickers, Mind Maps, Most Probable Questions",
+      "price": 215,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/9378189326?tag=lootkabhandar-21",
+      "image": "img/4768.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4768,
+      "posted_at": "2026-12-22T18:35:50+05:30"
+    },
+    {
+      "title": "Homica 5-in-1 Laundry Pods (16 pods)",
+      "price": 99,
+      "mrp": 499,
+      "discount_pct": 80.0,
+      "saving": 400,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GNBWWW46?tag=lootkabhandar-21",
+      "image": "img/4767.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4767,
+      "posted_at": "2026-12-22T18:35:43+05:30"
+    },
     {
       "title": "Intex Cotton Delux High Air Bed Fiber Tech Inflatable with Manual Pump (Beige, Queen Size)",
       "price": 1807,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4725,
       "posted_at": "2026-12-22T09:10:24+05:30"
-    },
-    {
-      "title": "Thinking in Systems: International Bestseller | A Practical Guide to Understanding Complex Systems and Their Behavior",
-      "price": 399,
-      "mrp": 800,
-      "discount_pct": 50.0,
-      "saving": 401,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0G1579HZ9?tag=lootkabhandar-21",
-      "image": "img/4724.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4724,
-      "posted_at": "2026-12-22T09:07:22+05:30"
-    },
-    {
-      "title": "Switch 2 Accessory: HORI USB Camera - Piranha Plant: Officially Licensed by Nintendo",
-      "price": 4144,
-      "mrp": 20614,
-      "discount_pct": 80.0,
-      "saving": 16470,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F63XTRT8?tag=lootkabhandar-21",
-      "image": "img/4723.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4723,
-      "posted_at": "2026-12-22T09:07:19+05:30"
     },
     {
       "kind": "coupon",
