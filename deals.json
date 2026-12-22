@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T11:08:06+05:30",
+  "updated_at": "2026-12-22T11:08:17+05:30",
   "deals": [
+    {
+      "title": "Attro Air Tight Food and Storage Container 5000ml - Pink",
+      "price": 131,
+      "mrp": 499,
+      "discount_pct": 74.0,
+      "saving": 368,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CCDHFYX7?tag=lootkabhandar-21",
+      "image": "img/4739.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4739,
+      "posted_at": "2026-12-22T11:08:17+05:30"
+    },
     {
       "title": "HP Tilt Ergonomic Mouse for 720M, 2.4 GHz Wireless Connection, 6000dpi Sensor, Multi Surface Tracking, Fast Scrolling, Black (BH0Z4AA)",
       "price": 4898,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4691,
       "posted_at": "2026-12-21T19:06:56+05:30"
-    },
-    {
-      "title": "Amazon Brand - Solimo Stainless Steel Water Bottle with Hand Grip and Sipper, Set of 2 | Leak-Proof | BPA Free | 1000 ml (Black)",
-      "price": 321,
-      "mrp": 1499,
-      "discount_pct": 79.0,
-      "saving": 1178,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0C1JPLCWS?tag=lootkabhandar-21",
-      "image": "img/4690.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4690,
-      "posted_at": "2026-12-21T19:05:09+05:30"
     },
     {
       "kind": "coupon",
