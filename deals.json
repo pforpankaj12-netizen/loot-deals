@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T19:40:39+05:30",
+  "updated_at": "2026-12-22T19:51:51+05:30",
   "deals": [
+    {
+      "title": "iBELL WHISK280 Hand Mixer 280W 7 Speed Control",
+      "price": 799,
+      "mrp": 1650,
+      "discount_pct": 52.0,
+      "saving": 851,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0F5M3N998?tag=lootkabhandar-21",
+      "image": "img/4774.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 4774,
+      "posted_at": "2026-12-22T19:51:51+05:30"
+    },
     {
       "title": "Time to elevate your style!Ethnic Women Embroidered Straight Kurta Suit Set Deal 🔥😍💥 Now only",
       "price": 996,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4734,
       "posted_at": "2026-12-22T10:50:43+05:30"
-    },
-    {
-      "title": "Upgrade your travel game now!Safari Omega Large Laptop Backpack Deal 🔥😍💥 Now just",
-      "price": 761,
-      "mrp": 3396,
-      "discount_pct": 78.0,
-      "saving": 2635,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B097JJ2CK6?tag=lootkabhandar-21",
-      "image": "img/4733.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4733,
-      "posted_at": "2026-12-22T10:44:50+05:30"
     },
     {
       "kind": "coupon",
