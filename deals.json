@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T08:45:14+05:30",
+  "updated_at": "2026-12-22T08:58:43+05:30",
   "deals": [
+    {
+      "title": "Havells COOLBUDDY Personal Rechargeable Fan",
+      "price": 963,
+      "mrp": 1999,
+      "discount_pct": 52.0,
+      "saving": 1036,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HLD4HJDB?tag=lootkabhandar-21",
+      "image": "img/4722.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4722,
+      "posted_at": "2026-12-22T08:58:43+05:30"
+    },
     {
       "title": "Cello Puro Steel-X Delta Water Bottle 705ml @ : Larah By Borosil - Tiara Series, Pulse, 19 Pcs, Opalware Dinner Set, White : Borosil Stainless Steel Water Bottle 950 ml @",
       "price": 185,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4676,
       "posted_at": "2026-12-21T16:43:36+05:30"
-    },
-    {
-      "title": "Giordano Analog Watch for Men - Dual-Tone Stainless Steel",
-      "price": 2999,
-      "mrp": 7950,
-      "discount_pct": 62.0,
-      "saving": 4951,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FFBCK5MB?tag=lootkabhandar-21",
-      "image": "img/4675.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4675,
-      "posted_at": "2026-12-21T16:37:19+05:30"
     },
     {
       "kind": "coupon",
