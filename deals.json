@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T11:02:30+05:30",
+  "updated_at": "2026-12-22T11:08:06+05:30",
   "deals": [
+    {
+      "title": "HP Tilt Ergonomic Mouse for 720M, 2.4 GHz Wireless Connection, 6000dpi Sensor, Multi Surface Tracking, Fast Scrolling, Black (BH0Z4AA)",
+      "price": 4898,
+      "mrp": 10999,
+      "discount_pct": 55.0,
+      "saving": 6101,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GQ46Y5LX?tag=lootkabhandar-21",
+      "image": "img/4738.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4738,
+      "posted_at": "2026-12-22T11:08:06+05:30"
+    },
     {
       "title": "Saffola 21g High Protein Oats | 1kg | High fibre | Instant rolled oats | Soft & Creamy",
       "price": 149,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4690,
       "posted_at": "2026-12-21T19:05:09+05:30"
-    },
-    {
-      "title": "PHILIPS 9W Motion Sensor B22 LED Bulb | Motion Sensor Light for Home | Motion and Ambient Sensor LED Bulb | Crystal White, Pack of 1",
-      "price": 132,
-      "mrp": 699,
-      "discount_pct": 81.0,
-      "saving": 567,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B09T37S9Y5?tag=lootkabhandar-21",
-      "image": "img/4689.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4689,
-      "posted_at": "2026-12-21T19:05:06+05:30"
     },
     {
       "kind": "coupon",
