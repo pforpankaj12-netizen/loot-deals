@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T16:02:53+05:30",
+  "updated_at": "2026-12-22T16:10:45+05:30",
   "deals": [
+    {
+      "title": "Google Pixel 11 5G (Pistachio) | 12GB RAM, 256GB Storage",
+      "price": 67726,
+      "mrp": 89999,
+      "discount_pct": 25.0,
+      "saving": 22273,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HFWYJNW2?tag=lootkabhandar-21",
+      "image": "img/4758.jpg",
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 4758,
+      "posted_at": "2026-12-22T16:10:45+05:30"
+    },
+    {
+      "title": "VCR Handmade Light Purple Crochet Bouquet- Pack of 1 - Hand Woven Knitted Artificial Hand Knitted Bouquet Flower for Office Desk, Table, Car, Bedroom, Wedding & Special Occasions",
+      "price": 189,
+      "mrp": 1050,
+      "discount_pct": 82.0,
+      "saving": 861,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GM7HPQK5?tag=lootkabhandar-21",
+      "image": "img/4757.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4757,
+      "posted_at": "2026-12-22T16:10:43+05:30"
+    },
     {
       "title": "Loot : 54-Piece Wooden Jenga at Selling",
       "price": 387,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4712,
       "posted_at": "2026-12-21T23:51:18+05:30"
-    },
-    {
-      "title": "WildHorn Mens Leather Wallet Gift Set Combo",
-      "price": 579,
-      "mrp": 1999,
-      "discount_pct": 71.0,
-      "saving": 1420,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B08W2P319B?tag=lootkabhandar-21",
-      "image": "img/4711.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4711,
-      "posted_at": "2026-12-21T23:51:12+05:30"
-    },
-    {
-      "title": "Grab this before it’s gone!Safari Forge 34L Laptop Backpack Deal 🔥😍💥 Now only",
-      "price": 1429,
-      "mrp": 4499,
-      "discount_pct": 68.0,
-      "saving": 3070,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B097B3HR97?tag=lootkabhandar-21",
-      "image": "img/4710.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4710,
-      "posted_at": "2026-12-21T23:33:48+05:30"
     },
     {
       "kind": "coupon",
