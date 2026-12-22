@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T22:54:17+05:30",
+  "updated_at": "2026-12-22T23:29:37+05:30",
   "deals": [
+    {
+      "title": "BSB HOME Cloud Cotton Reversible Comforter 220 GSM",
+      "price": 949,
+      "mrp": 2499,
+      "discount_pct": 62.0,
+      "saving": 1550,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HVP3XXTC?tag=lootkabhandar-21",
+      "image": "img/4789.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4789,
+      "posted_at": "2026-12-22T23:29:37+05:30"
+    },
     {
       "title": "BoroPlus Moisturising Cream, 300ml",
       "price": 42,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4749,
       "posted_at": "2026-12-22T14:09:33+05:30"
-    },
-    {
-      "title": "Amazon Brand - Solimo Gold Polished Metal Lotus Flower Tealight Candle Holder and Urli Bowl | Antique Home Decor for Diwali, Weddings, Anniversaries | Holds 15 Tealights | Gold Finish",
-      "price": 282,
-      "mrp": 1099,
-      "discount_pct": 74.0,
-      "saving": 817,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DFCZ1K4L?tag=lootkabhandar-21",
-      "image": "img/4748.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4748,
-      "posted_at": "2026-12-22T14:09:31+05:30"
     },
     {
       "kind": "coupon",
