@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T08:15:12+05:30",
+  "updated_at": "2026-12-22T08:21:31+05:30",
   "deals": [
+    {
+      "title": "Brand - Solimo Modular Plastic Container Set of 2",
+      "price": 399,
+      "mrp": 1999,
+      "discount_pct": 80.0,
+      "saving": 1600,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0B9DLLXVL?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4720,
+      "posted_at": "2026-12-22T08:21:31+05:30"
+    },
     {
       "title": "Fiama Blackcurrant & Bearberry Shower Gel 700ml, Bodywash Refill Value Pouch for Women & Men, With Skin Conditioners for Radiant Glow",
       "price": 132,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4674,
       "posted_at": "2026-12-21T16:37:12+05:30"
-    },
-    {
-      "title": "Frooti Mango Drink 600ml x6 Gift Pack",
-      "price": 130,
-      "mrp": 250,
-      "discount_pct": 48.0,
-      "saving": 120,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HB4PM1C1?tag=lootkabhandar-21",
-      "image": "img/4673.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4673,
-      "posted_at": "2026-12-21T16:20:41+05:30"
     },
     {
       "kind": "coupon",
