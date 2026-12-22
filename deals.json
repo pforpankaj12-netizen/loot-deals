@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T18:03:41+05:30",
+  "updated_at": "2026-12-22T18:11:37+05:30",
   "deals": [
+    {
+      "title": "Intex Cotton Delux High Air Bed Fiber Tech Inflatable with Manual Pump (Beige, Queen Size)",
+      "price": 1807,
+      "mrp": 4999,
+      "discount_pct": 64.0,
+      "saving": 3192,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B00DJMPURO?tag=lootkabhandar-21",
+      "image": "img/4766.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4766,
+      "posted_at": "2026-12-22T18:11:37+05:30"
+    },
+    {
+      "title": "Wrist Blood Pressure Monitor, Rechargeable Monitors for Home Use with Digital Large Display, Voice Broadcast, Blood Pressure Machine, Carrying Case",
+      "price": 699,
+      "mrp": 7599,
+      "discount_pct": 91.0,
+      "saving": 6900,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DX1MDTBZ?tag=lootkabhandar-21",
+      "image": "img/4765.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4765,
+      "posted_at": "2026-12-22T18:11:35+05:30"
+    },
     {
       "title": "YouBella Valentine Gifts Stylish Unisex Ring Watch",
       "price": 320,
@@ -495,32 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4723,
       "posted_at": "2026-12-22T09:07:19+05:30"
-    },
-    {
-      "title": "Havells COOLBUDDY Personal Rechargeable Fan",
-      "price": 963,
-      "mrp": 1999,
-      "discount_pct": 52.0,
-      "saving": 1036,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HLD4HJDB?tag=lootkabhandar-21",
-      "image": "img/4722.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4722,
-      "posted_at": "2026-12-22T08:58:43+05:30"
-    },
-    {
-      "title": "Cello Puro Steel-X Delta Water Bottle 705ml @ : Larah By Borosil - Tiara Series, Pulse, 19 Pcs, Opalware Dinner Set, White : Borosil Stainless Steel Water Bottle 950 ml @",
-      "price": 185,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CZ3YVZ25?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Kitchen",
-      "telegram_msg_id": 4721,
-      "posted_at": "2026-12-22T08:45:14+05:30"
     },
     {
       "kind": "coupon",
