@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T23:29:37+05:30",
+  "updated_at": "2026-12-22T23:47:29+05:30",
   "deals": [
+    {
+      "title": "Red Tape Casual Jeans for Men | Comfortable & Breathable | Durable and Stylish",
+      "price": 948,
+      "mrp": 7299,
+      "discount_pct": 87.0,
+      "saving": 6351,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CHRMYM9R?tag=lootkabhandar-21",
+      "image": "img/4790.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4790,
+      "posted_at": "2026-12-22T23:47:29+05:30"
+    },
     {
       "title": "BSB HOME Cloud Cotton Reversible Comforter 220 GSM",
       "price": 949,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4750,
       "posted_at": "2026-12-22T14:09:47+05:30"
-    },
-    {
-      "title": "Boldfit Skipping Rope for Men and Women Jumping Rope With Adjustable Height Speed Skipping Rope for Exercise, Gym, Sports Fitness with Weight Bars Adjustable Jump Rope with Weight Bars - Red Black",
-      "price": 237,
-      "mrp": 699,
-      "discount_pct": 66.0,
-      "saving": 462,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BS6RSL66?tag=lootkabhandar-21",
-      "image": "img/4749.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4749,
-      "posted_at": "2026-12-22T14:09:33+05:30"
     },
     {
       "kind": "coupon",
