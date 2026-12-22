@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T13:45:56+05:30",
+  "updated_at": "2026-12-22T13:51:37+05:30",
   "deals": [
+    {
+      "title": "Brand - Symbol Women Tapered Paper Bag Trousers",
+      "price": 219,
+      "mrp": 1199,
+      "discount_pct": 82.0,
+      "saving": 980,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B08HZT5HVB?tag=lootkabhandar-21",
+      "image": "img/4747.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4747,
+      "posted_at": "2026-12-22T13:51:37+05:30"
+    },
     {
       "title": "Grab these T-Shirts before they fly off the shelves!Trampoline Boys Pack of 3 Round-Neck T-Shirts Deal 🔥😍💥 Now only",
       "price": 391,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4702,
       "posted_at": "2026-12-21T21:06:00+05:30"
-    },
-    {
-      "title": "LOOT FAST @74 : SPF 50 Lip Balm & Vitamin C Serum74 : :",
-      "price": 548,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/s/?keywords=vitamin+c+serum+for+glowing+skin&ie=UTF8&field-asin=B0GN27GQYP&rh=i%3Aaps%2Cssx%3Arelevance&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4701,
-      "posted_at": "2026-12-21T20:58:55+05:30"
     },
     {
       "kind": "coupon",
