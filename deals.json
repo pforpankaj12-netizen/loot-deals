@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T22:19:31+05:30",
+  "updated_at": "2026-12-22T22:42:47+05:30",
   "deals": [
+    {
+      "title": "Visit the Dollar StoreDollar Mens Cotton Rich Boxer (Pack of 3)✅Deal Price : 😍🥳❌Regular Price",
+      "price": 329,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/stores/DOLLARSOCKS/page/671A9986-A466-4A2E-B301-B06EABF0C90B?lp_asin=B0DXKD4TCJ&amp%3Bref_=ast_bln&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4787,
+      "posted_at": "2026-12-22T22:42:47+05:30"
+    },
     {
       "title": "Lavie Sport Large 35 L Laptop Backpack - Black💰 ₹499 ~₹3,999~ · 87% offLavie Sport Medium 23 L Laptop Backpack - Blue💰 ₹414 ~₹2,590~ · 84% offLavie Sport Large 35 L Laptop Backpack - Green💰 ₹499 ~₹3,999~ · 87% offLavie Sport Large 33 L Laptop Backpack - Green💰 ₹499 ~₹2,990~ · 83% off🛒 Flipkart🔗",
       "price": 499,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4747,
       "posted_at": "2026-12-22T13:51:37+05:30"
-    },
-    {
-      "title": "Grab these T-Shirts before they fly off the shelves!Trampoline Boys Pack of 3 Round-Neck T-Shirts Deal 🔥😍💥 Now only",
-      "price": 391,
-      "mrp": 1699,
-      "discount_pct": 77.0,
-      "saving": 1308,
-      "store": "Ajio",
-      "link": "https://ajiio.in/4AuKfhj",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 4746,
-      "posted_at": "2026-12-22T13:45:56+05:30"
     },
     {
       "kind": "coupon",
