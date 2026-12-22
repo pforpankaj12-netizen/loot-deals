@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T09:07:22+05:30",
+  "updated_at": "2026-12-22T09:10:24+05:30",
   "deals": [
+    {
+      "title": "Borosil 950 ml Single Wall Stainless Steel Water Bottle",
+      "price": 185,
+      "mrp": 460,
+      "discount_pct": 60.0,
+      "saving": 275,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DZBVVRVD?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4725,
+      "posted_at": "2026-12-22T09:10:24+05:30"
+    },
     {
       "title": "Thinking in Systems: International Bestseller | A Practical Guide to Understanding Complex Systems and Their Behavior",
       "price": 399,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4679,
       "posted_at": "2026-12-21T17:04:15+05:30"
-    },
-    {
-      "title": "CELLO Tiffy Unicorn Gift Set Insulated Lunch Box & Water Bottle for Kids | Tiffin Box 460 ml, Water Bottle 400 ml, Pink & Grey | Leak Proof | Easy to Clean | Ideal for School, Picnic",
-      "price": 260,
-      "mrp": 479,
-      "discount_pct": 46.0,
-      "saving": 219,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CCSDVXXL?tag=lootkabhandar-21",
-      "image": "img/4678.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4678,
-      "posted_at": "2026-12-21T17:04:12+05:30"
     },
     {
       "kind": "coupon",
