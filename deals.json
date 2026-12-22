@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T12:08:46+05:30",
+  "updated_at": "2026-12-22T12:35:01+05:30",
   "deals": [
+    {
+      "title": "GRAPHENE 22 Pcs Rechargeable Christmas Toy Train Set",
+      "price": 1599,
+      "mrp": 7199,
+      "discount_pct": 78.0,
+      "saving": 5600,
+      "store": "Amazon",
+      "link": "https://amazon.in/clp/B0G2GYPYX3?lv=shuf&social_share=cm_sw_r_cso_cp_apin_dp_JJ1AP0JZVC49VW16XAC2&channelId=704&ascsubtag=20261222cl757ls1bbvp&tag=lootkabhandar-21",
+      "image": "img/4743.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4743,
+      "posted_at": "2026-12-22T12:35:01+05:30"
+    },
     {
       "title": "Samsung Galaxy Z Flip 6 Flipsuit Phone Case, Protective Cover with Interactive, Interchangeable Card, LED Lights, Customizable Designs Respond to Motion and Touch, US Version, EF-ZF741CTEGUS, Gray",
       "price": 999,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4697,
       "posted_at": "2026-12-21T19:52:06+05:30"
-    },
-    {
-      "title": "MILTON Vintage 2000 Water Jug Plastic, 1.9 Ltr",
-      "price": 119,
-      "mrp": 340,
-      "discount_pct": 65.0,
-      "saving": 221,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GC5WHGBG?tag=lootkabhandar-21",
-      "image": "img/4696.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4696,
-      "posted_at": "2026-12-21T19:52:02+05:30"
     },
     {
       "kind": "coupon",
