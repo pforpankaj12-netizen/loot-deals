@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T22:06:09+05:30",
+  "updated_at": "2026-12-22T22:13:09+05:30",
   "deals": [
+    {
+      "title": "Dollar Mens Cotton Rich Boxer (Pack of 3)",
+      "price": 329,
+      "mrp": null,
+      "discount_pct": 75.0,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DXKD4TCJ?tag=lootkabhandar-21",
+      "image": "img/4785.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4785,
+      "posted_at": "2026-12-22T22:13:09+05:30"
+    },
     {
       "title": "Khushansh Crafts Jagannath Maharaj Wooden Wall Hanging, 27 cm",
       "price": 99,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 4745,
       "posted_at": "2026-12-22T13:03:08+05:30"
-    },
-    {
-      "title": "Borosil Stainless Steel Lunch Box with Bag",
-      "price": 499,
-      "mrp": 1199,
-      "discount_pct": 58.0,
-      "saving": 700,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0BXJW1HGB?tag=lootkabhandar-21",
-      "image": "img/4744.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4744,
-      "posted_at": "2026-12-22T12:51:57+05:30"
     },
     {
       "kind": "coupon",
