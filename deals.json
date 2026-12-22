@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T10:51:07+05:30",
+  "updated_at": "2026-12-22T11:02:30+05:30",
   "deals": [
+    {
+      "title": "Saffola 21g High Protein Oats | 1kg | High fibre | Instant rolled oats | Soft & Creamy",
+      "price": 149,
+      "mrp": 299,
+      "discount_pct": 50.2,
+      "saving": 150,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HGQS1PD6?tag=lootkabhandar-21",
+      "image": "img/4737.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4737,
+      "posted_at": "2026-12-22T11:02:30+05:30"
+    },
     {
       "title": "Story Artic-Cool Cooling Blankets",
       "price": 399,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4689,
       "posted_at": "2026-12-21T19:05:06+05:30"
-    },
-    {
-      "title": "Vanjua USB C to 3.5mm Audio Aux Jack Cable 1m, Type C to Headphone Car Stereo Cord Compatible with iPhone 17/16/15 Pro Max Air, Samsung S25/S24/S23, Pixel 9/8, iPad Pro – Hi-Fi DAC Dongle",
-      "price": 199,
-      "mrp": 699,
-      "discount_pct": 72.0,
-      "saving": 500,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H7WYC53B?tag=lootkabhandar-21",
-      "image": "img/4688.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 4688,
-      "posted_at": "2026-12-21T19:05:03+05:30"
     },
     {
       "kind": "coupon",
