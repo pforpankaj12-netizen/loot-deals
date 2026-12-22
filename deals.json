@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T09:22:00+05:30",
+  "updated_at": "2026-12-22T09:38:52+05:30",
   "deals": [
+    {
+      "title": "Clazkit Dual Colored Stainless Steel Water Bottle |ISI Certified Leakproof,Durable for School Kids, Fridge, Sports, Gym, Yoga & Office – Easy to Clean & Reusable-1000ml - Set of 3 -Black",
+      "price": 224,
+      "mrp": 700,
+      "discount_pct": 68.0,
+      "saving": 476,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GTWD8JHW?tag=lootkabhandar-21",
+      "image": "img/4728.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4728,
+      "posted_at": "2026-12-22T09:38:52+05:30"
+    },
     {
       "title": "Parachute Advansed Amla Rosemary Hair Oil 500ml",
       "price": 88,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 4682,
       "posted_at": "2026-12-21T17:34:00+05:30"
-    },
-    {
-      "title": "Set Wet Signature Ice Perfume for Men, 100ml",
-      "price": 175,
-      "mrp": 499,
-      "discount_pct": 65.0,
-      "saving": 324,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CM3FCQ2B?tag=lootkabhandar-21",
-      "image": "img/4681.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4681,
-      "posted_at": "2026-12-21T17:17:24+05:30"
     },
     {
       "kind": "coupon",
