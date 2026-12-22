@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T14:09:49+05:30",
+  "updated_at": "2026-12-22T14:18:41+05:30",
   "deals": [
+    {
+      "title": "ADORA Hoodie Teddy Bear Soft Toy",
+      "price": 300,
+      "mrp": 1200,
+      "discount_pct": 75.0,
+      "saving": 900,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0D9W3K3F3?tag=lootkabhandar-21",
+      "image": "img/4752.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4752,
+      "posted_at": "2026-12-22T14:18:41+05:30"
+    },
     {
       "title": "Van Heusen Men Regular Fit Vest 100% Combed Cotton Pack of 1 - Anti Bacterial, Quick Dry, Label Free",
       "price": 221,
@@ -508,19 +521,6 @@
       "category": "Grocery & Food",
       "telegram_msg_id": 4707,
       "posted_at": "2026-12-21T22:35:54+05:30"
-    },
-    {
-      "title": "PUMA unisex-adult Shibui Clog V1 Sandal",
-      "price": 1512,
-      "mrp": 8999,
-      "discount_pct": 83.0,
-      "saving": 7487,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HF1S2KWY?tag=lootkabhandar-21",
-      "image": "img/4706.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4706,
-      "posted_at": "2026-12-21T22:18:27+05:30"
     },
     {
       "kind": "coupon",
