@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T17:36:30+05:30",
+  "updated_at": "2026-12-22T18:03:41+05:30",
   "deals": [
+    {
+      "title": "YouBella Valentine Gifts Stylish Unisex Ring Watch",
+      "price": 320,
+      "mrp": 1330,
+      "discount_pct": 76.0,
+      "saving": 1010,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DVGVLDQH?tag=lootkabhandar-21",
+      "image": "img/4764.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4764,
+      "posted_at": "2026-12-22T18:03:41+05:30"
+    },
     {
       "title": "Fly Cleanse Kitchen Cleaner Spray | Multi Surface Kitchen Degreaser | Heavy Duty Grease & Oil Stain Remover | Cleans Gas Stove, Chimney, Sink, Oven, Exhaust Fan, Tiles, Kitchen Appliances-200ml,1Piece",
       "price": 199,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 4721,
       "posted_at": "2026-12-22T08:45:14+05:30"
-    },
-    {
-      "title": "Brand - Solimo Modular Plastic Container Set of 2",
-      "price": 399,
-      "mrp": 1999,
-      "discount_pct": 80.0,
-      "saving": 1600,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0B9DLLXVL?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4720,
-      "posted_at": "2026-12-22T08:21:31+05:30"
     },
     {
       "kind": "coupon",
