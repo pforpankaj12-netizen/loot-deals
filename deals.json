@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T13:03:08+05:30",
+  "updated_at": "2026-12-22T13:45:56+05:30",
   "deals": [
+    {
+      "title": "Grab these T-Shirts before they fly off the shelves!Trampoline Boys Pack of 3 Round-Neck T-Shirts Deal 🔥😍💥 Now only",
+      "price": 391,
+      "mrp": 1699,
+      "discount_pct": 77.0,
+      "saving": 1308,
+      "store": "Ajio",
+      "link": "https://ajiio.in/4AuKfhj",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4746,
+      "posted_at": "2026-12-22T13:45:56+05:30"
+    },
     {
       "title": "Borosil 750ml Crysto Bottle Set with Lid | Borosilicate Glass Wide Mouth Bottle for Fridge | Extreme Temperature Resistant For Hot & Cold Water, Milk, Lassi, Juice (Pack of 3, Pink Husk Lid)",
       "price": 477,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4701,
       "posted_at": "2026-12-21T20:58:55+05:30"
-    },
-    {
-      "title": "Faram Microfiber Cleaning Cloth Roll 20 Pcs",
-      "price": 299,
-      "mrp": 699,
-      "discount_pct": 57.0,
-      "saving": 400,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HKG2HFJ7?tag=lootkabhandar-21",
-      "image": "img/4699.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4699,
-      "posted_at": "2026-12-21T20:52:47+05:30"
     },
     {
       "kind": "coupon",
