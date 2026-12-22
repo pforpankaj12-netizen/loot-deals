@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T22:13:09+05:30",
+  "updated_at": "2026-12-22T22:19:31+05:30",
   "deals": [
+    {
+      "title": "Lavie Sport Large 35 L Laptop Backpack - Black💰 ₹499 ~₹3,999~ · 87% offLavie Sport Medium 23 L Laptop Backpack - Blue💰 ₹414 ~₹2,590~ · 84% offLavie Sport Large 35 L Laptop Backpack - Green💰 ₹499 ~₹3,999~ · 87% offLavie Sport Large 33 L Laptop Backpack - Green💰 ₹499 ~₹2,990~ · 83% off🛒 Flipkart🔗",
+      "price": 499,
+      "mrp": 3999,
+      "discount_pct": 87.0,
+      "saving": 3500,
+      "store": "Flipkart",
+      "link": "https://fktr.in/AJY9ZpH",
+      "image": null,
+      "category": "Electronics",
+      "telegram_msg_id": 4786,
+      "posted_at": "2026-12-22T22:19:31+05:30"
+    },
     {
       "title": "Dollar Mens Cotton Rich Boxer (Pack of 3)",
       "price": 329,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4746,
       "posted_at": "2026-12-22T13:45:56+05:30"
-    },
-    {
-      "title": "Borosil 750ml Crysto Bottle Set with Lid | Borosilicate Glass Wide Mouth Bottle for Fridge | Extreme Temperature Resistant For Hot & Cold Water, Milk, Lassi, Juice (Pack of 3, Pink Husk Lid)",
-      "price": 477,
-      "mrp": 1199,
-      "discount_pct": 60.0,
-      "saving": 722,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0D22GK2VH?tag=lootkabhandar-21",
-      "image": "img/4745.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4745,
-      "posted_at": "2026-12-22T13:03:08+05:30"
     },
     {
       "kind": "coupon",
