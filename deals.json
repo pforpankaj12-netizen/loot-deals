@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T09:38:52+05:30",
+  "updated_at": "2026-12-22T10:33:24+05:30",
   "deals": [
+    {
+      "title": "Trendy Ultra-Thin Sheer Nylon Socks (Pack of 3)",
+      "price": 99,
+      "mrp": 499,
+      "discount_pct": 80.0,
+      "saving": 400,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HBWHZBCG?tag=lootkabhandar-21",
+      "image": "img/4731.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4731,
+      "posted_at": "2026-12-22T10:33:24+05:30"
+    },
     {
       "title": "Clazkit Dual Colored Stainless Steel Water Bottle |ISI Certified Leakproof,Durable for School Kids, Fridge, Sports, Gym, Yoga & Office – Easy to Clean & Reusable-1000ml - Set of 3 -Black",
       "price": 224,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4683,
       "posted_at": "2026-12-21T17:45:22+05:30"
-    },
-    {
-      "title": "ATTRO Prime Gymtron Plastic Water Bottle Set of 2",
-      "price": 247,
-      "mrp": 999,
-      "discount_pct": 75.0,
-      "saving": 752,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H7B3LW73?tag=lootkabhandar-21",
-      "image": "img/4682.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4682,
-      "posted_at": "2026-12-21T17:34:00+05:30"
     },
     {
       "kind": "coupon",
