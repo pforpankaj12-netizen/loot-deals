@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T19:28:43+05:30",
+  "updated_at": "2026-12-22T19:40:39+05:30",
   "deals": [
+    {
+      "title": "Time to elevate your style!Ethnic Women Embroidered Straight Kurta Suit Set Deal 🔥😍💥 Now only",
+      "price": 996,
+      "mrp": 3830,
+      "discount_pct": 74.0,
+      "saving": 2834,
+      "store": "Ajio",
+      "link": "https://ajiio.in/0tMugzp",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4773,
+      "posted_at": "2026-12-22T19:40:39+05:30"
+    },
+    {
+      "title": "Campus Men's EVARO Running Shoes",
+      "price": 889,
+      "mrp": 2999,
+      "discount_pct": 70.0,
+      "saving": 2110,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GDFVKSZ8?tag=lootkabhandar-21",
+      "image": "img/4772.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4772,
+      "posted_at": "2026-12-22T19:40:36+05:30"
+    },
     {
       "title": "Bhuvenika Dried Afghani Anjeer 1 Kg",
       "price": 444,
@@ -495,32 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4733,
       "posted_at": "2026-12-22T10:44:50+05:30"
-    },
-    {
-      "title": "Trendy Ultra-Thin Sheer Nylon Socks (Pack of 3)",
-      "price": 99,
-      "mrp": 499,
-      "discount_pct": 80.0,
-      "saving": 400,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HBWHZBCG?tag=lootkabhandar-21",
-      "image": "img/4731.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4731,
-      "posted_at": "2026-12-22T10:33:24+05:30"
-    },
-    {
-      "title": "Clazkit Dual Colored Stainless Steel Water Bottle |ISI Certified Leakproof,Durable for School Kids, Fridge, Sports, Gym, Yoga & Office – Easy to Clean & Reusable-1000ml - Set of 3 -Black",
-      "price": 224,
-      "mrp": 700,
-      "discount_pct": 68.0,
-      "saving": 476,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GTWD8JHW?tag=lootkabhandar-21",
-      "image": "img/4728.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4728,
-      "posted_at": "2026-12-22T09:38:52+05:30"
     },
     {
       "kind": "coupon",
