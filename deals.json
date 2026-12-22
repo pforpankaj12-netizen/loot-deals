@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T12:35:01+05:30",
+  "updated_at": "2026-12-22T12:51:57+05:30",
   "deals": [
+    {
+      "title": "Borosil Stainless Steel Lunch Box with Bag",
+      "price": 499,
+      "mrp": 1199,
+      "discount_pct": 58.0,
+      "saving": 700,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0BXJW1HGB?tag=lootkabhandar-21",
+      "image": "img/4744.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 4744,
+      "posted_at": "2026-12-22T12:51:57+05:30"
+    },
     {
       "title": "GRAPHENE 22 Pcs Rechargeable Christmas Toy Train Set",
       "price": 1599,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4698,
       "posted_at": "2026-12-21T20:19:45+05:30"
-    },
-    {
-      "title": "Rexona Lotus Flower & Shea Butter Roll-On",
-      "price": 110,
-      "mrp": 299,
-      "discount_pct": 63.0,
-      "saving": 189,
-      "store": "Amazon",
-      "link": "https://amazon.in/s?k=Rexona&rh=n%3A1355016031%2Cp_123%3A533051%2Cp_6%3AA15APWRK6P7LBV%2Cp_n_pct-off-with-tax%3A27060456031&s=price-asc-rank&i=beauty&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4697,
-      "posted_at": "2026-12-21T19:52:06+05:30"
     },
     {
       "kind": "coupon",
