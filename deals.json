@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T08:58:43+05:30",
+  "updated_at": "2026-12-22T09:07:22+05:30",
   "deals": [
+    {
+      "title": "Thinking in Systems: International Bestseller | A Practical Guide to Understanding Complex Systems and Their Behavior",
+      "price": 399,
+      "mrp": 800,
+      "discount_pct": 50.0,
+      "saving": 401,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0G1579HZ9?tag=lootkabhandar-21",
+      "image": "img/4724.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4724,
+      "posted_at": "2026-12-22T09:07:22+05:30"
+    },
+    {
+      "title": "Switch 2 Accessory: HORI USB Camera - Piranha Plant: Officially Licensed by Nintendo",
+      "price": 4144,
+      "mrp": 20614,
+      "discount_pct": 80.0,
+      "saving": 16470,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F63XTRT8?tag=lootkabhandar-21",
+      "image": "img/4723.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4723,
+      "posted_at": "2026-12-22T09:07:19+05:30"
+    },
     {
       "title": "Havells COOLBUDDY Personal Rechargeable Fan",
       "price": 963,
@@ -495,32 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 4678,
       "posted_at": "2026-12-21T17:04:12+05:30"
-    },
-    {
-      "title": "Bajaj Pulsar 150 SD Single Seat Black @97,153Apply + With Indian Bank Credit Cardhttps://www.amazon.in/dp/B0HKCVMJXP?tag=lootkabhandar-21",
-      "price": 116018,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HKCVMJXP?tag=lootkabhandar-21",
-      "image": "img/4677.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4677,
-      "posted_at": "2026-12-21T16:49:30+05:30"
-    },
-    {
-      "title": "Noise Twist Round dial Smart Watch with Bluetooth Calling, 1.38\" TFT Display, up-to 7 Days Battery, 100+ Watch Faces, IP68, Heart Rate Monitor, Sleep Tracking (Jet Black)",
-      "price": 1299,
-      "mrp": 4999,
-      "discount_pct": 74.0,
-      "saving": 3700,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BJ72WZQ7?tag=lootkabhandar-21",
-      "image": "img/4676.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4676,
-      "posted_at": "2026-12-21T16:43:36+05:30"
     },
     {
       "kind": "coupon",
