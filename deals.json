@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T18:59:25+05:30",
+  "updated_at": "2026-12-22T19:17:39+05:30",
   "deals": [
+    {
+      "title": "Bella Vita Luxury Perfume Gift Set 4 x 20ml",
+      "price": 429,
+      "mrp": 849,
+      "discount_pct": 49.0,
+      "saving": 420,
+      "store": "Amazon",
+      "link": "https://amazon.in/s?k=perfume+for+man&rh=p_6%3AA3RR0FZCP3KBHJ&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4770,
+      "posted_at": "2026-12-22T19:17:39+05:30"
+    },
     {
       "title": "GRAB : Polycab Fans Starts @788.₹788 :",
       "price": 788,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 4727,
       "posted_at": "2026-12-22T09:22:00+05:30"
-    },
-    {
-      "title": "25cm Dog Plush Soft Toy White Puppy",
-      "price": 100,
-      "mrp": 299,
-      "discount_pct": 66.0,
-      "saving": 199,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GW43HRPF?tag=lootkabhandar-21",
-      "image": "img/4726.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4726,
-      "posted_at": "2026-12-22T09:21:54+05:30"
     },
     {
       "kind": "coupon",
