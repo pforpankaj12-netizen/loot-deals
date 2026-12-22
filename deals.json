@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T17:02:40+05:30",
+  "updated_at": "2026-12-22T17:19:06+05:30",
   "deals": [
+    {
+      "title": "Pigeon Pulse Portable Cordless Blender - 500ml",
+      "price": 2303,
+      "mrp": 5995,
+      "discount_pct": 62.0,
+      "saving": 3692,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H3LCT22K?tag=lootkabhandar-21",
+      "image": "img/4761.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4761,
+      "posted_at": "2026-12-22T17:19:06+05:30"
+    },
     {
       "title": "Creative's Early Puzzles Jungle Cubs | Jigsaw Puzzles in 3,4,5 & 6 pcs | Big Cats Babies | Early Puzzles Series | Educational & Learning Jigsaw Puzzles | Self-Correcting for Ages 3 Year & up",
       "price": 121,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 4718,
       "posted_at": "2026-12-22T08:15:06+05:30"
-    },
-    {
-      "title": "MILTON Sherry Tiffin (Bheem) Lunch Box 520 ml, Blue",
-      "price": 88,
-      "mrp": 250,
-      "discount_pct": 65.0,
-      "saving": 162,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FH6RY241?tag=lootkabhandar-21",
-      "image": "img/4717.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4717,
-      "posted_at": "2026-12-22T08:14:58+05:30"
     },
     {
       "kind": "coupon",
