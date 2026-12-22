@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T17:30:42+05:30",
+  "updated_at": "2026-12-22T17:36:30+05:30",
   "deals": [
+    {
+      "title": "Fly Cleanse Kitchen Cleaner Spray | Multi Surface Kitchen Degreaser | Heavy Duty Grease & Oil Stain Remover | Cleans Gas Stove, Chimney, Sink, Oven, Exhaust Fan, Tiles, Kitchen Appliances-200ml,1Piece",
+      "price": 199,
+      "mrp": 499,
+      "discount_pct": 60.0,
+      "saving": 300,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HGMDC8JR?tag=lootkabhandar-21",
+      "image": "img/4763.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 4763,
+      "posted_at": "2026-12-22T17:36:30+05:30"
+    },
     {
       "title": "Don't miss out on this deal!boAt Electronics Deal 🔥😍💥 Now only",
       "price": 1499,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4720,
       "posted_at": "2026-12-22T08:21:31+05:30"
-    },
-    {
-      "title": "Fiama Blackcurrant & Bearberry Shower Gel 700ml, Bodywash Refill Value Pouch for Women & Men, With Skin Conditioners for Radiant Glow",
-      "price": 132,
-      "mrp": 250,
-      "discount_pct": 47.0,
-      "saving": 118,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0D7Q9PH3H?tag=lootkabhandar-21",
-      "image": "img/4719.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4719,
-      "posted_at": "2026-12-22T08:15:12+05:30"
     },
     {
       "kind": "coupon",
