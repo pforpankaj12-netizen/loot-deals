@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T19:17:39+05:30",
+  "updated_at": "2026-12-22T19:28:43+05:30",
   "deals": [
+    {
+      "title": "Bhuvenika Dried Afghani Anjeer 1 Kg",
+      "price": 444,
+      "mrp": 999,
+      "discount_pct": 56.0,
+      "saving": 555,
+      "store": "Amazon",
+      "link": "https://amazon.in/clp/B0HG1TK71L?lv=shuf&newPreview=2&social_share=cm_sw_r_cso_wa_apin_dp_W223DBZZKQ4JMF9G5F0A&channelId=704&ref_=cm_sw_r_cso_wa_apin_dp_W223DBZZKQ4JMF9G5F0A&tag=lootkabhandar-21",
+      "image": "img/4771.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4771,
+      "posted_at": "2026-12-22T19:28:43+05:30"
+    },
     {
       "title": "Bella Vita Luxury Perfume Gift Set 4 x 20ml",
       "price": 429,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4728,
       "posted_at": "2026-12-22T09:38:52+05:30"
-    },
-    {
-      "title": "Parachute Advansed Amla Rosemary Hair Oil 500ml",
-      "price": 88,
-      "mrp": 190,
-      "discount_pct": 54.0,
-      "saving": 102,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0F6D6R1H6?tag=lootkabhandar-21",
-      "image": "img/4727.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4727,
-      "posted_at": "2026-12-22T09:22:00+05:30"
     },
     {
       "kind": "coupon",
