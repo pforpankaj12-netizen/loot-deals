@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T11:08:17+05:30",
+  "updated_at": "2026-12-22T11:51:22+05:30",
   "deals": [
+    {
+      "title": "CELLO H2O Stainless Steel Water Bottle Set of 5",
+      "price": 975,
+      "mrp": 2675,
+      "discount_pct": 64.0,
+      "saving": 1700,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B07F5R4GVW?tag=lootkabhandar-21",
+      "image": "img/4740.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 4740,
+      "posted_at": "2026-12-22T11:51:22+05:30"
+    },
     {
       "title": "Attro Air Tight Food and Storage Container 5000ml - Pink",
       "price": 131,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4692,
       "posted_at": "2026-12-21T19:18:13+05:30"
-    },
-    {
-      "title": "ASICS Mens Jolt 5 Running Shoes",
-      "price": 1809,
-      "mrp": 5999,
-      "discount_pct": 70.0,
-      "saving": 4190,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FC6K11FN?tag=lootkabhandar-21",
-      "image": "img/4691.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4691,
-      "posted_at": "2026-12-21T19:06:56+05:30"
     },
     {
       "kind": "coupon",
