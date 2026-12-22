@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T21:49:05+05:30",
+  "updated_at": "2026-12-22T22:06:09+05:30",
   "deals": [
+    {
+      "title": "Khushansh Crafts Jagannath Maharaj Wooden Wall Hanging, 27 cm",
+      "price": 99,
+      "mrp": 299,
+      "discount_pct": 67.0,
+      "saving": 200,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HLK3ZDG6?tag=lootkabhandar-21",
+      "image": "img/4784.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4784,
+      "posted_at": "2026-12-22T22:06:09+05:30"
+    },
     {
       "title": "Orgayush Multivitamin for Men 60 Tablets",
       "price": 120,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 4744,
       "posted_at": "2026-12-22T12:51:57+05:30"
-    },
-    {
-      "title": "GRAPHENE 22 Pcs Rechargeable Christmas Toy Train Set",
-      "price": 1599,
-      "mrp": 7199,
-      "discount_pct": 78.0,
-      "saving": 5600,
-      "store": "Amazon",
-      "link": "https://amazon.in/clp/B0G2GYPYX3?lv=shuf&social_share=cm_sw_r_cso_cp_apin_dp_JJ1AP0JZVC49VW16XAC2&channelId=704&ascsubtag=20261222cl757ls1bbvp&tag=lootkabhandar-21",
-      "image": "img/4743.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4743,
-      "posted_at": "2026-12-22T12:35:01+05:30"
     },
     {
       "kind": "coupon",
