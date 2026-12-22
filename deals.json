@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T08:06:38+05:30",
+  "updated_at": "2026-12-22T08:15:12+05:30",
   "deals": [
+    {
+      "title": "Fiama Blackcurrant & Bearberry Shower Gel 700ml, Bodywash Refill Value Pouch for Women & Men, With Skin Conditioners for Radiant Glow",
+      "price": 132,
+      "mrp": 250,
+      "discount_pct": 47.0,
+      "saving": 118,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0D7Q9PH3H?tag=lootkabhandar-21",
+      "image": "img/4719.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4719,
+      "posted_at": "2026-12-22T08:15:12+05:30"
+    },
+    {
+      "title": "BoroPlus Soft Light Moisturising Cream 50g",
+      "price": 49,
+      "mrp": 99,
+      "discount_pct": 50.0,
+      "saving": 50,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CMCW69WH?tag=lootkabhandar-21",
+      "image": "img/4718.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4718,
+      "posted_at": "2026-12-22T08:15:06+05:30"
+    },
+    {
+      "title": "MILTON Sherry Tiffin (Bheem) Lunch Box 520 ml, Blue",
+      "price": 88,
+      "mrp": 250,
+      "discount_pct": 65.0,
+      "saving": 162,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FH6RY241?tag=lootkabhandar-21",
+      "image": "img/4717.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 4717,
+      "posted_at": "2026-12-22T08:14:58+05:30"
+    },
     {
       "title": "Bigger 8 MM Pixel, 50 Meter Ultra Long Led Pixel Serial String Ladi Light, 165 Feet, 220 LED Bright Light | Ideal for Banglows, Buildings Outdoor Decoration for Diwali, Christmas (50 Meter)",
       "price": 449,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4673,
       "posted_at": "2026-12-21T16:20:41+05:30"
-    },
-    {
-      "title": "Bella Vita Luxury CEO Man 100ml | Long Lasting EDP | Perfume for Man | with Lemon, Lavender, Tonka, Mandarin & Vetiver | Premium Fragrance | Secret Santa Gifts for Men",
-      "price": 399,
-      "mrp": 899,
-      "discount_pct": 56.0,
-      "saving": 500,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B08H26SHRP?tag=lootkabhandar-21",
-      "image": "img/4672.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4672,
-      "posted_at": "2026-12-21T16:04:08+05:30"
-    },
-    {
-      "title": "Amazon Basics Portable Hand Blender for Smoothies and Juices | USB Rechargeable | 6 Stainless Steel Blades | 600 ml Food Grade Jar | 1 year Warranty | 2x2000 mAh Batteries (Sage Green)",
-      "price": 1456,
-      "mrp": 5999,
-      "discount_pct": 76.0,
-      "saving": 4543,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DSF7PWG7?tag=lootkabhandar-21",
-      "image": "img/4671.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4671,
-      "posted_at": "2026-12-21T16:03:32+05:30"
-    },
-    {
-      "title": "DOCTOR EXTRA SOFT Women's Classic Casual Clogs/Sandals with Adjustable Back Strap for Adult|Comfortable & Light Weight|Stylish & Anti-Skid|Waterproof & Everyday Use Mules for Girls & Ladies D-512",
-      "price": 499,
-      "mrp": 3299,
-      "discount_pct": 85.0,
-      "saving": 2800,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0D3FH5QH5?tag=lootkabhandar-21",
-      "image": "img/4670.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4670,
-      "posted_at": "2026-12-21T16:03:30+05:30"
     },
     {
       "kind": "coupon",
