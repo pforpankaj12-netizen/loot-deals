@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T20:36:08+05:30",
+  "updated_at": "2026-12-22T21:04:21+05:30",
   "deals": [
+    {
+      "title": "Bajaj Skive Instant Water Heater 5 L",
+      "price": 3999,
+      "mrp": 7730,
+      "discount_pct": 48.0,
+      "saving": 3731,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0C86D8D9V?tag=lootkabhandar-21",
+      "image": "img/4780.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4780,
+      "posted_at": "2026-12-22T21:04:21+05:30"
+    },
     {
       "title": "Puma Men's Cotton Regular Fit T-Shirt",
       "price": 448,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 4740,
       "posted_at": "2026-12-22T11:51:22+05:30"
-    },
-    {
-      "title": "Attro Air Tight Food and Storage Container 5000ml - Pink",
-      "price": 131,
-      "mrp": 499,
-      "discount_pct": 74.0,
-      "saving": 368,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CCDHFYX7?tag=lootkabhandar-21",
-      "image": "img/4739.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4739,
-      "posted_at": "2026-12-22T11:08:17+05:30"
     },
     {
       "kind": "coupon",
