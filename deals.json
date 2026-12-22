@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T21:04:21+05:30",
+  "updated_at": "2026-12-22T21:13:23+05:30",
   "deals": [
+    {
+      "title": "Amrutanjan Roll-on - 10 ml",
+      "price": 63,
+      "mrp": 630,
+      "discount_pct": 90.0,
+      "saving": 567,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B07BDMPGVS?tag=lootkabhandar-21",
+      "image": "img/4781.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4781,
+      "posted_at": "2026-12-22T21:13:23+05:30"
+    },
     {
       "title": "Bajaj Skive Instant Water Heater 5 L",
       "price": 3999,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4741,
       "posted_at": "2026-12-22T12:02:32+05:30"
-    },
-    {
-      "title": "CELLO H2O Stainless Steel Water Bottle Set of 5",
-      "price": 975,
-      "mrp": 2675,
-      "discount_pct": 64.0,
-      "saving": 1700,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B07F5R4GVW?tag=lootkabhandar-21",
-      "image": "img/4740.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4740,
-      "posted_at": "2026-12-22T11:51:22+05:30"
     },
     {
       "kind": "coupon",
