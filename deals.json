@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T18:35:50+05:30",
+  "updated_at": "2026-12-22T18:59:25+05:30",
   "deals": [
+    {
+      "title": "GRAB : Polycab Fans Starts @788.₹788 :",
+      "price": 788,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Flipkart",
+      "link": "https://fktr.in/jfs4H5t",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4769,
+      "posted_at": "2026-12-22T18:59:25+05:30"
+    },
     {
       "title": "PW CBSE 15 Sample Question Papers Class 10 Social Science For 2027 Board Exam (New Pattern) | CBSE Like Question Booklet and Answer Sheets, Marking Stickers, Mind Maps, Most Probable Questions",
       "price": 215,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4726,
       "posted_at": "2026-12-22T09:21:54+05:30"
-    },
-    {
-      "title": "Borosil 950 ml Single Wall Stainless Steel Water Bottle",
-      "price": 185,
-      "mrp": 460,
-      "discount_pct": 60.0,
-      "saving": 275,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DZBVVRVD?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4725,
-      "posted_at": "2026-12-22T09:10:24+05:30"
     },
     {
       "kind": "coupon",
