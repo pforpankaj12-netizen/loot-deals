@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T17:19:06+05:30",
+  "updated_at": "2026-12-22T17:30:42+05:30",
   "deals": [
+    {
+      "title": "Don't miss out on this deal!boAt Electronics Deal 🔥😍💥 Now only",
+      "price": 1499,
+      "mrp": 6999,
+      "discount_pct": 79.0,
+      "saving": 5500,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0G1T1WBXN?tag=lootkabhandar-21",
+      "image": "img/4762.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4762,
+      "posted_at": "2026-12-22T17:30:42+05:30"
+    },
     {
       "title": "Pigeon Pulse Portable Cordless Blender - 500ml",
       "price": 2303,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 4719,
       "posted_at": "2026-12-22T08:15:12+05:30"
-    },
-    {
-      "title": "BoroPlus Soft Light Moisturising Cream 50g",
-      "price": 49,
-      "mrp": 99,
-      "discount_pct": 50.0,
-      "saving": 50,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CMCW69WH?tag=lootkabhandar-21",
-      "image": "img/4718.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4718,
-      "posted_at": "2026-12-22T08:15:06+05:30"
     },
     {
       "kind": "coupon",
