@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T21:13:23+05:30",
+  "updated_at": "2026-12-22T21:20:58+05:30",
   "deals": [
+    {
+      "title": "Clovia Women Full Coverage Bra",
+      "price": 100,
+      "mrp": 1199,
+      "discount_pct": 91.0,
+      "saving": 1099,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0BVHCSJNC?tag=lootkabhandar-21",
+      "image": "img/4782.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4782,
+      "posted_at": "2026-12-22T21:20:58+05:30"
+    },
     {
       "title": "Amrutanjan Roll-on - 10 ml",
       "price": 63,
@@ -508,19 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 4742,
       "posted_at": "2026-12-22T12:08:46+05:30"
-    },
-    {
-      "title": "WROGN Men's Lace-up Sneakers | Solid with Graphic Detail",
-      "price": 787,
-      "mrp": 1999,
-      "discount_pct": 60.0,
-      "saving": 1212,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GWZR4WW7?tag=lootkabhandar-21",
-      "image": "img/4741.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4741,
-      "posted_at": "2026-12-22T12:02:32+05:30"
     },
     {
       "kind": "coupon",
