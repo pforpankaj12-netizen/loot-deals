@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T09:51:30+05:30",
+  "updated_at": "2026-12-23T10:03:12+05:30",
   "deals": [
+    {
+      "title": "MANQ Men's Slim Fit Casual Blazer",
+      "price": 2246,
+      "mrp": 5999,
+      "discount_pct": 63.0,
+      "saving": 3753,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B08RZ7K77S?tag=lootkabhandar-21",
+      "image": "img/4810.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4810,
+      "posted_at": "2026-12-23T10:03:12+05:30"
+    },
     {
       "title": "Intex 59586-3 Kiddie Floats - Fire Engine, Blue",
       "price": 283,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4767,
       "posted_at": "2026-12-22T18:35:43+05:30"
-    },
-    {
-      "title": "Intex Cotton Delux High Air Bed Fiber Tech Inflatable with Manual Pump (Beige, Queen Size)",
-      "price": 1807,
-      "mrp": 4999,
-      "discount_pct": 64.0,
-      "saving": 3192,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B00DJMPURO?tag=lootkabhandar-21",
-      "image": "img/4766.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4766,
-      "posted_at": "2026-12-22T18:11:37+05:30"
     },
     {
       "kind": "coupon",
