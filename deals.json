@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T23:41:27+05:30",
+  "updated_at": "2026-12-23T23:47:46+05:30",
   "deals": [
+    {
+      "title": "Milton Orchid 1000 Inner Stainless Steel Serving Casserole with Lid, PU Insulated Kitchen Hot Pot, Keeps Food hot & Fresh for Roti, Biryani, 790 ml, Blue",
+      "price": 215,
+      "mrp": 370,
+      "discount_pct": 42.0,
+      "saving": 155,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B07Z3N8NQV?tag=lootkabhandar-21",
+      "image": "img/4885.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 4885,
+      "posted_at": "2026-12-23T23:47:46+05:30"
+    },
     {
       "title": "Engage Deo Combo 1 Nudge 220ml and 2 Tickles",
       "price": 302,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4843,
       "posted_at": "2026-12-23T13:43:55+05:30"
-    },
-    {
-      "title": "₹1,433 :",
-      "price": 1433,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Myntra",
-      "link": "https://myntr.it/b74NNoW",
-      "image": "img/4842.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4842,
-      "posted_at": "2026-12-23T13:43:50+05:30"
     },
     {
       "kind": "coupon",
