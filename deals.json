@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T15:00:39+05:30",
+  "updated_at": "2026-12-23T15:06:40+05:30",
   "deals": [
+    {
+      "title": "Pepe Jeans Men's Regular Fit Mid Rise Jeans",
+      "price": 1171,
+      "mrp": 5299,
+      "discount_pct": 78.0,
+      "saving": 4128,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CLRMWSHM?tag=lootkabhandar-21",
+      "image": "img/4857.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4857,
+      "posted_at": "2026-12-23T15:06:40+05:30"
+    },
     {
       "title": "Jack & Jones Men's Cotton Slim Fit Shirt",
       "price": 560,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4806,
       "posted_at": "2026-12-23T09:02:46+05:30"
-    },
-    {
-      "title": "CELLO My Tag PET Water Bottle Set of 3-1000ml",
-      "price": 191,
-      "mrp": 531,
-      "discount_pct": 64.0,
-      "saving": 340,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0C9HY45DD?tag=lootkabhandar-21",
-      "image": "img/4805.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4805,
-      "posted_at": "2026-12-23T08:35:48+05:30"
     },
     {
       "kind": "coupon",
