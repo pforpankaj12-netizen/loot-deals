@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T15:34:42+05:30",
+  "updated_at": "2026-12-23T16:18:00+05:30",
   "deals": [
+    {
+      "title": "24 Pcs Rose Gold Stainless Steel Cutlery Set with Stand, Elegant Spoon & Fork Set in Luxury Gift Box, Modern Dining Table Utensils for Home, Kitchen, Restaurants & Special Occasions",
+      "price": 2759,
+      "mrp": 10999,
+      "discount_pct": 75.0,
+      "saving": 8240,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HKZBL2QH?tag=lootkabhandar-21",
+      "image": "img/4862.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 4862,
+      "posted_at": "2026-12-23T16:18:00+05:30"
+    },
+    {
+      "title": "iGear Core 33: 33W Fast Charger, USB Type-C PD and Q.C 4.0 + PPS, Dual Port Output, Multi-Layer Protection, iPad, MacBook, Also Compatible with iPhone, Samsung and Other Smart Phones",
+      "price": 948,
+      "mrp": 2500,
+      "discount_pct": 62.0,
+      "saving": 1552,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0BW5GC8SB?tag=lootkabhandar-21",
+      "image": "img/4861.jpg",
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 4861,
+      "posted_at": "2026-12-23T16:17:55+05:30"
+    },
+    {
+      "title": "VEBETO Remote Control Drift Stunt Car Toy | 1 Year Warranty | 4x4 RC Car for Kids & Adult | High Speed Racing Car | Omni-Directional Wheels | 360° Rotation | Double Sided Driving | RGB Lights Music",
+      "price": 949,
+      "mrp": 2999,
+      "discount_pct": 68.0,
+      "saving": 2050,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0G1Z4RYT2?tag=lootkabhandar-21",
+      "image": "img/4860.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4860,
+      "posted_at": "2026-12-23T16:17:46+05:30"
+    },
     {
       "title": "toyco Rechargeable Remote Control Monster Truck 1:18",
       "price": 779,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4812,
       "posted_at": "2026-12-23T10:15:00+05:30"
-    },
-    {
-      "title": "VRB Dec 50 pcs Artificial Holly Berries/Christmas Berries Stems Artificial Christmas Picks for Christmas Tree Ornaments, DIY Xmas Wreath, Crafts.(50 Pcs Mix Color Cherry with Leaf)",
-      "price": 249,
-      "mrp": 1249,
-      "discount_pct": 80.0,
-      "saving": 1000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F7RJZZTK?tag=lootkabhandar-21",
-      "image": "img/4811.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4811,
-      "posted_at": "2026-12-23T10:14:57+05:30"
-    },
-    {
-      "title": "MANQ Men's Slim Fit Casual Blazer",
-      "price": 2246,
-      "mrp": 5999,
-      "discount_pct": 63.0,
-      "saving": 3753,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B08RZ7K77S?tag=lootkabhandar-21",
-      "image": "img/4810.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4810,
-      "posted_at": "2026-12-23T10:03:12+05:30"
-    },
-    {
-      "title": "Intex 59586-3 Kiddie Floats - Fire Engine, Blue",
-      "price": 283,
-      "mrp": 599,
-      "discount_pct": 53.0,
-      "saving": 316,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B01N4WTXKU?tag=lootkabhandar-21",
-      "image": "img/4808.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4808,
-      "posted_at": "2026-12-23T09:51:30+05:30"
     },
     {
       "kind": "coupon",
