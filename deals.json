@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T08:35:48+05:30",
+  "updated_at": "2026-12-23T09:02:46+05:30",
   "deals": [
+    {
+      "title": "Clovia Women's Cotton Printed Top & Shorts Set in Blue",
+      "price": 417,
+      "mrp": 2649,
+      "discount_pct": 84.0,
+      "saving": 2232,
+      "store": "Amazon",
+      "link": "https://amazon.in/s?rh=n%3A1968503031%2Cp_6%3AA1WYWER0W24N8S%2Cp_89%3AClovia%2Cp_n_pct-off-with-tax%3A80-&s=price-asc-rank&i=apparel&srs=1968503031&ascsubtag=20261223clayqzis769k&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4806,
+      "posted_at": "2026-12-23T09:02:46+05:30"
+    },
     {
       "title": "CELLO My Tag PET Water Bottle Set of 3-1000ml",
       "price": 191,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4764,
       "posted_at": "2026-12-22T18:03:41+05:30"
-    },
-    {
-      "title": "Fly Cleanse Kitchen Cleaner Spray | Multi Surface Kitchen Degreaser | Heavy Duty Grease & Oil Stain Remover | Cleans Gas Stove, Chimney, Sink, Oven, Exhaust Fan, Tiles, Kitchen Appliances-200ml,1Piece",
-      "price": 199,
-      "mrp": 499,
-      "discount_pct": 60.0,
-      "saving": 300,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HGMDC8JR?tag=lootkabhandar-21",
-      "image": "img/4763.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4763,
-      "posted_at": "2026-12-22T17:36:30+05:30"
     },
     {
       "kind": "coupon",
