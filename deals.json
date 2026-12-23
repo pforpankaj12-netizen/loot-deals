@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T09:45:49+05:30",
+  "updated_at": "2026-12-23T09:51:30+05:30",
   "deals": [
+    {
+      "title": "Intex 59586-3 Kiddie Floats - Fire Engine, Blue",
+      "price": 283,
+      "mrp": 599,
+      "discount_pct": 53.0,
+      "saving": 316,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B01N4WTXKU?tag=lootkabhandar-21",
+      "image": "img/4808.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4808,
+      "posted_at": "2026-12-23T09:51:30+05:30"
+    },
     {
       "title": "BoroPlus Soft Ayurvedic Antiseptic Cream 50gm (Free Kesh King Shampoo 30ml) (Pack of 2)",
       "price": 68,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4766,
       "posted_at": "2026-12-22T18:11:37+05:30"
-    },
-    {
-      "title": "Wrist Blood Pressure Monitor, Rechargeable Monitors for Home Use with Digital Large Display, Voice Broadcast, Blood Pressure Machine, Carrying Case",
-      "price": 699,
-      "mrp": 7599,
-      "discount_pct": 91.0,
-      "saving": 6900,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DX1MDTBZ?tag=lootkabhandar-21",
-      "image": "img/4765.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4765,
-      "posted_at": "2026-12-22T18:11:35+05:30"
     },
     {
       "kind": "coupon",
