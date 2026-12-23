@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T15:06:40+05:30",
+  "updated_at": "2026-12-23T15:17:55+05:30",
   "deals": [
+    {
+      "title": "Linencasa Home Premium 100% True Blackout Eyelet Curtains",
+      "price": 369,
+      "mrp": 999,
+      "discount_pct": 63.0,
+      "saving": 630,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H1C78VJP?tag=lootkabhandar-21",
+      "image": "img/4858.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4858,
+      "posted_at": "2026-12-23T15:17:55+05:30"
+    },
     {
       "title": "Pepe Jeans Men's Regular Fit Mid Rise Jeans",
       "price": 1171,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 4807,
       "posted_at": "2026-12-23T09:45:49+05:30"
-    },
-    {
-      "title": "Clovia Women's Cotton Printed Top & Shorts Set in Blue",
-      "price": 417,
-      "mrp": 2649,
-      "discount_pct": 84.0,
-      "saving": 2232,
-      "store": "Amazon",
-      "link": "https://amazon.in/s?rh=n%3A1968503031%2Cp_6%3AA1WYWER0W24N8S%2Cp_89%3AClovia%2Cp_n_pct-off-with-tax%3A80-&s=price-asc-rank&i=apparel&srs=1968503031&ascsubtag=20261223clayqzis769k&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4806,
-      "posted_at": "2026-12-23T09:02:46+05:30"
     },
     {
       "kind": "coupon",
