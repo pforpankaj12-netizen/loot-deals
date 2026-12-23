@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T10:36:27+05:30",
+  "updated_at": "2026-12-23T10:48:54+05:30",
   "deals": [
+    {
+      "title": "GURU Pro Cricket Helmet",
+      "price": 384,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GCSQBN3G?tag=lootkabhandar-21",
+      "image": "img/4822.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4822,
+      "posted_at": "2026-12-23T10:48:54+05:30"
+    },
     {
       "title": "Toyzone Avengers Magic Car | Swing Car | Ride-on",
       "price": 632,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4776,
       "posted_at": "2026-12-22T20:12:23+05:30"
-    },
-    {
-      "title": "Wavlink High Speed Aluminum USB 3.0 3-Port USB Hub with 2-Slot SD/TF Card Reader Combo for Mac, Window, Linux",
-      "price": 719,
-      "mrp": 2099,
-      "discount_pct": 66.0,
-      "saving": 1380,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B083TF9KVV?tag=lootkabhandar-21",
-      "image": "img/4775.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4775,
-      "posted_at": "2026-12-22T20:12:20+05:30"
     },
     {
       "kind": "coupon",
