@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T11:27:19+05:30",
+  "updated_at": "2026-12-23T11:33:06+05:30",
   "deals": [
+    {
+      "title": "Electric Kapoor Dani with On/Off Switch",
+      "price": 179,
+      "mrp": 599,
+      "discount_pct": 70.0,
+      "saving": 420,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HPH2Q17C?tag=lootkabhandar-21",
+      "image": "img/4827.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4827,
+      "posted_at": "2026-12-23T11:33:06+05:30"
+    },
+    {
+      "title": "Puma Women MOVE Training Bra💰 ₹790 ₹3,159 · 75% offPuma Women MOVE STRONG Training Bra💰 ₹575 ₹2,299 · 75% off🛒 AJIO🔗",
+      "price": 790,
+      "mrp": 3159,
+      "discount_pct": 75.0,
+      "saving": 2369,
+      "store": "Ajio",
+      "link": "https://ajiio.in/5nskJkA",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4826,
+      "posted_at": "2026-12-23T11:32:59+05:30"
+    },
     {
       "title": "INSIGHT Radiant Lip Color",
       "price": 74,
@@ -495,32 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4780,
       "posted_at": "2026-12-22T21:04:21+05:30"
-    },
-    {
-      "title": "Puma Men's Cotton Regular Fit T-Shirt",
-      "price": 448,
-      "mrp": 1499,
-      "discount_pct": 70.0,
-      "saving": 1051,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B08V5H9HPB?tag=lootkabhandar-21",
-      "image": "img/4779.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4779,
-      "posted_at": "2026-12-22T20:36:08+05:30"
-    },
-    {
-      "title": "7 Horses Wooden Key Holder",
-      "price": 94,
-      "mrp": 199,
-      "discount_pct": 53.0,
-      "saving": 105,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HSY717HF?tag=lootkabhandar-21",
-      "image": "img/4778.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4778,
-      "posted_at": "2026-12-22T20:19:19+05:30"
     },
     {
       "kind": "coupon",
