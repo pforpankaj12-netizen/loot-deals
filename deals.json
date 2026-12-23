@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T11:33:06+05:30",
+  "updated_at": "2026-12-23T12:05:15+05:30",
   "deals": [
+    {
+      "title": "Easefit Orthopedic Pain Relief Knee Support Sleeves",
+      "price": 128,
+      "mrp": 499,
+      "discount_pct": 74.0,
+      "saving": 371,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CP238TZR?tag=lootkabhandar-21",
+      "image": "img/4828.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4828,
+      "posted_at": "2026-12-23T12:05:15+05:30"
+    },
     {
       "title": "Electric Kapoor Dani with On/Off Switch",
       "price": 179,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4781,
       "posted_at": "2026-12-22T21:13:23+05:30"
-    },
-    {
-      "title": "Bajaj Skive Instant Water Heater 5 L",
-      "price": 3999,
-      "mrp": 7730,
-      "discount_pct": 48.0,
-      "saving": 3731,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0C86D8D9V?tag=lootkabhandar-21",
-      "image": "img/4780.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4780,
-      "posted_at": "2026-12-22T21:04:21+05:30"
     },
     {
       "kind": "coupon",
