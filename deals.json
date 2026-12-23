@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T14:21:35+05:30",
+  "updated_at": "2026-12-23T15:00:39+05:30",
   "deals": [
+    {
+      "title": "Jack & Jones Men's Cotton Slim Fit Shirt",
+      "price": 560,
+      "mrp": 2799,
+      "discount_pct": 80.0,
+      "saving": 2239,
+      "store": "Amazon",
+      "link": "https://amazon.in/s?k=Jack+%26+Jones&rh=n%3A1571271031%2Cp_123%3A339433%2Cp_6%3AA1WYWER0W24N8S%2Cp_n_pct-off-with-tax%3A68-&s=relevancerank&i=apparel&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4855,
+      "posted_at": "2026-12-23T15:00:39+05:30"
+    },
     {
       "title": "Santa Claus Costume with Beard & Cap",
       "price": 499,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 4805,
       "posted_at": "2026-12-23T08:35:48+05:30"
-    },
-    {
-      "title": "U.S. POLO ASSN. Womens Lenora Sneaker",
-      "price": 1404,
-      "mrp": 4799,
-      "discount_pct": 71.0,
-      "saving": 3395,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GP6ZZR18?tag=lootkabhandar-21",
-      "image": "img/4804.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4804,
-      "posted_at": "2026-12-23T08:35:42+05:30"
     },
     {
       "kind": "coupon",
