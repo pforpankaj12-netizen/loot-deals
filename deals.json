@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T12:21:44+05:30",
+  "updated_at": "2026-12-23T13:05:23+05:30",
   "deals": [
+    {
+      "title": "Kwality Choco Flakes 1.2 Kg | Multi Grain",
+      "price": 290,
+      "mrp": 500,
+      "discount_pct": 42.0,
+      "saving": 210,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DNM9NQ26?tag=lootkabhandar-21",
+      "image": "img/4839.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4839,
+      "posted_at": "2026-12-23T13:05:23+05:30"
+    },
     {
       "title": "Heavy Duty Double Sided Adhesive Tape, 3 Meter 1 Rolls, Transparent Nano Grip Mounting Tape, Multipurpose, Washable, Reusable & Removable Tape for Wall, Home, Office, Kitchen & Car (pack of 1)",
       "price": 149,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4787,
       "posted_at": "2026-12-22T22:42:47+05:30"
-    },
-    {
-      "title": "Lavie Sport Large 35 L Laptop Backpack - Black💰 ₹499 ~₹3,999~ · 87% offLavie Sport Medium 23 L Laptop Backpack - Blue💰 ₹414 ~₹2,590~ · 84% offLavie Sport Large 35 L Laptop Backpack - Green💰 ₹499 ~₹3,999~ · 87% offLavie Sport Large 33 L Laptop Backpack - Green💰 ₹499 ~₹2,990~ · 83% off🛒 Flipkart🔗",
-      "price": 499,
-      "mrp": 3999,
-      "discount_pct": 87.0,
-      "saving": 3500,
-      "store": "Flipkart",
-      "link": "https://fktr.in/AJY9ZpH",
-      "image": null,
-      "category": "Electronics",
-      "telegram_msg_id": 4786,
-      "posted_at": "2026-12-22T22:19:31+05:30"
     },
     {
       "kind": "coupon",
