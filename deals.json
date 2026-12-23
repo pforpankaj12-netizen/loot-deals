@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T10:15:11+05:30",
+  "updated_at": "2026-12-23T10:19:28+05:30",
   "deals": [
+    {
+      "title": "Brand - Symbol Men's Cotton Solid Short Kurta",
+      "price": 281,
+      "mrp": 999,
+      "discount_pct": 72.0,
+      "saving": 718,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0F7XPTCDV?tag=lootkabhandar-21",
+      "image": "img/4816.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4816,
+      "posted_at": "2026-12-23T10:19:28+05:30"
+    },
     {
       "title": "FURR Face Razor for Women | German Blade | Eyebrow Lip Chin | Pack of 3",
       "price": 95,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4773,
       "posted_at": "2026-12-22T19:40:39+05:30"
-    },
-    {
-      "title": "Campus Men's EVARO Running Shoes",
-      "price": 889,
-      "mrp": 2999,
-      "discount_pct": 70.0,
-      "saving": 2110,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GDFVKSZ8?tag=lootkabhandar-21",
-      "image": "img/4772.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4772,
-      "posted_at": "2026-12-22T19:40:36+05:30"
     },
     {
       "kind": "coupon",
