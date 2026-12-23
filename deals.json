@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T19:35:26+05:30",
+  "updated_at": "2026-12-23T19:46:32+05:30",
   "deals": [
+    {
+      "title": "Upgrade your travel game now!ARISTOCRAT Photon 3 Trolley Bag Set💥 Now only",
+      "price": 5299,
+      "mrp": 23200,
+      "discount_pct": 77.0,
+      "saving": 17901,
+      "store": "Flipkart",
+      "link": "https://fktr.in/Wr949EL",
+      "image": "img/4875.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4875,
+      "posted_at": "2026-12-23T19:46:32+05:30"
+    },
     {
       "title": "Grab this before it's gone!FOOTLOOSE by Skybags Nomad 26L Laptop Backpack Deal 🔥😍💥 Now only",
       "price": 589,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4828,
       "posted_at": "2026-12-23T12:05:15+05:30"
-    },
-    {
-      "title": "Electric Kapoor Dani with On/Off Switch",
-      "price": 179,
-      "mrp": 599,
-      "discount_pct": 70.0,
-      "saving": 420,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HPH2Q17C?tag=lootkabhandar-21",
-      "image": "img/4827.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4827,
-      "posted_at": "2026-12-23T11:33:06+05:30"
     },
     {
       "kind": "coupon",
