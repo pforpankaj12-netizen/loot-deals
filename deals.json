@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T12:16:08+05:30",
+  "updated_at": "2026-12-23T12:21:44+05:30",
   "deals": [
+    {
+      "title": "Heavy Duty Double Sided Adhesive Tape, 3 Meter 1 Rolls, Transparent Nano Grip Mounting Tape, Multipurpose, Washable, Reusable & Removable Tape for Wall, Home, Office, Kitchen & Car (pack of 1)",
+      "price": 149,
+      "mrp": 497,
+      "discount_pct": 70.0,
+      "saving": 348,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HSSY2TVQ?tag=lootkabhandar-21",
+      "image": "img/4833.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 4833,
+      "posted_at": "2026-12-23T12:21:44+05:30"
+    },
     {
       "title": "Drumstone (Most TopSelling Product In India With 15 YEARS WARRANTY) Elevate comfort with the Portable Air Conditioner Fan,features a 500 ml water tank with 7 colors LED light,3 timer options_M27",
       "price": 709,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4786,
       "posted_at": "2026-12-22T22:19:31+05:30"
-    },
-    {
-      "title": "Dollar Mens Cotton Rich Boxer (Pack of 3)",
-      "price": 329,
-      "mrp": null,
-      "discount_pct": 75.0,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DXKD4TCJ?tag=lootkabhandar-21",
-      "image": "img/4785.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4785,
-      "posted_at": "2026-12-22T22:13:09+05:30"
     },
     {
       "kind": "coupon",
