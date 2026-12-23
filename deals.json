@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T20:19:53+05:30",
+  "updated_at": "2026-12-23T20:37:15+05:30",
   "deals": [
+    {
+      "title": "Cadbury Cookie Celebration Deal on Flipkart Minutes! 🍪Cookie cravings? Here's a treat worth grabbing! 👀🔥 Cadbury Cookie Celebration CookiesMRP | Deal Price 💥🎟 Code: SANTASNACK25💥 Make your snack time sweeter while saving more! Grab this deal on Flipkart Minutes before it's gone!",
+      "price": 288,
+      "mrp": 499,
+      "discount_pct": 42.3,
+      "saving": 211,
+      "store": "Flipkart",
+      "link": "https://fktr.in/jfs4H5t",
+      "image": null,
+      "category": "Grocery & Food",
+      "telegram_msg_id": 4879,
+      "posted_at": "2026-12-23T20:37:15+05:30"
+    },
     {
       "title": "Active Pain Relief Cream | Fast Deep Relief | Suitable for Knee Pain, Joint Pain, Back Pain, Muscle Pain, Neck Pain, Shoulder Pain & Sports Injuries | Active Natural Ingredients - Vitamin B6, Boswellia, Arnica, Camphor | 50g",
       "price": 260,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4832,
       "posted_at": "2026-12-23T12:16:08+05:30"
-    },
-    {
-      "title": "Foxsky 8 kg Top Load washing Machine, 5 Star Pure Wash with Stainless Steel Drum, Double Waterfall, Magic Filter and Multiple Wash Programs, 3D Rollers Technology, Collar Scrubber, Turbo Dry Technology, Fully Automatic Top Load Grey (AW8000FATL)",
-      "price": 11290,
-      "mrp": 27499,
-      "discount_pct": 59.0,
-      "saving": 16209,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CJKTX3Y7?tag=lootkabhandar-21",
-      "image": "img/4831.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4831,
-      "posted_at": "2026-12-23T12:16:05+05:30"
     },
     {
       "kind": "coupon",
