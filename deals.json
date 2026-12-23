@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T18:19:00+05:30",
+  "updated_at": "2026-12-23T19:06:34+05:30",
   "deals": [
+    {
+      "title": "BAJAJ ETERNAL SERIES PENTACLE DIGI 25L",
+      "price": 5300,
+      "mrp": 21630,
+      "discount_pct": 75.0,
+      "saving": 16330,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0D3V65BLK?tag=lootkabhandar-21",
+      "image": "img/4871.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4871,
+      "posted_at": "2026-12-23T19:06:34+05:30"
+    },
     {
       "title": "Designers Edge L13 1000-Watt Telescope Worklight, Yellow, 120-Volt",
       "price": 12438,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4824,
       "posted_at": "2026-12-23T11:05:40+05:30"
-    },
-    {
-      "title": "GURU Pro Cricket Helmet",
-      "price": 384,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GCSQBN3G?tag=lootkabhandar-21",
-      "image": "img/4822.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4822,
-      "posted_at": "2026-12-23T10:48:54+05:30"
     },
     {
       "kind": "coupon",
