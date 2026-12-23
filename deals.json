@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T21:22:57+05:30",
+  "updated_at": "2026-12-23T22:33:58+05:30",
   "deals": [
+    {
+      "title": "BSB HOME 280 GSM Warm Plush Fitted Bedsheet",
+      "price": 699,
+      "mrp": 1999,
+      "discount_pct": 65.0,
+      "saving": 1300,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HF7JQ4PX?tag=lootkabhandar-21",
+      "image": "img/4882.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4882,
+      "posted_at": "2026-12-23T22:33:58+05:30"
+    },
     {
       "title": "Stainless Steel Corn Peeler Tool",
       "price": 99,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4840,
       "posted_at": "2026-12-23T13:43:27+05:30"
-    },
-    {
-      "title": "Kwality Choco Flakes 1.2 Kg | Multi Grain",
-      "price": 290,
-      "mrp": 500,
-      "discount_pct": 42.0,
-      "saving": 210,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DNM9NQ26?tag=lootkabhandar-21",
-      "image": "img/4839.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4839,
-      "posted_at": "2026-12-23T13:05:23+05:30"
     },
     {
       "kind": "coupon",
