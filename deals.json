@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T19:17:56+05:30",
+  "updated_at": "2026-12-23T19:35:26+05:30",
   "deals": [
+    {
+      "title": "Grab this before it's gone!FOOTLOOSE by Skybags Nomad 26L Laptop Backpack Deal 🔥😍💥 Now only",
+      "price": 589,
+      "mrp": null,
+      "discount_pct": 79.0,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H5JVC2DH?tag=lootkabhandar-21",
+      "image": "img/4874.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4874,
+      "posted_at": "2026-12-23T19:35:26+05:30"
+    },
+    {
+      "title": "Onida 139 cm (55 inches) QLED Ultra HD 4K Smart Fire TV Q55UDI",
+      "price": 34999,
+      "mrp": 59990,
+      "discount_pct": 42.0,
+      "saving": 24991,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GQC58LD8?tag=lootkabhandar-21",
+      "image": "img/4873.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4873,
+      "posted_at": "2026-12-23T19:34:53+05:30"
+    },
     {
       "title": "NUTLIX Premium Mix Dry Fruits 1Kg",
       "price": 399,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4827,
       "posted_at": "2026-12-23T11:33:06+05:30"
-    },
-    {
-      "title": "Puma Women MOVE Training Bra💰 ₹790 ₹3,159 · 75% offPuma Women MOVE STRONG Training Bra💰 ₹575 ₹2,299 · 75% off🛒 AJIO🔗",
-      "price": 790,
-      "mrp": 3159,
-      "discount_pct": 75.0,
-      "saving": 2369,
-      "store": "Ajio",
-      "link": "https://ajiio.in/5nskJkA",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4826,
-      "posted_at": "2026-12-23T11:32:59+05:30"
-    },
-    {
-      "title": "INSIGHT Radiant Lip Color",
-      "price": 74,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FV8654TW?tag=lootkabhandar-21",
-      "image": "img/4825.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4825,
-      "posted_at": "2026-12-23T11:27:19+05:30"
     },
     {
       "kind": "coupon",
