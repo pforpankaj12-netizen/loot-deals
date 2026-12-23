@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T20:54:19+05:30",
+  "updated_at": "2026-12-23T21:22:57+05:30",
   "deals": [
+    {
+      "title": "Stainless Steel Corn Peeler Tool",
+      "price": 99,
+      "mrp": 399,
+      "discount_pct": 75.0,
+      "saving": 300,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H41R8SSQ?tag=lootkabhandar-21",
+      "image": "img/4881.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4881,
+      "posted_at": "2026-12-23T21:22:57+05:30"
+    },
     {
       "title": "Boys Cotton Track Pants",
       "price": 99,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4839,
       "posted_at": "2026-12-23T13:05:23+05:30"
-    },
-    {
-      "title": "Heavy Duty Double Sided Adhesive Tape, 3 Meter 1 Rolls, Transparent Nano Grip Mounting Tape, Multipurpose, Washable, Reusable & Removable Tape for Wall, Home, Office, Kitchen & Car (pack of 1)",
-      "price": 149,
-      "mrp": 497,
-      "discount_pct": 70.0,
-      "saving": 348,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HSSY2TVQ?tag=lootkabhandar-21",
-      "image": "img/4833.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4833,
-      "posted_at": "2026-12-23T12:21:44+05:30"
     },
     {
       "kind": "coupon",
