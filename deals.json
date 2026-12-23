@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T09:02:46+05:30",
+  "updated_at": "2026-12-23T09:45:49+05:30",
   "deals": [
+    {
+      "title": "BoroPlus Soft Ayurvedic Antiseptic Cream 50gm (Free Kesh King Shampoo 30ml) (Pack of 2)",
+      "price": 68,
+      "mrp": 68,
+      "discount_pct": 66.0,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DX79RV1L?tag=lootkabhandar-21",
+      "image": "img/4807.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4807,
+      "posted_at": "2026-12-23T09:45:49+05:30"
+    },
     {
       "title": "Clovia Women's Cotton Printed Top & Shorts Set in Blue",
       "price": 417,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4765,
       "posted_at": "2026-12-22T18:11:35+05:30"
-    },
-    {
-      "title": "YouBella Valentine Gifts Stylish Unisex Ring Watch",
-      "price": 320,
-      "mrp": 1330,
-      "discount_pct": 76.0,
-      "saving": 1010,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DVGVLDQH?tag=lootkabhandar-21",
-      "image": "img/4764.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4764,
-      "posted_at": "2026-12-22T18:03:41+05:30"
     },
     {
       "kind": "coupon",
