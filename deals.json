@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T15:17:55+05:30",
+  "updated_at": "2026-12-23T15:34:42+05:30",
   "deals": [
+    {
+      "title": "toyco Rechargeable Remote Control Monster Truck 1:18",
+      "price": 779,
+      "mrp": 1999,
+      "discount_pct": 61.0,
+      "saving": 1220,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FC5W18B9?tag=lootkabhandar-21",
+      "image": "img/4859.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4859,
+      "posted_at": "2026-12-23T15:34:42+05:30"
+    },
     {
       "title": "Linencasa Home Premium 100% True Blackout Eyelet Curtains",
       "price": 369,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4808,
       "posted_at": "2026-12-23T09:51:30+05:30"
-    },
-    {
-      "title": "BoroPlus Soft Ayurvedic Antiseptic Cream 50gm (Free Kesh King Shampoo 30ml) (Pack of 2)",
-      "price": 68,
-      "mrp": 68,
-      "discount_pct": 66.0,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DX79RV1L?tag=lootkabhandar-21",
-      "image": "img/4807.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4807,
-      "posted_at": "2026-12-23T09:45:49+05:30"
     },
     {
       "kind": "coupon",
