@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T23:07:11+05:30",
+  "updated_at": "2026-12-23T23:41:27+05:30",
   "deals": [
+    {
+      "title": "Engage Deo Combo 1 Nudge 220ml and 2 Tickles",
+      "price": 302,
+      "mrp": 1080,
+      "discount_pct": 72.0,
+      "saving": 778,
+      "store": "Flipkart",
+      "link": "https://fktr.in/MfIO1r0",
+      "image": "img/4884.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4884,
+      "posted_at": "2026-12-23T23:41:27+05:30"
+    },
     {
       "title": "BSB HOME All Season Multipurpose Polar Fleece Blanket (Pack of 2)",
       "price": 329,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4842,
       "posted_at": "2026-12-23T13:43:50+05:30"
-    },
-    {
-      "title": "More : Fastrack Men's Watch ₹1,699 :",
-      "price": 1699,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Myntra",
-      "link": "https://myntr.it/JaBpLHR",
-      "image": "img/4841.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4841,
-      "posted_at": "2026-12-23T13:43:47+05:30"
     },
     {
       "kind": "coupon",
