@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T19:06:34+05:30",
+  "updated_at": "2026-12-23T19:17:56+05:30",
   "deals": [
+    {
+      "title": "NUTLIX Premium Mix Dry Fruits 1Kg",
+      "price": 399,
+      "mrp": 699,
+      "discount_pct": 43.0,
+      "saving": 300,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HJZ24V94?tag=lootkabhandar-21",
+      "image": "img/4872.jpg",
+      "category": "Grocery & Food",
+      "telegram_msg_id": 4872,
+      "posted_at": "2026-12-23T19:17:56+05:30"
+    },
     {
       "title": "BAJAJ ETERNAL SERIES PENTACLE DIGI 25L",
       "price": 5300,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4825,
       "posted_at": "2026-12-23T11:27:19+05:30"
-    },
-    {
-      "title": "MILTON Flora 1500 Insulated Inner Steel Casserole",
-      "price": 278,
-      "mrp": 1199,
-      "discount_pct": 77.0,
-      "saving": 921,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DYVLYV1T?tag=lootkabhandar-21",
-      "image": "img/4824.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4824,
-      "posted_at": "2026-12-23T11:05:40+05:30"
     },
     {
       "kind": "coupon",
