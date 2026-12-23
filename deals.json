@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T08:19:07+05:30",
+  "updated_at": "2026-12-23T08:35:48+05:30",
   "deals": [
+    {
+      "title": "CELLO My Tag PET Water Bottle Set of 3-1000ml",
+      "price": 191,
+      "mrp": 531,
+      "discount_pct": 64.0,
+      "saving": 340,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0C9HY45DD?tag=lootkabhandar-21",
+      "image": "img/4805.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 4805,
+      "posted_at": "2026-12-23T08:35:48+05:30"
+    },
+    {
+      "title": "U.S. POLO ASSN. Womens Lenora Sneaker",
+      "price": 1404,
+      "mrp": 4799,
+      "discount_pct": 71.0,
+      "saving": 3395,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GP6ZZR18?tag=lootkabhandar-21",
+      "image": "img/4804.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4804,
+      "posted_at": "2026-12-23T08:35:42+05:30"
+    },
     {
       "title": "adidas Mens Advantage Base 2.0 Sports Shoes",
       "price": 1474,
@@ -495,32 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 4763,
       "posted_at": "2026-12-22T17:36:30+05:30"
-    },
-    {
-      "title": "Don't miss out on this deal!boAt Electronics Deal 🔥😍💥 Now only",
-      "price": 1499,
-      "mrp": 6999,
-      "discount_pct": 79.0,
-      "saving": 5500,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0G1T1WBXN?tag=lootkabhandar-21",
-      "image": "img/4762.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4762,
-      "posted_at": "2026-12-22T17:30:42+05:30"
-    },
-    {
-      "title": "Pigeon Pulse Portable Cordless Blender - 500ml",
-      "price": 2303,
-      "mrp": 5995,
-      "discount_pct": 62.0,
-      "saving": 3692,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H3LCT22K?tag=lootkabhandar-21",
-      "image": "img/4761.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4761,
-      "posted_at": "2026-12-22T17:19:06+05:30"
     },
     {
       "kind": "coupon",
