@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T14:17:05+05:30",
+  "updated_at": "2026-12-23T14:21:35+05:30",
   "deals": [
+    {
+      "title": "Santa Claus Costume with Beard & Cap",
+      "price": 499,
+      "mrp": 999,
+      "discount_pct": 50.0,
+      "saving": 500,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B08KT924WC?tag=lootkabhandar-21",
+      "image": "img/4853.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4853,
+      "posted_at": "2026-12-23T14:21:35+05:30"
+    },
     {
       "title": "Lifelong 450W Hand Mixer with Beaters & Dough Hooks | 5-Speed Control with Turbo Boost | Low Noise 100% Copper DC Motor | Large Eject Button | Electric Beater for Cake, Dough, Cream & More",
       "price": 970,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4804,
       "posted_at": "2026-12-23T08:35:42+05:30"
-    },
-    {
-      "title": "adidas Mens Advantage Base 2.0 Sports Shoes",
-      "price": 1474,
-      "mrp": 6599,
-      "discount_pct": 78.0,
-      "saving": 5125,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0F2FCR889?tag=lootkabhandar-21",
-      "image": "img/4803.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4803,
-      "posted_at": "2026-12-23T08:19:07+05:30"
     },
     {
       "kind": "coupon",
