@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T08:14:14+05:30",
+  "updated_at": "2026-12-23T08:19:07+05:30",
   "deals": [
+    {
+      "title": "adidas Mens Advantage Base 2.0 Sports Shoes",
+      "price": 1474,
+      "mrp": 6599,
+      "discount_pct": 78.0,
+      "saving": 5125,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0F2FCR889?tag=lootkabhandar-21",
+      "image": "img/4803.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4803,
+      "posted_at": "2026-12-23T08:19:07+05:30"
+    },
     {
       "title": "Sourdough Bread Basket, Wicker Basket Set, Bread Baking Tools, Cotton Rope Proofing Basket for Homemade Sourdough Bread, Durable Bread Making Equipment, Artisan Baking Supplies",
       "price": 479,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4761,
       "posted_at": "2026-12-22T17:19:06+05:30"
-    },
-    {
-      "title": "Creative's Early Puzzles Jungle Cubs | Jigsaw Puzzles in 3,4,5 & 6 pcs | Big Cats Babies | Early Puzzles Series | Educational & Learning Jigsaw Puzzles | Self-Correcting for Ages 3 Year & up",
-      "price": 121,
-      "mrp": 368,
-      "discount_pct": 67.0,
-      "saving": 247,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CVXFQ592?tag=lootkabhandar-21",
-      "image": "img/4760.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4760,
-      "posted_at": "2026-12-22T17:02:40+05:30"
     },
     {
       "kind": "coupon",
