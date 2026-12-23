@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T08:07:10+05:30",
+  "updated_at": "2026-12-23T08:14:14+05:30",
   "deals": [
+    {
+      "title": "Sourdough Bread Basket, Wicker Basket Set, Bread Baking Tools, Cotton Rope Proofing Basket for Homemade Sourdough Bread, Durable Bread Making Equipment, Artisan Baking Supplies",
+      "price": 479,
+      "mrp": 999,
+      "discount_pct": 52.0,
+      "saving": 520,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GXKFNRNS?tag=lootkabhandar-21",
+      "image": "img/4801.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4801,
+      "posted_at": "2026-12-23T08:14:14+05:30"
+    },
+    {
+      "title": "Sugar Free Gold+ | Scientifically proven safe for consumption | Supports managing blood glucose , for fitness conscious| 300 pellets (300 servings) | Taste like sugar | Hot & cold beverages, desserts | Travel & usage friendly | India’s no.1 | Low calorie",
+      "price": 97,
+      "mrp": 206,
+      "discount_pct": 53.0,
+      "saving": 109,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B00JTYR6YG?tag=lootkabhandar-21",
+      "image": "img/4800.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4800,
+      "posted_at": "2026-12-23T08:14:11+05:30"
+    },
     {
       "title": "Fashion alert! Don't miss this!PUMA Sneakers Deal 🔥😍💥 Now only",
       "price": 2589,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4760,
       "posted_at": "2026-12-22T17:02:40+05:30"
-    },
-    {
-      "title": "Red Graphic T-Shirt with No Risk No Story Print",
-      "price": 165,
-      "mrp": 899,
-      "discount_pct": 82.0,
-      "saving": 734,
-      "store": "Amazon",
-      "link": "https://amazon.in/clp/B0HWPP7VGN?lv=shuf&btn_type=ss&btn_ref=srctok-419f809a6deac19f&channelId=704&ref_=cm_sw_r_as_gl_apa_gl_i_KQCQKMM4VPA35MNGV7H5&tag=lootkabhandar-21",
-      "image": "img/4759.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4759,
-      "posted_at": "2026-12-22T16:51:19+05:30"
-    },
-    {
-      "title": "Google Pixel 11 5G (Pistachio) | 12GB RAM, 256GB Storage",
-      "price": 67726,
-      "mrp": 89999,
-      "discount_pct": 25.0,
-      "saving": 22273,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HFWYJNW2?tag=lootkabhandar-21",
-      "image": "img/4758.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 4758,
-      "posted_at": "2026-12-22T16:10:45+05:30"
     },
     {
       "kind": "coupon",
