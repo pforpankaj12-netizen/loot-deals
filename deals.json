@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T10:48:54+05:30",
+  "updated_at": "2026-12-23T11:05:40+05:30",
   "deals": [
+    {
+      "title": "MILTON Flora 1500 Insulated Inner Steel Casserole",
+      "price": 278,
+      "mrp": 1199,
+      "discount_pct": 77.0,
+      "saving": 921,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DYVLYV1T?tag=lootkabhandar-21",
+      "image": "img/4824.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4824,
+      "posted_at": "2026-12-23T11:05:40+05:30"
+    },
     {
       "title": "GURU Pro Cricket Helmet",
       "price": 384,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4777,
       "posted_at": "2026-12-22T20:12:25+05:30"
-    },
-    {
-      "title": "Lushwalk Men's Double Monk Strap Formal Shoes | Cap Toe Design, Polished Upper, Soft Cushioned Insole, TPR Outsole, Slip-On Formal Shoe for Men Office Dress, Party & Wedding Footwear",
-      "price": 520,
-      "mrp": 1799,
-      "discount_pct": 71.0,
-      "saving": 1279,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FM9X5GFN?tag=lootkabhandar-21",
-      "image": "img/4776.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4776,
-      "posted_at": "2026-12-22T20:12:23+05:30"
     },
     {
       "kind": "coupon",
