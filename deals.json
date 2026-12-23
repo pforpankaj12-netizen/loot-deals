@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T19:46:32+05:30",
+  "updated_at": "2026-12-23T20:19:53+05:30",
   "deals": [
+    {
+      "title": "Active Pain Relief Cream | Fast Deep Relief | Suitable for Knee Pain, Joint Pain, Back Pain, Muscle Pain, Neck Pain, Shoulder Pain & Sports Injuries | Active Natural Ingredients - Vitamin B6, Boswellia, Arnica, Camphor | 50g",
+      "price": 260,
+      "mrp": 599,
+      "discount_pct": 57.0,
+      "saving": 339,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H6N2QB6R?tag=lootkabhandar-21",
+      "image": "img/4878.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4878,
+      "posted_at": "2026-12-23T20:19:53+05:30"
+    },
+    {
+      "title": "TCL 139 cm (55 inches) 4K Ultra HD Smart LED Google TV | 4K HDR | Dolby Vision & Atmos | Game Master | 60Hz MEMC | 55P6L",
+      "price": 32990,
+      "mrp": 74990,
+      "discount_pct": 56.0,
+      "saving": 42000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GVK2TR19?tag=lootkabhandar-21",
+      "image": "img/4877.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4877,
+      "posted_at": "2026-12-23T20:19:51+05:30"
+    },
+    {
+      "title": "Drumstone (𝐄𝐱𝐥𝐮𝐬𝐢𝐯𝐞 𝟐𝟎 𝐘𝐞𝐚𝐫𝐬 𝐰𝐚𝐫𝐫𝐚𝐧𝐭𝐲 Portable Rechargeable Neck Fan, Adjustable 360° Cooling Wearable Personal Fan for Summer Travel Kitchen Outdoor Indoor Men Women",
+      "price": 779,
+      "mrp": 1999,
+      "discount_pct": 61.0,
+      "saving": 1220,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H6XQ87GD?tag=lootkabhandar-21",
+      "image": "img/4876.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 4876,
+      "posted_at": "2026-12-23T20:19:48+05:30"
+    },
     {
       "title": "Upgrade your travel game now!ARISTOCRAT Photon 3 Trolley Bag Set💥 Now only",
       "price": 5299,
@@ -482,45 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4831,
       "posted_at": "2026-12-23T12:16:05+05:30"
-    },
-    {
-      "title": "Eitheo Indoor Hanging Table Tennis Set for Kids, Table Tennis Self Training Game Set with 3 Ping Pong Balls & 1 Pair Paddle, Ping Pong Training Set Portable Adjustable Game for Kids - Multicolor",
-      "price": 177,
-      "mrp": 1499,
-      "discount_pct": 88.0,
-      "saving": 1322,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0D5QQL1K2?tag=lootkabhandar-21",
-      "image": "img/4830.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4830,
-      "posted_at": "2026-12-23T12:16:03+05:30"
-    },
-    {
-      "title": "Storio Toys Vintage One Way Puzzle, Geometric 1970s Puzzle Game for Boys Girls Kids and All Ages",
-      "price": 79,
-      "mrp": 149,
-      "discount_pct": 47.0,
-      "saving": 70,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CNRZX98G?tag=lootkabhandar-21",
-      "image": "img/4829.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4829,
-      "posted_at": "2026-12-23T12:16:00+05:30"
-    },
-    {
-      "title": "Easefit Orthopedic Pain Relief Knee Support Sleeves",
-      "price": 128,
-      "mrp": 499,
-      "discount_pct": 74.0,
-      "saving": 371,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CP238TZR?tag=lootkabhandar-21",
-      "image": "img/4828.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4828,
-      "posted_at": "2026-12-23T12:05:15+05:30"
     },
     {
       "kind": "coupon",
