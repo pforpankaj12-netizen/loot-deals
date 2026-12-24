@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T17:04:54+05:30",
+  "updated_at": "2026-12-24T18:25:40+05:30",
   "deals": [
+    {
+      "title": "8 PCS Dressing Pads, Elastic Adhesive Bandage, Large Bandaids, Protection, Rectangle Band Aid and Bandage, Soft Breathable Skin-Friendly Design For Household Use",
+      "price": 432,
+      "mrp": 749,
+      "discount_pct": 42.0,
+      "saving": 317,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H38VLV9X?tag=lootkabhandar-21",
+      "image": "img/4941.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4941,
+      "posted_at": "2026-12-24T18:25:40+05:30"
+    },
+    {
+      "title": "Traditional 22K Gold-Plated Chain Necklace with Intricate Pendant for Women & Men",
+      "price": 67,
+      "mrp": 599,
+      "discount_pct": 89.0,
+      "saving": 532,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FR9FKRX4?tag=lootkabhandar-21",
+      "image": "img/4940.jpg",
+      "category": "Jewellery",
+      "telegram_msg_id": 4940,
+      "posted_at": "2026-12-24T18:25:37+05:30"
+    },
     {
       "title": "Lee Cooper Sandal💰 ₹999 ₹3,330 · 70% off🛒 AJIO🔗",
       "price": 999,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4894,
       "posted_at": "2026-12-24T08:20:44+05:30"
-    },
-    {
-      "title": "Brand - Solimo Unbreakable Round Plastic Bottle Set of 6",
-      "price": 194,
-      "mrp": 899,
-      "discount_pct": 78.0,
-      "saving": 705,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0D3GTD5MP?tag=lootkabhandar-21",
-      "image": "img/4892.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4892,
-      "posted_at": "2026-12-24T08:07:44+05:30"
-    },
-    {
-      "title": "Portable Electric Coil Burner 2000W Black",
-      "price": 4740,
-      "mrp": 9822,
-      "discount_pct": 52.0,
-      "saving": 5082,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DSMRCVDZ?tag=lootkabhandar-21",
-      "image": "img/4891.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4891,
-      "posted_at": "2026-12-24T08:07:38+05:30"
     },
     {
       "kind": "coupon",
