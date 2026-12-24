@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T12:33:59+05:30",
+  "updated_at": "2026-12-24T13:32:34+05:30",
   "deals": [
+    {
+      "title": "Allen Cooper Men Mid-Rise Relaxed Denim Jeans💰 ₹819 ₹3,299 · 75% offJack & Jones Men Lightly Washed Slim Fit Jeans💰 ₹1,000 ₹4,999 · 80% offJack & Jones Men Mid-Wash Ripped Skinny Jeans💰 ₹900 ₹4,499 · 80% offBuda Jeans Co Men Mid-Wash Straight Jogger Jeans💰 ₹400 ₹1,599 · 75% off🛒 AJIO🔗",
+      "price": 819,
+      "mrp": 3299,
+      "discount_pct": 75.0,
+      "saving": 2480,
+      "store": "Ajio",
+      "link": "https://ajiio.in/dtJ7qP8",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4912,
+      "posted_at": "2026-12-24T13:32:34+05:30"
+    },
     {
       "title": "SIGNORA WARE Bake 'N' Serve Glass Dish Set 700ml + 1L",
       "price": 442,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4865,
       "posted_at": "2026-12-23T18:18:51+05:30"
-    },
-    {
-      "title": "Boldfit Yoga Mats For Women and Men Exercise For Home Workout Gym Anti Slip EVA Material Yoga Mat 4Mm For Kids Gym Mats - Green",
-      "price": 199,
-      "mrp": 699,
-      "discount_pct": 72.0,
-      "saving": 500,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0B7599YRJ?tag=lootkabhandar-21",
-      "image": "img/4864.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4864,
-      "posted_at": "2026-12-23T18:18:48+05:30"
     },
     {
       "kind": "coupon",
