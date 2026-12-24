@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T18:29:46+05:30",
+  "updated_at": "2026-12-24T18:35:26+05:30",
   "deals": [
+    {
+      "title": "Feastables MrBeast Feastable Peanut Butter & Milk Chocolate Bar Each 35g (Pack Of 2)",
+      "price": 199,
+      "mrp": 1499,
+      "discount_pct": 87.0,
+      "saving": 1300,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HD15VVLY?tag=lootkabhandar-21",
+      "image": "img/4943.jpg",
+      "category": "Grocery & Food",
+      "telegram_msg_id": 4943,
+      "posted_at": "2026-12-24T18:35:26+05:30"
+    },
     {
       "title": "boAt Ultra-Slim (8.7mm) Magnacharge Air Magsafe 4800mAh Power Bank, 22W Wired & 15W Wireless Magnetic Fast Charging; Type-C Ports; Suitable for iPhone 15/16/17/Pro/Max/Ultra/Pixel (Carbon Black)",
       "price": 1599,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 4896,
       "posted_at": "2026-12-24T09:18:46+05:30"
-    },
-    {
-      "title": "Brand - Solimo Oval Window Steel Jacketed Glass Jar",
-      "price": 244,
-      "mrp": 499,
-      "discount_pct": 51.0,
-      "saving": 255,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0BSXFXT1G?tag=lootkabhandar-21",
-      "image": "img/4895.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4895,
-      "posted_at": "2026-12-24T09:07:27+05:30"
     },
     {
       "kind": "coupon",
