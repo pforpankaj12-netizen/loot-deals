@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T08:07:44+05:30",
+  "updated_at": "2026-12-24T08:20:44+05:30",
   "deals": [
+    {
+      "title": "SNAPPSY Bubble Paddle Tool Fiberglass Laminating Roller Tool for Composite Resin Tub 5inch",
+      "price": 961,
+      "mrp": 2299,
+      "discount_pct": 58.0,
+      "saving": 1338,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GMWLM32V?tag=lootkabhandar-21",
+      "image": "img/4894.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4894,
+      "posted_at": "2026-12-24T08:20:44+05:30"
+    },
     {
       "title": "Brand - Solimo Unbreakable Round Plastic Bottle Set of 6",
       "price": 194,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 4849,
       "posted_at": "2026-12-23T14:16:59+05:30"
-    },
-    {
-      "title": "New World Joystick Replacement CAPS for PS5 Joystick Replacement Cap Thumb Grips for PS5 Controller Replacement Part Repair Accessories- 4 PC",
-      "price": 240,
-      "mrp": 399,
-      "discount_pct": 40.0,
-      "saving": 159,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FKTPM8V6?tag=lootkabhandar-21",
-      "image": "img/4848.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4848,
-      "posted_at": "2026-12-23T14:16:56+05:30"
     },
     {
       "kind": "coupon",
