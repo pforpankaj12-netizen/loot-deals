@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T18:35:26+05:30",
+  "updated_at": "2026-12-24T18:56:37+05:30",
   "deals": [
+    {
+      "title": "Bio-Collagen Real Deep Mask | Overnight Face Mask",
+      "price": 59,
+      "mrp": 199,
+      "discount_pct": 70.0,
+      "saving": 140,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HK4C4T97?tag=lootkabhandar-21",
+      "image": "img/4944.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4944,
+      "posted_at": "2026-12-24T18:56:37+05:30"
+    },
     {
       "title": "Feastables MrBeast Feastable Peanut Butter & Milk Chocolate Bar Each 35g (Pack Of 2)",
       "price": 199,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 4898,
       "posted_at": "2026-12-24T10:01:05+05:30"
-    },
-    {
-      "title": "Parachute Advansed Gold Vitamin E with Pure Coconut Hair Oil, 475ml",
-      "price": 32,
-      "mrp": 152,
-      "discount_pct": 78.9,
-      "saving": 120,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GTRTR6VK?tag=lootkabhandar-21",
-      "image": "img/4896.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4896,
-      "posted_at": "2026-12-24T09:18:46+05:30"
     },
     {
       "kind": "coupon",
