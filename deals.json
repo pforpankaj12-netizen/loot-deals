@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T14:49:32+05:30",
+  "updated_at": "2026-12-24T16:05:26+05:30",
   "deals": [
+    {
+      "title": "Loot : iFFALCON (55 Inches) 4K UHD Smart LED Google TV / With HDFC/Axis CCHisense (55 Inches) Hi-QLED MiniLED | Smart TV + / With HDFC/Axis CC",
+      "price": 29874,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GYDH3642?tag=lootkabhandar-21",
+      "image": "img/4931.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4931,
+      "posted_at": "2026-12-24T16:05:26+05:30"
+    },
     {
       "title": "Havells 1200mm Ceiling Fan (Pack Of 2)",
       "price": 3890,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4881,
       "posted_at": "2026-12-23T21:22:57+05:30"
-    },
-    {
-      "title": "Boys Cotton Track Pants",
-      "price": 99,
-      "mrp": 499,
-      "discount_pct": 80.0,
-      "saving": 400,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HTVSTT9F?tag=lootkabhandar-21",
-      "image": "img/4880.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4880,
-      "posted_at": "2026-12-23T20:54:19+05:30"
     },
     {
       "kind": "coupon",
