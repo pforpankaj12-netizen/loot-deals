@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T18:25:40+05:30",
+  "updated_at": "2026-12-24T18:29:46+05:30",
   "deals": [
+    {
+      "title": "boAt Ultra-Slim (8.7mm) Magnacharge Air Magsafe 4800mAh Power Bank, 22W Wired & 15W Wireless Magnetic Fast Charging; Type-C Ports; Suitable for iPhone 15/16/17/Pro/Max/Ultra/Pixel (Carbon Black)",
+      "price": 1599,
+      "mrp": 4999,
+      "discount_pct": 68.0,
+      "saving": 3400,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GS5TSQ46?tag=lootkabhandar-21",
+      "image": "img/4942.jpg",
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 4942,
+      "posted_at": "2026-12-24T18:29:46+05:30"
+    },
     {
       "title": "8 PCS Dressing Pads, Elastic Adhesive Bandage, Large Bandaids, Protection, Rectangle Band Aid and Bandage, Soft Breathable Skin-Friendly Design For Household Use",
       "price": 432,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4895,
       "posted_at": "2026-12-24T09:07:27+05:30"
-    },
-    {
-      "title": "SNAPPSY Bubble Paddle Tool Fiberglass Laminating Roller Tool for Composite Resin Tub 5inch",
-      "price": 961,
-      "mrp": 2299,
-      "discount_pct": 58.0,
-      "saving": 1338,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GMWLM32V?tag=lootkabhandar-21",
-      "image": "img/4894.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4894,
-      "posted_at": "2026-12-24T08:20:44+05:30"
     },
     {
       "kind": "coupon",
