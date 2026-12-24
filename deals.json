@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T21:05:54+05:30",
+  "updated_at": "2026-12-24T21:12:02+05:30",
   "deals": [
+    {
+      "title": "Grab it before it’s gone!Highlander Deal 🔥😍💥 Now only",
+      "price": 681,
+      "mrp": null,
+      "discount_pct": 71.0,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F2TCBLTS?tag=lootkabhandar-21",
+      "image": "img/4965.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4965,
+      "posted_at": "2026-12-24T21:12:02+05:30"
+    },
     {
       "title": "CLARKS Wallabee Ankle-Length Boots💰 ₹4,500 ₹14,999 · 70% offCLARKS Step Beat Dune Thong-Strap Sandals💰 ₹1,050 ₹3,499 · 70% off🛒 AJIO🔗",
       "price": 4500,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4922,
       "posted_at": "2026-12-24T14:23:33+05:30"
-    },
-    {
-      "title": "Trendy Golden Stainless Steel Clip on Non Piercing pressing Hoop Bali Stud Earrings Men,Boys,Women & Girls(Gold),1 pair",
-      "price": 65,
-      "mrp": 399,
-      "discount_pct": 84.0,
-      "saving": 334,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H37T7XD2?tag=lootkabhandar-21",
-      "image": "img/4921.jpg",
-      "category": "Jewellery",
-      "telegram_msg_id": 4921,
-      "posted_at": "2026-12-24T14:23:20+05:30"
     },
     {
       "kind": "coupon",
