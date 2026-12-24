@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T21:33:52+05:30",
+  "updated_at": "2026-12-24T21:40:13+05:30",
   "deals": [
+    {
+      "title": "Lowest : Smart TV Deals Starts at ₹21,375.Samsung 43\" Full HD LED Smart Tizen TV at 21,375.",
+      "price": 21375,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Flipkart",
+      "link": "https://fktr.in/3THtt82",
+      "image": null,
+      "category": "Electronics",
+      "telegram_msg_id": 4967,
+      "posted_at": "2026-12-24T21:40:13+05:30"
+    },
     {
       "title": "Spykar Women's Jeans",
       "price": 452,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4924,
       "posted_at": "2026-12-24T14:23:38+05:30"
-    },
-    {
-      "title": "GIVA 925 Silver Evil Eye Style Bracelet For Him, Adjustable | Studs to Gift Men & Boys| With Certificate of Authenticity and 925 Stamp | 6 Months Warranty",
-      "price": 2549,
-      "mrp": 11249,
-      "discount_pct": 77.0,
-      "saving": 8700,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F5BQR56S?tag=lootkabhandar-21",
-      "image": "img/4923.jpg",
-      "category": "Jewellery",
-      "telegram_msg_id": 4923,
-      "posted_at": "2026-12-24T14:23:35+05:30"
     },
     {
       "kind": "coupon",
