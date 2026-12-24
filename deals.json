@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T09:18:46+05:30",
+  "updated_at": "2026-12-24T10:01:05+05:30",
   "deals": [
+    {
+      "title": "Dove Men+Care Hydration Boost Moisturizer 100g💰 ₹125 ~₹250~ · 50% offDove Men+care Oil Control Moisturizer 100g💰 ₹125 ~₹250~ · 50% offDove Intense Repair Shampoo 650ml💰 ₹544 ~₹1,082~ · 50% offAxe Dark Temptation Deodorant 215ml💰 ₹139.91 ~₹395~ · 64% off🛒 Amazon🔗 https://amazon.in/s?rh=n%3A1355016031%2Cp_6%3AA15APWRK6P7LBV%2Cp_n_pct-off-with-tax%3A2665401031%2Cp_89%3AAXE%7CDove&s=popularity-rank&i=beauty&srs=1355016031&ascsubtag=20261224cl8aiuisubk6&tag=lootkabhandar-21🔗 https://amazon.in/dp/B0FLDR8WP8?tag=lootkabhandar-21🔗 https://amazon.in/b?node=1355016031&ascsubtag=20261224cla9ii5v9trb&tag=lootkabhandar-21",
+      "price": 125,
+      "mrp": 250,
+      "discount_pct": 50.0,
+      "saving": 125,
+      "store": "Amazon",
+      "link": "https://amazon.in/s?rh=n%3A1355016031%2Cp_6%3AA15APWRK6P7LBV%2Cp_n_pct-off-with-tax%3A2665401031%2Cp_89%3AAXE%7CDove&s=popularity-rank&i=beauty&srs=1355016031&ascsubtag=20261224cl8aiuisubk6&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4898,
+      "posted_at": "2026-12-24T10:01:05+05:30"
+    },
     {
       "title": "Parachute Advansed Gold Vitamin E with Pure Coconut Hair Oil, 475ml",
       "price": 32,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 4852,
       "posted_at": "2026-12-23T14:17:05+05:30"
-    },
-    {
-      "title": "Drumstone (𝐒𝐩𝐞𝐜𝐢𝐚𝐥 𝟏𝟓 𝐘𝐞𝐚𝐫𝐬 𝐖𝐚𝐫𝐫𝐚𝐧𝐭𝐲 M10 Smart Band Fitness Tracker with Heart Rate, BP Monitor, Steps & Calorie Counter, Waterproof Activity Tracker Smart Watch for Unisex",
-      "price": 469,
-      "mrp": 999,
-      "discount_pct": 53.0,
-      "saving": 530,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GM1DDW8R?tag=lootkabhandar-21",
-      "image": "img/4851.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4851,
-      "posted_at": "2026-12-23T14:17:03+05:30"
     },
     {
       "kind": "coupon",
