@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T10:01:05+05:30",
+  "updated_at": "2026-12-24T10:06:55+05:30",
   "deals": [
+    {
+      "title": "Parachute Advansed Anti-Dandruff Shampoo 650 ml",
+      "price": 120,
+      "mrp": 840,
+      "discount_pct": 86.0,
+      "saving": 720,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GQVC8MPD?tag=lootkabhandar-21",
+      "image": "img/4899.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4899,
+      "posted_at": "2026-12-24T10:06:55+05:30"
+    },
     {
       "title": "Dove Men+Care Hydration Boost Moisturizer 100g💰 ₹125 ~₹250~ · 50% offDove Men+care Oil Control Moisturizer 100g💰 ₹125 ~₹250~ · 50% offDove Intense Repair Shampoo 650ml💰 ₹544 ~₹1,082~ · 50% offAxe Dark Temptation Deodorant 215ml💰 ₹139.91 ~₹395~ · 64% off🛒 Amazon🔗 https://amazon.in/s?rh=n%3A1355016031%2Cp_6%3AA15APWRK6P7LBV%2Cp_n_pct-off-with-tax%3A2665401031%2Cp_89%3AAXE%7CDove&s=popularity-rank&i=beauty&srs=1355016031&ascsubtag=20261224cl8aiuisubk6&tag=lootkabhandar-21🔗 https://amazon.in/dp/B0FLDR8WP8?tag=lootkabhandar-21🔗 https://amazon.in/b?node=1355016031&ascsubtag=20261224cla9ii5v9trb&tag=lootkabhandar-21",
       "price": 125,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4853,
       "posted_at": "2026-12-23T14:21:35+05:30"
-    },
-    {
-      "title": "Lifelong 450W Hand Mixer with Beaters & Dough Hooks | 5-Speed Control with Turbo Boost | Low Noise 100% Copper DC Motor | Large Eject Button | Electric Beater for Cake, Dough, Cream & More",
-      "price": 970,
-      "mrp": 3499,
-      "discount_pct": 72.0,
-      "saving": 2529,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FFMNSTMP?tag=lootkabhandar-21",
-      "image": "img/4852.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4852,
-      "posted_at": "2026-12-23T14:17:05+05:30"
     },
     {
       "kind": "coupon",
