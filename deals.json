@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T10:21:30+05:30",
+  "updated_at": "2026-12-24T10:46:09+05:30",
   "deals": [
+    {
+      "title": "Apply",
+      "price": 739,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H5QS74ZN?tag=lootkabhandar-21",
+      "image": "img/4904.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4904,
+      "posted_at": "2026-12-24T10:46:09+05:30"
+    },
     {
       "title": "3 Pcs Cooling Pad, Cooling Pad for Mobile, Mobile Cooler, Phone Cooler for Extended Gaming Sessions, Phone Cooler for Heavy Smartphone Usage",
       "price": 249,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4859,
       "posted_at": "2026-12-23T15:34:42+05:30"
-    },
-    {
-      "title": "Linencasa Home Premium 100% True Blackout Eyelet Curtains",
-      "price": 369,
-      "mrp": 999,
-      "discount_pct": 63.0,
-      "saving": 630,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H1C78VJP?tag=lootkabhandar-21",
-      "image": "img/4858.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4858,
-      "posted_at": "2026-12-23T15:17:55+05:30"
     },
     {
       "kind": "coupon",
