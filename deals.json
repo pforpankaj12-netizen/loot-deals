@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T11:34:45+05:30",
+  "updated_at": "2026-12-24T12:22:25+05:30",
   "deals": [
+    {
+      "title": "BNF® Portable Ac for Home Ductless Mini Split Air Conditioner with Remote | Mini Ac for Room Cooling Compatible | Replacement Accessory Kit Model MAYD53158859",
+      "price": 965,
+      "mrp": 3655,
+      "discount_pct": 74.0,
+      "saving": 2690,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H1MMF3HQ?tag=lootkabhandar-21",
+      "image": "img/4910.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4910,
+      "posted_at": "2026-12-24T12:22:25+05:30"
+    },
+    {
+      "title": "Mini Split Air Conditioner Heat Pump System House Air Heating Cooling System",
+      "price": 959,
+      "mrp": 9599,
+      "discount_pct": 90.0,
+      "saving": 8640,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H7KQFMFY?tag=lootkabhandar-21",
+      "image": "img/4909.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4909,
+      "posted_at": "2026-12-24T12:22:22+05:30"
+    },
+    {
+      "title": "Compressor Drain Valve Brass Air Valve Easy to Turn Handle for Workshop, 2-pt Lg Valve W-qc",
+      "price": 748,
+      "mrp": 2399,
+      "discount_pct": 69.0,
+      "saving": 1651,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H5BYYM18?tag=lootkabhandar-21",
+      "image": "img/4908.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4908,
+      "posted_at": "2026-12-24T12:22:14+05:30"
+    },
     {
       "title": "Red Tape Men's Cotton Regular Fit Shirt",
       "price": 458,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4863,
       "posted_at": "2026-12-23T18:18:46+05:30"
-    },
-    {
-      "title": "24 Pcs Rose Gold Stainless Steel Cutlery Set with Stand, Elegant Spoon & Fork Set in Luxury Gift Box, Modern Dining Table Utensils for Home, Kitchen, Restaurants & Special Occasions",
-      "price": 2759,
-      "mrp": 10999,
-      "discount_pct": 75.0,
-      "saving": 8240,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HKZBL2QH?tag=lootkabhandar-21",
-      "image": "img/4862.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4862,
-      "posted_at": "2026-12-23T16:18:00+05:30"
-    },
-    {
-      "title": "iGear Core 33: 33W Fast Charger, USB Type-C PD and Q.C 4.0 + PPS, Dual Port Output, Multi-Layer Protection, iPad, MacBook, Also Compatible with iPhone, Samsung and Other Smart Phones",
-      "price": 948,
-      "mrp": 2500,
-      "discount_pct": 62.0,
-      "saving": 1552,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BW5GC8SB?tag=lootkabhandar-21",
-      "image": "img/4861.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 4861,
-      "posted_at": "2026-12-23T16:17:55+05:30"
-    },
-    {
-      "title": "VEBETO Remote Control Drift Stunt Car Toy | 1 Year Warranty | 4x4 RC Car for Kids & Adult | High Speed Racing Car | Omni-Directional Wheels | 360° Rotation | Double Sided Driving | RGB Lights Music",
-      "price": 949,
-      "mrp": 2999,
-      "discount_pct": 68.0,
-      "saving": 2050,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0G1Z4RYT2?tag=lootkabhandar-21",
-      "image": "img/4860.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4860,
-      "posted_at": "2026-12-23T16:17:46+05:30"
     },
     {
       "kind": "coupon",
