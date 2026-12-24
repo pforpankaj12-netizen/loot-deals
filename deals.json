@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T19:36:16+05:30",
+  "updated_at": "2026-12-24T19:42:13+05:30",
   "deals": [
+    {
+      "title": "Don't miss out on these stylish cargos!The Indian Garage Co. Men Cargos Deal 🔥😍💥 Now only",
+      "price": 670,
+      "mrp": 3049,
+      "discount_pct": 78.0,
+      "saving": 2379,
+      "store": "Flipkart",
+      "link": "https://fktr.in/OOwW9wu",
+      "image": "img/4950.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4950,
+      "posted_at": "2026-12-24T19:42:13+05:30"
+    },
     {
       "title": "Puma Unisex-Adult Club Kayzer_2051 Sneaker",
       "price": 2519,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4906,
       "posted_at": "2026-12-24T11:34:45+05:30"
-    },
-    {
-      "title": "Apply",
-      "price": 739,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H5QS74ZN?tag=lootkabhandar-21",
-      "image": "img/4904.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4904,
-      "posted_at": "2026-12-24T10:46:09+05:30"
     },
     {
       "kind": "coupon",
