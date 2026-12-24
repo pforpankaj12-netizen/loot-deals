@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T23:03:00+05:30",
+  "updated_at": "2026-12-24T23:51:23+05:30",
   "deals": [
+    {
+      "title": "Peppa Pig Kitchen Themed Preschool Toy",
+      "price": 328,
+      "mrp": 579,
+      "discount_pct": 43.0,
+      "saving": 251,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CZXSM5XW?tag=lootkabhandar-21",
+      "image": "img/4976.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 4976,
+      "posted_at": "2026-12-24T23:51:23+05:30"
+    },
     {
       "title": "Fire-Boltt Ninja Call Pro Max Nyluxe Bluetooth Calling Smartwatch",
       "price": 941,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4936,
       "posted_at": "2026-12-24T16:24:45+05:30"
-    },
-    {
-      "title": "Handmade Crochet Sunflower Keychain for Women & Girls, Cute Yellow Flower Key Ring Charm, Soft Yarn Knitted Gift, Bag Charm, Car Key Holder, Aesthetic Handmade Floral Accessory",
-      "price": 49,
-      "mrp": 999,
-      "discount_pct": 95.0,
-      "saving": 950,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GSZ2ZWPD?tag=lootkabhandar-21",
-      "image": "img/4935.jpg",
-      "category": "Jewellery",
-      "telegram_msg_id": 4935,
-      "posted_at": "2026-12-24T16:24:42+05:30"
     },
     {
       "kind": "coupon",
