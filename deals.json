@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T18:56:37+05:30",
+  "updated_at": "2026-12-24T19:02:46+05:30",
   "deals": [
+    {
+      "title": "Radha Krishna Designer Key Holder",
+      "price": 79,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HL6D6ZZP?tag=lootkabhandar-21",
+      "image": "img/4946.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4946,
+      "posted_at": "2026-12-24T19:02:46+05:30"
+    },
+    {
+      "title": "Pigeon Air Purifier for Home (22 m²), HEPA Filter",
+      "price": 3990,
+      "mrp": 8999,
+      "discount_pct": 56.0,
+      "saving": 5009,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H9SB84R1?tag=lootkabhandar-21",
+      "image": "img/4945.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4945,
+      "posted_at": "2026-12-24T19:02:34+05:30"
+    },
     {
       "title": "Bio-Collagen Real Deep Mask | Overnight Face Mask",
       "price": 59,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4900,
       "posted_at": "2026-12-24T10:18:04+05:30"
-    },
-    {
-      "title": "Parachute Advansed Anti-Dandruff Shampoo 650 ml",
-      "price": 120,
-      "mrp": 840,
-      "discount_pct": 86.0,
-      "saving": 720,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GQVC8MPD?tag=lootkabhandar-21",
-      "image": "img/4899.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4899,
-      "posted_at": "2026-12-24T10:06:55+05:30"
-    },
-    {
-      "title": "Dove Men+Care Hydration Boost Moisturizer 100g💰 ₹125 ~₹250~ · 50% offDove Men+care Oil Control Moisturizer 100g💰 ₹125 ~₹250~ · 50% offDove Intense Repair Shampoo 650ml💰 ₹544 ~₹1,082~ · 50% offAxe Dark Temptation Deodorant 215ml💰 ₹139.91 ~₹395~ · 64% off🛒 Amazon🔗 https://amazon.in/s?rh=n%3A1355016031%2Cp_6%3AA15APWRK6P7LBV%2Cp_n_pct-off-with-tax%3A2665401031%2Cp_89%3AAXE%7CDove&s=popularity-rank&i=beauty&srs=1355016031&ascsubtag=20261224cl8aiuisubk6&tag=lootkabhandar-21🔗 https://amazon.in/dp/B0FLDR8WP8?tag=lootkabhandar-21🔗 https://amazon.in/b?node=1355016031&ascsubtag=20261224cla9ii5v9trb&tag=lootkabhandar-21",
-      "price": 125,
-      "mrp": 250,
-      "discount_pct": 50.0,
-      "saving": 125,
-      "store": "Amazon",
-      "link": "https://amazon.in/s?rh=n%3A1355016031%2Cp_6%3AA15APWRK6P7LBV%2Cp_n_pct-off-with-tax%3A2665401031%2Cp_89%3AAXE%7CDove&s=popularity-rank&i=beauty&srs=1355016031&ascsubtag=20261224cl8aiuisubk6&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4898,
-      "posted_at": "2026-12-24T10:01:05+05:30"
     },
     {
       "kind": "coupon",
