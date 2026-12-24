@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T22:56:59+05:30",
+  "updated_at": "2026-12-24T23:03:00+05:30",
   "deals": [
+    {
+      "title": "Fire-Boltt Ninja Call Pro Max Nyluxe Bluetooth Calling Smartwatch",
+      "price": 941,
+      "mrp": 2999,
+      "discount_pct": 69.0,
+      "saving": 2058,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0F3CR7W8T?tag=lootkabhandar-21",
+      "image": "img/4975.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4975,
+      "posted_at": "2026-12-24T23:03:00+05:30"
+    },
     {
       "title": "VAS COLLECTIONS 280 GSM Micromink Blanket 2.5 Kg",
       "price": 899,
@@ -508,19 +521,6 @@
       "category": "Jewellery",
       "telegram_msg_id": 4935,
       "posted_at": "2026-12-24T16:24:42+05:30"
-    },
-    {
-      "title": "2Pc Plastic Back Scratcher Itching Hand Stick Tool for Body Scratching (2ITCHINGSTICK)",
-      "price": 69,
-      "mrp": 349,
-      "discount_pct": 80.0,
-      "saving": 280,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FRMW4WPB?tag=lootkabhandar-21",
-      "image": "img/4934.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4934,
-      "posted_at": "2026-12-24T16:24:34+05:30"
     },
     {
       "kind": "coupon",
