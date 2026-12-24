@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T21:51:13+05:30",
+  "updated_at": "2026-12-24T22:34:48+05:30",
   "deals": [
+    {
+      "title": "boAt Chrome Horizon, Premium Metal Body, Video Watch Faces, 1.51”(3.83cm) AMOLED Round Display, HRV & VO2 Max, Auto-Activity Detection, ASAP Charge, HRV Smartwatch for Men & Women (Coco Brown)",
+      "price": 2999,
+      "mrp": 9499,
+      "discount_pct": 68.0,
+      "saving": 6500,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F4955HLQ?tag=lootkabhandar-21",
+      "image": "img/4971.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4971,
+      "posted_at": "2026-12-24T22:34:48+05:30"
+    },
+    {
+      "title": "HP KM190 Wired Mouse and Keyboard Combo",
+      "price": 456,
+      "mrp": 1599,
+      "discount_pct": 71.0,
+      "saving": 1143,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DXPQ8PSX?tag=lootkabhandar-21",
+      "image": "img/4970.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4970,
+      "posted_at": "2026-12-24T22:34:19+05:30"
+    },
+    {
+      "title": "HOMEKART 2.5 Kg Premium Mink Blanket Single Bed",
+      "price": 899,
+      "mrp": 1999,
+      "discount_pct": 55.0,
+      "saving": 1100,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HFK8QNPR?tag=lootkabhandar-21",
+      "image": "img/4969.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4969,
+      "posted_at": "2026-12-24T22:34:13+05:30"
+    },
     {
       "title": "Beco Bamboo 3-Ply Toilet Paper Roll 160 Pulls Each Pack of 6, 100% Natural, Unbleached and Eco-Friendly Tissue Papers",
       "price": 40,
@@ -482,45 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4931,
       "posted_at": "2026-12-24T16:05:26+05:30"
-    },
-    {
-      "title": "Havells 1200mm Ceiling Fan (Pack Of 2)",
-      "price": 3890,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CKZDP785?tag=lootkabhandar-21",
-      "image": "img/4928.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4928,
-      "posted_at": "2026-12-24T14:49:32+05:30"
-    },
-    {
-      "title": "Loot : TCL (65 Inches) 4K UHD Smart Mini LED Google TV With HDFC/SBI/Axis CC Regular Price 72K📈TCL (65 inches) 4K Ultra HD Smart QLED Google TV + With Axis/SBI CC",
-      "price": 50340,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B08GPCVG6Z?tag=lootkabhandar-21",
-      "image": "img/4926.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4926,
-      "posted_at": "2026-12-24T14:43:20+05:30"
-    },
-    {
-      "title": "adidas Mens Lightshift 2.0 Sportswear Shoes",
-      "price": 2255,
-      "mrp": 7999,
-      "discount_pct": 72.0,
-      "saving": 5744,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0F2B58R14?tag=lootkabhandar-21",
-      "image": "img/4925.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4925,
-      "posted_at": "2026-12-24T14:32:04+05:30"
     },
     {
       "kind": "coupon",
