@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T21:12:02+05:30",
+  "updated_at": "2026-12-24T21:33:52+05:30",
   "deals": [
+    {
+      "title": "Spykar Women's Jeans",
+      "price": 452,
+      "mrp": 3000,
+      "discount_pct": 86.0,
+      "saving": 2548,
+      "store": "Amazon",
+      "link": "https://amazon.in/s?k=Spykar+womens+jeans&i=apparel&rh=n%3A1968447031&s=price-asc-rank&ref_=as_li_ss_tl&btn_type=ss&btn_ref=srctok-3e3a66b73b5357ec&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4966,
+      "posted_at": "2026-12-24T21:33:52+05:30"
+    },
     {
       "title": "Grab it before it’s gone!Highlander Deal 🔥😍💥 Now only",
       "price": 681,
@@ -508,19 +521,6 @@
       "category": "Jewellery",
       "telegram_msg_id": 4923,
       "posted_at": "2026-12-24T14:23:35+05:30"
-    },
-    {
-      "title": "Wood Key Holder (8 Hooks, Brown)_3 LINE BRWOI NLK_",
-      "price": 63,
-      "mrp": 799,
-      "discount_pct": 92.0,
-      "saving": 736,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GDPKX5K5?tag=lootkabhandar-21",
-      "image": "img/4922.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4922,
-      "posted_at": "2026-12-24T14:23:33+05:30"
     },
     {
       "kind": "coupon",
