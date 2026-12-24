@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T20:26:27+05:30",
+  "updated_at": "2026-12-24T20:37:20+05:30",
   "deals": [
+    {
+      "title": "Fairy Curtain String Lights",
+      "price": 211,
+      "mrp": null,
+      "discount_pct": 89.0,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B08FG7G6N6?tag=lootkabhandar-21",
+      "image": "img/4958.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4958,
+      "posted_at": "2026-12-24T20:37:20+05:30"
+    },
+    {
+      "title": "Apply Coupon ://www.amazon.in/dp/B0CGM73L7H?tag=lootkabhandar-21",
+      "price": 199,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CGM73L7H?tag=lootkabhandar-21",
+      "image": "img/4957.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4957,
+      "posted_at": "2026-12-24T20:37:08+05:30"
+    },
     {
       "title": "TRENDYNEST® Brick Carrying Plier Multipurpose Brick Clamp for Industry Construction Site 20.5cm | Home & Garden | Tools | Hand Tools | Clamps & Vises",
       "price": 718,
@@ -495,32 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4916,
       "posted_at": "2026-12-24T13:44:39+05:30"
-    },
-    {
-      "title": "This deal will fly off the shelves!LACOSTE Men Round-Toe Lace-Up Sneakers Deal 🔥😍💥 Now only",
-      "price": 6425,
-      "mrp": 12850,
-      "discount_pct": 50.0,
-      "saving": 6425,
-      "store": "Ajio",
-      "link": "https://ajiio.in/4Vi0anx",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 4915,
-      "posted_at": "2026-12-24T13:44:37+05:30"
-    },
-    {
-      "title": "Get fit at home with this must-have deal!Cult Vibe 3-in-1 Walking Pad Deal 🔥😍💥 Now only",
-      "price": 16000,
-      "mrp": 46499,
-      "discount_pct": 66.0,
-      "saving": 30499,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GDFPJTC7?tag=lootkabhandar-21",
-      "image": "img/4914.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4914,
-      "posted_at": "2026-12-24T13:38:43+05:30"
     },
     {
       "kind": "coupon",
