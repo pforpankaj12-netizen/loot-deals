@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T19:02:46+05:30",
+  "updated_at": "2026-12-24T19:19:29+05:30",
   "deals": [
+    {
+      "title": "Berger Walmasta White 20Ltr",
+      "price": 829,
+      "mrp": 1460,
+      "discount_pct": 81.0,
+      "saving": 631,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0C3MFR2YZ?tag=lootkabhandar-21",
+      "image": "img/4948.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4948,
+      "posted_at": "2026-12-24T19:19:29+05:30"
+    },
+    {
+      "title": "Soft Silicone Scrubber 7 Pcs Combo - Jaytri",
+      "price": 189,
+      "mrp": 799,
+      "discount_pct": 76.0,
+      "saving": 610,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HT9Z76RJ?tag=lootkabhandar-21",
+      "image": "img/4947.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4947,
+      "posted_at": "2026-12-24T19:19:23+05:30"
+    },
     {
       "title": "Radha Krishna Designer Key Holder",
       "price": 79,
@@ -495,32 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 4902,
       "posted_at": "2026-12-24T10:21:30+05:30"
-    },
-    {
-      "title": "KARWAN Puffer Edition Silicone Case Cover for Vivo Y200E",
-      "price": 299,
-      "mrp": 1999,
-      "discount_pct": 85.0,
-      "saving": 1700,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HJ5CYSFT?tag=lootkabhandar-21",
-      "image": "img/4901.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 4901,
-      "posted_at": "2026-12-24T10:21:28+05:30"
-    },
-    {
-      "title": "CELLO Aluminium Nonstick 12 Cavity Appam Patra Pan Maker",
-      "price": 491,
-      "mrp": 1199,
-      "discount_pct": 59.0,
-      "saving": 708,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B07PYJK5PH?tag=lootkabhandar-21",
-      "image": "img/4900.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4900,
-      "posted_at": "2026-12-24T10:18:04+05:30"
     },
     {
       "kind": "coupon",
