@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T23:47:46+05:30",
+  "updated_at": "2026-12-24T08:01:48+05:30",
   "deals": [
+    {
+      "title": "Apple iPhone 16 (128GB) + Pay Using 6M No Cost EMI",
+      "price": 66650,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DGJHBX5Y?tag=lootkabhandar-21",
+      "image": "img/4890.jpg",
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 4890,
+      "posted_at": "2026-12-24T08:01:48+05:30"
+    },
+    {
+      "title": "Solimo Plastic Storage Jar Set of 12, 500 ML Each",
+      "price": 383,
+      "mrp": 1599,
+      "discount_pct": 76.0,
+      "saving": 1216,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CCVJFY33?tag=lootkabhandar-21",
+      "image": "img/4889.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4889,
+      "posted_at": "2026-12-24T08:01:28+05:30"
+    },
+    {
+      "title": "Aroma Diffuser with Wooden Finish, Ultrasonic",
+      "price": 649,
+      "mrp": 1499,
+      "discount_pct": 57.0,
+      "saving": 850,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HKZS1DHG?tag=lootkabhandar-21",
+      "image": "img/4888.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4888,
+      "posted_at": "2026-12-24T08:01:16+05:30"
+    },
     {
       "title": "Milton Orchid 1000 Inner Stainless Steel Serving Casserole with Lid, PU Insulated Kitchen Hot Pot, Keeps Food hot & Fresh for Roti, Biryani, 790 ml, Blue",
       "price": 215,
@@ -482,45 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 4846,
       "posted_at": "2026-12-23T14:16:52+05:30"
-    },
-    {
-      "title": "Pureit P25 25 Litre Vertical Storage Water Geyser | 5 Star BEE Rated Heater",
-      "price": 5299,
-      "mrp": 8999,
-      "discount_pct": 41.0,
-      "saving": 3700,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HP9DQ7ST?tag=lootkabhandar-21",
-      "image": "img/4845.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4845,
-      "posted_at": "2026-12-23T14:10:29+05:30"
-    },
-    {
-      "title": "Grab this stunning watch before it's gone!CALVIN Women Analogue Watch Deal 🔥😍💥 Now only",
-      "price": 8550,
-      "mrp": 15960,
-      "discount_pct": 46.0,
-      "saving": 7410,
-      "store": "Ajio",
-      "link": "https://ajiio.in/NbTMWWR",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 4844,
-      "posted_at": "2026-12-23T13:43:57+05:30"
-    },
-    {
-      "title": "Trendy comfort awaits!Lulu Women Top & Pyjamas Loungewear Set 🔥😍💥 Now only",
-      "price": 2064,
-      "mrp": 5733,
-      "discount_pct": 64.0,
-      "saving": 3669,
-      "store": "Ajio",
-      "link": "https://ajiio.in/dfRq4ei",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4843,
-      "posted_at": "2026-12-23T13:43:55+05:30"
     },
     {
       "kind": "coupon",
