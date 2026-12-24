@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T20:37:20+05:30",
+  "updated_at": "2026-12-24T20:48:33+05:30",
   "deals": [
+    {
+      "title": "Razer Game On Bundle Gaming Combo",
+      "price": 1734,
+      "mrp": 4999,
+      "discount_pct": 65.0,
+      "saving": 3265,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FX9R121C?tag=lootkabhandar-21",
+      "image": "img/4960.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4960,
+      "posted_at": "2026-12-24T20:48:33+05:30"
+    },
+    {
+      "title": "Esquire Classic Spin Mop Yellow Bucket Set with Pull Handle, Wheels with an Additional Microfiber Refill, Plastic",
+      "price": 400,
+      "mrp": 799,
+      "discount_pct": 50.0,
+      "saving": 399,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B09C6Q73F3?tag=lootkabhandar-21",
+      "image": "img/4959.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4959,
+      "posted_at": "2026-12-24T20:48:23+05:30"
+    },
     {
       "title": "Fairy Curtain String Lights",
       "price": 211,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4918,
       "posted_at": "2026-12-24T14:23:13+05:30"
-    },
-    {
-      "title": "Triumph International Women's Synthetic Non-Padded Wirefree Full-Coverage Bra (20I542 03 C 36/80_White_36C)",
-      "price": 562,
-      "mrp": 1124,
-      "discount_pct": 50.0,
-      "saving": 562,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B00J9G7I10?tag=lootkabhandar-21",
-      "image": "img/4917.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4917,
-      "posted_at": "2026-12-24T14:23:10+05:30"
-    },
-    {
-      "title": "Look sharp and stylish this season!JOHN Men Slim Fit Nylon Stretch Printed Knitted Formal Shirt Deal 🔥😍💥 Now only",
-      "price": 600,
-      "mrp": 1999,
-      "discount_pct": 70.0,
-      "saving": 1399,
-      "store": "Ajio",
-      "link": "https://ajiio.in/oqDeQK9",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 4916,
-      "posted_at": "2026-12-24T13:44:39+05:30"
     },
     {
       "kind": "coupon",
