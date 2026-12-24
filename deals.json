@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T22:34:48+05:30",
+  "updated_at": "2026-12-24T22:40:50+05:30",
   "deals": [
+    {
+      "title": "WINTER LOOT : Apply 50% CouponFace Moisturizer : Lotion :",
+      "price": 219,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FJ2GXG5K?tag=lootkabhandar-21",
+      "image": "img/4972.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4972,
+      "posted_at": "2026-12-24T22:40:50+05:30"
+    },
     {
       "title": "boAt Chrome Horizon, Premium Metal Body, Video Watch Faces, 1.51”(3.83cm) AMOLED Round Display, HRV & VO2 Max, Auto-Activity Detection, ASAP Charge, HRV Smartwatch for Men & Women (Coco Brown)",
       "price": 2999,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 4932,
       "posted_at": "2026-12-24T16:16:45+05:30"
-    },
-    {
-      "title": "Loot : iFFALCON (55 Inches) 4K UHD Smart LED Google TV / With HDFC/Axis CCHisense (55 Inches) Hi-QLED MiniLED | Smart TV + / With HDFC/Axis CC",
-      "price": 29874,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GYDH3642?tag=lootkabhandar-21",
-      "image": "img/4931.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4931,
-      "posted_at": "2026-12-24T16:05:26+05:30"
     },
     {
       "kind": "coupon",
