@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T09:07:27+05:30",
+  "updated_at": "2026-12-24T09:18:46+05:30",
   "deals": [
+    {
+      "title": "Parachute Advansed Gold Vitamin E with Pure Coconut Hair Oil, 475ml",
+      "price": 32,
+      "mrp": 152,
+      "discount_pct": 78.9,
+      "saving": 120,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GTRTR6VK?tag=lootkabhandar-21",
+      "image": "img/4896.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4896,
+      "posted_at": "2026-12-24T09:18:46+05:30"
+    },
     {
       "title": "Brand - Solimo Oval Window Steel Jacketed Glass Jar",
       "price": 244,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4851,
       "posted_at": "2026-12-23T14:17:03+05:30"
-    },
-    {
-      "title": "Bare Anatomy Anti-Dandruff Shampoo | Up To 100% Dandruff Reduction | ZPTO-Free | pH 5.3 | Salicylic Acid, Piroctone Olamine & Biotin | Non-Drying Formula | For Strong, Smooth Hair | Unisex | 750 ml",
-      "price": 264,
-      "mrp": 1422,
-      "discount_pct": 81.0,
-      "saving": 1158,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DNN6V4H2?tag=lootkabhandar-21",
-      "image": "img/4850.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4850,
-      "posted_at": "2026-12-23T14:17:01+05:30"
     },
     {
       "kind": "coupon",
