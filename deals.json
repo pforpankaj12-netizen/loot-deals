@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T08:20:44+05:30",
+  "updated_at": "2026-12-24T09:07:27+05:30",
   "deals": [
+    {
+      "title": "Brand - Solimo Oval Window Steel Jacketed Glass Jar",
+      "price": 244,
+      "mrp": 499,
+      "discount_pct": 51.0,
+      "saving": 255,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0BSXFXT1G?tag=lootkabhandar-21",
+      "image": "img/4895.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4895,
+      "posted_at": "2026-12-24T09:07:27+05:30"
+    },
     {
       "title": "SNAPPSY Bubble Paddle Tool Fiberglass Laminating Roller Tool for Composite Resin Tub 5inch",
       "price": 961,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 4850,
       "posted_at": "2026-12-23T14:17:01+05:30"
-    },
-    {
-      "title": "Bare Anatomy Anti-Dandruff Shampoo & Conditioner Combo | 250ml + 175gm",
-      "price": 264,
-      "mrp": 933,
-      "discount_pct": 72.0,
-      "saving": 669,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FFMP6F71?tag=lootkabhandar-21",
-      "image": "img/4849.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4849,
-      "posted_at": "2026-12-23T14:16:59+05:30"
     },
     {
       "kind": "coupon",
