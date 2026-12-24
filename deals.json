@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T12:22:25+05:30",
+  "updated_at": "2026-12-24T12:33:59+05:30",
   "deals": [
+    {
+      "title": "SIGNORA WARE Bake 'N' Serve Glass Dish Set 700ml + 1L",
+      "price": 442,
+      "mrp": 1579,
+      "discount_pct": 72.0,
+      "saving": 1137,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0F9FX7RJ9?tag=lootkabhandar-21",
+      "image": "img/4911.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4911,
+      "posted_at": "2026-12-24T12:33:59+05:30"
+    },
     {
       "title": "BNF® Portable Ac for Home Ductless Mini Split Air Conditioner with Remote | Mini Ac for Room Cooling Compatible | Replacement Accessory Kit Model MAYD53158859",
       "price": 965,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4864,
       "posted_at": "2026-12-23T18:18:48+05:30"
-    },
-    {
-      "title": "Vaolvpant Sport Tennis Court Squeegee (Stainless Steel Silver)",
-      "price": 14933,
-      "mrp": 24705,
-      "discount_pct": 40.0,
-      "saving": 9772,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CGWZPJHY?tag=lootkabhandar-21",
-      "image": "img/4863.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4863,
-      "posted_at": "2026-12-23T18:18:46+05:30"
     },
     {
       "kind": "coupon",
