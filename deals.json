@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T13:32:34+05:30",
+  "updated_at": "2026-12-24T13:38:43+05:30",
   "deals": [
+    {
+      "title": "Get fit at home with this must-have deal!Cult Vibe 3-in-1 Walking Pad Deal 🔥😍💥 Now only",
+      "price": 16000,
+      "mrp": 46499,
+      "discount_pct": 66.0,
+      "saving": 30499,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GDFPJTC7?tag=lootkabhandar-21",
+      "image": "img/4914.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4914,
+      "posted_at": "2026-12-24T13:38:43+05:30"
+    },
     {
       "title": "Allen Cooper Men Mid-Rise Relaxed Denim Jeans💰 ₹819 ₹3,299 · 75% offJack & Jones Men Lightly Washed Slim Fit Jeans💰 ₹1,000 ₹4,999 · 80% offJack & Jones Men Mid-Wash Ripped Skinny Jeans💰 ₹900 ₹4,499 · 80% offBuda Jeans Co Men Mid-Wash Straight Jogger Jeans💰 ₹400 ₹1,599 · 75% off🛒 AJIO🔗",
       "price": 819,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4866,
       "posted_at": "2026-12-23T18:18:53+05:30"
-    },
-    {
-      "title": "Boldfit Yoga Mat for Women & Men Anti-Slip Exercise Mat for Home Workout, Gym & Yoga – Durable, Lightweight & Sweat-Resistant",
-      "price": 199,
-      "mrp": 699,
-      "discount_pct": 72.0,
-      "saving": 500,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CGDPG1RL?tag=lootkabhandar-21",
-      "image": "img/4865.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4865,
-      "posted_at": "2026-12-23T18:18:51+05:30"
     },
     {
       "kind": "coupon",
