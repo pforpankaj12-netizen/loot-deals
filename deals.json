@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T14:43:20+05:30",
+  "updated_at": "2026-12-24T14:49:32+05:30",
   "deals": [
+    {
+      "title": "Havells 1200mm Ceiling Fan (Pack Of 2)",
+      "price": 3890,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CKZDP785?tag=lootkabhandar-21",
+      "image": "img/4928.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 4928,
+      "posted_at": "2026-12-24T14:49:32+05:30"
+    },
     {
       "title": "Loot : TCL (65 Inches) 4K UHD Smart Mini LED Google TV With HDFC/SBI/Axis CC Regular Price 72K📈TCL (65 inches) 4K Ultra HD Smart QLED Google TV + With Axis/SBI CC",
       "price": 50340,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4880,
       "posted_at": "2026-12-23T20:54:19+05:30"
-    },
-    {
-      "title": "Cadbury Cookie Celebration Deal on Flipkart Minutes! 🍪Cookie cravings? Here's a treat worth grabbing! 👀🔥 Cadbury Cookie Celebration CookiesMRP | Deal Price 💥🎟 Code: SANTASNACK25💥 Make your snack time sweeter while saving more! Grab this deal on Flipkart Minutes before it's gone!",
-      "price": 288,
-      "mrp": 499,
-      "discount_pct": 42.3,
-      "saving": 211,
-      "store": "Flipkart",
-      "link": "https://fktr.in/jfs4H5t",
-      "image": null,
-      "category": "Grocery & Food",
-      "telegram_msg_id": 4879,
-      "posted_at": "2026-12-23T20:37:15+05:30"
     },
     {
       "kind": "coupon",
