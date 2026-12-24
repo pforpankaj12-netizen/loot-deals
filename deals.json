@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T10:06:55+05:30",
+  "updated_at": "2026-12-24T10:18:04+05:30",
   "deals": [
+    {
+      "title": "CELLO Aluminium Nonstick 12 Cavity Appam Patra Pan Maker",
+      "price": 491,
+      "mrp": 1199,
+      "discount_pct": 59.0,
+      "saving": 708,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B07PYJK5PH?tag=lootkabhandar-21",
+      "image": "img/4900.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4900,
+      "posted_at": "2026-12-24T10:18:04+05:30"
+    },
     {
       "title": "Parachute Advansed Anti-Dandruff Shampoo 650 ml",
       "price": 120,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4855,
       "posted_at": "2026-12-23T15:00:39+05:30"
-    },
-    {
-      "title": "Santa Claus Costume with Beard & Cap",
-      "price": 499,
-      "mrp": 999,
-      "discount_pct": 50.0,
-      "saving": 500,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B08KT924WC?tag=lootkabhandar-21",
-      "image": "img/4853.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4853,
-      "posted_at": "2026-12-23T14:21:35+05:30"
     },
     {
       "kind": "coupon",
