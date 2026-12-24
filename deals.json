@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T14:32:04+05:30",
+  "updated_at": "2026-12-24T14:43:20+05:30",
   "deals": [
+    {
+      "title": "Loot : TCL (65 Inches) 4K UHD Smart Mini LED Google TV With HDFC/SBI/Axis CC Regular Price 72K📈TCL (65 inches) 4K Ultra HD Smart QLED Google TV + With Axis/SBI CC",
+      "price": 50340,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B08GPCVG6Z?tag=lootkabhandar-21",
+      "image": "img/4926.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 4926,
+      "posted_at": "2026-12-24T14:43:20+05:30"
+    },
     {
       "title": "adidas Mens Lightshift 2.0 Sportswear Shoes",
       "price": 2255,
@@ -508,19 +521,6 @@
       "category": "Grocery & Food",
       "telegram_msg_id": 4879,
       "posted_at": "2026-12-23T20:37:15+05:30"
-    },
-    {
-      "title": "Active Pain Relief Cream | Fast Deep Relief | Suitable for Knee Pain, Joint Pain, Back Pain, Muscle Pain, Neck Pain, Shoulder Pain & Sports Injuries | Active Natural Ingredients - Vitamin B6, Boswellia, Arnica, Camphor | 50g",
-      "price": 260,
-      "mrp": 599,
-      "discount_pct": 57.0,
-      "saving": 339,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H6N2QB6R?tag=lootkabhandar-21",
-      "image": "img/4878.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4878,
-      "posted_at": "2026-12-23T20:19:53+05:30"
     },
     {
       "kind": "coupon",
