@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T08:01:48+05:30",
+  "updated_at": "2026-12-24T08:07:44+05:30",
   "deals": [
+    {
+      "title": "Brand - Solimo Unbreakable Round Plastic Bottle Set of 6",
+      "price": 194,
+      "mrp": 899,
+      "discount_pct": 78.0,
+      "saving": 705,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0D3GTD5MP?tag=lootkabhandar-21",
+      "image": "img/4892.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 4892,
+      "posted_at": "2026-12-24T08:07:44+05:30"
+    },
+    {
+      "title": "Portable Electric Coil Burner 2000W Black",
+      "price": 4740,
+      "mrp": 9822,
+      "discount_pct": 52.0,
+      "saving": 5082,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DSMRCVDZ?tag=lootkabhandar-21",
+      "image": "img/4891.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4891,
+      "posted_at": "2026-12-24T08:07:38+05:30"
+    },
     {
       "title": "Apple iPhone 16 (128GB) + Pay Using 6M No Cost EMI",
       "price": 66650,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4848,
       "posted_at": "2026-12-23T14:16:56+05:30"
-    },
-    {
-      "title": "ACTIVA Volcano 3L Instant Water Heater Geyser | 3000W ISI Marked Copper Heating Element | 304L Stainless Steel Tank with Anti-Rust Coating | Auto Cut-Off Safety | ABS Body | 5 Years Warranty",
-      "price": 1943,
-      "mrp": 4990,
-      "discount_pct": 61.0,
-      "saving": 3047,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FRMBZK72?tag=lootkabhandar-21",
-      "image": "img/4847.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4847,
-      "posted_at": "2026-12-23T14:16:54+05:30"
-    },
-    {
-      "title": "Amazon Brand- Solimo Basic Case for Motorola Moto Edge 40 5G (Silicone_Transparent)",
-      "price": 128,
-      "mrp": 399,
-      "discount_pct": 68.0,
-      "saving": 271,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CHMJDQL1?tag=lootkabhandar-21",
-      "image": "img/4846.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 4846,
-      "posted_at": "2026-12-23T14:16:52+05:30"
     },
     {
       "kind": "coupon",
