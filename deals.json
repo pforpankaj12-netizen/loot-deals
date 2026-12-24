@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T16:43:46+05:30",
+  "updated_at": "2026-12-24T17:04:54+05:30",
   "deals": [
+    {
+      "title": "Lee Cooper Sandal💰 ₹999 ₹3,330 · 70% off🛒 AJIO🔗",
+      "price": 999,
+      "mrp": null,
+      "discount_pct": 70.0,
+      "saving": null,
+      "store": "Ajio",
+      "link": "https://ajiio.in/397MPE7",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4939,
+      "posted_at": "2026-12-24T17:04:54+05:30"
+    },
     {
       "title": "ASUS (2026), AMD Ryzen 3 iGPU, 8GB RAM, 512GB SSD, All in One PC at . with Indian Bank Credit Card",
       "price": 54490,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4891,
       "posted_at": "2026-12-24T08:07:38+05:30"
-    },
-    {
-      "title": "Apple iPhone 16 (128GB) + Pay Using 6M No Cost EMI",
-      "price": 66650,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DGJHBX5Y?tag=lootkabhandar-21",
-      "image": "img/4890.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 4890,
-      "posted_at": "2026-12-24T08:01:48+05:30"
     },
     {
       "kind": "coupon",
