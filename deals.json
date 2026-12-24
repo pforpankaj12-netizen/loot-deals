@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T16:24:47+05:30",
+  "updated_at": "2026-12-24T16:43:46+05:30",
   "deals": [
+    {
+      "title": "ASUS (2026), AMD Ryzen 3 iGPU, 8GB RAM, 512GB SSD, All in One PC at . with Indian Bank Credit Card",
+      "price": 54490,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HBVVKZFD?tag=lootkabhandar-21",
+      "image": "img/4938.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4938,
+      "posted_at": "2026-12-24T16:43:46+05:30"
+    },
     {
       "title": "Sink Dish Washer Lightweight Mini Dishwasher for Trip College",
       "price": 3881,
@@ -508,19 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 4890,
       "posted_at": "2026-12-24T08:01:48+05:30"
-    },
-    {
-      "title": "Solimo Plastic Storage Jar Set of 12, 500 ML Each",
-      "price": 383,
-      "mrp": 1599,
-      "discount_pct": 76.0,
-      "saving": 1216,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CCVJFY33?tag=lootkabhandar-21",
-      "image": "img/4889.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4889,
-      "posted_at": "2026-12-24T08:01:28+05:30"
     },
     {
       "kind": "coupon",
