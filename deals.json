@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T21:00:09+05:30",
+  "updated_at": "2026-12-24T21:05:54+05:30",
   "deals": [
+    {
+      "title": "CLARKS Wallabee Ankle-Length Boots💰 ₹4,500 ₹14,999 · 70% offCLARKS Step Beat Dune Thong-Strap Sandals💰 ₹1,050 ₹3,499 · 70% off🛒 AJIO🔗",
+      "price": 4500,
+      "mrp": 14999,
+      "discount_pct": 70.0,
+      "saving": 10499,
+      "store": "Ajio",
+      "link": "https://ajiio.in/dJ9Rpkg",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4963,
+      "posted_at": "2026-12-24T21:05:54+05:30"
+    },
+    {
+      "title": "CELLO Aquaria Glass Water Bottle For Daily Use 1000 ml, Sky Blue | Durable & Stylish, Freezable & Fridge Safe, Leakproof & Leadfree Toughened Glass Water Bottle For Juices, Milk & Cold Beverages",
+      "price": 499,
+      "mrp": 1199,
+      "discount_pct": 58.0,
+      "saving": 700,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B073BS8H1S?tag=lootkabhandar-21",
+      "image": "img/4962.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4962,
+      "posted_at": "2026-12-24T21:05:51+05:30"
+    },
     {
       "title": "Winter Loot : Apply 50% Coupon.Face Moisturizer : Lotion :",
       "price": 219,
@@ -495,32 +521,6 @@
       "category": "Jewellery",
       "telegram_msg_id": 4921,
       "posted_at": "2026-12-24T14:23:20+05:30"
-    },
-    {
-      "title": "Magic Eraser Sponge for Wall - Premium Magic Sponge, Super Scrub Sponge for Effortless Wall Cleaning, Durable Multi-Purpose Erasers for Home, Office, and More (4)",
-      "price": 59,
-      "mrp": 399,
-      "discount_pct": 85.0,
-      "saving": 340,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HL4PQSMY?tag=lootkabhandar-21",
-      "image": "img/4920.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4920,
-      "posted_at": "2026-12-24T14:23:17+05:30"
-    },
-    {
-      "title": "Amazon Brand - Solimo Plastic Storage Jar and Container Set I Air Tight & BPA Free Containers For Kitchen Storage Set I Grocery Kitchen Container Set I Multipurpose Jar, 1400 Ml Each, Set 4, Black",
-      "price": 344,
-      "mrp": 2499,
-      "discount_pct": 86.0,
-      "saving": 2155,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BDRC3W25?tag=lootkabhandar-21",
-      "image": "img/4919.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4919,
-      "posted_at": "2026-12-24T14:23:15+05:30"
     },
     {
       "kind": "coupon",
