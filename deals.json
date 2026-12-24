@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T14:23:38+05:30",
+  "updated_at": "2026-12-24T14:32:04+05:30",
   "deals": [
+    {
+      "title": "adidas Mens Lightshift 2.0 Sportswear Shoes",
+      "price": 2255,
+      "mrp": 7999,
+      "discount_pct": 72.0,
+      "saving": 5744,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0F2B58R14?tag=lootkabhandar-21",
+      "image": "img/4925.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4925,
+      "posted_at": "2026-12-24T14:32:04+05:30"
+    },
     {
       "title": "Hot Wheels 1:64 Scale Premium Race Team Oracle RED Bull - Driver 1 Die-Cast Formula 1® Collectible Toy Race Car with Real Riders Tires & Metal/Metal Body & Chassis",
       "price": 798,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 4878,
       "posted_at": "2026-12-23T20:19:53+05:30"
-    },
-    {
-      "title": "TCL 139 cm (55 inches) 4K Ultra HD Smart LED Google TV | 4K HDR | Dolby Vision & Atmos | Game Master | 60Hz MEMC | 55P6L",
-      "price": 32990,
-      "mrp": 74990,
-      "discount_pct": 56.0,
-      "saving": 42000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GVK2TR19?tag=lootkabhandar-21",
-      "image": "img/4877.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4877,
-      "posted_at": "2026-12-23T20:19:51+05:30"
     },
     {
       "kind": "coupon",
