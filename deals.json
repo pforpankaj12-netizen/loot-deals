@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T10:46:09+05:30",
+  "updated_at": "2026-12-24T11:34:45+05:30",
   "deals": [
+    {
+      "title": "Red Tape Men's Cotton Regular Fit Shirt",
+      "price": 458,
+      "mrp": 1199,
+      "discount_pct": 62.0,
+      "saving": 741,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B07S74PZYZ?tag=lootkabhandar-21",
+      "image": "img/4906.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4906,
+      "posted_at": "2026-12-24T11:34:45+05:30"
+    },
     {
       "title": "Apply",
       "price": 739,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4860,
       "posted_at": "2026-12-23T16:17:46+05:30"
-    },
-    {
-      "title": "toyco Rechargeable Remote Control Monster Truck 1:18",
-      "price": 779,
-      "mrp": 1999,
-      "discount_pct": 61.0,
-      "saving": 1220,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FC5W18B9?tag=lootkabhandar-21",
-      "image": "img/4859.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4859,
-      "posted_at": "2026-12-23T15:34:42+05:30"
     },
     {
       "kind": "coupon",
