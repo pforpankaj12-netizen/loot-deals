@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T13:38:43+05:30",
+  "updated_at": "2026-12-24T13:44:39+05:30",
   "deals": [
+    {
+      "title": "Look sharp and stylish this season!JOHN Men Slim Fit Nylon Stretch Printed Knitted Formal Shirt Deal 🔥😍💥 Now only",
+      "price": 600,
+      "mrp": 1999,
+      "discount_pct": 70.0,
+      "saving": 1399,
+      "store": "Ajio",
+      "link": "https://ajiio.in/oqDeQK9",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4916,
+      "posted_at": "2026-12-24T13:44:39+05:30"
+    },
+    {
+      "title": "This deal will fly off the shelves!LACOSTE Men Round-Toe Lace-Up Sneakers Deal 🔥😍💥 Now only",
+      "price": 6425,
+      "mrp": 12850,
+      "discount_pct": 50.0,
+      "saving": 6425,
+      "store": "Ajio",
+      "link": "https://ajiio.in/4Vi0anx",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4915,
+      "posted_at": "2026-12-24T13:44:37+05:30"
+    },
     {
       "title": "Get fit at home with this must-have deal!Cult Vibe 3-in-1 Walking Pad Deal 🔥😍💥 Now only",
       "price": 16000,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4868,
       "posted_at": "2026-12-23T18:18:58+05:30"
-    },
-    {
-      "title": "Auto thrill Premium Metal Silicon Key Cover with Glow Compatible for Honda BRV, WRV, CRV, Jazz, City 2 Button",
-      "price": 100,
-      "mrp": 799,
-      "discount_pct": 87.0,
-      "saving": 699,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DNQXCL2B?tag=lootkabhandar-21",
-      "image": "img/4867.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4867,
-      "posted_at": "2026-12-23T18:18:55+05:30"
-    },
-    {
-      "title": "Samsung 247 cm (98 Inches) 4K Ultra HD Smart TV (UA98DU9000UXXL, Black)",
-      "price": 357619,
-      "mrp": 421990,
-      "discount_pct": 15.0,
-      "saving": 64371,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0D1YCRNNR?tag=lootkabhandar-21",
-      "image": "img/4866.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4866,
-      "posted_at": "2026-12-23T18:18:53+05:30"
     },
     {
       "kind": "coupon",
