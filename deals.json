@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T16:07:27+05:30",
+  "updated_at": "2026-12-25T16:19:17+05:30",
   "deals": [
+    {
+      "title": "Under Door Draft Stopper 39\" | Brown",
+      "price": 89,
+      "mrp": 499,
+      "discount_pct": 82.0,
+      "saving": 410,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H1GLF25W?tag=lootkabhandar-21",
+      "image": "img/5012.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5012,
+      "posted_at": "2026-12-25T16:19:17+05:30"
+    },
     {
       "title": "AF Enterprise Microfiber Cleaning Cloth Roll 20 pcs",
       "price": 199,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4965,
       "posted_at": "2026-12-24T21:12:02+05:30"
-    },
-    {
-      "title": "CLARKS Wallabee Ankle-Length Boots💰 ₹4,500 ₹14,999 · 70% offCLARKS Step Beat Dune Thong-Strap Sandals💰 ₹1,050 ₹3,499 · 70% off🛒 AJIO🔗",
-      "price": 4500,
-      "mrp": 14999,
-      "discount_pct": 70.0,
-      "saving": 10499,
-      "store": "Ajio",
-      "link": "https://ajiio.in/dJ9Rpkg",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 4963,
-      "posted_at": "2026-12-24T21:05:54+05:30"
     },
     {
       "kind": "coupon",
