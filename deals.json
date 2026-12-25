@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T10:13:35+05:30",
+  "updated_at": "2026-12-25T10:28:02+05:30",
   "deals": [
+    {
+      "title": "Krisons SB005 20W Multi-Media Bluetooth Sound Ba,2400 MAH Battery, Digital Display,RGB Lights, USB, SD Card, FM Radio,Auto TWS Function",
+      "price": 604,
+      "mrp": 3999,
+      "discount_pct": 85.0,
+      "saving": 3395,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FPXL4T6Q?tag=lootkabhandar-21",
+      "image": "img/4989.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4989,
+      "posted_at": "2026-12-25T10:28:02+05:30"
+    },
+    {
+      "title": "SIKA - Pack of 2 Roof repair - Sikalastic 520 Cool Coat Fibers IN - Micro fibre reinforced acrylic roof waterproofing and heat reflective coating - Reay to use - Cold applied - White - 10kg",
+      "price": 6432,
+      "mrp": 9806,
+      "discount_pct": 34.0,
+      "saving": 3374,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DWSMN2GH?tag=lootkabhandar-21",
+      "image": "img/4988.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4988,
+      "posted_at": "2026-12-25T10:28:00+05:30"
+    },
     {
       "title": "MILTON Mini Fun Treat Super Hero Tiffin Box, 650 ml",
       "price": 98,
@@ -495,32 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 4944,
       "posted_at": "2026-12-24T18:56:37+05:30"
-    },
-    {
-      "title": "Feastables MrBeast Feastable Peanut Butter & Milk Chocolate Bar Each 35g (Pack Of 2)",
-      "price": 199,
-      "mrp": 1499,
-      "discount_pct": 87.0,
-      "saving": 1300,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HD15VVLY?tag=lootkabhandar-21",
-      "image": "img/4943.jpg",
-      "category": "Grocery & Food",
-      "telegram_msg_id": 4943,
-      "posted_at": "2026-12-24T18:35:26+05:30"
-    },
-    {
-      "title": "boAt Ultra-Slim (8.7mm) Magnacharge Air Magsafe 4800mAh Power Bank, 22W Wired & 15W Wireless Magnetic Fast Charging; Type-C Ports; Suitable for iPhone 15/16/17/Pro/Max/Ultra/Pixel (Carbon Black)",
-      "price": 1599,
-      "mrp": 4999,
-      "discount_pct": 68.0,
-      "saving": 3400,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GS5TSQ46?tag=lootkabhandar-21",
-      "image": "img/4942.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 4942,
-      "posted_at": "2026-12-24T18:29:46+05:30"
     },
     {
       "kind": "coupon",
