@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T14:29:33+05:30",
+  "updated_at": "2026-12-25T14:32:11+05:30",
   "deals": [
+    {
+      "title": "Lux Nitro Men’s Modal Brief Pack of 2",
+      "price": 221,
+      "mrp": 778,
+      "discount_pct": 72.0,
+      "saving": 557,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GPX7KL6K?tag=lootkabhandar-21",
+      "image": "img/5007.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5007,
+      "posted_at": "2026-12-25T14:32:11+05:30"
+    },
     {
       "title": "AMD Desktop Processor 16 Core 3.4GHz Socket AM4 (5950X)",
       "price": 69990,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4959,
       "posted_at": "2026-12-24T20:48:23+05:30"
-    },
-    {
-      "title": "Fairy Curtain String Lights",
-      "price": 211,
-      "mrp": null,
-      "discount_pct": 89.0,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B08FG7G6N6?tag=lootkabhandar-21",
-      "image": "img/4958.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 4958,
-      "posted_at": "2026-12-24T20:37:20+05:30"
     },
     {
       "kind": "coupon",
