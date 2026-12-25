@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T21:21:53+05:30",
+  "updated_at": "2026-12-25T21:50:36+05:30",
   "deals": [
+    {
+      "title": "Nirlon Non-Stick Aluminium Dishwasher Safe Cookware Utencil Set",
+      "price": 859,
+      "mrp": 3899,
+      "discount_pct": 78.0,
+      "saving": 3040,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B07BRF6VY5?tag=lootkabhandar-21",
+      "image": "img/5048.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 5048,
+      "posted_at": "2026-12-25T21:50:36+05:30"
+    },
     {
       "title": "BXXY Men's Height Increasing Shoes",
       "price": 470,
@@ -508,19 +521,6 @@
       "category": "Jewellery",
       "telegram_msg_id": 5009,
       "posted_at": "2026-12-25T15:49:54+05:30"
-    },
-    {
-      "title": "Grab this before it flies off the shelves!Safari Forge 34L Laptop Backpack Deal 🔥😍💥 Now only",
-      "price": 1429,
-      "mrp": 4499,
-      "discount_pct": 68.0,
-      "saving": 3070,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B097B3HR97?tag=lootkabhandar-21",
-      "image": "img/5008.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5008,
-      "posted_at": "2026-12-25T14:38:13+05:30"
     },
     {
       "kind": "coupon",
