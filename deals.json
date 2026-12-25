@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T23:06:35+05:30",
+  "updated_at": "2026-12-25T23:46:30+05:30",
   "deals": [
+    {
+      "title": "Clo Women's Cotton Spandex Solid Non-Padded Bra",
+      "price": 180,
+      "mrp": 599,
+      "discount_pct": 70.0,
+      "saving": 419,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0BX4CBFP5?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5052,
+      "posted_at": "2026-12-25T23:46:30+05:30"
+    },
     {
       "title": "WROGN Men's Anti-slip Slides ₹",
       "price": 326,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 5013,
       "posted_at": "2026-12-25T16:30:15+05:30"
-    },
-    {
-      "title": "Under Door Draft Stopper 39\" | Brown",
-      "price": 89,
-      "mrp": 499,
-      "discount_pct": 82.0,
-      "saving": 410,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H1GLF25W?tag=lootkabhandar-21",
-      "image": "img/5012.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5012,
-      "posted_at": "2026-12-25T16:19:17+05:30"
     },
     {
       "kind": "coupon",
