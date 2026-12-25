@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-25T12:36:20+05:30",
+ "updated_at": "2026-12-25T14:06:56+05:30",
  "shorts": [
   {
    "number": null,
@@ -44,6 +44,16 @@
  ],
  "reels": [
   {
+   "product": "From Meesho to You: ₹465 Green Kurti Pant Set",
+   "price_text": "",
+   "youtube_id": "PRxRnc66H0Y",
+   "youtube_url": "https://www.youtube.com/shorts/PRxRnc66H0Y",
+   "instagram_url": "https://www.instagram.com/reel/DhXKjGOPQuZ/",
+   "facebook_url": "https://www.facebook.com/reel/2358636831588234/",
+   "shop_url": "https://www.meesho.com/af_invite/24203536:instagram_stories:16665804?p_id=500030897&ext_id=89peb5&utm_source=instagram_stories",
+   "date": "2026-12-25"
+  },
+  {
    "product": "The ₹651 Lehenga That Started on Meesho",
    "price_text": "",
    "youtube_id": "0kfCxJfhcJM",
@@ -72,16 +82,6 @@
    "facebook_url": "https://facebook.com/reel/1199361756011004/",
    "shop_url": "https://www.meesho.com/af_invite/24203536:instagram_stories:16649988?p_id=172219700&ext_id=2uj9kk&utm_source=instagram_stories",
    "date": "2026-12-23"
-  },
-  {
-   "product": "Meesho Style: 3 Bracelets Under ₹310",
-   "price_text": "",
-   "youtube_id": "3qeo2vnJhks",
-   "youtube_url": "https://www.youtube.com/shorts/3qeo2vnJhks",
-   "instagram_url": "https://www.instagram.com/reel/DhPhUASuEew/",
-   "facebook_url": "https://facebook.com/reel/1559358109577970/",
-   "shop_url": "https://www.meesho.com/af_invite/24203536:instagram_stories:16664814?p_id=480531704&ext_id=7y3gmw&utm_source=instagram_stories",
-   "date": "2026-12-22"
   }
  ]
 }
