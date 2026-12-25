@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T13:06:50+05:30",
+  "updated_at": "2026-12-25T13:49:28+05:30",
   "deals": [
+    {
+      "title": "INALSA SteelChef DW5.5 Air Fryer, 5.5L, 1600W",
+      "price": 5998,
+      "mrp": 10995,
+      "discount_pct": 45.0,
+      "saving": 4997,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H4M66ZSG?tag=lootkabhandar-21",
+      "image": "img/5003.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5003,
+      "posted_at": "2026-12-25T13:49:28+05:30"
+    },
     {
       "title": "Tosaa Triply Stainless Steel Tasla Set of 4",
       "price": 1994,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4955,
       "posted_at": "2026-12-24T20:26:25+05:30"
-    },
-    {
-      "title": "ZOOMELLA All Purpose Cleaner Versatile Kitchen Cleaning Spray for Oven Wall Stovetops| Home & Garden",
-      "price": 639,
-      "mrp": 1278,
-      "discount_pct": 50.0,
-      "saving": 639,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GXZVBB9R?tag=lootkabhandar-21",
-      "image": "img/4954.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4954,
-      "posted_at": "2026-12-24T20:26:23+05:30"
     },
     {
       "kind": "coupon",
