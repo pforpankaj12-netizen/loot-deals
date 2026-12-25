@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T20:53:09+05:30",
+  "updated_at": "2026-12-25T21:21:53+05:30",
   "deals": [
+    {
+      "title": "BXXY Men's Height Increasing Shoes",
+      "price": 470,
+      "mrp": 1200,
+      "discount_pct": 61.0,
+      "saving": 730,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B07N41TP5K?tag=lootkabhandar-21",
+      "image": "img/5047.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 5047,
+      "posted_at": "2026-12-25T21:21:53+05:30"
+    },
     {
       "title": "Halonix 5W Portable LED Torch + Bulb 2-In-1",
       "price": 195,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5008,
       "posted_at": "2026-12-25T14:38:13+05:30"
-    },
-    {
-      "title": "Lux Nitro Men’s Modal Brief Pack of 2",
-      "price": 221,
-      "mrp": 778,
-      "discount_pct": 72.0,
-      "saving": 557,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GPX7KL6K?tag=lootkabhandar-21",
-      "image": "img/5007.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5007,
-      "posted_at": "2026-12-25T14:32:11+05:30"
     },
     {
       "kind": "coupon",
