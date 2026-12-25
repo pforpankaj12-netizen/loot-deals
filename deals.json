@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T23:46:30+05:30",
+  "updated_at": "2026-12-25T23:53:55+05:30",
   "deals": [
+    {
+      "title": "Shoe Bag for Travel - Pack of 1",
+      "price": 19,
+      "mrp": 499,
+      "discount_pct": 96.0,
+      "saving": 480,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HX9CT6J8?tag=lootkabhandar-21",
+      "image": "img/5053.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5053,
+      "posted_at": "2026-12-25T23:53:55+05:30"
+    },
     {
       "title": "Clo Women's Cotton Spandex Solid Non-Padded Bra",
       "price": 180,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5014,
       "posted_at": "2026-12-25T16:30:17+05:30"
-    },
-    {
-      "title": "Trendy Girl's Women's PU Leather Belt Women's,Ladies's,Girl's Belt For Jeans,Belt for Dresses Casual/Formal Belts Free Size Fit on Upto 36inch, Black Color",
-      "price": 99,
-      "mrp": 699,
-      "discount_pct": 86.0,
-      "saving": 600,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GZWJVPJ7?tag=lootkabhandar-21",
-      "image": "img/5013.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 5013,
-      "posted_at": "2026-12-25T16:30:15+05:30"
     },
     {
       "kind": "coupon",
