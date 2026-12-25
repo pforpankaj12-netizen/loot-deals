@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T11:24:52+05:30",
+  "updated_at": "2026-12-25T12:18:30+05:30",
   "deals": [
+    {
+      "title": "Knife Set for Kitchen Professional 3 Pieces High Carbon Stainless Steel",
+      "price": 169,
+      "mrp": 499,
+      "discount_pct": 66.0,
+      "saving": 330,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DK21W478?tag=lootkabhandar-21",
+      "image": "img/4998.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 4998,
+      "posted_at": "2026-12-25T12:18:30+05:30"
+    },
     {
       "title": "Brand - Solimo Borosilicate Glass Lunch Boxes Set of 3",
       "price": 499,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4950,
       "posted_at": "2026-12-24T19:42:13+05:30"
-    },
-    {
-      "title": "Puma Unisex-Adult Club Kayzer_2051 Sneaker",
-      "price": 2519,
-      "mrp": 5999,
-      "discount_pct": 58.0,
-      "saving": 3480,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HF71FY1D?tag=lootkabhandar-21",
-      "image": "img/4949.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4949,
-      "posted_at": "2026-12-24T19:36:16+05:30"
     },
     {
       "kind": "coupon",
