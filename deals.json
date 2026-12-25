@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T16:30:28+05:30",
+  "updated_at": "2026-12-25T16:36:49+05:30",
   "deals": [
+    {
+      "title": "American Tourister 4-Wheel Spinner Luggage 28\"",
+      "price": 5999,
+      "mrp": 11999,
+      "discount_pct": 50.0,
+      "saving": 6000,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0C8ZF42YV?tag=lootkabhandar-21",
+      "image": "img/5020.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5020,
+      "posted_at": "2026-12-25T16:36:49+05:30"
+    },
+    {
+      "title": "Louis Luxe Women Pajama Set",
+      "price": 304,
+      "mrp": 2499,
+      "discount_pct": 88.0,
+      "saving": 2195,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FKN7Y4KX?tag=lootkabhandar-21",
+      "image": "img/5019.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5019,
+      "posted_at": "2026-12-25T16:36:43+05:30"
+    },
     {
       "title": "Maxx SX25 Pro Smart Watch 1.28-inch - Fitness Tracking, Bluetooth Call, Music Playback, IP67 Waterproof, VC32S Heart Rate Monitor, 100+ Sports Modes, Extended Battery Life (Grey)",
       "price": 1876,
@@ -495,32 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4973,
       "posted_at": "2026-12-24T22:56:53+05:30"
-    },
-    {
-      "title": "WINTER LOOT : Apply 50% CouponFace Moisturizer : Lotion :",
-      "price": 219,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FJ2GXG5K?tag=lootkabhandar-21",
-      "image": "img/4972.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4972,
-      "posted_at": "2026-12-24T22:40:50+05:30"
-    },
-    {
-      "title": "boAt Chrome Horizon, Premium Metal Body, Video Watch Faces, 1.51”(3.83cm) AMOLED Round Display, HRV & VO2 Max, Auto-Activity Detection, ASAP Charge, HRV Smartwatch for Men & Women (Coco Brown)",
-      "price": 2999,
-      "mrp": 9499,
-      "discount_pct": 68.0,
-      "saving": 6500,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F4955HLQ?tag=lootkabhandar-21",
-      "image": "img/4971.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4971,
-      "posted_at": "2026-12-24T22:34:48+05:30"
     },
     {
       "kind": "coupon",
