@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T19:49:45+05:30",
+  "updated_at": "2026-12-25T20:06:50+05:30",
   "deals": [
+    {
+      "title": "KOCHE Aero 60 cm BLDC Plug & Play Ductless Chimney | 1250 CMH Suction",
+      "price": 10990,
+      "mrp": 36630,
+      "discount_pct": 70.0,
+      "saving": 25640,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HK7FW3BH?tag=lootkabhandar-21",
+      "image": "img/5038.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5038,
+      "posted_at": "2026-12-25T20:06:50+05:30"
+    },
     {
       "title": "Silicone Cleaning Gloves - Multi-color",
       "price": 179,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4999,
       "posted_at": "2026-12-25T12:28:47+05:30"
-    },
-    {
-      "title": "Knife Set for Kitchen Professional 3 Pieces High Carbon Stainless Steel",
-      "price": 169,
-      "mrp": 499,
-      "discount_pct": 66.0,
-      "saving": 330,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DK21W478?tag=lootkabhandar-21",
-      "image": "img/4998.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4998,
-      "posted_at": "2026-12-25T12:18:30+05:30"
     },
     {
       "kind": "coupon",
