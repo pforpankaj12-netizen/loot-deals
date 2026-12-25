@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T12:28:50+05:30",
+  "updated_at": "2026-12-25T12:34:40+05:30",
   "deals": [
+    {
+      "title": "Creative Educational Aids P. Ltd. 1000 Jigsaw Puzzles - 2, Multicolor",
+      "price": 92,
+      "mrp": 325,
+      "discount_pct": 72.0,
+      "saving": 233,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0093198UU?tag=lootkabhandar-21",
+      "image": "img/5001.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5001,
+      "posted_at": "2026-12-25T12:34:40+05:30"
+    },
     {
       "title": "Retro Phone Handset Phone Receiver for Mobile Phone Meetings All Smartphones Black Consumer Electronics| Home Telephones & Accessories| Corded Telephones",
       "price": 590,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4953,
       "posted_at": "2026-12-24T20:26:21+05:30"
-    },
-    {
-      "title": "Diya Floating Flower Urli Bowl",
-      "price": 99,
-      "mrp": null,
-      "discount_pct": 90.0,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0B9YDZ3QV?tag=lootkabhandar-21",
-      "image": "img/4952.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4952,
-      "posted_at": "2026-12-24T20:26:14+05:30"
     },
     {
       "kind": "coupon",
