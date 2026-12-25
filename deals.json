@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T09:28:34+05:30",
+  "updated_at": "2026-12-25T10:13:35+05:30",
   "deals": [
+    {
+      "title": "MILTON Mini Fun Treat Super Hero Tiffin Box, 650 ml",
+      "price": 98,
+      "mrp": 230,
+      "discount_pct": 57.0,
+      "saving": 132,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B09ZBFHV2P?tag=lootkabhandar-21",
+      "image": "img/4987.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4987,
+      "posted_at": "2026-12-25T10:13:35+05:30"
+    },
     {
       "title": "SG Ease All Court Non-Marking Shoes",
       "price": 540,
@@ -508,19 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 4942,
       "posted_at": "2026-12-24T18:29:46+05:30"
-    },
-    {
-      "title": "8 PCS Dressing Pads, Elastic Adhesive Bandage, Large Bandaids, Protection, Rectangle Band Aid and Bandage, Soft Breathable Skin-Friendly Design For Household Use",
-      "price": 432,
-      "mrp": 749,
-      "discount_pct": 42.0,
-      "saving": 317,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H38VLV9X?tag=lootkabhandar-21",
-      "image": "img/4941.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4941,
-      "posted_at": "2026-12-24T18:25:40+05:30"
     },
     {
       "kind": "coupon",
