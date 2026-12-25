@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T19:20:12+05:30",
+  "updated_at": "2026-12-25T19:31:59+05:30",
   "deals": [
+    {
+      "title": "Puma Men Coarse Running Shoe",
+      "price": 1499,
+      "mrp": 4999,
+      "discount_pct": 70.0,
+      "saving": 3500,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0BVMCL3WK?tag=lootkabhandar-21",
+      "image": "img/5035.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5035,
+      "posted_at": "2026-12-25T19:31:59+05:30"
+    },
     {
       "title": "Homica Magic Eraser Sponge (Pack of 4)",
       "price": 99,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4996,
       "posted_at": "2026-12-25T10:57:14+05:30"
-    },
-    {
-      "title": "MILTON Mini Fun Treat Super Hero Plastic Tiffin Box",
-      "price": 81,
-      "mrp": 230,
-      "discount_pct": 65.0,
-      "saving": 149,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B09ZBDX3PG?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4995,
-      "posted_at": "2026-12-25T10:56:42+05:30"
     },
     {
       "kind": "coupon",
