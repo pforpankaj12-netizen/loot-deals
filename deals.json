@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T17:22:48+05:30",
+  "updated_at": "2026-12-25T17:41:15+05:30",
   "deals": [
+    {
+      "title": "Don't miss out on this amazing deal!boAt Apex PB332 Magnacharge Powerbank Deal 🔥😍💥 Now only",
+      "price": 1799,
+      "mrp": 5499,
+      "discount_pct": 67.0,
+      "saving": 3700,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HDCNBKW1?tag=lootkabhandar-21",
+      "image": "img/5024.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5024,
+      "posted_at": "2026-12-25T17:41:15+05:30"
+    },
     {
       "title": "Hair Color Stick 20g - Long-Lasting Hairdressing Wand",
       "price": 160,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 4980,
       "posted_at": "2026-12-25T08:16:18+05:30"
-    },
-    {
-      "title": "Peppa Pig Kitchen Themed Preschool Toy",
-      "price": 328,
-      "mrp": 579,
-      "discount_pct": 43.0,
-      "saving": 251,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CZXSM5XW?tag=lootkabhandar-21",
-      "image": "img/4976.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 4976,
-      "posted_at": "2026-12-24T23:51:23+05:30"
     },
     {
       "kind": "coupon",
