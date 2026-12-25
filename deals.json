@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T16:36:49+05:30",
+  "updated_at": "2026-12-25T17:05:45+05:30",
   "deals": [
+    {
+      "title": "Samsung Original 25W USB Type-C Travel Adaptor",
+      "price": 396,
+      "mrp": 1299,
+      "discount_pct": 69.0,
+      "saving": 903,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0D2R2MXXJ?tag=lootkabhandar-21",
+      "image": "img/5022.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5022,
+      "posted_at": "2026-12-25T17:05:45+05:30"
+    },
+    {
+      "title": "GADGETS WRAP Wall Decals Dog Cat Vinyl Stickers",
+      "price": 58,
+      "mrp": 1001,
+      "discount_pct": 94.0,
+      "saving": 943,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B088M9FJQY?tag=lootkabhandar-21",
+      "image": "img/5021.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5021,
+      "posted_at": "2026-12-25T17:05:39+05:30"
+    },
     {
       "title": "American Tourister 4-Wheel Spinner Luggage 28\"",
       "price": 5999,
@@ -495,32 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 4975,
       "posted_at": "2026-12-24T23:03:00+05:30"
-    },
-    {
-      "title": "VAS COLLECTIONS 280 GSM Micromink Blanket 2.5 Kg",
-      "price": 899,
-      "mrp": 2499,
-      "discount_pct": 64.0,
-      "saving": 1600,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HFSMGRW6?tag=lootkabhandar-21",
-      "image": "img/4974.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4974,
-      "posted_at": "2026-12-24T22:56:59+05:30"
-    },
-    {
-      "title": "Amazon Brand - Solimo Borosilicate Glass Fridge Water Bottle | Leak Proof | Stainless Steel Jacketed Cap | Silicon Ring Protection | Toxin-Free | Thermal Shock Resistant | Odor Neutral (1000 ml)",
-      "price": 251,
-      "mrp": 499,
-      "discount_pct": 50.0,
-      "saving": 248,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DT79J4K6?tag=lootkabhandar-21",
-      "image": "img/4973.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4973,
-      "posted_at": "2026-12-24T22:56:53+05:30"
     },
     {
       "kind": "coupon",
