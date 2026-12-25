@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T10:28:02+05:30",
+  "updated_at": "2026-12-25T10:32:47+05:30",
   "deals": [
+    {
+      "title": "Treo By Milton Opalware Neuma Mapelle Dinner Set of 6",
+      "price": 382,
+      "mrp": 1199,
+      "discount_pct": 68.0,
+      "saving": 817,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H75SWGD3?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Kitchen",
+      "telegram_msg_id": 4991,
+      "posted_at": "2026-12-25T10:32:47+05:30"
+    },
+    {
+      "title": "ATTRO Prime Motivational Water Bottle-Set of 2",
+      "price": 221,
+      "mrp": 1199,
+      "discount_pct": 81.0,
+      "saving": 978,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H7B5KP3S?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 4990,
+      "posted_at": "2026-12-25T10:32:18+05:30"
+    },
     {
       "title": "Krisons SB005 20W Multi-Media Bluetooth Sound Ba,2400 MAH Battery, Digital Display,RGB Lights, USB, SD Card, FM Radio,Auto TWS Function",
       "price": 604,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4946,
       "posted_at": "2026-12-24T19:02:46+05:30"
-    },
-    {
-      "title": "Pigeon Air Purifier for Home (22 m²), HEPA Filter",
-      "price": 3990,
-      "mrp": 8999,
-      "discount_pct": 56.0,
-      "saving": 5009,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H9SB84R1?tag=lootkabhandar-21",
-      "image": "img/4945.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4945,
-      "posted_at": "2026-12-24T19:02:34+05:30"
-    },
-    {
-      "title": "Bio-Collagen Real Deep Mask | Overnight Face Mask",
-      "price": 59,
-      "mrp": 199,
-      "discount_pct": 70.0,
-      "saving": 140,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HK4C4T97?tag=lootkabhandar-21",
-      "image": "img/4944.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4944,
-      "posted_at": "2026-12-24T18:56:37+05:30"
     },
     {
       "kind": "coupon",
