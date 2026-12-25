@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T14:38:13+05:30",
+  "updated_at": "2026-12-25T15:49:54+05:30",
   "deals": [
+    {
+      "title": "Lucky Jewellery Gold Plated Multi Color Tika Earring Necklace Set",
+      "price": 246,
+      "mrp": 1299,
+      "discount_pct": 81.0,
+      "saving": 1053,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CM13J97X?tag=lootkabhandar-21",
+      "image": "img/5009.jpg",
+      "category": "Jewellery",
+      "telegram_msg_id": 5009,
+      "posted_at": "2026-12-25T15:49:54+05:30"
+    },
     {
       "title": "Grab this before it flies off the shelves!Safari Forge 34L Laptop Backpack Deal 🔥😍💥 Now only",
       "price": 1429,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 4961,
       "posted_at": "2026-12-24T21:00:09+05:30"
-    },
-    {
-      "title": "Razer Game On Bundle Gaming Combo",
-      "price": 1734,
-      "mrp": 4999,
-      "discount_pct": 65.0,
-      "saving": 3265,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FX9R121C?tag=lootkabhandar-21",
-      "image": "img/4960.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4960,
-      "posted_at": "2026-12-24T20:48:33+05:30"
     },
     {
       "kind": "coupon",
