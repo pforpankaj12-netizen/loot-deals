@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T12:34:40+05:30",
+  "updated_at": "2026-12-25T13:06:50+05:30",
   "deals": [
+    {
+      "title": "Tosaa Triply Stainless Steel Tasla Set of 4",
+      "price": 1994,
+      "mrp": 6069,
+      "discount_pct": 67.0,
+      "saving": 4075,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H82VSGTH?tag=lootkabhandar-21",
+      "image": "img/5002.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5002,
+      "posted_at": "2026-12-25T13:06:50+05:30"
+    },
     {
       "title": "Creative Educational Aids P. Ltd. 1000 Jigsaw Puzzles - 2, Multicolor",
       "price": 92,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 4954,
       "posted_at": "2026-12-24T20:26:23+05:30"
-    },
-    {
-      "title": "Plastic Dustbin with Dome Lid 110L – Yellow I Durable, Long-Lasting Plastic Waste Bin I 30 x 20 x 50 cm I Ideal for Home, Office & Industrial Use I Easy to Clean & Maintain Daily",
-      "price": 889,
-      "mrp": 4000,
-      "discount_pct": 78.0,
-      "saving": 3111,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FFMT74LW?tag=lootkabhandar-21",
-      "image": "img/4953.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4953,
-      "posted_at": "2026-12-24T20:26:21+05:30"
     },
     {
       "kind": "coupon",
