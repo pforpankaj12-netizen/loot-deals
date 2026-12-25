@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T18:32:59+05:30",
+  "updated_at": "2026-12-25T18:38:39+05:30",
   "deals": [
+    {
+      "title": "Kitchen Cleaner 500ml",
+      "price": 149,
+      "mrp": 299,
+      "discount_pct": 50.0,
+      "saving": 150,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HP756GV2?tag=lootkabhandar-21",
+      "image": "img/5030.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 5030,
+      "posted_at": "2026-12-25T18:38:39+05:30"
+    },
     {
       "title": "Grab this amazing backpack before it's gone!Safari Omega Large Laptop Backpack Deal 🔥😍💥 Now only",
       "price": 761,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4988,
       "posted_at": "2026-12-25T10:28:00+05:30"
-    },
-    {
-      "title": "MILTON Mini Fun Treat Super Hero Tiffin Box, 650 ml",
-      "price": 98,
-      "mrp": 230,
-      "discount_pct": 57.0,
-      "saving": 132,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B09ZBFHV2P?tag=lootkabhandar-21",
-      "image": "img/4987.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4987,
-      "posted_at": "2026-12-25T10:13:35+05:30"
     },
     {
       "kind": "coupon",
