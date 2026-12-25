@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T23:51:23+05:30",
+  "updated_at": "2026-12-25T08:16:31+05:30",
   "deals": [
+    {
+      "title": "SMOKWLY Corduroy Trousers for Men💰 ₹289 ~₹1,299~ · 78% offVogaan Stretchable Lycra Stylish Cargo Pant for Men💰 ₹229 ~₹2,699~ · 92% offSMOKWLY Cargo Pant for Men💰 ₹749 ~₹4,999~ · 85% offLinen Pants for Men by Vogaan💰 ₹749 ~₹4,999~ · 85% off🛒 Amazon🔗 https://amazon.in/s?k=Pantaloons&rh=p_6%3AA1WYWER0W24N8S%2Cp_n_pct-off-with-tax%3A27060457031%2Cp_n_g-101015233022111%3A207199036031&ascsubtag=20261225clenteg8y1ak&tag=lootkabhandar-21🔗 https://amazon.in/s?k=Pantaloons&rh=p_6%3AA1WYWER0W24N8S%2Cp_n_pct-off-with-tax%3A27060457031%2Cp_n_g-101015233022111%3A207199034031&ascsubtag=20261225cl5qydph5lkr&tag=lootkabhandar-21🔗 https://amazon.in/s?k=Pantaloons&rh=p_6%3AA1WYWER0W24N8S&ascsubtag=20261225clwn4tz8zews&tag=lootkabhandar-21",
+      "price": 289,
+      "mrp": 1299,
+      "discount_pct": 78.0,
+      "saving": 1010,
+      "store": "Amazon",
+      "link": "https://amazon.in/s?k=Pantaloons&rh=p_6%3AA1WYWER0W24N8S%2Cp_n_pct-off-with-tax%3A27060457031%2Cp_n_g-101015233022111%3A207199036031&ascsubtag=20261225clenteg8y1ak&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4982,
+      "posted_at": "2026-12-25T08:16:31+05:30"
+    },
+    {
+      "title": "TIMEX Classics Analog Watch for Men, Round Dial",
+      "price": 519,
+      "mrp": 1245,
+      "discount_pct": 58.0,
+      "saving": 726,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B007R9VZY2?tag=lootkabhandar-21",
+      "image": "img/4981.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 4981,
+      "posted_at": "2026-12-25T08:16:24+05:30"
+    },
+    {
+      "title": "Set Wet Perfume for Men ICE & FIRE 100ml X 2 Packs",
+      "price": 268,
+      "mrp": 599,
+      "discount_pct": 55.0,
+      "saving": 331,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0F6D57KHJ?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 4980,
+      "posted_at": "2026-12-25T08:16:18+05:30"
+    },
     {
       "title": "Peppa Pig Kitchen Themed Preschool Toy",
       "price": 328,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4939,
       "posted_at": "2026-12-24T17:04:54+05:30"
-    },
-    {
-      "title": "ASUS (2026), AMD Ryzen 3 iGPU, 8GB RAM, 512GB SSD, All in One PC at . with Indian Bank Credit Card",
-      "price": 54490,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HBVVKZFD?tag=lootkabhandar-21",
-      "image": "img/4938.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4938,
-      "posted_at": "2026-12-24T16:43:46+05:30"
-    },
-    {
-      "title": "Sink Dish Washer Lightweight Mini Dishwasher for Trip College",
-      "price": 3881,
-      "mrp": 10660,
-      "discount_pct": 64.0,
-      "saving": 6779,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HND7K6VF?tag=lootkabhandar-21",
-      "image": "img/4937.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4937,
-      "posted_at": "2026-12-24T16:24:47+05:30"
-    },
-    {
-      "title": "4 Layer Shoe Rack Plastic with Grey Cover | Multipurpose Plastic Shoe Rack for Home | Space Saving Foldable Shoe Stand | Storage Rack for Home, Bedroom & Entryway.",
-      "price": 254,
-      "mrp": 1100,
-      "discount_pct": 77.0,
-      "saving": 846,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HCCM25TY?tag=lootkabhandar-21",
-      "image": "img/4936.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4936,
-      "posted_at": "2026-12-24T16:24:45+05:30"
     },
     {
       "kind": "coupon",
