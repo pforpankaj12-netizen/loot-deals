@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T19:31:59+05:30",
+  "updated_at": "2026-12-25T19:44:03+05:30",
   "deals": [
+    {
+      "title": "Grab this stylish trolley bag before it's gone!AMERICAN Men Hard Body Trolley Bag - S Deal 🔥😍💥 Now only",
+      "price": 3978,
+      "mrp": 7380,
+      "discount_pct": 46.0,
+      "saving": 3402,
+      "store": "Ajio",
+      "link": "https://ajiio.in/QPo4p5s",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5036,
+      "posted_at": "2026-12-25T19:44:03+05:30"
+    },
     {
       "title": "Puma Men Coarse Running Shoe",
       "price": 1499,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 4997,
       "posted_at": "2026-12-25T11:24:52+05:30"
-    },
-    {
-      "title": "DiSano Elbow Pasta 400g (Pack of 2)",
-      "price": 99,
-      "mrp": 270,
-      "discount_pct": 63.0,
-      "saving": 171,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GX1ZZXSB?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4996,
-      "posted_at": "2026-12-25T10:57:14+05:30"
     },
     {
       "kind": "coupon",
