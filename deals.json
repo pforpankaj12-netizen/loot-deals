@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T18:26:37+05:30",
+  "updated_at": "2026-12-25T18:31:25+05:30",
   "deals": [
+    {
+      "title": "LuxuryKase Shockproof Transparent Cover for iPhone 17 Pro | Rotating Kickstand Ring | Military-Grade Protection | Wireless Charging Compatible - Orange",
+      "price": 298,
+      "mrp": 1599,
+      "discount_pct": 81.0,
+      "saving": 1301,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FXG79CKL?tag=lootkabhandar-21",
+      "image": "img/5028.jpg",
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 5028,
+      "posted_at": "2026-12-25T18:31:25+05:30"
+    },
+    {
+      "title": "Pidilite Stain Off - Fabric Stain Remover Liquid (50 Ml), 1 Count",
+      "price": 60,
+      "mrp": 1200,
+      "discount_pct": 95.0,
+      "saving": 1140,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B00PEZ6NC0?tag=lootkabhandar-21",
+      "image": "img/5027.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5027,
+      "posted_at": "2026-12-25T18:31:23+05:30"
+    },
     {
       "title": "IFB 8 Kg 5 Star Fully Automatic Front Load Washing Machine at + with SBI EMI",
       "price": 32015,
@@ -495,32 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4985,
       "posted_at": "2026-12-25T09:28:34+05:30"
-    },
-    {
-      "title": "ARISTO Plastic Step-On Pedal Garbage Waste Dustbins 45 Ltr [Blue & Blue] Combo",
-      "price": 1307,
-      "mrp": 5900,
-      "discount_pct": 78.0,
-      "saving": 4593,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0D79H6F1N?tag=lootkabhandar-21",
-      "image": "img/4984.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4984,
-      "posted_at": "2026-12-25T08:27:20+05:30"
-    },
-    {
-      "title": "SMOKWLY Corduroy Trousers for Men💰 ₹289 ~₹1,299~ · 78% offVogaan Stretchable Lycra Stylish Cargo Pant for Men💰 ₹229 ~₹2,699~ · 92% offSMOKWLY Cargo Pant for Men💰 ₹749 ~₹4,999~ · 85% offLinen Pants for Men by Vogaan💰 ₹749 ~₹4,999~ · 85% off🛒 Amazon🔗 https://amazon.in/s?k=Pantaloons&rh=p_6%3AA1WYWER0W24N8S%2Cp_n_pct-off-with-tax%3A27060457031%2Cp_n_g-101015233022111%3A207199036031&ascsubtag=20261225clenteg8y1ak&tag=lootkabhandar-21🔗 https://amazon.in/s?k=Pantaloons&rh=p_6%3AA1WYWER0W24N8S%2Cp_n_pct-off-with-tax%3A27060457031%2Cp_n_g-101015233022111%3A207199034031&ascsubtag=20261225cl5qydph5lkr&tag=lootkabhandar-21🔗 https://amazon.in/s?k=Pantaloons&rh=p_6%3AA1WYWER0W24N8S&ascsubtag=20261225clwn4tz8zews&tag=lootkabhandar-21",
-      "price": 289,
-      "mrp": 1299,
-      "discount_pct": 78.0,
-      "saving": 1010,
-      "store": "Amazon",
-      "link": "https://amazon.in/s?k=Pantaloons&rh=p_6%3AA1WYWER0W24N8S%2Cp_n_pct-off-with-tax%3A27060457031%2Cp_n_g-101015233022111%3A207199036031&ascsubtag=20261225clenteg8y1ak&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 4982,
-      "posted_at": "2026-12-25T08:16:31+05:30"
     },
     {
       "kind": "coupon",
