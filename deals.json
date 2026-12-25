@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T20:36:03+05:30",
+  "updated_at": "2026-12-25T20:53:09+05:30",
   "deals": [
+    {
+      "title": "Halonix 5W Portable LED Torch + Bulb 2-In-1",
+      "price": 195,
+      "mrp": 549,
+      "discount_pct": 64.0,
+      "saving": 354,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0F9LCFNFD?tag=lootkabhandar-21",
+      "image": "img/5046.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5046,
+      "posted_at": "2026-12-25T20:53:09+05:30"
+    },
     {
       "title": "Grab this deal before it's gone!Titan Watch Deal 🔥😍💥 Now only",
       "price": 5399,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5007,
       "posted_at": "2026-12-25T14:32:11+05:30"
-    },
-    {
-      "title": "AMD Desktop Processor 16 Core 3.4GHz Socket AM4 (5950X)",
-      "price": 69990,
-      "mrp": 95000,
-      "discount_pct": 26.0,
-      "saving": 25010,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B08SKRMFSD?tag=lootkabhandar-21",
-      "image": "img/5006.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5006,
-      "posted_at": "2026-12-25T14:29:33+05:30"
     },
     {
       "kind": "coupon",
