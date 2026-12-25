@@ -1,50 +1,45 @@
 {
  "version": 1,
- "updated_at": "2026-12-25T11:35:48+05:30",
+ "updated_at": "2026-12-25T11:41:36+05:30",
  "shorts": [
   {
-   "number": 45,
-   "title": "₹5,900 Wala Dustbin Combo Sirf ₹1,307 Mein? 😲 ARISTO 45L Pedal Dustbin | 78% OFF #Shorts",
-   "top_deal": "",
-   "discount_pct": 78.0,
-   "price": 5,
+   "number": null,
+   "dir": "single-20261225-3-boat-powerbank",
+   "series": "single-deal",
+   "title": "8.7mm Magnetic Power Bank at ₹1,599? boAt Magnacharge Air Honest Deal 🔋",
+   "top_deal": "8.7mm Magnetic Power Bank at",
+   "discount_pct": null,
+   "price": 1,
    "mrp": null,
+   "video_id": "Y7HGUBPbBUE",
+   "youtube_url": "https://www.youtube.com/shorts/Y7HGUBPbBUE",
+   "posted_at": "2026-12-25T11:14:50.676409+05:30"
+  },
+  {
+   "number": null,
+   "dir": "single-20261225-2-fireboltt-watch",
+   "series": "single-deal",
+   "title": "₹2,999 वाली Bluetooth Calling Smartwatch सिर्फ ₹941 में? ⌚🔥 #ad",
+   "top_deal": "",
+   "discount_pct": null,
+   "price": 2,
+   "mrp": null,
+   "video_id": "WSFQv-o9b1A",
+   "youtube_url": "https://www.youtube.com/shorts/WSFQv-o9b1A",
+   "posted_at": "2026-12-25T11:02:50.814238+05:30"
+  },
+  {
+   "number": null,
+   "dir": "single-20261225-1-aristo-dustbin",
+   "series": "single-deal",
+   "title": "₹5,900 Wala Dustbin Combo Sirf ₹1,307 Mein? 😲 ARISTO 45L Pedal Dustbin | 78% OFF #Shorts",
+   "top_deal": "Dustbin Combo",
+   "discount_pct": 78.0,
+   "price": 1307,
+   "mrp": 5900,
    "video_id": "x8xtv_vH6TA",
    "youtube_url": "https://www.youtube.com/shorts/x8xtv_vH6TA",
    "posted_at": "2026-12-25T10:50:08.932374+05:30"
-  },
-  {
-   "number": 290,
-   "title": null,
-   "top_deal": null,
-   "discount_pct": null,
-   "price": null,
-   "mrp": null,
-   "video_id": "cZnPCv0VGbU",
-   "youtube_url": "https://www.youtube.com/shorts/cZnPCv0VGbU",
-   "posted_at": "2026-12-25T08:43:45.999684+05:30"
-  },
-  {
-   "number": 289,
-   "title": null,
-   "top_deal": null,
-   "discount_pct": null,
-   "price": null,
-   "mrp": null,
-   "video_id": "HsMSdfmZMas",
-   "youtube_url": "https://www.youtube.com/shorts/HsMSdfmZMas",
-   "posted_at": "2026-12-25T08:06:06.581466+05:30"
-  },
-  {
-   "number": 288,
-   "title": null,
-   "top_deal": null,
-   "discount_pct": null,
-   "price": null,
-   "mrp": null,
-   "video_id": "9hiPfvMY7gs",
-   "youtube_url": "https://www.youtube.com/shorts/9hiPfvMY7gs",
-   "posted_at": "2026-12-25T07:31:12.670269+05:30"
   }
  ],
  "reels": [
