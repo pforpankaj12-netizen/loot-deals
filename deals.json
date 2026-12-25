@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T18:31:25+05:30",
+  "updated_at": "2026-12-25T18:32:59+05:30",
   "deals": [
+    {
+      "title": "Grab this amazing backpack before it's gone!Safari Omega Large Laptop Backpack Deal 🔥😍💥 Now only",
+      "price": 761,
+      "mrp": 3396,
+      "discount_pct": 78.0,
+      "saving": 2635,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B097JJ2CK6?tag=lootkabhandar-21",
+      "image": "img/5029.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5029,
+      "posted_at": "2026-12-25T18:32:59+05:30"
+    },
     {
       "title": "LuxuryKase Shockproof Transparent Cover for iPhone 17 Pro | Rotating Kickstand Ring | Military-Grade Protection | Wireless Charging Compatible - Orange",
       "price": 298,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4987,
       "posted_at": "2026-12-25T10:13:35+05:30"
-    },
-    {
-      "title": "SG Ease All Court Non-Marking Shoes",
-      "price": 540,
-      "mrp": 2699,
-      "discount_pct": 80.0,
-      "saving": 2159,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0G39TCFQ3?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 4985,
-      "posted_at": "2026-12-25T09:28:34+05:30"
     },
     {
       "kind": "coupon",
