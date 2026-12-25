@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T14:32:11+05:30",
+  "updated_at": "2026-12-25T14:38:13+05:30",
   "deals": [
+    {
+      "title": "Grab this before it flies off the shelves!Safari Forge 34L Laptop Backpack Deal 🔥😍💥 Now only",
+      "price": 1429,
+      "mrp": 4499,
+      "discount_pct": 68.0,
+      "saving": 3070,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B097B3HR97?tag=lootkabhandar-21",
+      "image": "img/5008.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5008,
+      "posted_at": "2026-12-25T14:38:13+05:30"
+    },
     {
       "title": "Lux Nitro Men’s Modal Brief Pack of 2",
       "price": 221,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4960,
       "posted_at": "2026-12-24T20:48:33+05:30"
-    },
-    {
-      "title": "Esquire Classic Spin Mop Yellow Bucket Set with Pull Handle, Wheels with an Additional Microfiber Refill, Plastic",
-      "price": 400,
-      "mrp": 799,
-      "discount_pct": 50.0,
-      "saving": 399,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B09C6Q73F3?tag=lootkabhandar-21",
-      "image": "img/4959.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4959,
-      "posted_at": "2026-12-24T20:48:23+05:30"
     },
     {
       "kind": "coupon",
