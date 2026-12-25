@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T12:18:30+05:30",
+  "updated_at": "2026-12-25T12:28:50+05:30",
   "deals": [
+    {
+      "title": "Retro Phone Handset Phone Receiver for Mobile Phone Meetings All Smartphones Black Consumer Electronics| Home Telephones & Accessories| Corded Telephones",
+      "price": 590,
+      "mrp": 1199,
+      "discount_pct": 51.0,
+      "saving": 609,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GJZPT6T5?tag=lootkabhandar-21",
+      "image": "img/5000.jpg",
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 5000,
+      "posted_at": "2026-12-25T12:28:50+05:30"
+    },
+    {
+      "title": "Triumph International Women's Synthetic Non-Padded Wirefree Full-Coverage Bra (20I319 04 D 36/80_Black_36D)",
+      "price": 562,
+      "mrp": 1499,
+      "discount_pct": 63.0,
+      "saving": 937,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B00J9G2Z3Q?tag=lootkabhandar-21",
+      "image": "img/4999.jpg",
+      "category": "Other",
+      "telegram_msg_id": 4999,
+      "posted_at": "2026-12-25T12:28:47+05:30"
+    },
     {
       "title": "Knife Set for Kitchen Professional 3 Pieces High Carbon Stainless Steel",
       "price": 169,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 4952,
       "posted_at": "2026-12-24T20:26:14+05:30"
-    },
-    {
-      "title": "Kashival Wall Hooks (Pack of 20)",
-      "price": 79,
-      "mrp": null,
-      "discount_pct": 92.0,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GPQJP7V2?tag=lootkabhandar-21",
-      "image": "img/4951.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4951,
-      "posted_at": "2026-12-24T20:20:11+05:30"
-    },
-    {
-      "title": "Don't miss out on these stylish cargos!The Indian Garage Co. Men Cargos Deal 🔥😍💥 Now only",
-      "price": 670,
-      "mrp": 3049,
-      "discount_pct": 78.0,
-      "saving": 2379,
-      "store": "Flipkart",
-      "link": "https://fktr.in/OOwW9wu",
-      "image": "img/4950.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4950,
-      "posted_at": "2026-12-24T19:42:13+05:30"
     },
     {
       "kind": "coupon",
