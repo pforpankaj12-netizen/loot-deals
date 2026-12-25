@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T15:49:54+05:30",
+  "updated_at": "2026-12-25T16:07:27+05:30",
   "deals": [
+    {
+      "title": "AF Enterprise Microfiber Cleaning Cloth Roll 20 pcs",
+      "price": 199,
+      "mrp": 710,
+      "discount_pct": 72.0,
+      "saving": 511,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GX2P66KX?tag=lootkabhandar-21",
+      "image": "img/5011.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5011,
+      "posted_at": "2026-12-25T16:07:27+05:30"
+    },
+    {
+      "title": "Safari Genius Alley Set of 3 Trolley Bags",
+      "price": 4199,
+      "mrp": 27997,
+      "discount_pct": 85.0,
+      "saving": 23798,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FLYFYT23?tag=lootkabhandar-21",
+      "image": "img/5010.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5010,
+      "posted_at": "2026-12-25T16:07:21+05:30"
+    },
     {
       "title": "Lucky Jewellery Gold Plated Multi Color Tika Earring Necklace Set",
       "price": 246,
@@ -495,32 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4963,
       "posted_at": "2026-12-24T21:05:54+05:30"
-    },
-    {
-      "title": "CELLO Aquaria Glass Water Bottle For Daily Use 1000 ml, Sky Blue | Durable & Stylish, Freezable & Fridge Safe, Leakproof & Leadfree Toughened Glass Water Bottle For Juices, Milk & Cold Beverages",
-      "price": 499,
-      "mrp": 1199,
-      "discount_pct": 58.0,
-      "saving": 700,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B073BS8H1S?tag=lootkabhandar-21",
-      "image": "img/4962.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4962,
-      "posted_at": "2026-12-24T21:05:51+05:30"
-    },
-    {
-      "title": "Winter Loot : Apply 50% Coupon.Face Moisturizer : Lotion :",
-      "price": 219,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/s/?keywords=moisturizer+for+face+oily+skin&ie=UTF8&field-asin=B0FJ2GXG5K&rh=i%3Aaps&ascsubtag=20261224cl1qwvygb3or&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 4961,
-      "posted_at": "2026-12-24T21:00:09+05:30"
     },
     {
       "kind": "coupon",
