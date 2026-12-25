@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T17:05:45+05:30",
+  "updated_at": "2026-12-25T17:22:48+05:30",
   "deals": [
+    {
+      "title": "Hair Color Stick 20g - Long-Lasting Hairdressing Wand",
+      "price": 160,
+      "mrp": 499,
+      "discount_pct": 68.0,
+      "saving": 339,
+      "store": "Amazon",
+      "link": "https://amazon.in/clp/B0HVRL5Z3F?lv=shuf&social_share=cm_sw_r_cso_cp_apan_dp_GXYNFA8D2NNMWT94BD9V&channelId=704&ref_=cm_sw_r_cso_cp_apan_dp_GXYNFA8D2NNMWT94BD9V&tag=lootkabhandar-21",
+      "image": "img/5023.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 5023,
+      "posted_at": "2026-12-25T17:22:48+05:30"
+    },
     {
       "title": "Samsung Original 25W USB Type-C Travel Adaptor",
       "price": 396,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 4976,
       "posted_at": "2026-12-24T23:51:23+05:30"
-    },
-    {
-      "title": "Fire-Boltt Ninja Call Pro Max Nyluxe Bluetooth Calling Smartwatch",
-      "price": 941,
-      "mrp": 2999,
-      "discount_pct": 69.0,
-      "saving": 2058,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0F3CR7W8T?tag=lootkabhandar-21",
-      "image": "img/4975.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 4975,
-      "posted_at": "2026-12-24T23:03:00+05:30"
     },
     {
       "kind": "coupon",
