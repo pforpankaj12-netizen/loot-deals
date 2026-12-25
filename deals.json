@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T08:27:20+05:30",
+  "updated_at": "2026-12-25T09:28:34+05:30",
   "deals": [
+    {
+      "title": "SG Ease All Court Non-Marking Shoes",
+      "price": 540,
+      "mrp": 2699,
+      "discount_pct": 80.0,
+      "saving": 2159,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0G39TCFQ3?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 4985,
+      "posted_at": "2026-12-25T09:28:34+05:30"
+    },
     {
       "title": "ARISTO Plastic Step-On Pedal Garbage Waste Dustbins 45 Ltr [Blue & Blue] Combo",
       "price": 1307,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4941,
       "posted_at": "2026-12-24T18:25:40+05:30"
-    },
-    {
-      "title": "Traditional 22K Gold-Plated Chain Necklace with Intricate Pendant for Women & Men",
-      "price": 67,
-      "mrp": 599,
-      "discount_pct": 89.0,
-      "saving": 532,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FR9FKRX4?tag=lootkabhandar-21",
-      "image": "img/4940.jpg",
-      "category": "Jewellery",
-      "telegram_msg_id": 4940,
-      "posted_at": "2026-12-24T18:25:37+05:30"
     },
     {
       "kind": "coupon",
