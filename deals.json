@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T22:07:40+05:30",
+  "updated_at": "2026-12-25T23:06:35+05:30",
   "deals": [
+    {
+      "title": "WROGN Men's Anti-slip Slides ₹",
+      "price": 326,
+      "mrp": null,
+      "discount_pct": 83.0,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GV4FKP26?tag=lootkabhandar-21",
+      "image": "img/5051.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5051,
+      "posted_at": "2026-12-25T23:06:35+05:30"
+    },
+    {
+      "title": "10 Pack Non-Scratch Dish Wash Cloth AROSHNAY",
+      "price": 55,
+      "mrp": 299,
+      "discount_pct": 81.0,
+      "saving": 244,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FR56LHK2?tag=lootkabhandar-21",
+      "image": "img/5050.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5050,
+      "posted_at": "2026-12-25T23:06:23+05:30"
+    },
     {
       "title": "Multicolor Floral Print Polyester Saree",
       "price": 99,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5012,
       "posted_at": "2026-12-25T16:19:17+05:30"
-    },
-    {
-      "title": "AF Enterprise Microfiber Cleaning Cloth Roll 20 pcs",
-      "price": 199,
-      "mrp": 710,
-      "discount_pct": 72.0,
-      "saving": 511,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GX2P66KX?tag=lootkabhandar-21",
-      "image": "img/5011.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5011,
-      "posted_at": "2026-12-25T16:07:27+05:30"
-    },
-    {
-      "title": "Safari Genius Alley Set of 3 Trolley Bags",
-      "price": 4199,
-      "mrp": 27997,
-      "discount_pct": 85.0,
-      "saving": 23798,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FLYFYT23?tag=lootkabhandar-21",
-      "image": "img/5010.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5010,
-      "posted_at": "2026-12-25T16:07:21+05:30"
     },
     {
       "kind": "coupon",
