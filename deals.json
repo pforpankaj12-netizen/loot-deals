@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T18:03:44+05:30",
+  "updated_at": "2026-12-25T18:26:37+05:30",
   "deals": [
+    {
+      "title": "IFB 8 Kg 5 Star Fully Automatic Front Load Washing Machine at + with SBI EMI",
+      "price": 32015,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DCNVBFCL?tag=lootkabhandar-21",
+      "image": "img/5026.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 5026,
+      "posted_at": "2026-12-25T18:26:37+05:30"
+    },
     {
       "title": "SNEAKARE Quick Shoe Cleaning Kit",
       "price": 329,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 4982,
       "posted_at": "2026-12-25T08:16:31+05:30"
-    },
-    {
-      "title": "TIMEX Classics Analog Watch for Men, Round Dial",
-      "price": 519,
-      "mrp": 1245,
-      "discount_pct": 58.0,
-      "saving": 726,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B007R9VZY2?tag=lootkabhandar-21",
-      "image": "img/4981.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 4981,
-      "posted_at": "2026-12-25T08:16:24+05:30"
     },
     {
       "kind": "coupon",
