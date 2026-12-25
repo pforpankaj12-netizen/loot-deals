@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T18:50:50+05:30",
+  "updated_at": "2026-12-25T19:02:56+05:30",
   "deals": [
+    {
+      "title": "Table Tennis Rebound Trainer Set for Kids",
+      "price": 252,
+      "mrp": 1999,
+      "discount_pct": 87.0,
+      "saving": 1747,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0F9VNQ3QY?tag=lootkabhandar-21",
+      "image": "img/5033.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5033,
+      "posted_at": "2026-12-25T19:02:56+05:30"
+    },
     {
       "title": "WOBBOX Seventh Birthday Photo Booth Party Props Pink for Baby Girl, 7th Birthday Decorations for Girl, Kids Birthday Party Decoration Items",
       "price": 103,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 4991,
       "posted_at": "2026-12-25T10:32:47+05:30"
-    },
-    {
-      "title": "ATTRO Prime Motivational Water Bottle-Set of 2",
-      "price": 221,
-      "mrp": 1199,
-      "discount_pct": 81.0,
-      "saving": 978,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H7B5KP3S?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 4990,
-      "posted_at": "2026-12-25T10:32:18+05:30"
     },
     {
       "kind": "coupon",
