@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T13:49:28+05:30",
+  "updated_at": "2026-12-25T14:29:33+05:30",
   "deals": [
+    {
+      "title": "AMD Desktop Processor 16 Core 3.4GHz Socket AM4 (5950X)",
+      "price": 69990,
+      "mrp": 95000,
+      "discount_pct": 26.0,
+      "saving": 25010,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B08SKRMFSD?tag=lootkabhandar-21",
+      "image": "img/5006.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5006,
+      "posted_at": "2026-12-25T14:29:33+05:30"
+    },
+    {
+      "title": "3IDEA Creality SPARKX I7 Combo 3D Printer, Multi Color with CFS Lite AI Photo to 3D Printing 500mm/s High Speed Auto-Leveling RGB Light 95% Pre-Assemble Essential Parts Low Noise 10.24×10.24×10 inch",
+      "price": 33999,
+      "mrp": 93999,
+      "discount_pct": 64.0,
+      "saving": 60000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GWJDS59X?tag=lootkabhandar-21",
+      "image": "img/5005.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5005,
+      "posted_at": "2026-12-25T14:29:31+05:30"
+    },
+    {
+      "title": "Bath & Body Works Holiday Tea Party 3-Wick Candle Holder",
+      "price": 1200,
+      "mrp": 6000,
+      "discount_pct": 80.0,
+      "saving": 4800,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DLX6G37S?tag=lootkabhandar-21",
+      "image": "img/5004.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5004,
+      "posted_at": "2026-12-25T14:29:29+05:30"
+    },
     {
       "title": "INALSA SteelChef DW5.5 Air Fryer, 5.5L, 1600W",
       "price": 5998,
@@ -482,45 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 4958,
       "posted_at": "2026-12-24T20:37:20+05:30"
-    },
-    {
-      "title": "Apply Coupon ://www.amazon.in/dp/B0CGM73L7H?tag=lootkabhandar-21",
-      "price": 199,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CGM73L7H?tag=lootkabhandar-21",
-      "image": "img/4957.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4957,
-      "posted_at": "2026-12-24T20:37:08+05:30"
-    },
-    {
-      "title": "TRENDYNEST® Brick Carrying Plier Multipurpose Brick Clamp for Industry Construction Site 20.5cm | Home & Garden | Tools | Hand Tools | Clamps & Vises",
-      "price": 718,
-      "mrp": 1436,
-      "discount_pct": 50.0,
-      "saving": 718,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FMR8WKQ5?tag=lootkabhandar-21",
-      "image": "img/4956.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4956,
-      "posted_at": "2026-12-24T20:26:27+05:30"
-    },
-    {
-      "title": "The Art and Science of Witness Examination 15,000 Practical Questions for Civil, Criminal and Special Cases",
-      "price": 380,
-      "mrp": 799,
-      "discount_pct": 52.0,
-      "saving": 419,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/811832396X?tag=lootkabhandar-21",
-      "image": "img/4955.jpg",
-      "category": "Other",
-      "telegram_msg_id": 4955,
-      "posted_at": "2026-12-24T20:26:25+05:30"
     },
     {
       "kind": "coupon",
