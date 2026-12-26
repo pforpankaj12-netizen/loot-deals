@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T15:04:25+05:30",
+  "updated_at": "2026-12-26T15:12:44+05:30",
   "deals": [
+    {
+      "title": "Lakme Rouge Bloom Matte Lip Liquid 3.5ml",
+      "price": 411,
+      "mrp": null,
+      "discount_pct": 66.0,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DFVP9SQ6?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5088,
+      "posted_at": "2026-12-26T15:12:44+05:30"
+    },
     {
       "title": "Tosaa Stainless Steel Sleek Design Water Bottle 1000ml",
       "price": 179,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 5047,
       "posted_at": "2026-12-25T21:21:53+05:30"
-    },
-    {
-      "title": "Halonix 5W Portable LED Torch + Bulb 2-In-1",
-      "price": 195,
-      "mrp": 549,
-      "discount_pct": 64.0,
-      "saving": 354,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0F9LCFNFD?tag=lootkabhandar-21",
-      "image": "img/5046.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5046,
-      "posted_at": "2026-12-25T20:53:09+05:30"
     },
     {
       "kind": "coupon",
