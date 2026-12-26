@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T13:35:16+05:30",
+  "updated_at": "2026-12-26T13:43:52+05:30",
   "deals": [
+    {
+      "title": "Grab this stylish nightwear before it's gone!LOTIK Women Printed Nightwear Set💥 Now only",
+      "price": 970,
+      "mrp": 2499,
+      "discount_pct": 61.0,
+      "saving": 1529,
+      "store": "Ajio",
+      "link": "https://ajiio.in/4K3KRdc",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5082,
+      "posted_at": "2026-12-26T13:43:52+05:30"
+    },
+    {
+      "title": "Snag this deal before it's gone!CARLTON LONDON Cotton King Flat Bedsheet💥 Now only",
+      "price": 703,
+      "mrp": 2579,
+      "discount_pct": 73.0,
+      "saving": 1876,
+      "store": "Flipkart",
+      "link": "https://fktr.in/7mtnkaB",
+      "image": "img/5081.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5081,
+      "posted_at": "2026-12-26T13:43:49+05:30"
+    },
     {
       "title": "GoSriKi Women's Polyester Printed Straight Kurta",
       "price": 6520,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5041,
       "posted_at": "2026-12-25T20:32:12+05:30"
-    },
-    {
-      "title": "ECOMISTIQ® Steam Lever Easy to Use Replacement for 878 Coffee Machine Espresso Machines Black|Multicolor|Aluminum| Machines| & Tea Makers | Small Kitchen Appliances Kitchen, Dining Bar |Home",
-      "price": 983,
-      "mrp": 3393,
-      "discount_pct": 71.0,
-      "saving": 2410,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HKP34X4K?tag=lootkabhandar-21",
-      "image": "img/5040.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 5040,
-      "posted_at": "2026-12-25T20:32:09+05:30"
-    },
-    {
-      "title": "Steam Lever Easy to Use Replacement for 878 Coffee Machine",
-      "price": 984,
-      "mrp": 3770,
-      "discount_pct": 74.0,
-      "saving": 2786,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HSNRJHG5?tag=lootkabhandar-21",
-      "image": "img/5039.jpg",
-      "category": "Grocery & Food",
-      "telegram_msg_id": 5039,
-      "posted_at": "2026-12-25T20:32:07+05:30"
     },
     {
       "kind": "coupon",
