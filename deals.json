@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T08:21:49+05:30",
+  "updated_at": "2026-12-26T08:33:10+05:30",
   "deals": [
+    {
+      "title": "Drumstone (𝐒𝐩𝐞𝐜𝐢𝐚𝐥 𝟐𝟎 𝐘𝐞𝐚𝐫𝐬 𝐖𝐚𝐫𝐫𝐚𝐧𝐭𝐲) Portable Air Conditioner Fan Mini Air Cooler with Mist Humidifier, LED Light, Timer, Personal Cooling for Room & Office",
+      "price": 949,
+      "mrp": 2999,
+      "discount_pct": 68.0,
+      "saving": 2050,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GVJKWSWG?tag=lootkabhandar-21",
+      "image": "img/5066.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 5066,
+      "posted_at": "2026-12-26T08:33:10+05:30"
+    },
     {
       "title": "Orient Electric Orbis Rechargeable Personal Fan 360° Rotation",
       "price": 863,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5025,
       "posted_at": "2026-12-25T18:03:44+05:30"
-    },
-    {
-      "title": "Don't miss out on this amazing deal!boAt Apex PB332 Magnacharge Powerbank Deal 🔥😍💥 Now only",
-      "price": 1799,
-      "mrp": 5499,
-      "discount_pct": 67.0,
-      "saving": 3700,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HDCNBKW1?tag=lootkabhandar-21",
-      "image": "img/5024.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5024,
-      "posted_at": "2026-12-25T17:41:15+05:30"
     },
     {
       "kind": "coupon",
