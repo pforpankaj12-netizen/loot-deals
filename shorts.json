@@ -1,7 +1,20 @@
 {
  "version": 1,
- "updated_at": "2026-12-26T20:05:49+05:30",
+ "updated_at": "2026-12-26T21:06:36+05:30",
  "shorts": [
+  {
+   "number": null,
+   "dir": "single-20261226-3-impulse-rucksack",
+   "series": "single-deal",
+   "title": "80 Litre Rucksack at ₹999? Impulse Curve Honest Deal 🎒",
+   "top_deal": "80 Litre Rucksack",
+   "discount_pct": null,
+   "price": 999,
+   "mrp": null,
+   "video_id": "VeTnnYLd-bo",
+   "youtube_url": "https://www.youtube.com/shorts/VeTnnYLd-bo",
+   "posted_at": "2026-12-26T21:01:17.639514+05:30"
+  },
   {
    "number": null,
    "dir": "single-20261226-2-drumstone-heater",
@@ -40,19 +53,6 @@
    "video_id": "Y7HGUBPbBUE",
    "youtube_url": "https://www.youtube.com/shorts/Y7HGUBPbBUE",
    "posted_at": "2026-12-25T11:14:50.676409+05:30"
-  },
-  {
-   "number": null,
-   "dir": "single-20261225-2-fireboltt-watch",
-   "series": "single-deal",
-   "title": "₹2,999 वाली Bluetooth Calling Smartwatch सिर्फ ₹941 में? ⌚🔥 #ad",
-   "top_deal": "Bluetooth Calling Smartwatch",
-   "discount_pct": 69,
-   "price": 941,
-   "mrp": 2999,
-   "video_id": "WSFQv-o9b1A",
-   "youtube_url": "https://www.youtube.com/shorts/WSFQv-o9b1A",
-   "posted_at": "2026-12-25T11:02:50.814238+05:30"
   }
  ],
  "reels": [
@@ -64,6 +64,16 @@
    "instagram_url": "https://www.instagram.com/reel/DhZ2SECpbna/",
    "facebook_url": "https://www.facebook.com/reel/1913206179860361/",
    "shop_url": "https://www.meesho.com/af_invite/24203536:instagram_stories:16656044?p_id=367779635&ext_id=62yskz&utm_source=instagram_stories",
+   "date": "2026-12-26"
+  },
+  {
+   "product": "See All 3 Steaming Tools Under ₹404 in 57 Seconds",
+   "price_text": "",
+   "youtube_id": "rjY0uN0kSmQ",
+   "youtube_url": "https://www.youtube.com/shorts/rjY0uN0kSmQ",
+   "instagram_url": "",
+   "facebook_url": "https://www.facebook.com/reel/1162274959847799/",
+   "shop_url": "https://www.meesho.com/af_invite/24203536:instagram_stories:16660921?p_id=436954864&ext_id=785gj4&utm_source=instagram_stories",
    "date": "2026-12-26"
   },
   {
@@ -85,16 +95,6 @@
    "facebook_url": "https://www.facebook.com/reel/1984261279216042/",
    "shop_url": "https://www.meesho.com/af_invite/24203536:instagram_stories:16667011?p_id=526773739&ext_id=8pml7v&utm_source=instagram_stories",
    "date": "2026-12-25"
-  },
-  {
-   "product": "The ₹651 Lehenga That Started on Meesho",
-   "price_text": "",
-   "youtube_id": "0kfCxJfhcJM",
-   "youtube_url": "https://www.youtube.com/shorts/0kfCxJfhcJM",
-   "instagram_url": "https://www.instagram.com/reel/DhUq7N4B5WS/",
-   "facebook_url": "https://facebook.com/61596003095586/posts/pfbid02a1Ff5H7mbkrpo62e7W2ngH6FDSnZMebubsbYVKZWd6hhH7WsbjULcZaLFMJveWSyl/",
-   "shop_url": "https://www.meesho.com/af_invite/24203536:instagram_stories:16668155?p_id=987449443&ext_id=gbwgv7&utm_source=instagram_stories",
-   "date": "2026-12-24"
   }
  ]
 }
