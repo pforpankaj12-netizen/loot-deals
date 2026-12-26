@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T10:53:04+05:30",
+  "updated_at": "2026-12-26T11:05:40+05:30",
   "deals": [
+    {
+      "title": "Wildplay Chocolate Spray 30ml Perfume",
+      "price": 99,
+      "mrp": 399,
+      "discount_pct": 75.0,
+      "saving": 300,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DTJBRV99?tag=lootkabhandar-21",
+      "image": "img/5074.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5074,
+      "posted_at": "2026-12-26T11:05:40+05:30"
+    },
     {
       "title": "boAt Type C to C 65W Fast Charging Cable",
       "price": 179,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5033,
       "posted_at": "2026-12-25T19:02:56+05:30"
-    },
-    {
-      "title": "WOBBOX Seventh Birthday Photo Booth Party Props Pink for Baby Girl, 7th Birthday Decorations for Girl, Kids Birthday Party Decoration Items",
-      "price": 103,
-      "mrp": 499,
-      "discount_pct": 79.0,
-      "saving": 396,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B08YYMQTFV?tag=lootkabhandar-21",
-      "image": "img/5032.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5032,
-      "posted_at": "2026-12-25T18:50:50+05:30"
     },
     {
       "kind": "coupon",
