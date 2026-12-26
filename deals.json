@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T15:41:22+05:30",
+  "updated_at": "2026-12-26T16:23:32+05:30",
   "deals": [
+    {
+      "title": "Samsung 45W Fast Charging USB-C Wall Adapter",
+      "price": 599,
+      "mrp": 1999,
+      "discount_pct": 70.0,
+      "saving": 1400,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GNJ2CB8N?tag=lootkabhandar-21",
+      "image": "img/5092.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5092,
+      "posted_at": "2026-12-26T16:23:32+05:30"
+    },
+    {
+      "title": "HP M190 Wireless Mouse",
+      "price": 589,
+      "mrp": 1999,
+      "discount_pct": 71.0,
+      "saving": 1410,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H42DYK8R?tag=lootkabhandar-21",
+      "image": "img/5091.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5091,
+      "posted_at": "2026-12-26T16:23:14+05:30"
+    },
     {
       "title": "Safari Forge 34L Laptop Backpack, 3 compartments, Raincover, Antitheft pocket, Trolley Sleeve, Organizer, Bottle holder, Front pocket, College bag, school bag, Formal backpack, Color- Olive",
       "price": 1429,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5051,
       "posted_at": "2026-12-25T23:06:35+05:30"
-    },
-    {
-      "title": "10 Pack Non-Scratch Dish Wash Cloth AROSHNAY",
-      "price": 55,
-      "mrp": 299,
-      "discount_pct": 81.0,
-      "saving": 244,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FR56LHK2?tag=lootkabhandar-21",
-      "image": "img/5050.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5050,
-      "posted_at": "2026-12-25T23:06:23+05:30"
-    },
-    {
-      "title": "Multicolor Floral Print Polyester Saree",
-      "price": 99,
-      "mrp": 299,
-      "discount_pct": 67.0,
-      "saving": 200,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HXQTCYJ4?tag=lootkabhandar-21",
-      "image": "img/5049.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 5049,
-      "posted_at": "2026-12-25T22:07:40+05:30"
     },
     {
       "kind": "coupon",
