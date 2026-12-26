@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T14:35:53+05:30",
+  "updated_at": "2026-12-26T15:04:25+05:30",
   "deals": [
+    {
+      "title": "Tosaa Stainless Steel Sleek Design Water Bottle 1000ml",
+      "price": 179,
+      "mrp": 390,
+      "discount_pct": 54.0,
+      "saving": 211,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DG5X4QXD?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5087,
+      "posted_at": "2026-12-26T15:04:25+05:30"
+    },
     {
       "title": "nsb herbals 50 ML Clear / Transparent Round Empty Glass Bottle + Glass Dropper + Gold Ring + Silcon Black Teat, Refillable, Leak Proof For Essential Oils, Perfumes (Pack of 3)",
       "price": 155,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5046,
       "posted_at": "2026-12-25T20:53:09+05:30"
-    },
-    {
-      "title": "Grab this deal before it's gone!Titan Watch Deal 🔥😍💥 Now only",
-      "price": 5399,
-      "mrp": 13995,
-      "discount_pct": 61.0,
-      "saving": 8596,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CLR9LP6T?tag=lootkabhandar-21",
-      "image": "img/5045.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 5045,
-      "posted_at": "2026-12-25T20:36:03+05:30"
     },
     {
       "kind": "coupon",
