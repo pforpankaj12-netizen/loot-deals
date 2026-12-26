@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T18:37:31+05:30",
+  "updated_at": "2026-12-26T18:38:11+05:30",
   "deals": [
+    {
+      "title": "4-in-1 Silicone Bath Brush Set - ZOIY",
+      "price": 179,
+      "mrp": 999,
+      "discount_pct": 82.0,
+      "saving": 820,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GF3G42ZV?tag=lootkabhandar-21",
+      "image": "img/5100.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5100,
+      "posted_at": "2026-12-26T18:38:11+05:30"
+    },
+    {
+      "title": "MSI B550M-A PRO Motherboard, Micro-ATX",
+      "price": 6989,
+      "mrp": 13999,
+      "discount_pct": 50.0,
+      "saving": 7010,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B08MWFDPMS?tag=lootkabhandar-21",
+      "image": "img/5099.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5099,
+      "posted_at": "2026-12-26T18:38:03+05:30"
+    },
     {
       "title": "Verilux® 5M/16.4FT 8K HDMI Cable 2.1, 48Gbps Ultra High Speed HDMI Cable",
       "price": 493,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5061,
       "posted_at": "2026-12-26T08:06:48+05:30"
-    },
-    {
-      "title": "Bajaj Polycarbonate Ivora Compact Downlight | 5W LED",
-      "price": 281,
-      "mrp": 900,
-      "discount_pct": 69.0,
-      "saving": 619,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DVGRGQ3T?tag=lootkabhandar-21",
-      "image": "img/5060.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5060,
-      "posted_at": "2026-12-26T08:06:40+05:30"
-    },
-    {
-      "title": "Treo by Milton Ridge 210 Coffee Mugs, Pack of 6",
-      "price": 399,
-      "mrp": 1095,
-      "discount_pct": 64.0,
-      "saving": 696,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0F942P7KG?tag=lootkabhandar-21",
-      "image": "img/5059.jpg",
-      "category": "Grocery & Food",
-      "telegram_msg_id": 5059,
-      "posted_at": "2026-12-26T08:06:35+05:30"
     },
     {
       "kind": "coupon",
