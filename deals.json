@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T13:51:37+05:30",
+  "updated_at": "2026-12-26T13:59:05+05:30",
   "deals": [
+    {
+      "title": "Axe Signature Dark Temptation Deodorant 154 ml",
+      "price": 120,
+      "mrp": 310,
+      "discount_pct": 61.0,
+      "saving": 190,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B07NGTPFT8?tag=lootkabhandar-21",
+      "image": "img/5084.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5084,
+      "posted_at": "2026-12-26T13:59:05+05:30"
+    },
     {
       "title": "Push & Pull Door Sticker Set",
       "price": 99,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5043,
       "posted_at": "2026-12-25T20:32:17+05:30"
-    },
-    {
-      "title": "Amazon Brand - Solimo Airtight Glass Container Set (3 pieces, 840ml Each)",
-      "price": 378,
-      "mrp": 1370,
-      "discount_pct": 72.0,
-      "saving": 992,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B07PD4BYY5?tag=lootkabhandar-21",
-      "image": "img/5042.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5042,
-      "posted_at": "2026-12-25T20:32:14+05:30"
     },
     {
       "kind": "coupon",
