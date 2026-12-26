@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T19:08:08+05:30",
+  "updated_at": "2026-12-26T19:44:54+05:30",
   "deals": [
+    {
+      "title": "Travel in style with this amazing deal!ARISTOCRAT Unisex Harbor Check-in Trolley Bag 🔥😍💥 Now only",
+      "price": 2639,
+      "mrp": 10345,
+      "discount_pct": 74.0,
+      "saving": 7706,
+      "store": "Ajio",
+      "link": "https://ajiio.in/0zc2IDi",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5103,
+      "posted_at": "2026-12-26T19:44:54+05:30"
+    },
     {
       "title": "Super Angel 5-in-1 Laundry Pods (Pack of 16)",
       "price": 89,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5064,
       "posted_at": "2026-12-26T08:21:43+05:30"
-    },
-    {
-      "title": "Apple iPhone 16 128 GB at . Using 6M No Cost EMI",
-      "price": 65902,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DGJ7TGDR?tag=lootkabhandar-21",
-      "image": "img/5063.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 5063,
-      "posted_at": "2026-12-26T08:07:31+05:30"
     },
     {
       "kind": "coupon",
