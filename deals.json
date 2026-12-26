@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T21:21:15+05:30",
+  "updated_at": "2026-12-26T21:54:46+05:30",
   "deals": [
+    {
+      "title": "2-in-1 Anti-Yellowing Clear Case for iPhone",
+      "price": 999,
+      "mrp": 2999,
+      "discount_pct": 67.0,
+      "saving": 2000,
+      "store": "Amazon",
+      "link": "https://amazon.in/stores/page/AF12FD1B-A4C7-477D-A2F0-158B9A4AABA2?channel=Best+Sellers&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 5116,
+      "posted_at": "2026-12-26T21:54:46+05:30"
+    },
     {
       "title": "Khadi Skin Care Combo Powder - Charcoal, Hibiscus, Amla",
       "price": 245,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5077,
       "posted_at": "2026-12-26T12:37:21+05:30"
-    },
-    {
-      "title": "Drumstone 𝟏𝟓-𝐘𝐞𝐚𝐫 𝐖𝐚𝐫𝐫𝐚𝐧𝐭𝐲 Portable Instant Electric Water Heater with Copper Coil | ABS Body, Auto Shut-Off | Quick Heating Tap Geyser for Kitchen & Bathroom Use – Wall Mount",
-      "price": 999,
-      "mrp": 4999,
-      "discount_pct": 80.0,
-      "saving": 4000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FPDD88XK?tag=lootkabhandar-21",
-      "image": "img/5076.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 5076,
-      "posted_at": "2026-12-26T12:35:01+05:30"
     },
     {
       "kind": "coupon",
