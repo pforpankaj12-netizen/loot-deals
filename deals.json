@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T15:33:10+05:30",
+  "updated_at": "2026-12-26T15:41:22+05:30",
   "deals": [
+    {
+      "title": "Safari Forge 34L Laptop Backpack, 3 compartments, Raincover, Antitheft pocket, Trolley Sleeve, Organizer, Bottle holder, Front pocket, College bag, school bag, Formal backpack, Color- Olive",
+      "price": 1429,
+      "mrp": 4499,
+      "discount_pct": 68.0,
+      "saving": 3070,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B097B4J3WD?tag=lootkabhandar-21",
+      "image": "img/5090.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5090,
+      "posted_at": "2026-12-26T15:41:22+05:30"
+    },
     {
       "title": "Maybelline New York Lifter Gel Lip Oil, 6.6ml",
       "price": 199,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 5049,
       "posted_at": "2026-12-25T22:07:40+05:30"
-    },
-    {
-      "title": "Nirlon Non-Stick Aluminium Dishwasher Safe Cookware Utencil Set",
-      "price": 859,
-      "mrp": 3899,
-      "discount_pct": 78.0,
-      "saving": 3040,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B07BRF6VY5?tag=lootkabhandar-21",
-      "image": "img/5048.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 5048,
-      "posted_at": "2026-12-25T21:50:36+05:30"
     },
     {
       "kind": "coupon",
