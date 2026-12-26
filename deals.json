@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T08:07:31+05:30",
+  "updated_at": "2026-12-26T08:21:49+05:30",
   "deals": [
+    {
+      "title": "Orient Electric Orbis Rechargeable Personal Fan 360° Rotation",
+      "price": 863,
+      "mrp": 2600,
+      "discount_pct": 67.0,
+      "saving": 1737,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GQZGMNLC?tag=lootkabhandar-21",
+      "image": "img/5065.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5065,
+      "posted_at": "2026-12-26T08:21:49+05:30"
+    },
+    {
+      "title": "Zebronics in-Ear Wireless Earbuds, 50dB Hybrid ANC, Upto 27 Hrs Backup, Transparency Mode, 13mm Neodymium Magnet Drivers, 3 EQ Modes, Low-Latency Gaming, Quad Mic, BT v6.0 (Monk Pro, Black)",
+      "price": 640,
+      "mrp": 5999,
+      "discount_pct": 89.0,
+      "saving": 5359,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FQ31HT7P?tag=lootkabhandar-21",
+      "image": "img/5064.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5064,
+      "posted_at": "2026-12-26T08:21:43+05:30"
+    },
     {
       "title": "Apple iPhone 16 128 GB at . Using 6M No Cost EMI",
       "price": 65902,
@@ -495,32 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5024,
       "posted_at": "2026-12-25T17:41:15+05:30"
-    },
-    {
-      "title": "Hair Color Stick 20g - Long-Lasting Hairdressing Wand",
-      "price": 160,
-      "mrp": 499,
-      "discount_pct": 68.0,
-      "saving": 339,
-      "store": "Amazon",
-      "link": "https://amazon.in/clp/B0HVRL5Z3F?lv=shuf&social_share=cm_sw_r_cso_cp_apan_dp_GXYNFA8D2NNMWT94BD9V&channelId=704&ref_=cm_sw_r_cso_cp_apan_dp_GXYNFA8D2NNMWT94BD9V&tag=lootkabhandar-21",
-      "image": "img/5023.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 5023,
-      "posted_at": "2026-12-25T17:22:48+05:30"
-    },
-    {
-      "title": "Samsung Original 25W USB Type-C Travel Adaptor",
-      "price": 396,
-      "mrp": 1299,
-      "discount_pct": 69.0,
-      "saving": 903,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0D2R2MXXJ?tag=lootkabhandar-21",
-      "image": "img/5022.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5022,
-      "posted_at": "2026-12-25T17:05:45+05:30"
     },
     {
       "kind": "coupon",
