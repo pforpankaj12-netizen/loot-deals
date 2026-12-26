@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T20:06:02+05:30",
+  "updated_at": "2026-12-26T20:20:25+05:30",
   "deals": [
+    {
+      "title": "boAt Rockerz 113, 40 Hours Battery, Bluetooth Neckband",
+      "price": 949,
+      "mrp": 2990,
+      "discount_pct": 68.0,
+      "saving": 2041,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0F7Y54PJX?tag=lootkabhandar-21",
+      "image": "img/5106.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5106,
+      "posted_at": "2026-12-26T20:20:25+05:30"
+    },
     {
       "title": "DABUR Herb'L Activated Charcoal Toothpaste 240G",
       "price": 96,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5067,
       "posted_at": "2026-12-26T09:21:29+05:30"
-    },
-    {
-      "title": "Drumstone (𝐒𝐩𝐞𝐜𝐢𝐚𝐥 𝟐𝟎 𝐘𝐞𝐚𝐫𝐬 𝐖𝐚𝐫𝐫𝐚𝐧𝐭𝐲) Portable Air Conditioner Fan Mini Air Cooler with Mist Humidifier, LED Light, Timer, Personal Cooling for Room & Office",
-      "price": 949,
-      "mrp": 2999,
-      "discount_pct": 68.0,
-      "saving": 2050,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GVJKWSWG?tag=lootkabhandar-21",
-      "image": "img/5066.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 5066,
-      "posted_at": "2026-12-26T08:33:10+05:30"
     },
     {
       "kind": "coupon",
