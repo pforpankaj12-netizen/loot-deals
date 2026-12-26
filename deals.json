@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T09:21:29+05:30",
+  "updated_at": "2026-12-26T09:35:48+05:30",
   "deals": [
+    {
+      "title": "Pigeon Healthifry 3.3L Digital Air Fryer 1200W",
+      "price": 2618,
+      "mrp": 5995,
+      "discount_pct": 56.0,
+      "saving": 3377,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FCBWN172?tag=lootkabhandar-21",
+      "image": "img/5068.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5068,
+      "posted_at": "2026-12-26T09:35:48+05:30"
+    },
     {
       "title": "AGARO Blaze USB 3.0 to Type C OTG Adapter, Compatible with Thunderbolt to USB Adapter, Laptops Including MacBook Pro, Air and All Type-C Devices, Portable and High-Speed Data Transfer",
       "price": 399,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5027,
       "posted_at": "2026-12-25T18:31:23+05:30"
-    },
-    {
-      "title": "IFB 8 Kg 5 Star Fully Automatic Front Load Washing Machine at + with SBI EMI",
-      "price": 32015,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DCNVBFCL?tag=lootkabhandar-21",
-      "image": "img/5026.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 5026,
-      "posted_at": "2026-12-25T18:26:37+05:30"
     },
     {
       "kind": "coupon",
