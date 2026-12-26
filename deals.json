@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T12:52:39+05:30",
+  "updated_at": "2026-12-26T13:35:16+05:30",
   "deals": [
+    {
+      "title": "GoSriKi Women's Polyester Printed Straight Kurta",
+      "price": 6520,
+      "mrp": 25999,
+      "discount_pct": 75.0,
+      "saving": 19479,
+      "store": "Amazon",
+      "link": "https://amazon.in/b?node=1571271031&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 5080,
+      "posted_at": "2026-12-26T13:35:16+05:30"
+    },
     {
       "title": "Dove Sakura Blossom Body Wash 1000ml",
       "price": 284,
@@ -508,19 +521,6 @@
       "category": "Grocery & Food",
       "telegram_msg_id": 5039,
       "posted_at": "2026-12-25T20:32:07+05:30"
-    },
-    {
-      "title": "KOCHE Aero 60 cm BLDC Plug & Play Ductless Chimney | 1250 CMH Suction",
-      "price": 10990,
-      "mrp": 36630,
-      "discount_pct": 70.0,
-      "saving": 25640,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HK7FW3BH?tag=lootkabhandar-21",
-      "image": "img/5038.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5038,
-      "posted_at": "2026-12-25T20:06:50+05:30"
     },
     {
       "kind": "coupon",
