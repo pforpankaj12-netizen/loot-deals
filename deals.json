@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T23:34:30+05:30",
+  "updated_at": "2026-12-26T23:51:40+05:30",
   "deals": [
+    {
+      "title": "Salpido Wired USB Optical Mouse, 1200 DPI",
+      "price": 86,
+      "mrp": 499,
+      "discount_pct": 83.0,
+      "saving": 413,
+      "store": "Amazon",
+      "link": "https://amazon.in/clp/B0FFB27KGN?lv=shuf&btn_type=ss&btn_ref=srctok-3f4cb7037b2ec573&channelId=704&ref_=cm_sw_r_as_gl_apa_gl_i_Q3B8GPSKQZ413B25E60X&tag=lootkabhandar-21",
+      "image": "img/5123.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5123,
+      "posted_at": "2026-12-26T23:51:40+05:30"
+    },
     {
       "title": "Maybelline New York Superstay Teddy Tint Lip and Cheek Color",
       "price": 404,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 5084,
       "posted_at": "2026-12-26T13:59:05+05:30"
-    },
-    {
-      "title": "Push & Pull Door Sticker Set",
-      "price": 99,
-      "mrp": 699,
-      "discount_pct": 86.0,
-      "saving": 600,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HLBG7L1S?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5083,
-      "posted_at": "2026-12-26T13:51:37+05:30"
     },
     {
       "kind": "coupon",
