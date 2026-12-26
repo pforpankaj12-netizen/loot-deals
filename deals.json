@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T12:35:01+05:30",
+  "updated_at": "2026-12-26T12:37:21+05:30",
   "deals": [
+    {
+      "title": "Amazon Brand - Solimo Polypropylene Nestable & Stackable Container Set, Round, 1900 Ml, Set Of 4, Pink",
+      "price": 195,
+      "mrp": 499,
+      "discount_pct": 61.0,
+      "saving": 304,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0BXWQ5BZY?tag=lootkabhandar-21",
+      "image": "img/5077.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5077,
+      "posted_at": "2026-12-26T12:37:21+05:30"
+    },
     {
       "title": "Drumstone 𝟏𝟓-𝐘𝐞𝐚𝐫 𝐖𝐚𝐫𝐫𝐚𝐧𝐭𝐲 Portable Instant Electric Water Heater with Copper Coil | ABS Body, Auto Shut-Off | Quick Heating Tap Geyser for Kitchen & Bathroom Use – Wall Mount",
       "price": 999,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5036,
       "posted_at": "2026-12-25T19:44:03+05:30"
-    },
-    {
-      "title": "Puma Men Coarse Running Shoe",
-      "price": 1499,
-      "mrp": 4999,
-      "discount_pct": 70.0,
-      "saving": 3500,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0BVMCL3WK?tag=lootkabhandar-21",
-      "image": "img/5035.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5035,
-      "posted_at": "2026-12-25T19:31:59+05:30"
     },
     {
       "kind": "coupon",
