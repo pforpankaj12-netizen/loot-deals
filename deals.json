@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T11:05:40+05:30",
+  "updated_at": "2026-12-26T11:27:59+05:30",
   "deals": [
+    {
+      "title": "Grab this deal before it's gone!Skybags NEXUS Laptop Backpack Deal 🔥😍💥 Now only",
+      "price": 789,
+      "mrp": 2800,
+      "discount_pct": 72.0,
+      "saving": 2011,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CJ419811?tag=lootkabhandar-21",
+      "image": "img/5075.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5075,
+      "posted_at": "2026-12-26T11:27:59+05:30"
+    },
     {
       "title": "Wildplay Chocolate Spray 30ml Perfume",
       "price": 99,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5034,
       "posted_at": "2026-12-25T19:20:12+05:30"
-    },
-    {
-      "title": "Table Tennis Rebound Trainer Set for Kids",
-      "price": 252,
-      "mrp": 1999,
-      "discount_pct": 87.0,
-      "saving": 1747,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0F9VNQ3QY?tag=lootkabhandar-21",
-      "image": "img/5033.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5033,
-      "posted_at": "2026-12-25T19:02:56+05:30"
     },
     {
       "kind": "coupon",
