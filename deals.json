@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T10:16:06+05:30",
+  "updated_at": "2026-12-26T10:24:06+05:30",
   "deals": [
+    {
+      "title": "Cetaphil Baby Mild Cleansing Bar 3 x 100gm",
+      "price": 380,
+      "mrp": 1140,
+      "discount_pct": 67.0,
+      "saving": 760,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HG97GN9R?tag=lootkabhandar-21",
+      "image": "img/5070.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5070,
+      "posted_at": "2026-12-26T10:24:06+05:30"
+    },
     {
       "title": "Unisex Woolen Beanie/Winter Cap & Neck Warmer Muffler",
       "price": 109,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5029,
       "posted_at": "2026-12-25T18:32:59+05:30"
-    },
-    {
-      "title": "LuxuryKase Shockproof Transparent Cover for iPhone 17 Pro | Rotating Kickstand Ring | Military-Grade Protection | Wireless Charging Compatible - Orange",
-      "price": 298,
-      "mrp": 1599,
-      "discount_pct": 81.0,
-      "saving": 1301,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FXG79CKL?tag=lootkabhandar-21",
-      "image": "img/5028.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 5028,
-      "posted_at": "2026-12-25T18:31:25+05:30"
     },
     {
       "kind": "coupon",
