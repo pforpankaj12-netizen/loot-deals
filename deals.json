@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T16:36:45+05:30",
+  "updated_at": "2026-12-26T16:38:10+05:30",
   "deals": [
+    {
+      "title": "A F Enterprise Washing Machine Cleaner Pack of 18",
+      "price": 299,
+      "mrp": 599,
+      "discount_pct": 50.0,
+      "saving": 300,
+      "store": "Amazon",
+      "link": "https://amazon.in/clp/B0HLKY559M?lv=shuf&social_share=cm_sw_r_cso_cp_apan_dp_4MD3YY6YRM9S0SHXC9ZA&channelId=704&ref_=cm_sw_r_cso_cp_apan_dp_4MD3YY6YRM9S0SHXC9ZA&tag=lootkabhandar-21",
+      "image": "img/5096.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 5096,
+      "posted_at": "2026-12-26T16:38:10+05:30"
+    },
     {
       "title": "500-in-1 Rechargeable Handheld Video Game Console for Kids | 3 Inch Display, Built-in Classic Games, USB Charging, Portable Retro Gaming, Pocket Size",
       "price": 499,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 5057,
       "posted_at": "2026-12-26T08:06:23+05:30"
-    },
-    {
-      "title": "Larah by Borosil 36 Pcs Opalware Dinner Set",
-      "price": 1559,
-      "mrp": 4720,
-      "discount_pct": 67.0,
-      "saving": 3161,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0C7MGW6ZC?tag=lootkabhandar-21",
-      "image": "img/5056.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 5056,
-      "posted_at": "2026-12-26T08:06:16+05:30"
     },
     {
       "kind": "coupon",
