@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T12:45:43+05:30",
+  "updated_at": "2026-12-26T12:52:39+05:30",
   "deals": [
+    {
+      "title": "Dove Sakura Blossom Body Wash 1000ml",
+      "price": 284,
+      "mrp": 499,
+      "discount_pct": 43.0,
+      "saving": 215,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0BHTNWSZF?tag=lootkabhandar-21",
+      "image": "img/5079.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5079,
+      "posted_at": "2026-12-26T12:52:39+05:30"
+    },
     {
       "title": "Get ready for this amazing deal!Lenovo 15 Business Laptop Deal 🔥😍💥 Now only",
       "price": 61990,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5038,
       "posted_at": "2026-12-25T20:06:50+05:30"
-    },
-    {
-      "title": "Silicone Cleaning Gloves - Multi-color",
-      "price": 179,
-      "mrp": 499,
-      "discount_pct": 64.0,
-      "saving": 320,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GH22W3XF?tag=lootkabhandar-21",
-      "image": "img/5037.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5037,
-      "posted_at": "2026-12-25T19:49:45+05:30"
     },
     {
       "kind": "coupon",
