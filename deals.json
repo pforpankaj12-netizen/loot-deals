@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T20:28:24+05:30",
+  "updated_at": "2026-12-26T20:35:20+05:30",
   "deals": [
+    {
+      "title": "ZEBRONICS BRO Wired Earphones, In-Line MIC, Deep Bass",
+      "price": 139,
+      "mrp": 399,
+      "discount_pct": 65.0,
+      "saving": 260,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B09R24JBYV?tag=lootkabhandar-21",
+      "image": "img/5108.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5108,
+      "posted_at": "2026-12-26T20:35:20+05:30"
+    },
     {
       "title": "Grab it before it's gone!PUMA Sneaker Deal 🔥😍💥 Now only",
       "price": 2099,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5069,
       "posted_at": "2026-12-26T10:16:06+05:30"
-    },
-    {
-      "title": "Pigeon Healthifry 3.3L Digital Air Fryer 1200W",
-      "price": 2618,
-      "mrp": 5995,
-      "discount_pct": 56.0,
-      "saving": 3377,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FCBWN172?tag=lootkabhandar-21",
-      "image": "img/5068.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5068,
-      "posted_at": "2026-12-26T09:35:48+05:30"
     },
     {
       "kind": "coupon",
