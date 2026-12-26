@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T13:43:52+05:30",
+  "updated_at": "2026-12-26T13:51:37+05:30",
   "deals": [
+    {
+      "title": "Push & Pull Door Sticker Set",
+      "price": 99,
+      "mrp": 699,
+      "discount_pct": 86.0,
+      "saving": 600,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HLBG7L1S?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5083,
+      "posted_at": "2026-12-26T13:51:37+05:30"
+    },
     {
       "title": "Grab this stylish nightwear before it's gone!LOTIK Women Printed Nightwear Set💥 Now only",
       "price": 970,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5042,
       "posted_at": "2026-12-25T20:32:14+05:30"
-    },
-    {
-      "title": "ABIOTO Sourdough Starter Kit with Baskets and Test Tools",
-      "price": 11026,
-      "mrp": 27566,
-      "discount_pct": 60.0,
-      "saving": 16540,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GQ5BXPV9?tag=lootkabhandar-21",
-      "image": "img/5041.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5041,
-      "posted_at": "2026-12-25T20:32:12+05:30"
     },
     {
       "kind": "coupon",
