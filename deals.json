@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T22:08:55+05:30",
+  "updated_at": "2026-12-26T22:21:09+05:30",
   "deals": [
+    {
+      "title": "CANDY KART 15 PACK 5-in-1 Dissolvable Laundry Pods",
+      "price": 99,
+      "mrp": 599,
+      "discount_pct": 83.0,
+      "saving": 500,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HVC762X2?tag=lootkabhandar-21",
+      "image": "img/5118.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5118,
+      "posted_at": "2026-12-26T22:21:09+05:30"
+    },
     {
       "title": "Super Angel Lemon Washing Machine Cleaner Tablets 15 Pcs",
       "price": 79,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5079,
       "posted_at": "2026-12-26T12:52:39+05:30"
-    },
-    {
-      "title": "Get ready for this amazing deal!Lenovo 15 Business Laptop Deal 🔥😍💥 Now only",
-      "price": 61990,
-      "mrp": 184899,
-      "discount_pct": 66.0,
-      "saving": 122909,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HLT2S8FN?tag=lootkabhandar-21",
-      "image": "img/5078.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5078,
-      "posted_at": "2026-12-26T12:45:43+05:30"
     },
     {
       "kind": "coupon",
