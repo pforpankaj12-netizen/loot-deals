@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T20:38:26+05:30",
+  "updated_at": "2026-12-26T21:21:15+05:30",
   "deals": [
+    {
+      "title": "Khadi Skin Care Combo Powder - Charcoal, Hibiscus, Amla",
+      "price": 245,
+      "mrp": 500,
+      "discount_pct": 51.0,
+      "saving": 255,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H3BSHNBF?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5115,
+      "posted_at": "2026-12-26T21:21:15+05:30"
+    },
+    {
+      "title": "Nail Clippers Set of 4 – Stainless Steel",
+      "price": 82,
+      "mrp": 199,
+      "discount_pct": 59.0,
+      "saving": 117,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0F4KPFWQ5?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5114,
+      "posted_at": "2026-12-26T21:20:47+05:30"
+    },
+    {
+      "title": "Homeybiz 10 Pcs Eco Laundry Ball",
+      "price": 59,
+      "mrp": 199,
+      "discount_pct": 70.0,
+      "saving": 140,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0D9Y23BPM?tag=lootkabhandar-21",
+      "image": "img/5113.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5113,
+      "posted_at": "2026-12-26T21:20:17+05:30"
+    },
     {
       "title": "CLUB BOLLYWOOD Portable External Hard Drive USB 2.0 2TB for Laptop for Mac Blue",
       "price": 621,
@@ -482,45 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 5076,
       "posted_at": "2026-12-26T12:35:01+05:30"
-    },
-    {
-      "title": "Grab this deal before it's gone!Skybags NEXUS Laptop Backpack Deal 🔥😍💥 Now only",
-      "price": 789,
-      "mrp": 2800,
-      "discount_pct": 72.0,
-      "saving": 2011,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CJ419811?tag=lootkabhandar-21",
-      "image": "img/5075.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5075,
-      "posted_at": "2026-12-26T11:27:59+05:30"
-    },
-    {
-      "title": "Wildplay Chocolate Spray 30ml Perfume",
-      "price": 99,
-      "mrp": 399,
-      "discount_pct": 75.0,
-      "saving": 300,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DTJBRV99?tag=lootkabhandar-21",
-      "image": "img/5074.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5074,
-      "posted_at": "2026-12-26T11:05:40+05:30"
-    },
-    {
-      "title": "boAt Type C to C 65W Fast Charging Cable",
-      "price": 179,
-      "mrp": 799,
-      "discount_pct": 78.0,
-      "saving": 620,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FMRLJ9LF?tag=lootkabhandar-21",
-      "image": "img/5073.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5073,
-      "posted_at": "2026-12-26T10:53:04+05:30"
     },
     {
       "kind": "coupon",
