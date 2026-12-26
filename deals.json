@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T13:59:05+05:30",
+  "updated_at": "2026-12-26T14:35:53+05:30",
   "deals": [
+    {
+      "title": "nsb herbals 50 ML Clear / Transparent Round Empty Glass Bottle + Glass Dropper + Gold Ring + Silcon Black Teat, Refillable, Leak Proof For Essential Oils, Perfumes (Pack of 3)",
+      "price": 155,
+      "mrp": 499,
+      "discount_pct": 69.0,
+      "saving": 344,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09VZJD6C6?tag=lootkabhandar-21",
+      "image": "img/5086.jpg",
+      "category": "Jewellery",
+      "telegram_msg_id": 5086,
+      "posted_at": "2026-12-26T14:35:53+05:30"
+    },
+    {
+      "title": "Autumn Bloom 2 in 1 Air Purifier & Lamp | Removes 98.5% Pollutants, Pet Dander, Smoke, Dust & Pollen | 0.3 micron | Designed in Sweden | Smart Sensor | Auto & Night Mode | 250 sqft | 1 Yr Warranty",
+      "price": 11535,
+      "mrp": 19999,
+      "discount_pct": 42.0,
+      "saving": 8464,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HLL7KKPP?tag=lootkabhandar-21",
+      "image": "img/5085.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5085,
+      "posted_at": "2026-12-26T14:35:50+05:30"
+    },
     {
       "title": "Axe Signature Dark Temptation Deodorant 154 ml",
       "price": 120,
@@ -495,32 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 5045,
       "posted_at": "2026-12-25T20:36:03+05:30"
-    },
-    {
-      "title": "Wooden Piggy Bank Money Saving for Kids & Adults",
-      "price": 99,
-      "mrp": 299,
-      "discount_pct": 67.0,
-      "saving": 200,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H2YCLL8G?tag=lootkabhandar-21",
-      "image": "img/5044.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5044,
-      "posted_at": "2026-12-25T20:35:19+05:30"
-    },
-    {
-      "title": "2 Pcs Round Crochet Table Mats,Vintage Lace Table Cloth for Dining Table, Table Cover Cloth, Study Table,Handmade Embroidered Table Mats（White）",
-      "price": 549,
-      "mrp": 1399,
-      "discount_pct": 61.0,
-      "saving": 850,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FJ1YMFRZ?tag=lootkabhandar-21",
-      "image": "img/5043.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5043,
-      "posted_at": "2026-12-25T20:32:17+05:30"
     },
     {
       "kind": "coupon",
