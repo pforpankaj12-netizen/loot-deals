@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T22:43:17+05:30",
+  "updated_at": "2026-12-26T23:22:52+05:30",
   "deals": [
+    {
+      "title": "MILTON Cool Touch Square 1600 Container, 1580 ml, Blue",
+      "price": 342,
+      "mrp": 684,
+      "discount_pct": 50.0,
+      "saving": 342,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DGG7L6M3?tag=lootkabhandar-21",
+      "image": "img/5121.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5121,
+      "posted_at": "2026-12-26T23:22:52+05:30"
+    },
+    {
+      "title": "6 Amp Extension Board with 4mtr Cable",
+      "price": 234,
+      "mrp": 1399,
+      "discount_pct": 83.0,
+      "saving": 1165,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B08JCDPDGM?tag=lootkabhandar-21",
+      "image": "img/5120.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5120,
+      "posted_at": "2026-12-26T23:22:45+05:30"
+    },
     {
       "title": "Zista Super Strong Waterproof Tape 2\" x 5m",
       "price": 159,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5082,
       "posted_at": "2026-12-26T13:43:52+05:30"
-    },
-    {
-      "title": "Snag this deal before it's gone!CARLTON LONDON Cotton King Flat Bedsheet💥 Now only",
-      "price": 703,
-      "mrp": 2579,
-      "discount_pct": 73.0,
-      "saving": 1876,
-      "store": "Flipkart",
-      "link": "https://fktr.in/7mtnkaB",
-      "image": "img/5081.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5081,
-      "posted_at": "2026-12-26T13:43:49+05:30"
-    },
-    {
-      "title": "GoSriKi Women's Polyester Printed Straight Kurta",
-      "price": 6520,
-      "mrp": 25999,
-      "discount_pct": 75.0,
-      "saving": 19479,
-      "store": "Amazon",
-      "link": "https://amazon.in/b?node=1571271031&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 5080,
-      "posted_at": "2026-12-26T13:35:16+05:30"
     },
     {
       "kind": "coupon",
