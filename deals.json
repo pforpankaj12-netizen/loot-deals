@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T19:51:45+05:30",
+  "updated_at": "2026-12-26T20:06:02+05:30",
   "deals": [
+    {
+      "title": "DABUR Herb'L Activated Charcoal Toothpaste 240G",
+      "price": 96,
+      "mrp": 365,
+      "discount_pct": 74.0,
+      "saving": 269,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0BQC6B15R?tag=lootkabhandar-21",
+      "image": "img/5105.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5105,
+      "posted_at": "2026-12-26T20:06:02+05:30"
+    },
     {
       "title": "Impulse Curve 80L Rucksack Backpack",
       "price": 999,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 5066,
       "posted_at": "2026-12-26T08:33:10+05:30"
-    },
-    {
-      "title": "Orient Electric Orbis Rechargeable Personal Fan 360° Rotation",
-      "price": 863,
-      "mrp": 2600,
-      "discount_pct": 67.0,
-      "saving": 1737,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GQZGMNLC?tag=lootkabhandar-21",
-      "image": "img/5065.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5065,
-      "posted_at": "2026-12-26T08:21:49+05:30"
     },
     {
       "kind": "coupon",
