@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T16:23:32+05:30",
+  "updated_at": "2026-12-26T16:36:45+05:30",
   "deals": [
+    {
+      "title": "500-in-1 Rechargeable Handheld Video Game Console for Kids | 3 Inch Display, Built-in Classic Games, USB Charging, Portable Retro Gaming, Pocket Size",
+      "price": 499,
+      "mrp": 1999,
+      "discount_pct": 75.0,
+      "saving": 1500,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GTYQKVTF?tag=lootkabhandar-21",
+      "image": "img/5095.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5095,
+      "posted_at": "2026-12-26T16:36:45+05:30"
+    },
+    {
+      "title": "Cello Medico Small First Aid Box | BPA-Free Emergency Indoor Outdoor Medical Utility Cabinet Organizer | Light Weight & Portable Handle | Plastic Medical Box | Transparent",
+      "price": 178,
+      "mrp": 257,
+      "discount_pct": 31.0,
+      "saving": 79,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B083BVFLHF?tag=lootkabhandar-21",
+      "image": "img/5094.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5094,
+      "posted_at": "2026-12-26T16:36:42+05:30"
+    },
+    {
+      "title": "JAGIRA Divine Touch Water Proof Wooden Chopping Board with Wood Handle, Multipurpose Cutting Board for Vegetables, Fruits & Cheese, for Kitchen Use, BPA Free, Eco-Friendly, Anti-Microbial (Pack of 1)",
+      "price": 99,
+      "mrp": 799,
+      "discount_pct": 88.0,
+      "saving": 700,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GBD9STHB?tag=lootkabhandar-21",
+      "image": "img/5093.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 5093,
+      "posted_at": "2026-12-26T16:36:40+05:30"
+    },
     {
       "title": "Samsung 45W Fast Charging USB-C Wall Adapter",
       "price": 599,
@@ -482,45 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 5056,
       "posted_at": "2026-12-26T08:06:16+05:30"
-    },
-    {
-      "title": "Shoe Bag for Travel - Pack of 1",
-      "price": 19,
-      "mrp": 499,
-      "discount_pct": 96.0,
-      "saving": 480,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HX9CT6J8?tag=lootkabhandar-21",
-      "image": "img/5053.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5053,
-      "posted_at": "2026-12-25T23:53:55+05:30"
-    },
-    {
-      "title": "Clo Women's Cotton Spandex Solid Non-Padded Bra",
-      "price": 180,
-      "mrp": 599,
-      "discount_pct": 70.0,
-      "saving": 419,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0BX4CBFP5?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5052,
-      "posted_at": "2026-12-25T23:46:30+05:30"
-    },
-    {
-      "title": "WROGN Men's Anti-slip Slides ₹",
-      "price": 326,
-      "mrp": null,
-      "discount_pct": 83.0,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GV4FKP26?tag=lootkabhandar-21",
-      "image": "img/5051.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5051,
-      "posted_at": "2026-12-25T23:06:35+05:30"
     },
     {
       "kind": "coupon",
