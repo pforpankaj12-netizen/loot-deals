@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T08:33:10+05:30",
+  "updated_at": "2026-12-26T09:21:29+05:30",
   "deals": [
+    {
+      "title": "AGARO Blaze USB 3.0 to Type C OTG Adapter, Compatible with Thunderbolt to USB Adapter, Laptops Including MacBook Pro, Air and All Type-C Devices, Portable and High-Speed Data Transfer",
+      "price": 399,
+      "mrp": 999,
+      "discount_pct": 60.0,
+      "saving": 600,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B07PFJ5W31?tag=lootkabhandar-21",
+      "image": "img/5067.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5067,
+      "posted_at": "2026-12-26T09:21:29+05:30"
+    },
     {
       "title": "Drumstone (𝐒𝐩𝐞𝐜𝐢𝐚𝐥 𝟐𝟎 𝐘𝐞𝐚𝐫𝐬 𝐖𝐚𝐫𝐫𝐚𝐧𝐭𝐲) Portable Air Conditioner Fan Mini Air Cooler with Mist Humidifier, LED Light, Timer, Personal Cooling for Room & Office",
       "price": 949,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 5026,
       "posted_at": "2026-12-25T18:26:37+05:30"
-    },
-    {
-      "title": "SNEAKARE Quick Shoe Cleaning Kit",
-      "price": 329,
-      "mrp": 999,
-      "discount_pct": 67.0,
-      "saving": 670,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CNM27L5P?tag=lootkabhandar-21",
-      "image": "img/5025.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5025,
-      "posted_at": "2026-12-25T18:03:44+05:30"
     },
     {
       "kind": "coupon",
