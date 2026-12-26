@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T19:44:54+05:30",
+  "updated_at": "2026-12-26T19:51:45+05:30",
   "deals": [
+    {
+      "title": "Impulse Curve 80L Rucksack Backpack",
+      "price": 999,
+      "mrp": 5500,
+      "discount_pct": 82.0,
+      "saving": 4501,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B09GKKQ9VM?tag=lootkabhandar-21",
+      "image": "img/5104.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5104,
+      "posted_at": "2026-12-26T19:51:45+05:30"
+    },
     {
       "title": "Travel in style with this amazing deal!ARISTOCRAT Unisex Harbor Check-in Trolley Bag 🔥😍💥 Now only",
       "price": 2639,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5065,
       "posted_at": "2026-12-26T08:21:49+05:30"
-    },
-    {
-      "title": "Zebronics in-Ear Wireless Earbuds, 50dB Hybrid ANC, Upto 27 Hrs Backup, Transparency Mode, 13mm Neodymium Magnet Drivers, 3 EQ Modes, Low-Latency Gaming, Quad Mic, BT v6.0 (Monk Pro, Black)",
-      "price": 640,
-      "mrp": 5999,
-      "discount_pct": 89.0,
-      "saving": 5359,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FQ31HT7P?tag=lootkabhandar-21",
-      "image": "img/5064.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5064,
-      "posted_at": "2026-12-26T08:21:43+05:30"
     },
     {
       "kind": "coupon",
