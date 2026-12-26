@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T23:22:52+05:30",
+  "updated_at": "2026-12-26T23:34:30+05:30",
   "deals": [
+    {
+      "title": "Maybelline New York Superstay Teddy Tint Lip and Cheek Color",
+      "price": 404,
+      "mrp": 749,
+      "discount_pct": 46.0,
+      "saving": 345,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0D9WBTMHL?tag=lootkabhandar-21",
+      "image": "img/5122.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5122,
+      "posted_at": "2026-12-26T23:34:30+05:30"
+    },
     {
       "title": "MILTON Cool Touch Square 1600 Container, 1580 ml, Blue",
       "price": 342,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5083,
       "posted_at": "2026-12-26T13:51:37+05:30"
-    },
-    {
-      "title": "Grab this stylish nightwear before it's gone!LOTIK Women Printed Nightwear Set💥 Now only",
-      "price": 970,
-      "mrp": 2499,
-      "discount_pct": 61.0,
-      "saving": 1529,
-      "store": "Ajio",
-      "link": "https://ajiio.in/4K3KRdc",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5082,
-      "posted_at": "2026-12-26T13:43:52+05:30"
     },
     {
       "kind": "coupon",
