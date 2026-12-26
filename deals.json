@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T12:37:21+05:30",
+  "updated_at": "2026-12-26T12:45:43+05:30",
   "deals": [
+    {
+      "title": "Get ready for this amazing deal!Lenovo 15 Business Laptop Deal 🔥😍💥 Now only",
+      "price": 61990,
+      "mrp": 184899,
+      "discount_pct": 66.0,
+      "saving": 122909,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HLT2S8FN?tag=lootkabhandar-21",
+      "image": "img/5078.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5078,
+      "posted_at": "2026-12-26T12:45:43+05:30"
+    },
     {
       "title": "Amazon Brand - Solimo Polypropylene Nestable & Stackable Container Set, Round, 1900 Ml, Set Of 4, Pink",
       "price": 195,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5037,
       "posted_at": "2026-12-25T19:49:45+05:30"
-    },
-    {
-      "title": "Grab this stylish trolley bag before it's gone!AMERICAN Men Hard Body Trolley Bag - S Deal 🔥😍💥 Now only",
-      "price": 3978,
-      "mrp": 7380,
-      "discount_pct": 46.0,
-      "saving": 3402,
-      "store": "Ajio",
-      "link": "https://ajiio.in/QPo4p5s",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5036,
-      "posted_at": "2026-12-25T19:44:03+05:30"
     },
     {
       "kind": "coupon",
