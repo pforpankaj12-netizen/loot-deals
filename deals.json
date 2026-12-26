@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T09:35:48+05:30",
+  "updated_at": "2026-12-26T10:16:06+05:30",
   "deals": [
+    {
+      "title": "Unisex Woolen Beanie/Winter Cap & Neck Warmer Muffler",
+      "price": 109,
+      "mrp": 899,
+      "discount_pct": 88.0,
+      "saving": 790,
+      "store": "Amazon",
+      "link": "https://amazon.in/clp/B0HXQQVFWK?lv=shuf&btn_type=ss&btn_ref=srctok-30438d47bcb80f71&channelId=704&ascsubtag=20261226cl7yi23dgq4b&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5069,
+      "posted_at": "2026-12-26T10:16:06+05:30"
+    },
     {
       "title": "Pigeon Healthifry 3.3L Digital Air Fryer 1200W",
       "price": 2618,
@@ -508,19 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 5028,
       "posted_at": "2026-12-25T18:31:25+05:30"
-    },
-    {
-      "title": "Pidilite Stain Off - Fabric Stain Remover Liquid (50 Ml), 1 Count",
-      "price": 60,
-      "mrp": 1200,
-      "discount_pct": 95.0,
-      "saving": 1140,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B00PEZ6NC0?tag=lootkabhandar-21",
-      "image": "img/5027.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5027,
-      "posted_at": "2026-12-25T18:31:23+05:30"
     },
     {
       "kind": "coupon",
