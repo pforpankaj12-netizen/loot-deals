@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T22:21:09+05:30",
+  "updated_at": "2026-12-26T22:43:17+05:30",
   "deals": [
+    {
+      "title": "Zista Super Strong Waterproof Tape 2\" x 5m",
+      "price": 159,
+      "mrp": 499,
+      "discount_pct": 68.0,
+      "saving": 340,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H6NC774L?tag=lootkabhandar-21",
+      "image": "img/5119.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5119,
+      "posted_at": "2026-12-26T22:43:17+05:30"
+    },
     {
       "title": "CANDY KART 15 PACK 5-in-1 Dissolvable Laundry Pods",
       "price": 99,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 5080,
       "posted_at": "2026-12-26T13:35:16+05:30"
-    },
-    {
-      "title": "Dove Sakura Blossom Body Wash 1000ml",
-      "price": 284,
-      "mrp": 499,
-      "discount_pct": 43.0,
-      "saving": 215,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0BHTNWSZF?tag=lootkabhandar-21",
-      "image": "img/5079.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5079,
-      "posted_at": "2026-12-26T12:52:39+05:30"
     },
     {
       "kind": "coupon",
