@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T10:33:58+05:30",
+  "updated_at": "2026-12-26T10:38:38+05:30",
   "deals": [
+    {
+      "title": "e94Store Rechargeable Silicone Pear Night Lamp",
+      "price": 348,
+      "mrp": 1499,
+      "discount_pct": 77.0,
+      "saving": 1151,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DD7GZTL3?tag=lootkabhandar-21",
+      "image": "img/5072.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5072,
+      "posted_at": "2026-12-26T10:38:38+05:30"
+    },
     {
       "title": "CrowdHall Motivation Photo Frame | Motivation Frame | Motivational Quotes Wall Art for Living Room, Home Decor, Bedroom, Office. (Size 13 X 17 inch, 4 Frame Combo) (6.5 x 8.5 Each Frame Size)",
       "price": 279,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5031,
       "posted_at": "2026-12-25T18:50:43+05:30"
-    },
-    {
-      "title": "Kitchen Cleaner 500ml",
-      "price": 149,
-      "mrp": 299,
-      "discount_pct": 50.0,
-      "saving": 150,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HP756GV2?tag=lootkabhandar-21",
-      "image": "img/5030.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 5030,
-      "posted_at": "2026-12-25T18:38:39+05:30"
     },
     {
       "kind": "coupon",
