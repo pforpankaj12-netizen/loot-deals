@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T21:54:46+05:30",
+  "updated_at": "2026-12-26T22:08:55+05:30",
   "deals": [
+    {
+      "title": "Super Angel Lemon Washing Machine Cleaner Tablets 15 Pcs",
+      "price": 79,
+      "mrp": 499,
+      "discount_pct": 84.0,
+      "saving": 420,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HJ8HG11G?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Home & Appliances",
+      "telegram_msg_id": 5117,
+      "posted_at": "2026-12-26T22:08:55+05:30"
+    },
     {
       "title": "2-in-1 Anti-Yellowing Clear Case for iPhone",
       "price": 999,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5078,
       "posted_at": "2026-12-26T12:45:43+05:30"
-    },
-    {
-      "title": "Amazon Brand - Solimo Polypropylene Nestable & Stackable Container Set, Round, 1900 Ml, Set Of 4, Pink",
-      "price": 195,
-      "mrp": 499,
-      "discount_pct": 61.0,
-      "saving": 304,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0BXWQ5BZY?tag=lootkabhandar-21",
-      "image": "img/5077.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5077,
-      "posted_at": "2026-12-26T12:37:21+05:30"
     },
     {
       "kind": "coupon",
