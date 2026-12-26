@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T10:24:06+05:30",
+  "updated_at": "2026-12-26T10:33:58+05:30",
   "deals": [
+    {
+      "title": "CrowdHall Motivation Photo Frame | Motivation Frame | Motivational Quotes Wall Art for Living Room, Home Decor, Bedroom, Office. (Size 13 X 17 inch, 4 Frame Combo) (6.5 x 8.5 Each Frame Size)",
+      "price": 279,
+      "mrp": 1499,
+      "discount_pct": 81.0,
+      "saving": 1220,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H5W1VHLY?tag=lootkabhandar-21",
+      "image": "img/5071.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5071,
+      "posted_at": "2026-12-26T10:33:58+05:30"
+    },
     {
       "title": "Cetaphil Baby Mild Cleansing Bar 3 x 100gm",
       "price": 380,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 5030,
       "posted_at": "2026-12-25T18:38:39+05:30"
-    },
-    {
-      "title": "Grab this amazing backpack before it's gone!Safari Omega Large Laptop Backpack Deal 🔥😍💥 Now only",
-      "price": 761,
-      "mrp": 3396,
-      "discount_pct": 78.0,
-      "saving": 2635,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B097JJ2CK6?tag=lootkabhandar-21",
-      "image": "img/5029.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5029,
-      "posted_at": "2026-12-25T18:32:59+05:30"
     },
     {
       "kind": "coupon",
