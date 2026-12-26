@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T11:27:59+05:30",
+  "updated_at": "2026-12-26T12:35:01+05:30",
   "deals": [
+    {
+      "title": "Drumstone 𝟏𝟓-𝐘𝐞𝐚𝐫 𝐖𝐚𝐫𝐫𝐚𝐧𝐭𝐲 Portable Instant Electric Water Heater with Copper Coil | ABS Body, Auto Shut-Off | Quick Heating Tap Geyser for Kitchen & Bathroom Use – Wall Mount",
+      "price": 999,
+      "mrp": 4999,
+      "discount_pct": 80.0,
+      "saving": 4000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FPDD88XK?tag=lootkabhandar-21",
+      "image": "img/5076.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 5076,
+      "posted_at": "2026-12-26T12:35:01+05:30"
+    },
     {
       "title": "Grab this deal before it's gone!Skybags NEXUS Laptop Backpack Deal 🔥😍💥 Now only",
       "price": 789,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5035,
       "posted_at": "2026-12-25T19:31:59+05:30"
-    },
-    {
-      "title": "Homica Magic Eraser Sponge (Pack of 4)",
-      "price": 99,
-      "mrp": 499,
-      "discount_pct": 80.0,
-      "saving": 400,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H1P22M8J?tag=lootkabhandar-21",
-      "image": "img/5034.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5034,
-      "posted_at": "2026-12-25T19:20:12+05:30"
     },
     {
       "kind": "coupon",
