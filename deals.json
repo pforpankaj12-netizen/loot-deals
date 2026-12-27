@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T17:34:47+05:30",
+  "updated_at": "2026-12-27T17:52:05+05:30",
   "deals": [
+    {
+      "title": "Fiama Shower Gel Body Wash Blackcurrant (750ml)",
+      "price": 180,
+      "mrp": 749,
+      "discount_pct": 76.0,
+      "saving": 569,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B098LR2L3K?tag=lootkabhandar-21",
+      "image": "img/5166.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5166,
+      "posted_at": "2026-12-27T17:52:05+05:30"
+    },
     {
       "title": "Yardley London| Shower Gel| Morning Dew| with Natural Oils of Lily of the Valley & Frangipani| No Parabens| No Silicones | 500ml",
       "price": 249,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5127,
       "posted_at": "2026-12-27T08:07:25+05:30"
-    },
-    {
-      "title": "TOSAA Triply Tasla with Glass Lid 22 cm",
-      "price": 736,
-      "mrp": 1965,
-      "discount_pct": 62.0,
-      "saving": 1229,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H7XHVQZ9?tag=lootkabhandar-21",
-      "image": "img/5126.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5126,
-      "posted_at": "2026-12-27T08:07:17+05:30"
     },
     {
       "kind": "coupon",
