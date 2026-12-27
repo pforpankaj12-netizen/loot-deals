@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T11:15:24+05:30",
+  "updated_at": "2026-12-27T11:22:03+05:30",
   "deals": [
+    {
+      "title": "Maybelline New York Sunkisser Highlighter + Blush, 09 Midnight",
+      "price": 265,
+      "mrp": 999,
+      "discount_pct": 73.0,
+      "saving": 734,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CWS29GZ2?tag=lootkabhandar-21",
+      "image": "img/5147.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5147,
+      "posted_at": "2026-12-27T11:22:03+05:30"
+    },
     {
       "title": "CELLO Kidzbee Melamine Pentameal Meal Set 5 Pieces",
       "price": 357,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5106,
       "posted_at": "2026-12-26T20:20:25+05:30"
-    },
-    {
-      "title": "DABUR Herb'L Activated Charcoal Toothpaste 240G",
-      "price": 96,
-      "mrp": 365,
-      "discount_pct": 74.0,
-      "saving": 269,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0BQC6B15R?tag=lootkabhandar-21",
-      "image": "img/5105.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5105,
-      "posted_at": "2026-12-26T20:06:02+05:30"
     },
     {
       "kind": "coupon",
