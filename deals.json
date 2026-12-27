@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T12:40:36+05:30",
+  "updated_at": "2026-12-27T14:06:13+05:30",
   "deals": [
+    {
+      "title": "Lee Cooper Chronograph Blue Round Dial Men's Watch",
+      "price": 4189,
+      "mrp": 19350,
+      "discount_pct": 78.0,
+      "saving": 15161,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CCBKNNQD?tag=lootkabhandar-21",
+      "image": "img/5152.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 5152,
+      "posted_at": "2026-12-27T14:06:13+05:30"
+    },
     {
       "title": "Barbie Nurse Blonde Petite Doll (12 inches) with Scrubs Top & Pants Set, White Shoes & Stethoscope Accessory, Great Gift for Ages 3 Years Old & Up",
       "price": 199,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5111,
       "posted_at": "2026-12-26T20:38:22+05:30"
-    },
-    {
-      "title": "Primate Motorcycle Bluetooth Helmet Headset – Dual Phone Connection, IP67 Waterproof, Hands-Free Music & GPS (White 10)",
-      "price": 999,
-      "mrp": 3999,
-      "discount_pct": 75.0,
-      "saving": 3000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F6VHRHNS?tag=lootkabhandar-21",
-      "image": "img/5110.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 5110,
-      "posted_at": "2026-12-26T20:38:19+05:30"
     },
     {
       "kind": "coupon",
