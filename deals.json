@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T08:07:25+05:30",
+  "updated_at": "2026-12-27T08:15:15+05:30",
   "deals": [
+    {
+      "title": "Head & Shoulders Anti Dandruff Shampoo 1 Ltr @",
+      "price": 381,
+      "mrp": null,
+      "discount_pct": 59.0,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0764M9QVV?tag=lootkabhandar-21",
+      "image": "img/5128.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5128,
+      "posted_at": "2026-12-27T08:15:15+05:30"
+    },
     {
       "title": "CELLO Aquaria Glass Water Bottle For Daily Use 1000 ml,... & more from",
       "price": 145,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5087,
       "posted_at": "2026-12-26T15:04:25+05:30"
-    },
-    {
-      "title": "nsb herbals 50 ML Clear / Transparent Round Empty Glass Bottle + Glass Dropper + Gold Ring + Silcon Black Teat, Refillable, Leak Proof For Essential Oils, Perfumes (Pack of 3)",
-      "price": 155,
-      "mrp": 499,
-      "discount_pct": 69.0,
-      "saving": 344,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B09VZJD6C6?tag=lootkabhandar-21",
-      "image": "img/5086.jpg",
-      "category": "Jewellery",
-      "telegram_msg_id": 5086,
-      "posted_at": "2026-12-26T14:35:53+05:30"
     },
     {
       "kind": "coupon",
