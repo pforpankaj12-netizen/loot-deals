@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T21:35:30+05:30",
+  "updated_at": "2026-12-27T21:47:18+05:30",
   "deals": [
+    {
+      "title": "Kenneth Cole Reaction Black Date Dial Chronograph Watch",
+      "price": 2528,
+      "mrp": 5999,
+      "discount_pct": 58.0,
+      "saving": 3471,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DR2NR3F4?tag=lootkabhandar-21",
+      "image": "img/5185.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 5185,
+      "posted_at": "2026-12-27T21:47:18+05:30"
+    },
     {
       "title": "Cetaphil Baby Daily Lotion - (50ml) And Gentle Wash & Shampoo - (50ml)",
       "price": 145,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5146,
       "posted_at": "2026-12-27T11:15:24+05:30"
-    },
-    {
-      "title": "Clenit Garbage Bags | Large Size | 60 Bags",
-      "price": 113,
-      "mrp": 240,
-      "discount_pct": 53.0,
-      "saving": 127,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H6KJ71V2?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5145,
-      "posted_at": "2026-12-27T11:08:00+05:30"
     },
     {
       "kind": "coupon",
