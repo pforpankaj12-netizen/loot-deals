@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T19:40:45+05:30",
+  "updated_at": "2026-12-27T20:10:00+05:30",
   "deals": [
+    {
+      "title": "Orient Electric Geyser (Water Heater)3099 (5.9 Ltr) : (15 Ltr) : (25 Ltr) : Electric LED Bulb12W (Pack Of 6) : (9W, Pack Of 4) : Inverter LED Bulb /259",
+      "price": 489,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0C82PJH3S?tag=lootkabhandar-21",
+      "image": "img/5177.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 5177,
+      "posted_at": "2026-12-27T20:10:00+05:30"
+    },
+    {
+      "title": "Dry Fruit & Vegetable Slicer with Stainless Steel Blade",
+      "price": 299,
+      "mrp": 999,
+      "discount_pct": 70.0,
+      "saving": 700,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HDLR6G6N?tag=lootkabhandar-21",
+      "image": "img/5176.jpg",
+      "category": "Grocery & Food",
+      "telegram_msg_id": 5176,
+      "posted_at": "2026-12-27T20:09:47+05:30"
+    },
     {
       "title": "Transform your bedroom in style!KAANY FAB Cotton Double Bed Sheet with 2 Pillow Covers Deal 🔥😍💥 Now only",
       "price": 365,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5138,
       "posted_at": "2026-12-27T09:49:59+05:30"
-    },
-    {
-      "title": "Lenovo M8 HD 2nd Gen Tablet",
-      "price": 11095,
-      "mrp": 19499,
-      "discount_pct": 43.0,
-      "saving": 8404,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0919NL1HZ?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Electronics",
-      "telegram_msg_id": 5137,
-      "posted_at": "2026-12-27T09:49:03+05:30"
-    },
-    {
-      "title": "Kesh Art Hair Growth Serum 50ml",
-      "price": 519,
-      "mrp": 1299,
-      "discount_pct": 60.0,
-      "saving": 780,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CF8D8K1M?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5136,
-      "posted_at": "2026-12-27T09:33:05+05:30"
     },
     {
       "kind": "coupon",
