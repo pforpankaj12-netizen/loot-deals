@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T18:10:38+05:30",
+  "updated_at": "2026-12-27T18:42:40+05:30",
   "deals": [
+    {
+      "title": "BIG VUE 120 Inches Fixed Frame Projector Screen 16:9 Diagonal Active 3D 4K Ultra Hd Projector Screen for Classroom, Office & Home Theater (120 Inch, High Contrast Alr)",
+      "price": 11235,
+      "mrp": 49900,
+      "discount_pct": 77.0,
+      "saving": 38665,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B08RDCMT7W?tag=lootkabhandar-21",
+      "image": "img/5169.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 5169,
+      "posted_at": "2026-12-27T18:42:40+05:30"
+    },
+    {
+      "title": "Rubans Long Necklace Set Gold Plated Traditional Stylish Multicolour Jewellery Gift for Women & Girls",
+      "price": 407,
+      "mrp": 3700,
+      "discount_pct": 89.0,
+      "saving": 3293,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0D6G7SHGS?tag=lootkabhandar-21",
+      "image": "img/5168.jpg",
+      "category": "Jewellery",
+      "telegram_msg_id": 5168,
+      "posted_at": "2026-12-27T18:42:38+05:30"
+    },
     {
       "title": "Orient Electric 12W Surface LED Panel Light (Pack Of 10) ₹2763.",
       "price": 2763,
@@ -495,32 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 5130,
       "posted_at": "2026-12-27T08:21:33+05:30"
-    },
-    {
-      "title": "Head & Shoulders Anti Dandruff Shampoo 340ml",
-      "price": 299,
-      "mrp": 699,
-      "discount_pct": 57.0,
-      "saving": 400,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0769LRX82?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5129,
-      "posted_at": "2026-12-27T08:21:17+05:30"
-    },
-    {
-      "title": "Head & Shoulders Anti Dandruff Shampoo 1 Ltr @",
-      "price": 381,
-      "mrp": null,
-      "discount_pct": 59.0,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0764M9QVV?tag=lootkabhandar-21",
-      "image": "img/5128.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5128,
-      "posted_at": "2026-12-27T08:15:15+05:30"
     },
     {
       "kind": "coupon",
