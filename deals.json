@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T10:05:43+05:30",
+  "updated_at": "2026-12-27T10:19:22+05:30",
   "deals": [
+    {
+      "title": "ACTIVA 25L Storage Water Heater Geyser 2kW ISI",
+      "price": 3999,
+      "mrp": 7499,
+      "discount_pct": 47.0,
+      "saving": 3500,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B07V33VP4P?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Home & Appliances",
+      "telegram_msg_id": 5142,
+      "posted_at": "2026-12-27T10:19:22+05:30"
+    },
+    {
+      "title": "Gadgets WRAP Mouse Pad with Anti-Slip Base",
+      "price": 67,
+      "mrp": 149,
+      "discount_pct": 55.0,
+      "saving": 82,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FQV4W6X6?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Electronics",
+      "telegram_msg_id": 5141,
+      "posted_at": "2026-12-27T10:18:52+05:30"
+    },
     {
       "title": "ApisGold Mixed Fruit Jam 1kg Jar",
       "price": 149,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5101,
       "posted_at": "2026-12-26T19:07:50+05:30"
-    },
-    {
-      "title": "4-in-1 Silicone Bath Brush Set - ZOIY",
-      "price": 179,
-      "mrp": 999,
-      "discount_pct": 82.0,
-      "saving": 820,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GF3G42ZV?tag=lootkabhandar-21",
-      "image": "img/5100.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5100,
-      "posted_at": "2026-12-26T18:38:11+05:30"
-    },
-    {
-      "title": "MSI B550M-A PRO Motherboard, Micro-ATX",
-      "price": 6989,
-      "mrp": 13999,
-      "discount_pct": 50.0,
-      "saving": 7010,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B08MWFDPMS?tag=lootkabhandar-21",
-      "image": "img/5099.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5099,
-      "posted_at": "2026-12-26T18:38:03+05:30"
     },
     {
       "kind": "coupon",
