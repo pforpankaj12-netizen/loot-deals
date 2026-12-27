@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T14:50:53+05:30",
+  "updated_at": "2026-12-27T15:02:20+05:30",
   "deals": [
+    {
+      "title": "MarwarBites Chia Seeds for Eating 1kg",
+      "price": 299,
+      "mrp": 599,
+      "discount_pct": 50.0,
+      "saving": 300,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HW88KLK4?tag=lootkabhandar-21",
+      "image": "img/5158.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5158,
+      "posted_at": "2026-12-27T15:02:20+05:30"
+    },
     {
       "title": "iNFiRe FireBar 12 Bluetooth Soundbar Speaker, 12W Powerful Sound, Upto 10 Hrs Playtime, Soundbar for Phone/TV/Laptop/Tablets/Projectors, with TWS Function (Black)",
       "price": 527,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 5117,
       "posted_at": "2026-12-26T22:08:55+05:30"
-    },
-    {
-      "title": "2-in-1 Anti-Yellowing Clear Case for iPhone",
-      "price": 999,
-      "mrp": 2999,
-      "discount_pct": 67.0,
-      "saving": 2000,
-      "store": "Amazon",
-      "link": "https://amazon.in/stores/page/AF12FD1B-A4C7-477D-A2F0-158B9A4AABA2?channel=Best+Sellers&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 5116,
-      "posted_at": "2026-12-26T21:54:46+05:30"
     },
     {
       "kind": "coupon",
