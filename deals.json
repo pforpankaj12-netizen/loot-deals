@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T17:05:17+05:30",
+  "updated_at": "2026-12-27T17:22:35+05:30",
   "deals": [
+    {
+      "title": "Cortina Shear Light-Filtering Polyester Curtains Set of 2",
+      "price": 275,
+      "mrp": 1098,
+      "discount_pct": 75.0,
+      "saving": 823,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CHM7Z2PC?tag=lootkabhandar-21",
+      "image": "img/5163.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5163,
+      "posted_at": "2026-12-27T17:22:35+05:30"
+    },
     {
       "title": "Signoraware Shake N Shake 500ml Set of 2",
       "price": 150,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5122,
       "posted_at": "2026-12-26T23:34:30+05:30"
-    },
-    {
-      "title": "MILTON Cool Touch Square 1600 Container, 1580 ml, Blue",
-      "price": 342,
-      "mrp": 684,
-      "discount_pct": 50.0,
-      "saving": 342,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DGG7L6M3?tag=lootkabhandar-21",
-      "image": "img/5121.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5121,
-      "posted_at": "2026-12-26T23:22:52+05:30"
     },
     {
       "kind": "coupon",
