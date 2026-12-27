@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T11:50:58+05:30",
+  "updated_at": "2026-12-27T12:03:29+05:30",
   "deals": [
+    {
+      "title": "Secret Temptation Te Amo Aqua Perfume Body Spray for Women 120 ml",
+      "price": 83,
+      "mrp": 100,
+      "discount_pct": 60.0,
+      "saving": 16,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B071ZQ2MZ1?tag=lootkabhandar-21",
+      "image": "img/5150.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5150,
+      "posted_at": "2026-12-27T12:03:29+05:30"
+    },
     {
       "title": "TrustBasket Garden Watering Can 5L Green",
       "price": 199,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5109,
       "posted_at": "2026-12-26T20:38:16+05:30"
-    },
-    {
-      "title": "ZEBRONICS BRO Wired Earphones, In-Line MIC, Deep Bass",
-      "price": 139,
-      "mrp": 399,
-      "discount_pct": 65.0,
-      "saving": 260,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B09R24JBYV?tag=lootkabhandar-21",
-      "image": "img/5108.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5108,
-      "posted_at": "2026-12-26T20:35:20+05:30"
     },
     {
       "kind": "coupon",
