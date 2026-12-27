@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T15:02:20+05:30",
+  "updated_at": "2026-12-27T16:17:46+05:30",
   "deals": [
+    {
+      "title": "Pureit P15 15 Litre Vertical Storage Water Geyser",
+      "price": 4912,
+      "mrp": 11000,
+      "discount_pct": 55.0,
+      "saving": 6088,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HP9J5X4V?tag=lootkabhandar-21",
+      "image": "img/5159.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 5159,
+      "posted_at": "2026-12-27T16:17:46+05:30"
+    },
     {
       "title": "MarwarBites Chia Seeds for Eating 1kg",
       "price": 299,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5118,
       "posted_at": "2026-12-26T22:21:09+05:30"
-    },
-    {
-      "title": "Super Angel Lemon Washing Machine Cleaner Tablets 15 Pcs",
-      "price": 79,
-      "mrp": 499,
-      "discount_pct": 84.0,
-      "saving": 420,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HJ8HG11G?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Home & Appliances",
-      "telegram_msg_id": 5117,
-      "posted_at": "2026-12-26T22:08:55+05:30"
     },
     {
       "kind": "coupon",
