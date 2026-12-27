@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T10:39:57+05:30",
+  "updated_at": "2026-12-27T11:08:00+05:30",
   "deals": [
+    {
+      "title": "Clenit Garbage Bags | Large Size | 60 Bags",
+      "price": 113,
+      "mrp": 240,
+      "discount_pct": 53.0,
+      "saving": 127,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H6KJ71V2?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5145,
+      "posted_at": "2026-12-27T11:08:00+05:30"
+    },
     {
       "title": "One Plus USB Type C to 3.5mm Audio Jack, car Audio Connector USB Type c, Headphone Converter Cable Stereo Jack Splitter Compatible With One plus 12/12R 11/11R 10pro/10T/10R 9 9t 7 7pro Nord (Red)",
       "price": 99,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5104,
       "posted_at": "2026-12-26T19:51:45+05:30"
-    },
-    {
-      "title": "Travel in style with this amazing deal!ARISTOCRAT Unisex Harbor Check-in Trolley Bag 🔥😍💥 Now only",
-      "price": 2639,
-      "mrp": 10345,
-      "discount_pct": 74.0,
-      "saving": 7706,
-      "store": "Ajio",
-      "link": "https://ajiio.in/0zc2IDi",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5103,
-      "posted_at": "2026-12-26T19:44:54+05:30"
     },
     {
       "kind": "coupon",
