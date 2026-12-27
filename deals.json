@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T14:41:18+05:30",
+  "updated_at": "2026-12-27T14:50:53+05:30",
   "deals": [
+    {
+      "title": "iNFiRe FireBar 12 Bluetooth Soundbar Speaker, 12W Powerful Sound, Upto 10 Hrs Playtime, Soundbar for Phone/TV/Laptop/Tablets/Projectors, with TWS Function (Black)",
+      "price": 527,
+      "mrp": 1999,
+      "discount_pct": 74.0,
+      "saving": 1472,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CWV4QT65?tag=lootkabhandar-21",
+      "image": "img/5157.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5157,
+      "posted_at": "2026-12-27T14:50:53+05:30"
+    },
     {
       "title": "Magnetic Stainless Steel Small Magnetic Non-Piercing Stud Earrings For Men & Boys PACK OF 2",
       "price": 59,
@@ -508,19 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 5116,
       "posted_at": "2026-12-26T21:54:46+05:30"
-    },
-    {
-      "title": "Khadi Skin Care Combo Powder - Charcoal, Hibiscus, Amla",
-      "price": 245,
-      "mrp": 500,
-      "discount_pct": 51.0,
-      "saving": 255,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H3BSHNBF?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5115,
-      "posted_at": "2026-12-26T21:21:15+05:30"
     },
     {
       "kind": "coupon",
