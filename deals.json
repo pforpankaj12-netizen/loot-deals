@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T08:22:02+05:30",
+  "updated_at": "2026-12-27T08:33:09+05:30",
   "deals": [
+    {
+      "title": "Tata Coffee Gold Original, 50g Jar",
+      "price": 145,
+      "mrp": 425,
+      "discount_pct": 66.0,
+      "saving": 280,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B09P8VB1QC?tag=lootkabhandar-21",
+      "image": "img/5132.jpg",
+      "category": "Grocery & Food",
+      "telegram_msg_id": 5132,
+      "posted_at": "2026-12-27T08:33:09+05:30"
+    },
     {
       "title": "Motka Premium 600 ml 3-Compartment Bento Lunch Box",
       "price": 777,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5091,
       "posted_at": "2026-12-26T16:23:14+05:30"
-    },
-    {
-      "title": "Safari Forge 34L Laptop Backpack, 3 compartments, Raincover, Antitheft pocket, Trolley Sleeve, Organizer, Bottle holder, Front pocket, College bag, school bag, Formal backpack, Color- Olive",
-      "price": 1429,
-      "mrp": 4499,
-      "discount_pct": 68.0,
-      "saving": 3070,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B097B4J3WD?tag=lootkabhandar-21",
-      "image": "img/5090.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5090,
-      "posted_at": "2026-12-26T15:41:22+05:30"
     },
     {
       "kind": "coupon",
