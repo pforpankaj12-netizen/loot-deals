@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T16:41:56+05:30",
+  "updated_at": "2026-12-27T17:05:17+05:30",
   "deals": [
+    {
+      "title": "Signoraware Shake N Shake 500ml Set of 2",
+      "price": 150,
+      "mrp": 389,
+      "discount_pct": 61.0,
+      "saving": 239,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DR3BBBYN?tag=lootkabhandar-21",
+      "image": "img/5162.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5162,
+      "posted_at": "2026-12-27T17:05:17+05:30"
+    },
     {
       "title": "Trenzu 12V Mini UPS for WiFi Router | 10400mAh Battery Backup up to 10 Hours | Supports Airtel WiFi, JioFiber, Router, Modem & CCTV | Replaceable Battery & Surge Protection",
       "price": 890,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5121,
       "posted_at": "2026-12-26T23:22:52+05:30"
-    },
-    {
-      "title": "6 Amp Extension Board with 4mtr Cable",
-      "price": 234,
-      "mrp": 1399,
-      "discount_pct": 83.0,
-      "saving": 1165,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B08JCDPDGM?tag=lootkabhandar-21",
-      "image": "img/5120.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5120,
-      "posted_at": "2026-12-26T23:22:45+05:30"
     },
     {
       "kind": "coupon",
