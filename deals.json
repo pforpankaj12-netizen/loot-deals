@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T08:33:09+05:30",
+  "updated_at": "2026-12-27T08:39:12+05:30",
   "deals": [
+    {
+      "title": "Water Filter Tap Cover, Faucet Filter Cotton Bag | Keep Your Water Clean Every Day, Multi-Purpose Faucet Filter Bag (20-PCS)",
+      "price": 99,
+      "mrp": 499,
+      "discount_pct": 80.0,
+      "saving": 400,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HCNJL2LG?tag=lootkabhandar-21",
+      "image": "img/5133.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5133,
+      "posted_at": "2026-12-27T08:39:12+05:30"
+    },
     {
       "title": "Tata Coffee Gold Original, 50g Jar",
       "price": 145,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5092,
       "posted_at": "2026-12-26T16:23:32+05:30"
-    },
-    {
-      "title": "HP M190 Wireless Mouse",
-      "price": 589,
-      "mrp": 1999,
-      "discount_pct": 71.0,
-      "saving": 1410,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H42DYK8R?tag=lootkabhandar-21",
-      "image": "img/5091.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5091,
-      "posted_at": "2026-12-26T16:23:14+05:30"
     },
     {
       "kind": "coupon",
