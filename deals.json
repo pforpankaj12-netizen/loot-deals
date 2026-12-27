@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T22:46:05+05:30",
+  "updated_at": "2026-12-27T23:03:22+05:30",
   "deals": [
+    {
+      "title": "Clean TATVA Fabric Wash & Conditioner 1 Ltr",
+      "price": 176,
+      "mrp": 399,
+      "discount_pct": 56.0,
+      "saving": 223,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GD7WFYC9?tag=lootkabhandar-21",
+      "image": "img/5192.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5192,
+      "posted_at": "2026-12-27T23:03:22+05:30"
+    },
     {
       "title": "PVC Waterproof & Dustproof Apron",
       "price": 57,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5153,
       "posted_at": "2026-12-27T14:33:56+05:30"
-    },
-    {
-      "title": "Lee Cooper Chronograph Blue Round Dial Men's Watch",
-      "price": 4189,
-      "mrp": 19350,
-      "discount_pct": 78.0,
-      "saving": 15161,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CCBKNNQD?tag=lootkabhandar-21",
-      "image": "img/5152.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 5152,
-      "posted_at": "2026-12-27T14:06:13+05:30"
     },
     {
       "kind": "coupon",
