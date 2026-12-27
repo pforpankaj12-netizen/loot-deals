@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T14:06:13+05:30",
+  "updated_at": "2026-12-27T14:33:56+05:30",
   "deals": [
+    {
+      "title": "Maybelline Super Stay Vinyl Ink Liquid Lip Color",
+      "price": 314,
+      "mrp": 849,
+      "discount_pct": 63.0,
+      "saving": 535,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CW395XQJ?tag=lootkabhandar-21",
+      "image": "img/5153.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5153,
+      "posted_at": "2026-12-27T14:33:56+05:30"
+    },
     {
       "title": "Lee Cooper Chronograph Blue Round Dial Men's Watch",
       "price": 4189,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5112,
       "posted_at": "2026-12-26T20:38:26+05:30"
-    },
-    {
-      "title": "Portable External Hard Drive Usb 2.0 2Tb For Laptop For Mac Blue",
-      "price": 662,
-      "mrp": 1456,
-      "discount_pct": 55.0,
-      "saving": 794,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BRQTSVH9?tag=lootkabhandar-21",
-      "image": "img/5111.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5111,
-      "posted_at": "2026-12-26T20:38:22+05:30"
     },
     {
       "kind": "coupon",
