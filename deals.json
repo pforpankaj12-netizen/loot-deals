@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T22:11:10+05:30",
+  "updated_at": "2026-12-27T22:22:29+05:30",
   "deals": [
+    {
+      "title": "SXV STYLE Akatsuki Unisex Black Pullover Hoodie",
+      "price": 249,
+      "mrp": 1499,
+      "discount_pct": 83.0,
+      "saving": 1250,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HRZFTNFD?tag=lootkabhandar-21",
+      "image": "img/5188.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5188,
+      "posted_at": "2026-12-27T22:22:29+05:30"
+    },
     {
       "title": "Ready to elevate your home workouts?Boldfit Walking Pad Treadmill Deal 🔥😍💥 Now only",
       "price": 7999,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5149,
       "posted_at": "2026-12-27T11:50:58+05:30"
-    },
-    {
-      "title": "SET WET Royal Luxury Perfume 18ml",
-      "price": 299,
-      "mrp": 598,
-      "discount_pct": 50.0,
-      "saving": 299,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HK3MWQCG?tag=lootkabhandar-21",
-      "image": "img/5148.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5148,
-      "posted_at": "2026-12-27T11:39:29+05:30"
     },
     {
       "kind": "coupon",
