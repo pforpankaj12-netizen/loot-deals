@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T11:22:03+05:30",
+  "updated_at": "2026-12-27T11:39:29+05:30",
   "deals": [
+    {
+      "title": "SET WET Royal Luxury Perfume 18ml",
+      "price": 299,
+      "mrp": 598,
+      "discount_pct": 50.0,
+      "saving": 299,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HK3MWQCG?tag=lootkabhandar-21",
+      "image": "img/5148.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5148,
+      "posted_at": "2026-12-27T11:39:29+05:30"
+    },
     {
       "title": "Maybelline New York Sunkisser Highlighter + Blush, 09 Midnight",
       "price": 265,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5107,
       "posted_at": "2026-12-26T20:28:24+05:30"
-    },
-    {
-      "title": "boAt Rockerz 113, 40 Hours Battery, Bluetooth Neckband",
-      "price": 949,
-      "mrp": 2990,
-      "discount_pct": 68.0,
-      "saving": 2041,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0F7Y54PJX?tag=lootkabhandar-21",
-      "image": "img/5106.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5106,
-      "posted_at": "2026-12-26T20:20:25+05:30"
     },
     {
       "kind": "coupon",
