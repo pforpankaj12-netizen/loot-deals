@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T09:09:11+05:30",
+  "updated_at": "2026-12-27T09:33:05+05:30",
   "deals": [
+    {
+      "title": "Kesh Art Hair Growth Serum 50ml",
+      "price": 519,
+      "mrp": 1299,
+      "discount_pct": 60.0,
+      "saving": 780,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CF8D8K1M?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5136,
+      "posted_at": "2026-12-27T09:33:05+05:30"
+    },
     {
       "title": "Nivea Super 10 Youth Body Serum Lotion 170ml",
       "price": 150,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5095,
       "posted_at": "2026-12-26T16:36:45+05:30"
-    },
-    {
-      "title": "Cello Medico Small First Aid Box | BPA-Free Emergency Indoor Outdoor Medical Utility Cabinet Organizer | Light Weight & Portable Handle | Plastic Medical Box | Transparent",
-      "price": 178,
-      "mrp": 257,
-      "discount_pct": 31.0,
-      "saving": 79,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B083BVFLHF?tag=lootkabhandar-21",
-      "image": "img/5094.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5094,
-      "posted_at": "2026-12-26T16:36:42+05:30"
     },
     {
       "kind": "coupon",
