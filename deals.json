@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T19:16:38+05:30",
+  "updated_at": "2026-12-27T19:34:21+05:30",
   "deals": [
+    {
+      "title": "Magic Silicone Dish Washing Gloves for Kitchen, Dishwashing, Pet Grooming, Car and Bathroom Cleaning (Multicolour, Pack of 1)",
+      "price": 179,
+      "mrp": 500,
+      "discount_pct": 64.0,
+      "saving": 321,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HXVS8H6L?tag=lootkabhandar-21",
+      "image": "img/5173.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 5173,
+      "posted_at": "2026-12-27T19:34:21+05:30"
+    },
     {
       "title": "SUGAR POP Vitamin C & Aloe Vera Body Wash | Contains Vitamin C | Brightening Body Wash | Lasting Hydration | 250ml",
       "price": 91,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5134,
       "posted_at": "2026-12-27T08:45:33+05:30"
-    },
-    {
-      "title": "Water Filter Tap Cover, Faucet Filter Cotton Bag | Keep Your Water Clean Every Day, Multi-Purpose Faucet Filter Bag (20-PCS)",
-      "price": 99,
-      "mrp": 499,
-      "discount_pct": 80.0,
-      "saving": 400,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HCNJL2LG?tag=lootkabhandar-21",
-      "image": "img/5133.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5133,
-      "posted_at": "2026-12-27T08:39:12+05:30"
     },
     {
       "kind": "coupon",
