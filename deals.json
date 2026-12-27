@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T14:33:56+05:30",
+  "updated_at": "2026-12-27T14:41:18+05:30",
   "deals": [
+    {
+      "title": "Magnetic Stainless Steel Small Magnetic Non-Piercing Stud Earrings For Men & Boys PACK OF 2",
+      "price": 59,
+      "mrp": 399,
+      "discount_pct": 85.0,
+      "saving": 340,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0BNLD99YV?tag=lootkabhandar-21",
+      "image": "img/5156.jpg",
+      "category": "Jewellery",
+      "telegram_msg_id": 5156,
+      "posted_at": "2026-12-27T14:41:18+05:30"
+    },
+    {
+      "title": "Gold Chrome Wired Earphones Type C MFi Certified | 16mm Dynamic Drivers, Tangle-Free Cable, HD Sound for iPhone, Android, X-Bass Technology, in-Line Microphone & Controls,",
+      "price": 499,
+      "mrp": 1999,
+      "discount_pct": 75.0,
+      "saving": 1500,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HD5FC4DF?tag=lootkabhandar-21",
+      "image": "img/5155.jpg",
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 5155,
+      "posted_at": "2026-12-27T14:41:16+05:30"
+    },
+    {
+      "title": "PrettyKrafts Rattan & Wooden Table Lamp (Bulb Not Included) | Size 20 × 20 × 35 cm | Beige Color | Handmade Decorative Bedside & Living Room Lamp | Modern Natural Home Décor Lighting",
+      "price": 899,
+      "mrp": 2999,
+      "discount_pct": 70.0,
+      "saving": 2100,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0G2M57Z4Q?tag=lootkabhandar-21",
+      "image": "img/5154.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5154,
+      "posted_at": "2026-12-27T14:41:13+05:30"
+    },
     {
       "title": "Maybelline Super Stay Vinyl Ink Liquid Lip Color",
       "price": 314,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5115,
       "posted_at": "2026-12-26T21:21:15+05:30"
-    },
-    {
-      "title": "Nail Clippers Set of 4 – Stainless Steel",
-      "price": 82,
-      "mrp": 199,
-      "discount_pct": 59.0,
-      "saving": 117,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0F4KPFWQ5?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5114,
-      "posted_at": "2026-12-26T21:20:47+05:30"
-    },
-    {
-      "title": "Homeybiz 10 Pcs Eco Laundry Ball",
-      "price": 59,
-      "mrp": 199,
-      "discount_pct": 70.0,
-      "saving": 140,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0D9Y23BPM?tag=lootkabhandar-21",
-      "image": "img/5113.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5113,
-      "posted_at": "2026-12-26T21:20:17+05:30"
-    },
-    {
-      "title": "CLUB BOLLYWOOD Portable External Hard Drive USB 2.0 2TB for Laptop for Mac Blue",
-      "price": 621,
-      "mrp": 1242,
-      "discount_pct": 50.0,
-      "saving": 621,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0C743WNYF?tag=lootkabhandar-21",
-      "image": "img/5112.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5112,
-      "posted_at": "2026-12-26T20:38:26+05:30"
     },
     {
       "kind": "coupon",
