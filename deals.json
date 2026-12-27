@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T11:39:29+05:30",
+  "updated_at": "2026-12-27T11:50:58+05:30",
   "deals": [
+    {
+      "title": "TrustBasket Garden Watering Can 5L Green",
+      "price": 199,
+      "mrp": 499,
+      "discount_pct": 60.0,
+      "saving": 300,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B093T57RZ7?tag=lootkabhandar-21",
+      "image": "img/5149.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5149,
+      "posted_at": "2026-12-27T11:50:58+05:30"
+    },
     {
       "title": "SET WET Royal Luxury Perfume 18ml",
       "price": 299,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5108,
       "posted_at": "2026-12-26T20:35:20+05:30"
-    },
-    {
-      "title": "Grab it before it's gone!PUMA Sneaker Deal 🔥😍💥 Now only",
-      "price": 2099,
-      "mrp": 5999,
-      "discount_pct": 65.0,
-      "saving": 3900,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CWR1CPNH?tag=lootkabhandar-21",
-      "image": "img/5107.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5107,
-      "posted_at": "2026-12-26T20:28:24+05:30"
     },
     {
       "kind": "coupon",
