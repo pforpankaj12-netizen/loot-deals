@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T22:34:22+05:30",
+  "updated_at": "2026-12-27T22:46:05+05:30",
   "deals": [
+    {
+      "title": "PVC Waterproof & Dustproof Apron",
+      "price": 57,
+      "mrp": 199,
+      "discount_pct": 71.0,
+      "saving": 142,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DR6731PK?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5191,
+      "posted_at": "2026-12-27T22:46:05+05:30"
+    },
     {
       "title": "Ace Wood Crafts Handcrafted Wooden Kitchen Utensils Set, 6 Pcs",
       "price": 95,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 5152,
       "posted_at": "2026-12-27T14:06:13+05:30"
-    },
-    {
-      "title": "Barbie Nurse Blonde Petite Doll (12 inches) with Scrubs Top & Pants Set, White Shoes & Stethoscope Accessory, Great Gift for Ages 3 Years Old & Up",
-      "price": 199,
-      "mrp": 999,
-      "discount_pct": 80.0,
-      "saving": 800,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BMV1DGJN?tag=lootkabhandar-21",
-      "image": "img/5151.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 5151,
-      "posted_at": "2026-12-27T12:40:36+05:30"
     },
     {
       "kind": "coupon",
