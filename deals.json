@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T20:10:00+05:30",
+  "updated_at": "2026-12-27T20:19:35+05:30",
   "deals": [
+    {
+      "title": "Soft Cheese Squishy Crystal Icecube Ball Stress",
+      "price": 60,
+      "mrp": 999,
+      "discount_pct": 94.0,
+      "saving": 939,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HG73H6CR?tag=lootkabhandar-21",
+      "image": "img/5178.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5178,
+      "posted_at": "2026-12-27T20:19:35+05:30"
+    },
     {
       "title": "Orient Electric Geyser (Water Heater)3099 (5.9 Ltr) : (15 Ltr) : (25 Ltr) : Electric LED Bulb12W (Pack Of 6) : (9W, Pack Of 4) : Inverter LED Bulb /259",
       "price": 489,
@@ -508,19 +521,6 @@
       "category": "Grocery & Food",
       "telegram_msg_id": 5139,
       "posted_at": "2026-12-27T09:58:50+05:30"
-    },
-    {
-      "title": "Aristocrat Liberty Pro 8-Wheel Cabin Trolley Bag, Blue",
-      "price": 1599,
-      "mrp": 4700,
-      "discount_pct": 66.0,
-      "saving": 3101,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HS4B1PYZ?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5138,
-      "posted_at": "2026-12-27T09:49:59+05:30"
     },
     {
       "kind": "coupon",
