@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T18:46:22+05:30",
+  "updated_at": "2026-12-27T19:03:39+05:30",
   "deals": [
+    {
+      "title": "GRAB : Orient Electric 12W LED Bulb (Pack Of 6) . (9W, Pack Of 4) : Electric 12W Inverter LED Bulb /259 :",
+      "price": 489,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F66PQYQ4?tag=lootkabhandar-21",
+      "image": "img/5171.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5171,
+      "posted_at": "2026-12-27T19:03:39+05:30"
+    },
     {
       "title": "Livon Keratin Shampoo 1L | Repairs Damaged Hair",
       "price": 449,
@@ -508,19 +521,6 @@
       "category": "Grocery & Food",
       "telegram_msg_id": 5132,
       "posted_at": "2026-12-27T08:33:09+05:30"
-    },
-    {
-      "title": "Motka Premium 600 ml 3-Compartment Bento Lunch Box",
-      "price": 777,
-      "mrp": 2499,
-      "discount_pct": 69.0,
-      "saving": 1722,
-      "store": "Amazon",
-      "link": "https://amazon.in/s?k=attro+Lunch+box&rh=n%3A976442031%2Cp_85%3A10440599031%2Cp_n_pct-off-with-tax%3A68-99&ascsubtag=20261227clqrsuuuwgwp&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Kitchen",
-      "telegram_msg_id": 5131,
-      "posted_at": "2026-12-27T08:22:02+05:30"
     },
     {
       "kind": "coupon",
