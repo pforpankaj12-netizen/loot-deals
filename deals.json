@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T16:17:46+05:30",
+  "updated_at": "2026-12-27T16:41:56+05:30",
   "deals": [
+    {
+      "title": "Trenzu 12V Mini UPS for WiFi Router | 10400mAh Battery Backup up to 10 Hours | Supports Airtel WiFi, JioFiber, Router, Modem & CCTV | Replaceable Battery & Surge Protection",
+      "price": 890,
+      "mrp": 4999,
+      "discount_pct": 82.0,
+      "saving": 4109,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HB58659G?tag=lootkabhandar-21",
+      "image": "img/5161.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5161,
+      "posted_at": "2026-12-27T16:41:56+05:30"
+    },
+    {
+      "title": "Q69 True Wireless Stereo Earphones with Mini Bag (Orange)",
+      "price": 1599,
+      "mrp": 4999,
+      "discount_pct": 68.0,
+      "saving": 3400,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HM7YJJP9?tag=lootkabhandar-21",
+      "image": "img/5160.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5160,
+      "posted_at": "2026-12-27T16:41:54+05:30"
+    },
     {
       "title": "Pureit P15 15 Litre Vertical Storage Water Geyser",
       "price": 4912,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5120,
       "posted_at": "2026-12-26T23:22:45+05:30"
-    },
-    {
-      "title": "Zista Super Strong Waterproof Tape 2\" x 5m",
-      "price": 159,
-      "mrp": 499,
-      "discount_pct": 68.0,
-      "saving": 340,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H6NC774L?tag=lootkabhandar-21",
-      "image": "img/5119.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5119,
-      "posted_at": "2026-12-26T22:43:17+05:30"
-    },
-    {
-      "title": "CANDY KART 15 PACK 5-in-1 Dissolvable Laundry Pods",
-      "price": 99,
-      "mrp": 599,
-      "discount_pct": 83.0,
-      "saving": 500,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HVC762X2?tag=lootkabhandar-21",
-      "image": "img/5118.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5118,
-      "posted_at": "2026-12-26T22:21:09+05:30"
     },
     {
       "kind": "coupon",
