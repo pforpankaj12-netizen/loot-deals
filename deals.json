@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T21:01:07+05:30",
+  "updated_at": "2026-12-27T21:18:07+05:30",
   "deals": [
+    {
+      "title": "Flower Vase for Living Room | Gold Minimalist Table Metal Vase for Bedroom, Dining Table & Office Decor | Home Decoration",
+      "price": 167,
+      "mrp": 799,
+      "discount_pct": 79.0,
+      "saving": 632,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GFVCZC8C?tag=lootkabhandar-21",
+      "image": "img/5182.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5182,
+      "posted_at": "2026-12-27T21:18:07+05:30"
+    },
     {
       "title": "Loot : Salt. Oral Care Gulmarg Natural Mouth Spray .Buy Max Qty : https://www.amazon.in/dp/B0DTPVQ2JR?tag=lootkabhandar-21PC : Myntra Selling .",
       "price": 249,
@@ -508,19 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 5143,
       "posted_at": "2026-12-27T10:39:54+05:30"
-    },
-    {
-      "title": "ACTIVA 25L Storage Water Heater Geyser 2kW ISI",
-      "price": 3999,
-      "mrp": 7499,
-      "discount_pct": 47.0,
-      "saving": 3500,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B07V33VP4P?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Home & Appliances",
-      "telegram_msg_id": 5142,
-      "posted_at": "2026-12-27T10:19:22+05:30"
     },
     {
       "kind": "coupon",
