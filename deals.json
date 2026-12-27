@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T22:04:26+05:30",
+  "updated_at": "2026-12-27T22:11:10+05:30",
   "deals": [
+    {
+      "title": "Ready to elevate your home workouts?Boldfit Walking Pad Treadmill Deal 🔥😍💥 Now only",
+      "price": 7999,
+      "mrp": 32999,
+      "discount_pct": 76.0,
+      "saving": 25000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HJZVN6ZP?tag=lootkabhandar-21",
+      "image": "img/5187.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5187,
+      "posted_at": "2026-12-27T22:11:10+05:30"
+    },
     {
       "title": "JENSONS Premium Essence Stainless Steel Lunchbox 2pc Set (300ml x 2) Tiffin for Office, School & College with Food Grade Steel Leakproof & Dishwasher Safe",
       "price": 99,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 5148,
       "posted_at": "2026-12-27T11:39:29+05:30"
-    },
-    {
-      "title": "Maybelline New York Sunkisser Highlighter + Blush, 09 Midnight",
-      "price": 265,
-      "mrp": 999,
-      "discount_pct": 73.0,
-      "saving": 734,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CWS29GZ2?tag=lootkabhandar-21",
-      "image": "img/5147.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5147,
-      "posted_at": "2026-12-27T11:22:03+05:30"
     },
     {
       "kind": "coupon",
