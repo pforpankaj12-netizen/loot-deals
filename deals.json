@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T20:19:35+05:30",
+  "updated_at": "2026-12-27T20:36:59+05:30",
   "deals": [
+    {
+      "title": "Brand - Solimo Alissa Shot Glass Set, 30ml, Set of 6",
+      "price": 193,
+      "mrp": 600,
+      "discount_pct": 68.0,
+      "saving": 407,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B07JVNDQCN?tag=lootkabhandar-21",
+      "image": "img/5179.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5179,
+      "posted_at": "2026-12-27T20:36:59+05:30"
+    },
     {
       "title": "Soft Cheese Squishy Crystal Icecube Ball Stress",
       "price": 60,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5140,
       "posted_at": "2026-12-27T10:05:43+05:30"
-    },
-    {
-      "title": "ANJEER DRY FRUIT | SOFT DRIED FIGS | HEALTHY & WHOLESOME TRE...Deal Price",
-      "price": 226,
-      "mrp": 899,
-      "discount_pct": 74.9,
-      "saving": 673,
-      "store": "Flipkart",
-      "link": "https://fktr.in/uXnAUsu",
-      "image": null,
-      "category": "Grocery & Food",
-      "telegram_msg_id": 5139,
-      "posted_at": "2026-12-27T09:58:50+05:30"
     },
     {
       "kind": "coupon",
