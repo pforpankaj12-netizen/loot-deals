@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T19:03:39+05:30",
+  "updated_at": "2026-12-27T19:16:38+05:30",
   "deals": [
+    {
+      "title": "SUGAR POP Vitamin C & Aloe Vera Body Wash | Contains Vitamin C | Brightening Body Wash | Lasting Hydration | 250ml",
+      "price": 91,
+      "mrp": 199,
+      "discount_pct": 54.0,
+      "saving": 108,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DXVT6L62?tag=lootkabhandar-21",
+      "image": "img/5172.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5172,
+      "posted_at": "2026-12-27T19:16:38+05:30"
+    },
     {
       "title": "GRAB : Orient Electric 12W LED Bulb (Pack Of 6) . (9W, Pack Of 4) : Electric 12W Inverter LED Bulb /259 :",
       "price": 489,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5133,
       "posted_at": "2026-12-27T08:39:12+05:30"
-    },
-    {
-      "title": "Tata Coffee Gold Original, 50g Jar",
-      "price": 145,
-      "mrp": 425,
-      "discount_pct": 66.0,
-      "saving": 280,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B09P8VB1QC?tag=lootkabhandar-21",
-      "image": "img/5132.jpg",
-      "category": "Grocery & Food",
-      "telegram_msg_id": 5132,
-      "posted_at": "2026-12-27T08:33:09+05:30"
     },
     {
       "kind": "coupon",
