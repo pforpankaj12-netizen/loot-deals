@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T18:42:40+05:30",
+  "updated_at": "2026-12-27T18:46:22+05:30",
   "deals": [
+    {
+      "title": "Livon Keratin Shampoo 1L | Repairs Damaged Hair",
+      "price": 449,
+      "mrp": 1199,
+      "discount_pct": 63.0,
+      "saving": 750,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HFKCYBQV?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5170,
+      "posted_at": "2026-12-27T18:46:22+05:30"
+    },
     {
       "title": "BIG VUE 120 Inches Fixed Frame Projector Screen 16:9 Diagonal Active 3D 4K Ultra Hd Projector Screen for Classroom, Office & Home Theater (120 Inch, High Contrast Alr)",
       "price": 11235,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 5131,
       "posted_at": "2026-12-27T08:22:02+05:30"
-    },
-    {
-      "title": "Bajaj Almond Drops Hair Serum 100 ml | With Almond Oil & Vitamin E | Nourishes Dry & Frizzy Hair.",
-      "price": 150,
-      "mrp": 395,
-      "discount_pct": 62.0,
-      "saving": 245,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B09WLZSHGR?tag=lootkabhandar-21",
-      "image": "img/5130.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5130,
-      "posted_at": "2026-12-27T08:21:33+05:30"
     },
     {
       "kind": "coupon",
