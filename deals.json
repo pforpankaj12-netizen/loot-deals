@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T23:03:22+05:30",
+  "updated_at": "2026-12-27T23:20:44+05:30",
   "deals": [
+    {
+      "title": "Style Quotient Women Beige White Stripe Printed Formal Shirt",
+      "price": 145,
+      "mrp": 1199,
+      "discount_pct": 88.0,
+      "saving": 1054,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0F4KRBWNZ?tag=lootkabhandar-21",
+      "image": "img/5194.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 5194,
+      "posted_at": "2026-12-27T23:20:44+05:30"
+    },
+    {
+      "title": "PUMA Jitter V1 Sneakers For Men Black💰 ₹1,299 ₹4,499 · 71% offPUMA Alfarun Hyperwave V1 Sneakers Black💰 ₹1,299 ₹4,999 · 74% off🛒 Flipkart🔗",
+      "price": 1299,
+      "mrp": 4499,
+      "discount_pct": 71.0,
+      "saving": 3200,
+      "store": "Flipkart",
+      "link": "https://fktr.in/deD7o2f",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 5193,
+      "posted_at": "2026-12-27T23:20:36+05:30"
+    },
     {
       "title": "Clean TATVA Fabric Wash & Conditioner 1 Ltr",
       "price": 176,
@@ -495,32 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 5155,
       "posted_at": "2026-12-27T14:41:16+05:30"
-    },
-    {
-      "title": "PrettyKrafts Rattan & Wooden Table Lamp (Bulb Not Included) | Size 20 × 20 × 35 cm | Beige Color | Handmade Decorative Bedside & Living Room Lamp | Modern Natural Home Décor Lighting",
-      "price": 899,
-      "mrp": 2999,
-      "discount_pct": 70.0,
-      "saving": 2100,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0G2M57Z4Q?tag=lootkabhandar-21",
-      "image": "img/5154.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5154,
-      "posted_at": "2026-12-27T14:41:13+05:30"
-    },
-    {
-      "title": "Maybelline Super Stay Vinyl Ink Liquid Lip Color",
-      "price": 314,
-      "mrp": 849,
-      "discount_pct": 63.0,
-      "saving": 535,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CW395XQJ?tag=lootkabhandar-21",
-      "image": "img/5153.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5153,
-      "posted_at": "2026-12-27T14:33:56+05:30"
     },
     {
       "kind": "coupon",
