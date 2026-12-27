@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T17:28:56+05:30",
+  "updated_at": "2026-12-27T17:34:47+05:30",
   "deals": [
+    {
+      "title": "Yardley London| Shower Gel| Morning Dew| with Natural Oils of Lily of the Valley & Frangipani| No Parabens| No Silicones | 500ml",
+      "price": 249,
+      "mrp": 499,
+      "discount_pct": 50.0,
+      "saving": 250,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0D9GSJHJX?tag=lootkabhandar-21",
+      "image": "img/5165.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5165,
+      "posted_at": "2026-12-27T17:34:47+05:30"
+    },
     {
       "title": "Saffola Millet Muesli 650g",
       "price": 149,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5126,
       "posted_at": "2026-12-27T08:07:17+05:30"
-    },
-    {
-      "title": "Salpido Wired USB Optical Mouse, 1200 DPI",
-      "price": 86,
-      "mrp": 499,
-      "discount_pct": 83.0,
-      "saving": 413,
-      "store": "Amazon",
-      "link": "https://amazon.in/clp/B0FFB27KGN?lv=shuf&btn_type=ss&btn_ref=srctok-3f4cb7037b2ec573&channelId=704&ref_=cm_sw_r_as_gl_apa_gl_i_Q3B8GPSKQZ413B25E60X&tag=lootkabhandar-21",
-      "image": "img/5123.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5123,
-      "posted_at": "2026-12-26T23:51:40+05:30"
     },
     {
       "kind": "coupon",
