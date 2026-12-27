@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T08:45:33+05:30",
+  "updated_at": "2026-12-27T09:09:11+05:30",
   "deals": [
+    {
+      "title": "Nivea Super 10 Youth Body Serum Lotion 170ml",
+      "price": 150,
+      "mrp": 350,
+      "discount_pct": 57.0,
+      "saving": 200,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GK1PTSZN?tag=lootkabhandar-21",
+      "image": "img/5135.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5135,
+      "posted_at": "2026-12-27T09:09:11+05:30"
+    },
     {
       "title": "Revlon Touch & Glow Micellar Cleansing Water 100ml",
       "price": 299,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5094,
       "posted_at": "2026-12-26T16:36:42+05:30"
-    },
-    {
-      "title": "JAGIRA Divine Touch Water Proof Wooden Chopping Board with Wood Handle, Multipurpose Cutting Board for Vegetables, Fruits & Cheese, for Kitchen Use, BPA Free, Eco-Friendly, Anti-Microbial (Pack of 1)",
-      "price": 99,
-      "mrp": 799,
-      "discount_pct": 88.0,
-      "saving": 700,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GBD9STHB?tag=lootkabhandar-21",
-      "image": "img/5093.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 5093,
-      "posted_at": "2026-12-26T16:36:40+05:30"
     },
     {
       "kind": "coupon",
