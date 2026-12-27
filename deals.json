@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T09:58:50+05:30",
+  "updated_at": "2026-12-27T10:05:43+05:30",
   "deals": [
+    {
+      "title": "ApisGold Mixed Fruit Jam 1kg Jar",
+      "price": 149,
+      "mrp": 300,
+      "discount_pct": 50.0,
+      "saving": 151,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B099FS5XGV?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5140,
+      "posted_at": "2026-12-27T10:05:43+05:30"
+    },
     {
       "title": "ANJEER DRY FRUIT | SOFT DRIED FIGS | HEALTHY & WHOLESOME TRE...Deal Price",
       "price": 226,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5099,
       "posted_at": "2026-12-26T18:38:03+05:30"
-    },
-    {
-      "title": "Verilux® 5M/16.4FT 8K HDMI Cable 2.1, 48Gbps Ultra High Speed HDMI Cable",
-      "price": 493,
-      "mrp": 1421,
-      "discount_pct": 65.0,
-      "saving": 928,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H838MDWN?tag=lootkabhandar-21",
-      "image": "img/5098.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5098,
-      "posted_at": "2026-12-26T18:37:31+05:30"
     },
     {
       "kind": "coupon",
