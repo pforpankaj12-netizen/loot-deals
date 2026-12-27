@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T22:22:29+05:30",
+  "updated_at": "2026-12-27T22:34:22+05:30",
   "deals": [
+    {
+      "title": "Ace Wood Crafts Handcrafted Wooden Kitchen Utensils Set, 6 Pcs",
+      "price": 95,
+      "mrp": 299,
+      "discount_pct": 68.0,
+      "saving": 204,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DQJRP4R6?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Kitchen",
+      "telegram_msg_id": 5190,
+      "posted_at": "2026-12-27T22:34:22+05:30"
+    },
+    {
+      "title": "CELLO Fruit Infuser Glass Water Bottle",
+      "price": 254,
+      "mrp": 499,
+      "discount_pct": 49.0,
+      "saving": 245,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B09W281YYN?tag=lootkabhandar-21",
+      "image": "img/5189.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5189,
+      "posted_at": "2026-12-27T22:34:14+05:30"
+    },
     {
       "title": "SXV STYLE Akatsuki Unisex Black Pullover Hoodie",
       "price": 249,
@@ -495,32 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 5151,
       "posted_at": "2026-12-27T12:40:36+05:30"
-    },
-    {
-      "title": "Secret Temptation Te Amo Aqua Perfume Body Spray for Women 120 ml",
-      "price": 83,
-      "mrp": 100,
-      "discount_pct": 60.0,
-      "saving": 16,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B071ZQ2MZ1?tag=lootkabhandar-21",
-      "image": "img/5150.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5150,
-      "posted_at": "2026-12-27T12:03:29+05:30"
-    },
-    {
-      "title": "TrustBasket Garden Watering Can 5L Green",
-      "price": 199,
-      "mrp": 499,
-      "discount_pct": 60.0,
-      "saving": 300,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B093T57RZ7?tag=lootkabhandar-21",
-      "image": "img/5149.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5149,
-      "posted_at": "2026-12-27T11:50:58+05:30"
     },
     {
       "kind": "coupon",
