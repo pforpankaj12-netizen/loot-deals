@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T20:43:25+05:30",
+  "updated_at": "2026-12-27T21:01:07+05:30",
   "deals": [
+    {
+      "title": "Loot : Salt. Oral Care Gulmarg Natural Mouth Spray .Buy Max Qty : https://www.amazon.in/dp/B0DTPVQ2JR?tag=lootkabhandar-21PC : Myntra Selling .",
+      "price": 249,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DTPVQ2JR?tag=lootkabhandar-21",
+      "image": "img/5181.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5181,
+      "posted_at": "2026-12-27T21:01:07+05:30"
+    },
     {
       "title": "Milton Appliances Cold Press Juicer with Nutri Lock System 150W I High Nutrition Extraction | Juice & Pulp Containers | Detachable Mesh Filter | All-in-1 Fruit & Vegetable Juicer | 2Y Warranty | Black",
       "price": 8345,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 5142,
       "posted_at": "2026-12-27T10:19:22+05:30"
-    },
-    {
-      "title": "Gadgets WRAP Mouse Pad with Anti-Slip Base",
-      "price": 67,
-      "mrp": 149,
-      "discount_pct": 55.0,
-      "saving": 82,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FQV4W6X6?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Electronics",
-      "telegram_msg_id": 5141,
-      "posted_at": "2026-12-27T10:18:52+05:30"
     },
     {
       "kind": "coupon",
