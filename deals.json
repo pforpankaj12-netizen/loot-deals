@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T11:08:00+05:30",
+  "updated_at": "2026-12-27T11:15:24+05:30",
   "deals": [
+    {
+      "title": "CELLO Kidzbee Melamine Pentameal Meal Set 5 Pieces",
+      "price": 357,
+      "mrp": 1355,
+      "discount_pct": 74.0,
+      "saving": 998,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DJM7MD2P?tag=lootkabhandar-21",
+      "image": "img/5146.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5146,
+      "posted_at": "2026-12-27T11:15:24+05:30"
+    },
     {
       "title": "Clenit Garbage Bags | Large Size | 60 Bags",
       "price": 113,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 5105,
       "posted_at": "2026-12-26T20:06:02+05:30"
-    },
-    {
-      "title": "Impulse Curve 80L Rucksack Backpack",
-      "price": 999,
-      "mrp": 5500,
-      "discount_pct": 82.0,
-      "saving": 4501,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B09GKKQ9VM?tag=lootkabhandar-21",
-      "image": "img/5104.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5104,
-      "posted_at": "2026-12-26T19:51:45+05:30"
     },
     {
       "kind": "coupon",
