@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T09:33:05+05:30",
+  "updated_at": "2026-12-27T09:49:59+05:30",
   "deals": [
+    {
+      "title": "Aristocrat Liberty Pro 8-Wheel Cabin Trolley Bag, Blue",
+      "price": 1599,
+      "mrp": 4700,
+      "discount_pct": 66.0,
+      "saving": 3101,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HS4B1PYZ?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5138,
+      "posted_at": "2026-12-27T09:49:59+05:30"
+    },
+    {
+      "title": "Lenovo M8 HD 2nd Gen Tablet",
+      "price": 11095,
+      "mrp": 19499,
+      "discount_pct": 43.0,
+      "saving": 8404,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0919NL1HZ?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Electronics",
+      "telegram_msg_id": 5137,
+      "posted_at": "2026-12-27T09:49:03+05:30"
+    },
     {
       "title": "Kesh Art Hair Growth Serum 50ml",
       "price": 519,
@@ -495,32 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5097,
       "posted_at": "2026-12-26T18:37:28+05:30"
-    },
-    {
-      "title": "A F Enterprise Washing Machine Cleaner Pack of 18",
-      "price": 299,
-      "mrp": 599,
-      "discount_pct": 50.0,
-      "saving": 300,
-      "store": "Amazon",
-      "link": "https://amazon.in/clp/B0HLKY559M?lv=shuf&social_share=cm_sw_r_cso_cp_apan_dp_4MD3YY6YRM9S0SHXC9ZA&channelId=704&ref_=cm_sw_r_cso_cp_apan_dp_4MD3YY6YRM9S0SHXC9ZA&tag=lootkabhandar-21",
-      "image": "img/5096.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 5096,
-      "posted_at": "2026-12-26T16:38:10+05:30"
-    },
-    {
-      "title": "500-in-1 Rechargeable Handheld Video Game Console for Kids | 3 Inch Display, Built-in Classic Games, USB Charging, Portable Retro Gaming, Pocket Size",
-      "price": 499,
-      "mrp": 1999,
-      "discount_pct": 75.0,
-      "saving": 1500,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GTYQKVTF?tag=lootkabhandar-21",
-      "image": "img/5095.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5095,
-      "posted_at": "2026-12-26T16:36:45+05:30"
     },
     {
       "kind": "coupon",
