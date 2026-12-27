@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T10:19:22+05:30",
+  "updated_at": "2026-12-27T10:39:57+05:30",
   "deals": [
+    {
+      "title": "One Plus USB Type C to 3.5mm Audio Jack, car Audio Connector USB Type c, Headphone Converter Cable Stereo Jack Splitter Compatible With One plus 12/12R 11/11R 10pro/10T/10R 9 9t 7 7pro Nord (Red)",
+      "price": 99,
+      "mrp": 499,
+      "discount_pct": 80.0,
+      "saving": 400,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HST61B41?tag=lootkabhandar-21",
+      "image": "img/5144.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5144,
+      "posted_at": "2026-12-27T10:39:57+05:30"
+    },
+    {
+      "title": "TECHONTO® 22mm Nylon Trail Loop Sport Watch Band Strap Compatible with Noise ColorFit Pro 4, Pro 4 Max, Ultra/Ultra 2, Amazfit GTR 47mm, GTR 2e, Galaxy Watch 3 45mm, Realme Watch S Pro",
+      "price": 149,
+      "mrp": 499,
+      "discount_pct": 70.0,
+      "saving": 350,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H4V9Y4T4?tag=lootkabhandar-21",
+      "image": "img/5143.jpg",
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 5143,
+      "posted_at": "2026-12-27T10:39:54+05:30"
+    },
     {
       "title": "ACTIVA 25L Storage Water Heater Geyser 2kW ISI",
       "price": 3999,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5103,
       "posted_at": "2026-12-26T19:44:54+05:30"
-    },
-    {
-      "title": "Super Angel 5-in-1 Laundry Pods (Pack of 16)",
-      "price": 89,
-      "mrp": 599,
-      "discount_pct": 85.0,
-      "saving": 510,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HV9PTQ3M?tag=lootkabhandar-21",
-      "image": "img/5102.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5102,
-      "posted_at": "2026-12-26T19:08:08+05:30"
-    },
-    {
-      "title": "Room Darkening Blackout Window Curtains, 7 Feet, Set Of 2, Beige",
-      "price": 999,
-      "mrp": 1999,
-      "discount_pct": 50.0,
-      "saving": 1000,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HLZKXMXG?tag=lootkabhandar-21",
-      "image": "img/5101.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5101,
-      "posted_at": "2026-12-26T19:07:50+05:30"
     },
     {
       "kind": "coupon",
