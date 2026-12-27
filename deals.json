@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T12:03:29+05:30",
+  "updated_at": "2026-12-27T12:40:36+05:30",
   "deals": [
+    {
+      "title": "Barbie Nurse Blonde Petite Doll (12 inches) with Scrubs Top & Pants Set, White Shoes & Stethoscope Accessory, Great Gift for Ages 3 Years Old & Up",
+      "price": 199,
+      "mrp": 999,
+      "discount_pct": 80.0,
+      "saving": 800,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0BMV1DGJN?tag=lootkabhandar-21",
+      "image": "img/5151.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 5151,
+      "posted_at": "2026-12-27T12:40:36+05:30"
+    },
     {
       "title": "Secret Temptation Te Amo Aqua Perfume Body Spray for Women 120 ml",
       "price": 83,
@@ -508,19 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 5110,
       "posted_at": "2026-12-26T20:38:19+05:30"
-    },
-    {
-      "title": "Digital Integrated Circuits: A design perspective",
-      "price": 400,
-      "mrp": 999,
-      "discount_pct": 60.0,
-      "saving": 599,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/9332573921?tag=lootkabhandar-21",
-      "image": "img/5109.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5109,
-      "posted_at": "2026-12-26T20:38:16+05:30"
     },
     {
       "kind": "coupon",
