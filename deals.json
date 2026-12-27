@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T21:47:18+05:30",
+  "updated_at": "2026-12-27T22:04:26+05:30",
   "deals": [
+    {
+      "title": "JENSONS Premium Essence Stainless Steel Lunchbox 2pc Set (300ml x 2) Tiffin for Office, School & College with Food Grade Steel Leakproof & Dishwasher Safe",
+      "price": 99,
+      "mrp": 215,
+      "discount_pct": 54.0,
+      "saving": 116,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DNFJPYRC?tag=lootkabhandar-21",
+      "image": "img/5186.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5186,
+      "posted_at": "2026-12-27T22:04:26+05:30"
+    },
     {
       "title": "Kenneth Cole Reaction Black Date Dial Chronograph Watch",
       "price": 2528,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5147,
       "posted_at": "2026-12-27T11:22:03+05:30"
-    },
-    {
-      "title": "CELLO Kidzbee Melamine Pentameal Meal Set 5 Pieces",
-      "price": 357,
-      "mrp": 1355,
-      "discount_pct": 74.0,
-      "saving": 998,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DJM7MD2P?tag=lootkabhandar-21",
-      "image": "img/5146.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5146,
-      "posted_at": "2026-12-27T11:15:24+05:30"
     },
     {
       "kind": "coupon",
