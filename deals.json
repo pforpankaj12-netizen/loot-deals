@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T09:49:59+05:30",
+  "updated_at": "2026-12-27T09:58:50+05:30",
   "deals": [
+    {
+      "title": "ANJEER DRY FRUIT | SOFT DRIED FIGS | HEALTHY & WHOLESOME TRE...Deal Price",
+      "price": 226,
+      "mrp": 899,
+      "discount_pct": 74.9,
+      "saving": 673,
+      "store": "Flipkart",
+      "link": "https://fktr.in/uXnAUsu",
+      "image": null,
+      "category": "Grocery & Food",
+      "telegram_msg_id": 5139,
+      "posted_at": "2026-12-27T09:58:50+05:30"
+    },
     {
       "title": "Aristocrat Liberty Pro 8-Wheel Cabin Trolley Bag, Blue",
       "price": 1599,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5098,
       "posted_at": "2026-12-26T18:37:31+05:30"
-    },
-    {
-      "title": "FUTOPIA 23.8\" Full HD IPS All-in-One Desktop | Intel Core i5-14400 (Up to 4.70GHz) | 16GB RAM | 512GB NVMe SSD | Pop-up FHD Webcam | Wi-Fi 6 | Windows 11 Pro | Keyboard & Mouse Included",
-      "price": 70897,
-      "mrp": 149999,
-      "discount_pct": 53.0,
-      "saving": 79102,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H6K9LNGZ?tag=lootkabhandar-21",
-      "image": "img/5097.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5097,
-      "posted_at": "2026-12-26T18:37:28+05:30"
     },
     {
       "kind": "coupon",
