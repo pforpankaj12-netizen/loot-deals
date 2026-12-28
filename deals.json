@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T12:47:15+05:30",
+  "updated_at": "2026-12-28T12:58:36+05:30",
   "deals": [
+    {
+      "title": "Layer'r Shot Gladiator Body Spray for Men, 120ml Pack of 2",
+      "price": 164,
+      "mrp": 499,
+      "discount_pct": 67.0,
+      "saving": 335,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0C788J246?tag=lootkabhandar-21",
+      "image": "img/5223.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5223,
+      "posted_at": "2026-12-28T12:58:36+05:30"
+    },
     {
       "title": "OQTIQ Gym Magnetic Phone Holder, 360° Adjustable Strong Magnetic Mobile Mount, Tripod & Fill Light Compatible, Universal Workout Phone Holder for Gym Equipment, Fitness & All Smartphones",
       "price": 250,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5182,
       "posted_at": "2026-12-27T21:18:07+05:30"
-    },
-    {
-      "title": "Loot : Salt. Oral Care Gulmarg Natural Mouth Spray .Buy Max Qty : https://www.amazon.in/dp/B0DTPVQ2JR?tag=lootkabhandar-21PC : Myntra Selling .",
-      "price": 249,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DTPVQ2JR?tag=lootkabhandar-21",
-      "image": "img/5181.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5181,
-      "posted_at": "2026-12-27T21:01:07+05:30"
     },
     {
       "kind": "coupon",
