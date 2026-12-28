@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T10:49:37+05:30",
+  "updated_at": "2026-12-28T11:17:30+05:30",
   "deals": [
+    {
+      "title": "PHILIPS StellarBright 12-Watt LED Bulb B22 Base (Crystal White, Pack of 2)",
+      "price": 499,
+      "mrp": 1199,
+      "discount_pct": 58.0,
+      "saving": 700,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B016W0ZY8O?tag=lootkabhandar-21",
+      "image": "img/5215.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5215,
+      "posted_at": "2026-12-28T11:17:30+05:30"
+    },
     {
       "title": "BOROPLUS FromMaa Nourishing Baby Lotion 400 ml",
       "price": 190,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 5174,
       "posted_at": "2026-12-27T19:40:41+05:30"
-    },
-    {
-      "title": "Magic Silicone Dish Washing Gloves for Kitchen, Dishwashing, Pet Grooming, Car and Bathroom Cleaning (Multicolour, Pack of 1)",
-      "price": 179,
-      "mrp": 500,
-      "discount_pct": 64.0,
-      "saving": 321,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HXVS8H6L?tag=lootkabhandar-21",
-      "image": "img/5173.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 5173,
-      "posted_at": "2026-12-27T19:34:21+05:30"
     },
     {
       "kind": "coupon",
