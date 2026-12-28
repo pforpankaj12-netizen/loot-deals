@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T23:31:03+05:30",
+  "updated_at": "2026-12-28T23:54:44+05:30",
   "deals": [
+    {
+      "title": "Tokyo Talkies Women Tops - Pink, Ruffled Design",
+      "price": 199,
+      "mrp": 799,
+      "discount_pct": 75.0,
+      "saving": 600,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FRNNYMNV?tag=lootkabhandar-21",
+      "image": "img/5267.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5267,
+      "posted_at": "2026-12-28T23:54:44+05:30"
+    },
     {
       "title": "Wesley Premium Water-resistant Laptop Backpack, Navy Blue, 45L Capacity, 16 Inch Compatible, Modern Minimalist Design with Multiple Compartments, Business Travel Bag",
       "price": 689,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5228,
       "posted_at": "2026-12-28T13:39:08+05:30"
-    },
-    {
-      "title": "Upgrade your space with stunning lights!MURPHY LED 7W VIVO Concealed Box Down Light Deal 🔥😍💥 Grab yours for just",
-      "price": 2726,
-      "mrp": 6700,
-      "discount_pct": 59.0,
-      "saving": 3974,
-      "store": "Flipkart",
-      "link": "https://fktr.in/4d828RJ",
-      "image": "img/5227.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 5227,
-      "posted_at": "2026-12-28T13:39:06+05:30"
     },
     {
       "kind": "coupon",
