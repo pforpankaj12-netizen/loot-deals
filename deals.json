@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T17:37:42+05:30",
+  "updated_at": "2026-12-28T17:49:56+05:30",
   "deals": [
+    {
+      "title": "Maybelline Superstay Vinyl Ink Liquid Lipstick, Red Hot",
+      "price": 322,
+      "mrp": 849,
+      "discount_pct": 62.0,
+      "saving": 527,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0B9QS4YLN?tag=lootkabhandar-21",
+      "image": "img/5245.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5245,
+      "posted_at": "2026-12-28T17:49:56+05:30"
+    },
     {
       "title": "Lacto Calamine Oil Control Face Wipes 30N",
       "price": 76,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 5206,
       "posted_at": "2026-12-28T09:34:26+05:30"
-    },
-    {
-      "title": "ATOM A121 Digital Kitchen Weight Scale | 10Kg | 1g Precision",
-      "price": 125,
-      "mrp": 599,
-      "discount_pct": 79.0,
-      "saving": 474,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B08ZNJ88GK?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Kitchen",
-      "telegram_msg_id": 5205,
-      "posted_at": "2026-12-28T09:03:49+05:30"
     },
     {
       "kind": "coupon",
