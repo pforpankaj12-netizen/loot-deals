@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T19:02:02+05:30",
+  "updated_at": "2026-12-28T19:08:00+05:30",
   "deals": [
+    {
+      "title": "Borosil 2.7L Tri-Ply Steel Sauce Pan with Lid",
+      "price": 904,
+      "mrp": 3195,
+      "discount_pct": 72.0,
+      "saving": 2291,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0D46SKY6Y?tag=lootkabhandar-21",
+      "image": "img/5252.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5252,
+      "posted_at": "2026-12-28T19:08:00+05:30"
+    },
     {
       "title": "BoroPlus Moisturising Cream 300 ml",
       "price": 42,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5213,
       "posted_at": "2026-12-28T10:45:55+05:30"
-    },
-    {
-      "title": "Aristocrat Vortex Plus | Set of 2 Trolley Bag, 55+65 Cm",
-      "price": 2770,
-      "mrp": 18440,
-      "discount_pct": 85.0,
-      "saving": 15670,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FCR6XR99?tag=lootkabhandar-21",
-      "image": "img/5212.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5212,
-      "posted_at": "2026-12-28T10:04:19+05:30"
     },
     {
       "kind": "coupon",
