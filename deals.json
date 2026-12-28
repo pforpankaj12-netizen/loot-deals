@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T13:39:13+05:30",
+  "updated_at": "2026-12-28T13:45:12+05:30",
   "deals": [
+    {
+      "title": "Amrit Premium | DIY Fliter Replacement | 24 Months Free Flit...Deal Price",
+      "price": 3999,
+      "mrp": 21990,
+      "discount_pct": 81.8,
+      "saving": 17991,
+      "store": "Flipkart",
+      "link": "https://fktr.in/bb5eiKr",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5230,
+      "posted_at": "2026-12-28T13:45:12+05:30"
+    },
     {
       "title": "Dollar Pack of 6 Boxers - Myntra🔥 Code - ESSENTIALBIGDEAL",
       "price": 373,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5189,
       "posted_at": "2026-12-27T22:34:14+05:30"
-    },
-    {
-      "title": "SXV STYLE Akatsuki Unisex Black Pullover Hoodie",
-      "price": 249,
-      "mrp": 1499,
-      "discount_pct": 83.0,
-      "saving": 1250,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HRZFTNFD?tag=lootkabhandar-21",
-      "image": "img/5188.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5188,
-      "posted_at": "2026-12-27T22:22:29+05:30"
     },
     {
       "kind": "coupon",
