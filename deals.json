@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T16:03:43+05:30",
+  "updated_at": "2026-12-28T16:33:26+05:30",
   "deals": [
+    {
+      "title": "Orient Electric High Glo Neo 9W LED Bulb",
+      "price": 206,
+      "mrp": 499,
+      "discount_pct": 59.0,
+      "saving": 293,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0F28YCYZX?tag=lootkabhandar-21",
+      "image": "img/5237.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5237,
+      "posted_at": "2026-12-28T16:33:26+05:30"
+    },
     {
       "title": "Nayasa Ninja 2 Compartment BPA-Free Lunch Box",
       "price": 73,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5198,
       "posted_at": "2026-12-28T08:10:25+05:30"
-    },
-    {
-      "title": "Steve Madden Men Possess-H Mid-Top Lace-Up Sneakers💰 ₹6,256 ₹16,999 · 63% off🛒 AJIO🔗",
-      "price": 6256,
-      "mrp": null,
-      "discount_pct": 63.0,
-      "saving": null,
-      "store": "Ajio",
-      "link": "https://ajiio.in/5TpM3Eu",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 5197,
-      "posted_at": "2026-12-28T08:02:44+05:30"
     },
     {
       "kind": "coupon",
