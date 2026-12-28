@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T14:48:32+05:30",
+  "updated_at": "2026-12-28T16:03:43+05:30",
   "deals": [
+    {
+      "title": "Nayasa Ninja 2 Compartment BPA-Free Lunch Box",
+      "price": 73,
+      "mrp": 159,
+      "discount_pct": 54.0,
+      "saving": 86,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GW2WQBKT?tag=lootkabhandar-21",
+      "image": "img/5236.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 5236,
+      "posted_at": "2026-12-28T16:03:43+05:30"
+    },
     {
       "title": "Kundi Versatile Wooden Triangular Spice Rack - 2-Tier Kitchen Countertop Organizer with Jars & Bottles Holder | Stylish Kitchen Storage & Décor (2 Tier)",
       "price": 299,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 5197,
       "posted_at": "2026-12-28T08:02:44+05:30"
-    },
-    {
-      "title": "Style Quotient Women Beige White Stripe Printed Formal Shirt",
-      "price": 145,
-      "mrp": 1199,
-      "discount_pct": 88.0,
-      "saving": 1054,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0F4KRBWNZ?tag=lootkabhandar-21",
-      "image": "img/5194.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 5194,
-      "posted_at": "2026-12-27T23:20:44+05:30"
     },
     {
       "kind": "coupon",
