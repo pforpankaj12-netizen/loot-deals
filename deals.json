@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T21:22:47+05:30",
+  "updated_at": "2026-12-28T21:34:24+05:30",
   "deals": [
+    {
+      "title": "Fytika Shilajit/Shilajeet Gold and Silver Resin-20g (Pack of 1) | Ayurvedic Himalayan Shilajit | Swarn Bhasam, Rajat Bhasam, Ashwagandha, Safed Musli, Gokshura |For Strength, Stamina And Energy",
+      "price": 899,
+      "mrp": 1999,
+      "discount_pct": 55.0,
+      "saving": 1100,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0D7SJZXJ3?tag=lootkabhandar-21",
+      "image": "img/5264.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5264,
+      "posted_at": "2026-12-28T21:34:24+05:30"
+    },
     {
       "title": "HP OmniBook 3 Smartchoice Intel Core i5 12 Tops",
       "price": 92990,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5225,
       "posted_at": "2026-12-28T13:21:22+05:30"
-    },
-    {
-      "title": "boAt Airdopes Ultra Plus TWS in Ear Earbuds with 50 HRS Playback, 4-MIC ENx Technology & ASAP Charge(Sporty Blue)",
-      "price": 668,
-      "mrp": 4990,
-      "discount_pct": 87.0,
-      "saving": 4322,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0D31QS9RH?tag=lootkabhandar-21",
-      "image": "img/5224.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5224,
-      "posted_at": "2026-12-28T13:04:34+05:30"
     },
     {
       "kind": "coupon",
