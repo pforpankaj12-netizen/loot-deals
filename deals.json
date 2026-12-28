@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T11:57:52+05:30",
+  "updated_at": "2026-12-28T12:04:11+05:30",
   "deals": [
+    {
+      "title": "🌟Myntra : Ketch, Locomotive, Highlander Men’s Clothing Starts at ₹109.T-Shirt :",
+      "price": 109,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Myntra",
+      "link": "https://myntr.it/4uCUpnf",
+      "image": "img/5217.png",
+      "category": "Fashion",
+      "telegram_msg_id": 5217,
+      "posted_at": "2026-12-28T12:04:11+05:30"
+    },
     {
       "title": "GEONIX Wired USB Mouse",
       "price": 89,
@@ -508,19 +521,6 @@
       "category": "Grocery & Food",
       "telegram_msg_id": 5176,
       "posted_at": "2026-12-27T20:09:47+05:30"
-    },
-    {
-      "title": "Transform your bedroom in style!KAANY FAB Cotton Double Bed Sheet with 2 Pillow Covers Deal 🔥😍💥 Now only",
-      "price": 365,
-      "mrp": 1699,
-      "discount_pct": 79.0,
-      "saving": 1334,
-      "store": "Flipkart",
-      "link": "https://fktr.in/ulQ8yo3",
-      "image": "img/5175.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 5175,
-      "posted_at": "2026-12-27T19:40:45+05:30"
     },
     {
       "kind": "coupon",
