@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T11:17:30+05:30",
+  "updated_at": "2026-12-28T11:57:52+05:30",
   "deals": [
+    {
+      "title": "GEONIX Wired USB Mouse",
+      "price": 89,
+      "mrp": 199,
+      "discount_pct": 55.0,
+      "saving": 110,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CQTJLC78?tag=lootkabhandar-21",
+      "image": "img/5216.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5216,
+      "posted_at": "2026-12-28T11:57:52+05:30"
+    },
     {
       "title": "PHILIPS StellarBright 12-Watt LED Bulb B22 Base (Crystal White, Pack of 2)",
       "price": 499,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 5175,
       "posted_at": "2026-12-27T19:40:45+05:30"
-    },
-    {
-      "title": "Don't miss out on this running essential!ASICS Women Jolt 4 Running Shoes Deal 🔥😍💥 Now only",
-      "price": 2520,
-      "mrp": 5999,
-      "discount_pct": 58.0,
-      "saving": 3479,
-      "store": "Ajio",
-      "link": "https://ajiio.in/2HbzwcC",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 5174,
-      "posted_at": "2026-12-27T19:40:41+05:30"
     },
     {
       "kind": "coupon",
