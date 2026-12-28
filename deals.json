@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T17:49:56+05:30",
+  "updated_at": "2026-12-28T18:08:13+05:30",
   "deals": [
+    {
+      "title": "Rangriti Womens Kurta Set",
+      "price": 551,
+      "mrp": 1999,
+      "discount_pct": 72.0,
+      "saving": 1448,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DVSW75R5?tag=lootkabhandar-21",
+      "image": "img/5247.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 5247,
+      "posted_at": "2026-12-28T18:08:13+05:30"
+    },
+    {
+      "title": "Wildcraft Alpha Casual Backpack 45L (Black)",
+      "price": 999,
+      "mrp": 1999,
+      "discount_pct": 50.0,
+      "saving": 1000,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0BZVCHKTD?tag=lootkabhandar-21",
+      "image": "img/5246.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5246,
+      "posted_at": "2026-12-28T18:08:07+05:30"
+    },
     {
       "title": "Maybelline Superstay Vinyl Ink Liquid Lipstick, Red Hot",
       "price": 322,
@@ -495,32 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5208,
       "posted_at": "2026-12-28T09:34:39+05:30"
-    },
-    {
-      "title": "Sage Square Audi Full Face Helmet | ISI Certified",
-      "price": 500,
-      "mrp": 1399,
-      "discount_pct": 64.0,
-      "saving": 899,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0D8L7JV5M?tag=lootkabhandar-21",
-      "image": "img/5207.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5207,
-      "posted_at": "2026-12-28T09:34:32+05:30"
-    },
-    {
-      "title": "Bergner TriPro 4 Pcs Tri-Ply Stainless Steel Induction Bottom Cookware Set - 22cm (2L) Kadai and 22cm (1L) Frypan with Common Stainless Steel Lid, 14cm (1L) Teapan, Less Oil Use, Easy to Clean",
-      "price": 1999,
-      "mrp": 5495,
-      "discount_pct": 64.0,
-      "saving": 3496,
-      "store": "Amazon",
-      "link": "https://amazon.in/clp/B0G44J3RH9?lv=shuf&newPreview=2&social_share=cm_sw_r_cso_wa_apan_dp_QSQRCVQZSVN5B66K14VQ&channelId=704&ascsubtag=20261228clm1b8nouggn&tag=lootkabhandar-21",
-      "image": "img/5206.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 5206,
-      "posted_at": "2026-12-28T09:34:26+05:30"
     },
     {
       "kind": "coupon",
