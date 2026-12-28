@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T13:04:34+05:30",
+  "updated_at": "2026-12-28T13:21:22+05:30",
   "deals": [
+    {
+      "title": "BeastLife Performance Protein Powder 500g | 25g Protein",
+      "price": 699,
+      "mrp": 1599,
+      "discount_pct": 56.0,
+      "saving": 900,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FH2LSP2F?tag=lootkabhandar-21",
+      "image": "img/5225.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5225,
+      "posted_at": "2026-12-28T13:21:22+05:30"
+    },
     {
       "title": "boAt Airdopes Ultra Plus TWS in Ear Earbuds with 50 HRS Playback, 4-MIC ENx Technology & ASAP Charge(Sporty Blue)",
       "price": 668,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 5184,
       "posted_at": "2026-12-27T21:35:30+05:30"
-    },
-    {
-      "title": "EVEREADY 12W Emergency Inverter LED Bulb, Rechargeable, B22",
-      "price": 200,
-      "mrp": 499,
-      "discount_pct": 60.0,
-      "saving": 299,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B09NPVCHXC?tag=lootkabhandar-21",
-      "image": "img/5183.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5183,
-      "posted_at": "2026-12-27T21:35:23+05:30"
     },
     {
       "kind": "coupon",
