@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T21:57:24+05:30",
+  "updated_at": "2026-12-28T23:31:03+05:30",
   "deals": [
+    {
+      "title": "Wesley Premium Water-resistant Laptop Backpack, Navy Blue, 45L Capacity, 16 Inch Compatible, Modern Minimalist Design with Multiple Compartments, Business Travel Bag",
+      "price": 689,
+      "mrp": 2999,
+      "discount_pct": 77.0,
+      "saving": 2310,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0G1BSZR9D?tag=lootkabhandar-21",
+      "image": "img/5266.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5266,
+      "posted_at": "2026-12-28T23:31:03+05:30"
+    },
     {
       "title": "Lakme 9to5 Hya Matte, After Hours Liquid Lipstick, for Soft and Supple Lips, with Hyaluronic Acid & Vitamin E, Matte Finish, Smudge-Proof, Long-Lasting, for Women, 5.3 ml,",
       "price": 329,
@@ -508,19 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 5227,
       "posted_at": "2026-12-28T13:39:06+05:30"
-    },
-    {
-      "title": "Grab this stylish travel essential now!GUESS Printed Wilder 28 In 8-Wheeler Trolley Bag Deal 🔥😍💥 Now just",
-      "price": 16800,
-      "mrp": 28000,
-      "discount_pct": 40.0,
-      "saving": 11200,
-      "store": "Ajio",
-      "link": "https://ajiio.in/7B4mEl8",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5226,
-      "posted_at": "2026-12-28T13:39:01+05:30"
     },
     {
       "kind": "coupon",
