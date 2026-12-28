@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T20:19:29+05:30",
+  "updated_at": "2026-12-28T20:47:57+05:30",
   "deals": [
+    {
+      "title": "Electric Lighter Rechargeable USB Candle Tool",
+      "price": 499,
+      "mrp": 1499,
+      "discount_pct": 67.0,
+      "saving": 1000,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HXDTC9D1?tag=lootkabhandar-21",
+      "image": "img/5256.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5256,
+      "posted_at": "2026-12-28T20:47:57+05:30"
+    },
     {
       "title": "Loot : Salt. Oral Care Purple Teeth Color Corrector Serum .https://www.amazon.in/dp/B0CGV5H4RD?tag=lootkabhandar-21PC : Myntra Selling .",
       "price": 249,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 5217,
       "posted_at": "2026-12-28T12:04:11+05:30"
-    },
-    {
-      "title": "GEONIX Wired USB Mouse",
-      "price": 89,
-      "mrp": 199,
-      "discount_pct": 55.0,
-      "saving": 110,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CQTJLC78?tag=lootkabhandar-21",
-      "image": "img/5216.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5216,
-      "posted_at": "2026-12-28T11:57:52+05:30"
     },
     {
       "kind": "coupon",
