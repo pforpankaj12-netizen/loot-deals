@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T10:04:19+05:30",
+  "updated_at": "2026-12-28T10:45:55+05:30",
   "deals": [
+    {
+      "title": "Planetarium Star Projector Kids Bedroom Decorative Romantic Gifts Home Black | Space Lamp for Kids’ Bedroom, Gifts, Gaming Room, Home & Décor",
+      "price": 405,
+      "mrp": 699,
+      "discount_pct": 42.0,
+      "saving": 294,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GVFCZ8H7?tag=lootkabhandar-21",
+      "image": "img/5213.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5213,
+      "posted_at": "2026-12-28T10:45:55+05:30"
+    },
     {
       "title": "Aristocrat Vortex Plus | Set of 2 Trolley Bag, 55+65 Cm",
       "price": 2770,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5172,
       "posted_at": "2026-12-27T19:16:38+05:30"
-    },
-    {
-      "title": "GRAB : Orient Electric 12W LED Bulb (Pack Of 6) . (9W, Pack Of 4) : Electric 12W Inverter LED Bulb /259 :",
-      "price": 489,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F66PQYQ4?tag=lootkabhandar-21",
-      "image": "img/5171.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5171,
-      "posted_at": "2026-12-27T19:03:39+05:30"
     },
     {
       "kind": "coupon",
