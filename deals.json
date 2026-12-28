@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T19:08:00+05:30",
+  "updated_at": "2026-12-28T19:31:58+05:30",
   "deals": [
+    {
+      "title": "Aristocrat Airpro 8-Wheel Large Size Hard Case Trolley Bag",
+      "price": 2499,
+      "mrp": 12920,
+      "discount_pct": 81.0,
+      "saving": 10421,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0BRN29XCD?tag=lootkabhandar-21",
+      "image": "img/5253.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5253,
+      "posted_at": "2026-12-28T19:31:58+05:30"
+    },
     {
       "title": "Borosil 2.7L Tri-Ply Steel Sauce Pan with Lid",
       "price": 904,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5214,
       "posted_at": "2026-12-28T10:49:37+05:30"
-    },
-    {
-      "title": "Planetarium Star Projector Kids Bedroom Decorative Romantic Gifts Home Black | Space Lamp for Kids’ Bedroom, Gifts, Gaming Room, Home & Décor",
-      "price": 405,
-      "mrp": 699,
-      "discount_pct": 42.0,
-      "saving": 294,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GVFCZ8H7?tag=lootkabhandar-21",
-      "image": "img/5213.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5213,
-      "posted_at": "2026-12-28T10:45:55+05:30"
     },
     {
       "kind": "coupon",
