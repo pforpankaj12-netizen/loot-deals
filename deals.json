@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T08:10:50+05:30",
+  "updated_at": "2026-12-28T08:17:05+05:30",
   "deals": [
+    {
+      "title": "Just Herbs Lip Honey Plumping Gloss",
+      "price": 164,
+      "mrp": 499,
+      "discount_pct": 67.0,
+      "saving": 335,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DK93SKYL?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5201,
+      "posted_at": "2026-12-28T08:17:05+05:30"
+    },
     {
       "title": "🌟Borosil KLIP-N-STORE Square Containers . 🔗https://www.amazon.in/dp/B07GD36QFF?tag=lootkabhandar-21",
       "price": 1399,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5160,
       "posted_at": "2026-12-27T16:41:54+05:30"
-    },
-    {
-      "title": "Pureit P15 15 Litre Vertical Storage Water Geyser",
-      "price": 4912,
-      "mrp": 11000,
-      "discount_pct": 55.0,
-      "saving": 6088,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HP9J5X4V?tag=lootkabhandar-21",
-      "image": "img/5159.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 5159,
-      "posted_at": "2026-12-27T16:17:46+05:30"
     },
     {
       "kind": "coupon",
