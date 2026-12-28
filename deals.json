@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T13:45:12+05:30",
+  "updated_at": "2026-12-28T13:47:55+05:30",
   "deals": [
+    {
+      "title": "Communal Tropical Shine Sunscreen Gel 50ml with Vitamin C, Vitamin E & Hyaluronic Acid | SPF 50 PA++++ Face & Body Sunscreen Gel | Hydrating, Brightening Sun Screen for Glowing Skin & UV Protection",
+      "price": 249,
+      "mrp": 498,
+      "discount_pct": 50.0,
+      "saving": 249,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FLPTBSVJ?tag=lootkabhandar-21",
+      "image": "img/5232.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5232,
+      "posted_at": "2026-12-28T13:47:55+05:30"
+    },
+    {
+      "title": "Apple iPhone 17 Pro 256 GB: 15.93 cm (6.3″) Display with Promotion up to 120Hz, A19 Pro Chip, Breakthrough Battery Life, Pro Fusion Camera System with Center Stage Front Camera; Cosmic Orange",
+      "price": 130900,
+      "mrp": 134900,
+      "discount_pct": 3.0,
+      "saving": 4000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FQFBHQMJ?tag=lootkabhandar-21",
+      "image": "img/5231.jpg",
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 5231,
+      "posted_at": "2026-12-28T13:47:52+05:30"
+    },
     {
       "title": "Amrit Premium | DIY Fliter Replacement | 24 Months Free Flit...Deal Price",
       "price": 3999,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5191,
       "posted_at": "2026-12-27T22:46:05+05:30"
-    },
-    {
-      "title": "Ace Wood Crafts Handcrafted Wooden Kitchen Utensils Set, 6 Pcs",
-      "price": 95,
-      "mrp": 299,
-      "discount_pct": 68.0,
-      "saving": 204,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DQJRP4R6?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Kitchen",
-      "telegram_msg_id": 5190,
-      "posted_at": "2026-12-27T22:34:22+05:30"
-    },
-    {
-      "title": "CELLO Fruit Infuser Glass Water Bottle",
-      "price": 254,
-      "mrp": 499,
-      "discount_pct": 49.0,
-      "saving": 245,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B09W281YYN?tag=lootkabhandar-21",
-      "image": "img/5189.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5189,
-      "posted_at": "2026-12-27T22:34:14+05:30"
     },
     {
       "kind": "coupon",
