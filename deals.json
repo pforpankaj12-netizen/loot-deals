@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T12:58:36+05:30",
+  "updated_at": "2026-12-28T13:04:34+05:30",
   "deals": [
+    {
+      "title": "boAt Airdopes Ultra Plus TWS in Ear Earbuds with 50 HRS Playback, 4-MIC ENx Technology & ASAP Charge(Sporty Blue)",
+      "price": 668,
+      "mrp": 4990,
+      "discount_pct": 87.0,
+      "saving": 4322,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0D31QS9RH?tag=lootkabhandar-21",
+      "image": "img/5224.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5224,
+      "posted_at": "2026-12-28T13:04:34+05:30"
+    },
     {
       "title": "Layer'r Shot Gladiator Body Spray for Men, 120ml Pack of 2",
       "price": 164,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5183,
       "posted_at": "2026-12-27T21:35:23+05:30"
-    },
-    {
-      "title": "Flower Vase for Living Room | Gold Minimalist Table Metal Vase for Bedroom, Dining Table & Office Decor | Home Decoration",
-      "price": 167,
-      "mrp": 799,
-      "discount_pct": 79.0,
-      "saving": 632,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GFVCZC8C?tag=lootkabhandar-21",
-      "image": "img/5182.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5182,
-      "posted_at": "2026-12-27T21:18:07+05:30"
     },
     {
       "kind": "coupon",
