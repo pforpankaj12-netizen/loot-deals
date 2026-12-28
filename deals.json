@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T19:50:00+05:30",
+  "updated_at": "2026-12-28T20:19:29+05:30",
   "deals": [
+    {
+      "title": "Loot : Salt. Oral Care Purple Teeth Color Corrector Serum .https://www.amazon.in/dp/B0CGV5H4RD?tag=lootkabhandar-21PC : Myntra Selling .",
+      "price": 249,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CGV5H4RD?tag=lootkabhandar-21",
+      "image": "img/5255.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5255,
+      "posted_at": "2026-12-28T20:19:29+05:30"
+    },
     {
       "title": "Energizer Brand Primary Alkaline Batteries A76 BP2",
       "price": 40,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5216,
       "posted_at": "2026-12-28T11:57:52+05:30"
-    },
-    {
-      "title": "PHILIPS StellarBright 12-Watt LED Bulb B22 Base (Crystal White, Pack of 2)",
-      "price": 499,
-      "mrp": 1199,
-      "discount_pct": 58.0,
-      "saving": 700,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B016W0ZY8O?tag=lootkabhandar-21",
-      "image": "img/5215.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5215,
-      "posted_at": "2026-12-28T11:17:30+05:30"
     },
     {
       "kind": "coupon",
