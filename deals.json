@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T21:05:11+05:30",
+  "updated_at": "2026-12-28T21:22:47+05:30",
   "deals": [
+    {
+      "title": "HP OmniBook 3 Smartchoice Intel Core i5 12 Tops",
+      "price": 92990,
+      "mrp": 166579,
+      "discount_pct": 44.0,
+      "saving": 73589,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HK7T9V8R?tag=lootkabhandar-21",
+      "image": "img/5263.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5263,
+      "posted_at": "2026-12-28T21:22:47+05:30"
+    },
     {
       "title": "Toiletry Bag for Men & Women, Zipper Organizer Pouch, Black",
       "price": 349,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5224,
       "posted_at": "2026-12-28T13:04:34+05:30"
-    },
-    {
-      "title": "Layer'r Shot Gladiator Body Spray for Men, 120ml Pack of 2",
-      "price": 164,
-      "mrp": 499,
-      "discount_pct": 67.0,
-      "saving": 335,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0C788J246?tag=lootkabhandar-21",
-      "image": "img/5223.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5223,
-      "posted_at": "2026-12-28T12:58:36+05:30"
     },
     {
       "kind": "coupon",
