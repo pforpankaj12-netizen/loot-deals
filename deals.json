@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T19:31:58+05:30",
+  "updated_at": "2026-12-28T19:50:00+05:30",
   "deals": [
+    {
+      "title": "Energizer Brand Primary Alkaline Batteries A76 BP2",
+      "price": 40,
+      "mrp": 70,
+      "discount_pct": 43.0,
+      "saving": 30,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B071Z78KWB?tag=lootkabhandar-21",
+      "image": "img/5254.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5254,
+      "posted_at": "2026-12-28T19:50:00+05:30"
+    },
     {
       "title": "Aristocrat Airpro 8-Wheel Large Size Hard Case Trolley Bag",
       "price": 2499,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5215,
       "posted_at": "2026-12-28T11:17:30+05:30"
-    },
-    {
-      "title": "BOROPLUS FromMaa Nourishing Baby Lotion 400 ml",
-      "price": 190,
-      "mrp": 400,
-      "discount_pct": 52.0,
-      "saving": 210,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H1M588VF?tag=lootkabhandar-21",
-      "image": "img/5214.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5214,
-      "posted_at": "2026-12-28T10:49:37+05:30"
     },
     {
       "kind": "coupon",
