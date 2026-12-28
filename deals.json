@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T09:03:49+05:30",
+  "updated_at": "2026-12-28T09:34:39+05:30",
   "deals": [
+    {
+      "title": "ASUS WT200 Wireless Optical Mouse, 1200 DPI",
+      "price": 349,
+      "mrp": 3750,
+      "discount_pct": 91.0,
+      "saving": 3401,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0895XWJWK?tag=lootkabhandar-21",
+      "image": "img/5208.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5208,
+      "posted_at": "2026-12-28T09:34:39+05:30"
+    },
+    {
+      "title": "Sage Square Audi Full Face Helmet | ISI Certified",
+      "price": 500,
+      "mrp": 1399,
+      "discount_pct": 64.0,
+      "saving": 899,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0D8L7JV5M?tag=lootkabhandar-21",
+      "image": "img/5207.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5207,
+      "posted_at": "2026-12-28T09:34:32+05:30"
+    },
+    {
+      "title": "Bergner TriPro 4 Pcs Tri-Ply Stainless Steel Induction Bottom Cookware Set - 22cm (2L) Kadai and 22cm (1L) Frypan with Common Stainless Steel Lid, 14cm (1L) Teapan, Less Oil Use, Easy to Clean",
+      "price": 1999,
+      "mrp": 5495,
+      "discount_pct": 64.0,
+      "saving": 3496,
+      "store": "Amazon",
+      "link": "https://amazon.in/clp/B0G44J3RH9?lv=shuf&newPreview=2&social_share=cm_sw_r_cso_wa_apan_dp_QSQRCVQZSVN5B66K14VQ&channelId=704&ascsubtag=20261228clm1b8nouggn&tag=lootkabhandar-21",
+      "image": "img/5206.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 5206,
+      "posted_at": "2026-12-28T09:34:26+05:30"
+    },
     {
       "title": "ATOM A121 Digital Kitchen Weight Scale | 10Kg | 1g Precision",
       "price": 125,
@@ -482,45 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 5167,
       "posted_at": "2026-12-27T18:10:38+05:30"
-    },
-    {
-      "title": "Fiama Shower Gel Body Wash Blackcurrant (750ml)",
-      "price": 180,
-      "mrp": 749,
-      "discount_pct": 76.0,
-      "saving": 569,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B098LR2L3K?tag=lootkabhandar-21",
-      "image": "img/5166.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5166,
-      "posted_at": "2026-12-27T17:52:05+05:30"
-    },
-    {
-      "title": "Yardley London| Shower Gel| Morning Dew| with Natural Oils of Lily of the Valley & Frangipani| No Parabens| No Silicones | 500ml",
-      "price": 249,
-      "mrp": 499,
-      "discount_pct": 50.0,
-      "saving": 250,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0D9GSJHJX?tag=lootkabhandar-21",
-      "image": "img/5165.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5165,
-      "posted_at": "2026-12-27T17:34:47+05:30"
-    },
-    {
-      "title": "Saffola Millet Muesli 650g",
-      "price": 149,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H1JMCXHF?tag=lootkabhandar-21",
-      "image": "img/5164.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5164,
-      "posted_at": "2026-12-27T17:28:56+05:30"
     },
     {
       "kind": "coupon",
