@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T16:49:31+05:30",
+  "updated_at": "2026-12-28T17:20:24+05:30",
   "deals": [
+    {
+      "title": "Panasonic 8W Deep Junction Circular LED Downlighter",
+      "price": 111,
+      "mrp": 400,
+      "discount_pct": 72.0,
+      "saving": 289,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HBKBQ98D?tag=lootkabhandar-21",
+      "image": "img/5242.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5242,
+      "posted_at": "2026-12-28T17:20:24+05:30"
+    },
     {
       "title": "Wind Turbine Generator Kit Vertical Axis Wind Turbine For Lab",
       "price": 6791,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 5203,
       "posted_at": "2026-12-28T08:44:40+05:30"
-    },
-    {
-      "title": "All in one 60W USB Fast Charging Travel Data Cable Set Multifunctional Conversion Head Portable Multi-Type Charging Connector USB TypeC Adapter Sim Storage with Sim Eject Pin and Mobile Stand",
-      "price": 65,
-      "mrp": 799,
-      "discount_pct": 92.0,
-      "saving": 734,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0D8ZRV8WW?tag=lootkabhandar-21",
-      "image": "img/5202.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5202,
-      "posted_at": "2026-12-28T08:44:22+05:30"
     },
     {
       "kind": "coupon",
