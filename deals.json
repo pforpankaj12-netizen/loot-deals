@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T21:34:24+05:30",
+  "updated_at": "2026-12-28T21:57:24+05:30",
   "deals": [
+    {
+      "title": "Lakme 9to5 Hya Matte, After Hours Liquid Lipstick, for Soft and Supple Lips, with Hyaluronic Acid & Vitamin E, Matte Finish, Smudge-Proof, Long-Lasting, for Women, 5.3 ml,",
+      "price": 329,
+      "mrp": 6207,
+      "discount_pct": 59.0,
+      "saving": 5878,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GG9KD61T?tag=lootkabhandar-21",
+      "image": "img/5265.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5265,
+      "posted_at": "2026-12-28T21:57:24+05:30"
+    },
     {
       "title": "Fytika Shilajit/Shilajeet Gold and Silver Resin-20g (Pack of 1) | Ayurvedic Himalayan Shilajit | Swarn Bhasam, Rajat Bhasam, Ashwagandha, Safed Musli, Gokshura |For Strength, Stamina And Energy",
       "price": 899,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5226,
       "posted_at": "2026-12-28T13:39:01+05:30"
-    },
-    {
-      "title": "BeastLife Performance Protein Powder 500g | 25g Protein",
-      "price": 699,
-      "mrp": 1599,
-      "discount_pct": 56.0,
-      "saving": 900,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FH2LSP2F?tag=lootkabhandar-21",
-      "image": "img/5225.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5225,
-      "posted_at": "2026-12-28T13:21:22+05:30"
     },
     {
       "kind": "coupon",
