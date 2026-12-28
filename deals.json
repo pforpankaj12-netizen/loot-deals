@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T18:08:13+05:30",
+  "updated_at": "2026-12-28T18:25:31+05:30",
   "deals": [
+    {
+      "title": "The Aroma Factory Patchouli, 3 in 1 & Attar Jannat Agarbatti, 3x100g",
+      "price": 699,
+      "mrp": 1497,
+      "discount_pct": 53.0,
+      "saving": 798,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B08YWLKFDM?tag=lootkabhandar-21",
+      "image": "img/5248.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5248,
+      "posted_at": "2026-12-28T18:25:31+05:30"
+    },
     {
       "title": "Rangriti Womens Kurta Set",
       "price": 551,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5209,
       "posted_at": "2026-12-28T10:04:01+05:30"
-    },
-    {
-      "title": "ASUS WT200 Wireless Optical Mouse, 1200 DPI",
-      "price": 349,
-      "mrp": 3750,
-      "discount_pct": 91.0,
-      "saving": 3401,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0895XWJWK?tag=lootkabhandar-21",
-      "image": "img/5208.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5208,
-      "posted_at": "2026-12-28T09:34:39+05:30"
     },
     {
       "kind": "coupon",
