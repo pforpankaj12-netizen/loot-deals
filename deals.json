@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T14:21:55+05:30",
+  "updated_at": "2026-12-28T14:33:21+05:30",
   "deals": [
+    {
+      "title": "Get comfy in style!Puma Women Relaxed Fit Fleece Sweat Suit Deal 🔥😍💥 Now only",
+      "price": 2528,
+      "mrp": 6320,
+      "discount_pct": 60.0,
+      "saving": 3792,
+      "store": "Ajio",
+      "link": "https://ajiio.in/e8Nvp3A",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5234,
+      "posted_at": "2026-12-28T14:33:21+05:30"
+    },
     {
       "title": "Brand - Supples 3 in 1 Baby Sleeping Bag",
       "price": 287,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 5193,
       "posted_at": "2026-12-27T23:20:36+05:30"
-    },
-    {
-      "title": "Clean TATVA Fabric Wash & Conditioner 1 Ltr",
-      "price": 176,
-      "mrp": 399,
-      "discount_pct": 56.0,
-      "saving": 223,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GD7WFYC9?tag=lootkabhandar-21",
-      "image": "img/5192.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5192,
-      "posted_at": "2026-12-27T23:03:22+05:30"
     },
     {
       "kind": "coupon",
