@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T14:33:21+05:30",
+  "updated_at": "2026-12-28T14:48:32+05:30",
   "deals": [
+    {
+      "title": "Kundi Versatile Wooden Triangular Spice Rack - 2-Tier Kitchen Countertop Organizer with Jars & Bottles Holder | Stylish Kitchen Storage & Décor (2 Tier)",
+      "price": 299,
+      "mrp": 1499,
+      "discount_pct": 80.0,
+      "saving": 1200,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DG24S2WB?tag=lootkabhandar-21",
+      "image": "img/5235.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 5235,
+      "posted_at": "2026-12-28T14:48:32+05:30"
+    },
     {
       "title": "Get comfy in style!Puma Women Relaxed Fit Fleece Sweat Suit Deal 🔥😍💥 Now only",
       "price": 2528,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 5194,
       "posted_at": "2026-12-27T23:20:44+05:30"
-    },
-    {
-      "title": "PUMA Jitter V1 Sneakers For Men Black💰 ₹1,299 ₹4,499 · 71% offPUMA Alfarun Hyperwave V1 Sneakers Black💰 ₹1,299 ₹4,999 · 74% off🛒 Flipkart🔗",
-      "price": 1299,
-      "mrp": 4499,
-      "discount_pct": 71.0,
-      "saving": 3200,
-      "store": "Flipkart",
-      "link": "https://fktr.in/deD7o2f",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 5193,
-      "posted_at": "2026-12-27T23:20:36+05:30"
     },
     {
       "kind": "coupon",
