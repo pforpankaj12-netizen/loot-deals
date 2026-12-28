@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T18:25:31+05:30",
+  "updated_at": "2026-12-28T18:49:18+05:30",
   "deals": [
+    {
+      "title": "VORSET Star Shape Tic Tac Metal Hair Clips (10 Pcs)",
+      "price": 129,
+      "mrp": 499,
+      "discount_pct": 74.0,
+      "saving": 370,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CZG4XYXY?tag=lootkabhandar-21",
+      "image": "img/5249.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5249,
+      "posted_at": "2026-12-28T18:49:18+05:30"
+    },
     {
       "title": "The Aroma Factory Patchouli, 3 in 1 & Attar Jannat Agarbatti, 3x100g",
       "price": 699,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5210,
       "posted_at": "2026-12-28T10:04:07+05:30"
-    },
-    {
-      "title": "Brand - Solimo Stainless Steel Dish Drainer 50x20x38cm",
-      "price": 340,
-      "mrp": 1799,
-      "discount_pct": 81.0,
-      "saving": 1459,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0B97F4QZ4?tag=lootkabhandar-21",
-      "image": "img/5209.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5209,
-      "posted_at": "2026-12-28T10:04:01+05:30"
     },
     {
       "kind": "coupon",
