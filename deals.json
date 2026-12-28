@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T13:47:55+05:30",
+  "updated_at": "2026-12-28T14:21:55+05:30",
   "deals": [
+    {
+      "title": "Brand - Supples 3 in 1 Baby Sleeping Bag",
+      "price": 287,
+      "mrp": 999,
+      "discount_pct": 71.0,
+      "saving": 712,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GX5R5MYF?tag=lootkabhandar-21",
+      "image": "img/5233.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5233,
+      "posted_at": "2026-12-28T14:21:55+05:30"
+    },
     {
       "title": "Communal Tropical Shine Sunscreen Gel 50ml with Vitamin C, Vitamin E & Hyaluronic Acid | SPF 50 PA++++ Face & Body Sunscreen Gel | Hydrating, Brightening Sun Screen for Glowing Skin & UV Protection",
       "price": 249,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5192,
       "posted_at": "2026-12-27T23:03:22+05:30"
-    },
-    {
-      "title": "PVC Waterproof & Dustproof Apron",
-      "price": 57,
-      "mrp": 199,
-      "discount_pct": 71.0,
-      "saving": 142,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DR6731PK?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5191,
-      "posted_at": "2026-12-27T22:46:05+05:30"
     },
     {
       "kind": "coupon",
