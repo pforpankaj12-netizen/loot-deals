@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T18:50:43+05:30",
+  "updated_at": "2026-12-28T19:02:02+05:30",
   "deals": [
+    {
+      "title": "BoroPlus Moisturising Cream 300 ml",
+      "price": 42,
+      "mrp": 128,
+      "discount_pct": 74.0,
+      "saving": 85,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0B8QC4TXG?tag=lootkabhandar-21",
+      "image": "img/5251.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5251,
+      "posted_at": "2026-12-28T19:02:02+05:30"
+    },
     {
       "title": "ALBY® Large Rope Basket - Tall Laundry Basket Hamper for Dirty Clothes Woven Jute Storage Basket for Blanket in Living Room Toy Basket for Nursery Storage, 17.8&#34; x 15.8&#34; x 13.8&#34; (BLACCK & JUTE)",
       "price": 299,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5212,
       "posted_at": "2026-12-28T10:04:19+05:30"
-    },
-    {
-      "title": "PHILIPS 50W B22 LED Cool Day Light Bulb",
-      "price": 449,
-      "mrp": 1000,
-      "discount_pct": 55.0,
-      "saving": 551,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B00WLJ1IXG?tag=lootkabhandar-21",
-      "image": "img/5211.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5211,
-      "posted_at": "2026-12-28T10:04:13+05:30"
     },
     {
       "kind": "coupon",
