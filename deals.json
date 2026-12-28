@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T20:51:32+05:30",
+  "updated_at": "2026-12-28T21:05:11+05:30",
   "deals": [
+    {
+      "title": "Toiletry Bag for Men & Women, Zipper Organizer Pouch, Black",
+      "price": 349,
+      "mrp": 999,
+      "discount_pct": 65.0,
+      "saving": 650,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HW7Y7QHJ?tag=lootkabhandar-21",
+      "image": "img/5262.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5262,
+      "posted_at": "2026-12-28T21:05:11+05:30"
+    },
     {
       "title": "TenorArts Real Madrid Gift Box Merchandise for Fans - 5x7 Inches Photo Frame,1 Keychain, 1 Badge, 4 4x6 inches Sized Posters, Football Stickers - 5 items in 1 Box | Perfect for Gifting Football Fans",
       "price": 166,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5223,
       "posted_at": "2026-12-28T12:58:36+05:30"
-    },
-    {
-      "title": "OQTIQ Gym Magnetic Phone Holder, 360° Adjustable Strong Magnetic Mobile Mount, Tripod & Fill Light Compatible, Universal Workout Phone Holder for Gym Equipment, Fitness & All Smartphones",
-      "price": 250,
-      "mrp": 999,
-      "discount_pct": 75.0,
-      "saving": 749,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H7PG5S2N?tag=lootkabhandar-21",
-      "image": "img/5222.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 5222,
-      "posted_at": "2026-12-28T12:47:15+05:30"
     },
     {
       "kind": "coupon",
