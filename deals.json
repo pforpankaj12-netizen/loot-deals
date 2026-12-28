@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T08:44:42+05:30",
+  "updated_at": "2026-12-28T09:03:49+05:30",
   "deals": [
+    {
+      "title": "ATOM A121 Digital Kitchen Weight Scale | 10Kg | 1g Precision",
+      "price": 125,
+      "mrp": 599,
+      "discount_pct": 79.0,
+      "saving": 474,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B08ZNJ88GK?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Kitchen",
+      "telegram_msg_id": 5205,
+      "posted_at": "2026-12-28T09:03:49+05:30"
+    },
     {
       "title": "ECOVACS Deebot N50 Pro Omni 2 in 1 Robotic Vacuum Cleaner & Mop, 2026 New Launch 25000 Pa Suction, Self-Emptying Omni-Station, Zerotangle 3.0, Hot Air-Drying, Auto-Lift Mop On Carpet, Upto 300 Mins",
       "price": 50847,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5164,
       "posted_at": "2026-12-27T17:28:56+05:30"
-    },
-    {
-      "title": "Cortina Shear Light-Filtering Polyester Curtains Set of 2",
-      "price": 275,
-      "mrp": 1098,
-      "discount_pct": 75.0,
-      "saving": 823,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CHM7Z2PC?tag=lootkabhandar-21",
-      "image": "img/5163.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5163,
-      "posted_at": "2026-12-27T17:22:35+05:30"
     },
     {
       "kind": "coupon",
