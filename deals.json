@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T12:04:11+05:30",
+  "updated_at": "2026-12-28T12:26:12+05:30",
   "deals": [
+    {
+      "title": "ATTRO 15 Pcs Fridge Organizer Set",
+      "price": 520,
+      "mrp": 1299,
+      "discount_pct": 60.0,
+      "saving": 779,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HFNZ23NQ?tag=lootkabhandar-21",
+      "image": "img/5218.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5218,
+      "posted_at": "2026-12-28T12:26:12+05:30"
+    },
     {
       "title": "🌟Myntra : Ketch, Locomotive, Highlander Men’s Clothing Starts at ₹109.T-Shirt :",
       "price": 109,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 5177,
       "posted_at": "2026-12-27T20:10:00+05:30"
-    },
-    {
-      "title": "Dry Fruit & Vegetable Slicer with Stainless Steel Blade",
-      "price": 299,
-      "mrp": 999,
-      "discount_pct": 70.0,
-      "saving": 700,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HDLR6G6N?tag=lootkabhandar-21",
-      "image": "img/5176.jpg",
-      "category": "Grocery & Food",
-      "telegram_msg_id": 5176,
-      "posted_at": "2026-12-27T20:09:47+05:30"
     },
     {
       "kind": "coupon",
