@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T08:17:05+05:30",
+  "updated_at": "2026-12-28T08:44:42+05:30",
   "deals": [
+    {
+      "title": "ECOVACS Deebot N50 Pro Omni 2 in 1 Robotic Vacuum Cleaner & Mop, 2026 New Launch 25000 Pa Suction, Self-Emptying Omni-Station, Zerotangle 3.0, Hot Air-Drying, Auto-Lift Mop On Carpet, Upto 300 Mins",
+      "price": 50847,
+      "mrp": 169999,
+      "discount_pct": 70.0,
+      "saving": 119152,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GKFDM4JZ?tag=lootkabhandar-21",
+      "image": "img/5204.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 5204,
+      "posted_at": "2026-12-28T08:44:42+05:30"
+    },
+    {
+      "title": "KOTTY Women Plus Size Hooded Sweatshirt for Winter|Full Sleeve Casual Hoodie for Comfortable Silhouette and Soft Inner Lining",
+      "price": 300,
+      "mrp": 2999,
+      "discount_pct": 90.0,
+      "saving": 2699,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DK7LDMNL?tag=lootkabhandar-21",
+      "image": "img/5203.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 5203,
+      "posted_at": "2026-12-28T08:44:40+05:30"
+    },
+    {
+      "title": "All in one 60W USB Fast Charging Travel Data Cable Set Multifunctional Conversion Head Portable Multi-Type Charging Connector USB TypeC Adapter Sim Storage with Sim Eject Pin and Mobile Stand",
+      "price": 65,
+      "mrp": 799,
+      "discount_pct": 92.0,
+      "saving": 734,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0D8ZRV8WW?tag=lootkabhandar-21",
+      "image": "img/5202.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5202,
+      "posted_at": "2026-12-28T08:44:22+05:30"
+    },
     {
       "title": "Just Herbs Lip Honey Plumping Gloss",
       "price": 164,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5163,
       "posted_at": "2026-12-27T17:22:35+05:30"
-    },
-    {
-      "title": "Signoraware Shake N Shake 500ml Set of 2",
-      "price": 150,
-      "mrp": 389,
-      "discount_pct": 61.0,
-      "saving": 239,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DR3BBBYN?tag=lootkabhandar-21",
-      "image": "img/5162.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5162,
-      "posted_at": "2026-12-27T17:05:17+05:30"
-    },
-    {
-      "title": "Trenzu 12V Mini UPS for WiFi Router | 10400mAh Battery Backup up to 10 Hours | Supports Airtel WiFi, JioFiber, Router, Modem & CCTV | Replaceable Battery & Surge Protection",
-      "price": 890,
-      "mrp": 4999,
-      "discount_pct": 82.0,
-      "saving": 4109,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HB58659G?tag=lootkabhandar-21",
-      "image": "img/5161.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5161,
-      "posted_at": "2026-12-27T16:41:56+05:30"
-    },
-    {
-      "title": "Q69 True Wireless Stereo Earphones with Mini Bag (Orange)",
-      "price": 1599,
-      "mrp": 4999,
-      "discount_pct": 68.0,
-      "saving": 3400,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HM7YJJP9?tag=lootkabhandar-21",
-      "image": "img/5160.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5160,
-      "posted_at": "2026-12-27T16:41:54+05:30"
     },
     {
       "kind": "coupon",
