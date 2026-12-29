@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T21:17:46+05:30",
+  "updated_at": "2026-12-29T21:21:39+05:30",
   "deals": [
+    {
+      "title": "Zebronics MU240 Micro USB Charging Cable, 18W, 2.4A",
+      "price": 69,
+      "mrp": 299,
+      "discount_pct": 77.0,
+      "saving": 230,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0C6XK6RX9?tag=lootkabhandar-21",
+      "image": "img/5336.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5336,
+      "posted_at": "2026-12-29T21:21:39+05:30"
+    },
     {
       "title": "K&F Concept 67mm Black Diffusion 1/4 Filter Mist Cinematic Effect Filter with 28 Multi-Layer Coatings Waterproof/Scratch Resistant for Video/Vlog/Portrait Photography",
       "price": 3099,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 5297,
       "posted_at": "2026-12-29T13:42:46+05:30"
-    },
-    {
-      "title": "Grab this deal before it's gone!Louis Philippe💥",
-      "price": 533,
-      "mrp": 1499,
-      "discount_pct": 64.0,
-      "saving": 966,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0D4VPP2XF?tag=lootkabhandar-21",
-      "image": "img/5296.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5296,
-      "posted_at": "2026-12-29T13:42:44+05:30"
     },
     {
       "kind": "coupon",
