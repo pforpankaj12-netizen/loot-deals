@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T08:11:57+05:30",
+  "updated_at": "2026-12-29T08:18:49+05:30",
   "deals": [
+    {
+      "title": "TRAWORLD Unisex Hard Body TSA Lock Trolley Bag ( from )",
+      "price": 5249,
+      "mrp": null,
+      "discount_pct": 79.0,
+      "saving": null,
+      "store": "Ajio",
+      "link": "https://ajiio.in/gVoe6wx",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5272,
+      "posted_at": "2026-12-29T08:18:49+05:30"
+    },
     {
       "title": "Children's Dental Orthodontic Appliances Kids Tooth Alignment Braces Mouthpieces, Teeth Trainer For Orthodontic Care, Blue",
       "price": 555,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 5232,
       "posted_at": "2026-12-28T13:47:55+05:30"
-    },
-    {
-      "title": "Apple iPhone 17 Pro 256 GB: 15.93 cm (6.3″) Display with Promotion up to 120Hz, A19 Pro Chip, Breakthrough Battery Life, Pro Fusion Camera System with Center Stage Front Camera; Cosmic Orange",
-      "price": 130900,
-      "mrp": 134900,
-      "discount_pct": 3.0,
-      "saving": 4000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FQFBHQMJ?tag=lootkabhandar-21",
-      "image": "img/5231.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 5231,
-      "posted_at": "2026-12-28T13:47:52+05:30"
     },
     {
       "kind": "coupon",
