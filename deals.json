@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T15:01:21+05:30",
+  "updated_at": "2026-12-29T15:07:38+05:30",
   "deals": [
+    {
+      "title": "Parachute Advanced Anti-Dandruff Shampoo 80ml",
+      "price": 49,
+      "mrp": 85,
+      "discount_pct": 42.0,
+      "saving": 36,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GQVB19FJ?tag=lootkabhandar-21",
+      "image": "img/5302.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5302,
+      "posted_at": "2026-12-29T15:07:38+05:30"
+    },
     {
       "title": "Revlon ColorStay Exquisite Powder ₹",
       "price": 393,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5262,
       "posted_at": "2026-12-28T21:05:11+05:30"
-    },
-    {
-      "title": "TenorArts Real Madrid Gift Box Merchandise for Fans - 5x7 Inches Photo Frame,1 Keychain, 1 Badge, 4 4x6 inches Sized Posters, Football Stickers - 5 items in 1 Box | Perfect for Gifting Football Fans",
-      "price": 166,
-      "mrp": 699,
-      "discount_pct": 76.0,
-      "saving": 533,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GMPZ22D4?tag=lootkabhandar-21",
-      "image": "img/5261.jpg",
-      "category": "Jewellery",
-      "telegram_msg_id": 5261,
-      "posted_at": "2026-12-28T20:51:32+05:30"
     },
     {
       "kind": "coupon",
