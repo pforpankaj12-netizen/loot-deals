@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T14:19:10+05:30",
+  "updated_at": "2026-12-29T14:49:54+05:30",
   "deals": [
+    {
+      "title": "2 in 1 Hair Straightener and Curler",
+      "price": 284,
+      "mrp": 1299,
+      "discount_pct": 78.0,
+      "saving": 1015,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0B56696SJ?tag=lootkabhandar-21",
+      "image": "img/5300.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5300,
+      "posted_at": "2026-12-29T14:49:54+05:30"
+    },
     {
       "title": "Ikea 365+ Plate, White, 27 cm (11 \")",
       "price": 589,
@@ -508,19 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 5260,
       "posted_at": "2026-12-28T20:51:30+05:30"
-    },
-    {
-      "title": "ZEBRONICS Juke BAR 3850 Pro 170W BT, HDMI, AUX, USB, Optical Soundbar with Dolby Atmos - Black",
-      "price": 5552,
-      "mrp": 25999,
-      "discount_pct": 79.0,
-      "saving": 20447,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B09N3HTDW5?tag=lootkabhandar-21",
-      "image": "img/5259.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5259,
-      "posted_at": "2026-12-28T20:51:27+05:30"
     },
     {
       "kind": "coupon",
