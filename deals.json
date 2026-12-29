@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T14:49:54+05:30",
+  "updated_at": "2026-12-29T15:01:21+05:30",
   "deals": [
+    {
+      "title": "Revlon ColorStay Exquisite Powder ₹",
+      "price": 393,
+      "mrp": null,
+      "discount_pct": 74.0,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DFTWWJ1C?tag=lootkabhandar-21",
+      "image": "img/5301.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5301,
+      "posted_at": "2026-12-29T15:01:21+05:30"
+    },
     {
       "title": "2 in 1 Hair Straightener and Curler",
       "price": 284,
@@ -508,19 +521,6 @@
       "category": "Jewellery",
       "telegram_msg_id": 5261,
       "posted_at": "2026-12-28T20:51:32+05:30"
-    },
-    {
-      "title": "ANT Master Case T50 Keyboard Case for OnePlus Pad Go 2 12.1 Inch, Magnetic Detachable Bluetooth Keyboard, 7 Color Backlit Keys, Rechargeable Wireless Keyboard, PU Leather Protective Tablet Cover,Black",
-      "price": 999,
-      "mrp": 4799,
-      "discount_pct": 79.0,
-      "saving": 3800,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HHNNZP53?tag=lootkabhandar-21",
-      "image": "img/5260.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 5260,
-      "posted_at": "2026-12-28T20:51:30+05:30"
     },
     {
       "kind": "coupon",
