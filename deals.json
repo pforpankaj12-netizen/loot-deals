@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T23:03:23+05:30",
+  "updated_at": "2026-12-29T23:09:24+05:30",
   "deals": [
+    {
+      "title": "Samsung Galaxy Tab S10 Plus [Smartchoice], S Pen in-Box, 31.5 cm (12.4 inch) Dynamic AMOLED 2X Display, 12 GB RAM, 256 GB Storage, Wi-Fi Tablet, Moonstone Gray",
+      "price": 77999,
+      "mrp": 153999,
+      "discount_pct": 49.0,
+      "saving": 76000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DHH97DM5?tag=lootkabhandar-21",
+      "image": "img/5347.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5347,
+      "posted_at": "2026-12-29T23:09:24+05:30"
+    },
     {
       "title": "INALSA Stand Mixer 1200W|Pure Copper Motor|5.4 L SS Bowl With Splash Guard|Accessories Included|Dishwasher Safe|Baking,Cake Mixer,Kneading-Kratos(Dual Pink)",
       "price": 7898,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5308,
       "posted_at": "2026-12-29T16:22:10+05:30"
-    },
-    {
-      "title": "Binca Qwicket Cricket Card Game - Fast & Fun Indoor Game",
-      "price": 141,
-      "mrp": 299,
-      "discount_pct": 53.0,
-      "saving": 158,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B082LMWFB2?tag=lootkabhandar-21",
-      "image": "img/5307.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5307,
-      "posted_at": "2026-12-29T16:21:53+05:30"
     },
     {
       "kind": "coupon",
