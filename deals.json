@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T08:24:41+05:30",
+  "updated_at": "2026-12-29T08:32:44+05:30",
   "deals": [
+    {
+      "title": "PUMA Cliff Sneakers Quarry-White",
+      "price": 983,
+      "mrp": 2499,
+      "discount_pct": 61.0,
+      "saving": 1516,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0B56YG338?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 5275,
+      "posted_at": "2026-12-29T08:32:44+05:30"
+    },
+    {
+      "title": "Borosil 1.8 L Stainless Steel Flat Kadhai with Lid",
+      "price": 574,
+      "mrp": 1199,
+      "discount_pct": 52.0,
+      "saving": 625,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B07RKV6S22?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5274,
+      "posted_at": "2026-12-29T08:32:16+05:30"
+    },
     {
       "title": "Bagrry's Choco+ Moons & Stars - 1.2 kg | Multigrain Goodness | No Maida & No Added Oil | Oats, Whole Wheat & Rice | High Fibre, Source of Protein | Delicious Chocolaty Breakfast Cereal for Kids & Adults",
       "price": 216,
@@ -495,32 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 5235,
       "posted_at": "2026-12-28T14:48:32+05:30"
-    },
-    {
-      "title": "Get comfy in style!Puma Women Relaxed Fit Fleece Sweat Suit Deal 🔥😍💥 Now only",
-      "price": 2528,
-      "mrp": 6320,
-      "discount_pct": 60.0,
-      "saving": 3792,
-      "store": "Ajio",
-      "link": "https://ajiio.in/e8Nvp3A",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5234,
-      "posted_at": "2026-12-28T14:33:21+05:30"
-    },
-    {
-      "title": "Brand - Supples 3 in 1 Baby Sleeping Bag",
-      "price": 287,
-      "mrp": 999,
-      "discount_pct": 71.0,
-      "saving": 712,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GX5R5MYF?tag=lootkabhandar-21",
-      "image": "img/5233.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5233,
-      "posted_at": "2026-12-28T14:21:55+05:30"
     },
     {
       "kind": "coupon",
