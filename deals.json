@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T19:40:44+05:30",
+  "updated_at": "2026-12-29T19:51:32+05:30",
   "deals": [
+    {
+      "title": "Jack & Jones Men Mid-Rise Slim Fit Jeans💰 ₹875 ₹2,499 · 65% offJack & Jones Men Heavily Washed Slim Fit Jeans💰 ₹900 ₹4,499 · 80% off🛒 AJIO🔗",
+      "price": 875,
+      "mrp": 2499,
+      "discount_pct": 65.0,
+      "saving": 1624,
+      "store": "Ajio",
+      "link": "https://ajiio.in/dtJ7qP8",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 5328,
+      "posted_at": "2026-12-29T19:51:32+05:30"
+    },
+    {
+      "title": "Brand - Symbol Women Tapered Paper Bag Trousers",
+      "price": 219,
+      "mrp": 1999,
+      "discount_pct": 89.0,
+      "saving": 1780,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B08HZTK4HW?tag=lootkabhandar-21",
+      "image": "img/5327.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 5327,
+      "posted_at": "2026-12-29T19:51:26+05:30"
+    },
     {
       "title": "Brighten up your space with this amazing deal!Orient Electric ML 6W LED Panel Light Deal 🔥😍💥 Now only",
       "price": 884,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5289,
       "posted_at": "2026-12-29T13:14:20+05:30"
-    },
-    {
-      "title": "Parachute Coconut Hair Oil 300ml (Effective)Apply 48% couponhttps://www.amazon.in/dp/B0CGM73L7H?tag=lootkabhandar-21",
-      "price": 199,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CGM73L7H?tag=lootkabhandar-21",
-      "image": "img/5288.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5288,
-      "posted_at": "2026-12-29T12:57:45+05:30"
-    },
-    {
-      "title": "Transform your home workouts today!Lifelong Air Bike Exercise Cycle Deal 🔥😍💥 Now only",
-      "price": 7999,
-      "mrp": 19999,
-      "discount_pct": 60.0,
-      "saving": 12000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FSDRQFQB?tag=lootkabhandar-21",
-      "image": "img/5287.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5287,
-      "posted_at": "2026-12-29T11:46:37+05:30"
     },
     {
       "kind": "coupon",
