@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T09:12:48+05:30",
+  "updated_at": "2026-12-29T10:19:06+05:30",
   "deals": [
+    {
+      "title": "STRIDERS 2 PCS BTS Set in Gift Box",
+      "price": 117,
+      "mrp": 299,
+      "discount_pct": 60.0,
+      "saving": 182,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FZK9K5BN?tag=lootkabhandar-21",
+      "image": "img/5281.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5281,
+      "posted_at": "2026-12-29T10:19:06+05:30"
+    },
     {
       "title": "KINGSTER M203 Dual-Mode Wireless Mouse, Bluetooth 5.2 + 2.4GHz USB, Silent Click, Rechargeable 500mAh, 800/1200/1600 DPI, USB Type-C Charging, 70g, Desktop Shortcut, Cream",
       "price": 499,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5241,
       "posted_at": "2026-12-28T16:49:31+05:30"
-    },
-    {
-      "title": "Yamaha Disc Brake Pad Front for FZ V2, (2014-2020), R15V3 (2019), FZ25, FAZER25(2019-2020), FZ V3, FZX (2021-2023), MT-15 (2021, 2022, 2023)",
-      "price": 220,
-      "mrp": 599,
-      "discount_pct": 63.0,
-      "saving": 379,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0C4YM64VP?tag=lootkabhandar-21",
-      "image": "img/5240.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5240,
-      "posted_at": "2026-12-28T16:49:18+05:30"
     },
     {
       "kind": "coupon",
