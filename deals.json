@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T21:44:43+05:30",
+  "updated_at": "2026-12-29T22:06:14+05:30",
   "deals": [
+    {
+      "title": "Garnier Bright Complete Vitamin C Duo Wash 100g",
+      "price": 123,
+      "mrp": 225,
+      "discount_pct": 45.0,
+      "saving": 102,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B015PWDFKY?tag=lootkabhandar-21",
+      "image": "img/5339.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5339,
+      "posted_at": "2026-12-29T22:06:14+05:30"
+    },
     {
       "title": "Shea Protect Body Lotion with Ceramides For 48Hr Nourishment...Deal Price",
       "price": 283,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 5300,
       "posted_at": "2026-12-29T14:49:54+05:30"
-    },
-    {
-      "title": "Ikea 365+ Plate, White, 27 cm (11 \")",
-      "price": 589,
-      "mrp": 1199,
-      "discount_pct": 51.0,
-      "saving": 610,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0BW8V4HZ6?tag=lootkabhandar-21",
-      "image": "img/5299.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5299,
-      "posted_at": "2026-12-29T14:19:10+05:30"
     },
     {
       "kind": "coupon",
