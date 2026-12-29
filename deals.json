@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T22:06:14+05:30",
+  "updated_at": "2026-12-29T22:12:32+05:30",
   "deals": [
+    {
+      "title": "Vismac 48W PD & QC Fast Car Charger",
+      "price": 150,
+      "mrp": 1299,
+      "discount_pct": 88.0,
+      "saving": 1149,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0F5P48G23?tag=lootkabhandar-21",
+      "image": "img/5340.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5340,
+      "posted_at": "2026-12-29T22:12:32+05:30"
+    },
     {
       "title": "Garnier Bright Complete Vitamin C Duo Wash 100g",
       "price": 123,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5301,
       "posted_at": "2026-12-29T15:01:21+05:30"
-    },
-    {
-      "title": "2 in 1 Hair Straightener and Curler",
-      "price": 284,
-      "mrp": 1299,
-      "discount_pct": 78.0,
-      "saving": 1015,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0B56696SJ?tag=lootkabhandar-21",
-      "image": "img/5300.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5300,
-      "posted_at": "2026-12-29T14:49:54+05:30"
     },
     {
       "kind": "coupon",
