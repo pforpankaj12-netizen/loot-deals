@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T15:07:38+05:30",
+  "updated_at": "2026-12-29T15:15:19+05:30",
   "deals": [
+    {
+      "title": "Stoa Paris Queen Size Premium Flat Bedsheet with 2 Pillow Covers, 300 TC Satin Bed Set, 90x100 Inch, Easy on Skin & Hair, Aesthetic Home Decor, Wedding Gift for Couples, Date Night - Charming Ivory",
+      "price": 999,
+      "mrp": 2099,
+      "discount_pct": 52.0,
+      "saving": 1100,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CSDV1H6Z?tag=lootkabhandar-21",
+      "image": "img/5305.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 5305,
+      "posted_at": "2026-12-29T15:15:19+05:30"
+    },
+    {
+      "title": "GI-790 Original Ink Compatible with Pixma Suitable for Canon G1000, G1010, G1100, G2000, G2002, G2010, G2012, G2100, G3000, G3010, G3012, G3100, G4000, G4013 Compatible for Canon gi 790",
+      "price": 999,
+      "mrp": 2999,
+      "discount_pct": 67.0,
+      "saving": 2000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HNSJ4RCN?tag=lootkabhandar-21",
+      "image": "img/5304.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5304,
+      "posted_at": "2026-12-29T15:15:16+05:30"
+    },
+    {
+      "title": "5KG To 60KG Weight Adjustable High Quality Polypropylene Hand Gripper for Men & Women |Hand Grip|Finger Exerciser|Power Gripper|Hand Exerciser Equipment|Hand Strengtheners (BLACK WITH COUNT)",
+      "price": 59,
+      "mrp": 399,
+      "discount_pct": 85.0,
+      "saving": 340,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CQRKP56R?tag=lootkabhandar-21",
+      "image": "img/5303.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5303,
+      "posted_at": "2026-12-29T15:15:14+05:30"
+    },
     {
       "title": "Parachute Advanced Anti-Dandruff Shampoo 80ml",
       "price": 49,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5265,
       "posted_at": "2026-12-28T21:57:24+05:30"
-    },
-    {
-      "title": "Fytika Shilajit/Shilajeet Gold and Silver Resin-20g (Pack of 1) | Ayurvedic Himalayan Shilajit | Swarn Bhasam, Rajat Bhasam, Ashwagandha, Safed Musli, Gokshura |For Strength, Stamina And Energy",
-      "price": 899,
-      "mrp": 1999,
-      "discount_pct": 55.0,
-      "saving": 1100,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0D7SJZXJ3?tag=lootkabhandar-21",
-      "image": "img/5264.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5264,
-      "posted_at": "2026-12-28T21:34:24+05:30"
-    },
-    {
-      "title": "HP OmniBook 3 Smartchoice Intel Core i5 12 Tops",
-      "price": 92990,
-      "mrp": 166579,
-      "discount_pct": 44.0,
-      "saving": 73589,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HK7T9V8R?tag=lootkabhandar-21",
-      "image": "img/5263.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5263,
-      "posted_at": "2026-12-28T21:22:47+05:30"
-    },
-    {
-      "title": "Toiletry Bag for Men & Women, Zipper Organizer Pouch, Black",
-      "price": 349,
-      "mrp": 999,
-      "discount_pct": 65.0,
-      "saving": 650,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HW7Y7QHJ?tag=lootkabhandar-21",
-      "image": "img/5262.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5262,
-      "posted_at": "2026-12-28T21:05:11+05:30"
     },
     {
       "kind": "coupon",
