@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T19:51:32+05:30",
+  "updated_at": "2026-12-29T20:03:32+05:30",
   "deals": [
+    {
+      "title": "GRAB Self Adhesive Wall Hooks, Pack Of 20",
+      "price": 299,
+      "mrp": 599,
+      "discount_pct": 50.0,
+      "saving": 300,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GPQJP7V2?tag=lootkabhandar-21",
+      "image": "img/5329.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5329,
+      "posted_at": "2026-12-29T20:03:32+05:30"
+    },
     {
       "title": "Jack & Jones Men Mid-Rise Slim Fit Jeans💰 ₹875 ₹2,499 · 65% offJack & Jones Men Heavily Washed Slim Fit Jeans💰 ₹900 ₹4,499 · 80% off🛒 AJIO🔗",
       "price": 875,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5290,
       "posted_at": "2026-12-29T13:14:22+05:30"
-    },
-    {
-      "title": "VEGA Handcrafted General Cutting & Grooming Comb",
-      "price": 86,
-      "mrp": 125,
-      "discount_pct": 31.0,
-      "saving": 39,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B008TO2KYI?tag=lootkabhandar-21",
-      "image": "img/5289.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5289,
-      "posted_at": "2026-12-29T13:14:20+05:30"
     },
     {
       "kind": "coupon",
