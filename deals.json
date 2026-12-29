@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T21:21:39+05:30",
+  "updated_at": "2026-12-29T21:33:13+05:30",
   "deals": [
+    {
+      "title": "Get moving with this amazing deal!VALORX USA Strider PRO Walking Pad Treadmill 🔥😍💥 Now only",
+      "price": 9999,
+      "mrp": 49999,
+      "discount_pct": 80.0,
+      "saving": 40000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H9L8KMZ1?tag=lootkabhandar-21",
+      "image": "img/5337.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5337,
+      "posted_at": "2026-12-29T21:33:13+05:30"
+    },
     {
       "title": "Zebronics MU240 Micro USB Charging Cable, 18W, 2.4A",
       "price": 69,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5298,
       "posted_at": "2026-12-29T13:42:51+05:30"
-    },
-    {
-      "title": "Grab These Stylish Sneakers While You Can!Shoetopia Women Lace Fastening Sneakers Deal 🔥😍💥 Now only",
-      "price": 620,
-      "mrp": 1999,
-      "discount_pct": 69.0,
-      "saving": 1379,
-      "store": "Ajio",
-      "link": "https://ajiio.in/xMWyaGk",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 5297,
-      "posted_at": "2026-12-29T13:42:46+05:30"
     },
     {
       "kind": "coupon",
