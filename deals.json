@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T23:09:24+05:30",
+  "updated_at": "2026-12-29T23:20:16+05:30",
   "deals": [
+    {
+      "title": "Orthopedic Memory Foam Back Support Cushion | 2 Year Warranty – Ergonomic Lumbar Pillow with Washable Grey Velvet Cover & Elastic Strap for Office Chair, Car & Home Seating.",
+      "price": 139,
+      "mrp": 999,
+      "discount_pct": 86.0,
+      "saving": 860,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HWXZV81P?tag=lootkabhandar-21",
+      "image": "img/5348.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 5348,
+      "posted_at": "2026-12-29T23:20:16+05:30"
+    },
     {
       "title": "Samsung Galaxy Tab S10 Plus [Smartchoice], S Pen in-Box, 31.5 cm (12.4 inch) Dynamic AMOLED 2X Display, 12 GB RAM, 256 GB Storage, Wi-Fi Tablet, Moonstone Gray",
       "price": 77999,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5309,
       "posted_at": "2026-12-29T16:50:16+05:30"
-    },
-    {
-      "title": "2-in-1 Scrub Sponge (Pack of 10)",
-      "price": 80,
-      "mrp": 399,
-      "discount_pct": 80.0,
-      "saving": 319,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FCN9XB4C?tag=lootkabhandar-21",
-      "image": "img/5308.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5308,
-      "posted_at": "2026-12-29T16:22:10+05:30"
     },
     {
       "kind": "coupon",
