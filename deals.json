@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T08:18:49+05:30",
+  "updated_at": "2026-12-29T08:24:41+05:30",
   "deals": [
+    {
+      "title": "Bagrry's Choco+ Moons & Stars - 1.2 kg | Multigrain Goodness | No Maida & No Added Oil | Oats, Whole Wheat & Rice | High Fibre, Source of Protein | Delicious Chocolaty Breakfast Cereal for Kids & Adults",
+      "price": 216,
+      "mrp": 688,
+      "discount_pct": 69.0,
+      "saving": 472,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FL7ZJDDB?tag=lootkabhandar-21",
+      "image": "img/5273.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5273,
+      "posted_at": "2026-12-29T08:24:41+05:30"
+    },
     {
       "title": "TRAWORLD Unisex Hard Body TSA Lock Trolley Bag ( from )",
       "price": 5249,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5233,
       "posted_at": "2026-12-28T14:21:55+05:30"
-    },
-    {
-      "title": "Communal Tropical Shine Sunscreen Gel 50ml with Vitamin C, Vitamin E & Hyaluronic Acid | SPF 50 PA++++ Face & Body Sunscreen Gel | Hydrating, Brightening Sun Screen for Glowing Skin & UV Protection",
-      "price": 249,
-      "mrp": 498,
-      "discount_pct": 50.0,
-      "saving": 249,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FLPTBSVJ?tag=lootkabhandar-21",
-      "image": "img/5232.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5232,
-      "posted_at": "2026-12-28T13:47:55+05:30"
     },
     {
       "kind": "coupon",
