@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T22:52:08+05:30",
+  "updated_at": "2026-12-29T23:03:23+05:30",
   "deals": [
+    {
+      "title": "INALSA Stand Mixer 1200W|Pure Copper Motor|5.4 L SS Bowl With Splash Guard|Accessories Included|Dishwasher Safe|Baking,Cake Mixer,Kneading-Kratos(Dual Pink)",
+      "price": 7898,
+      "mrp": 16995,
+      "discount_pct": 54.0,
+      "saving": 9097,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FN7LR4NR?tag=lootkabhandar-21",
+      "image": "img/5346.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 5346,
+      "posted_at": "2026-12-29T23:03:23+05:30"
+    },
+    {
+      "title": "Hasitan Pure Kashmiri Kesar Saffron Powder 5g",
+      "price": 399,
+      "mrp": 999,
+      "discount_pct": 60.0,
+      "saving": 600,
+      "store": "Amazon",
+      "link": "https://amazon.in/clp/B0HR8LPXKH?lv=shuf&dplnk=Y&dplnkId=1b02a949-84fe-436c-afcb-91ada8ded573&social_share=cm_sw_r_cso_cp_apan_clp_JR86Q6YZZE1QNVH4YJPG&lsskpint=erf_DP-PS-PRF-THREE-SEC_opr_sdrs_vmr&channelId=704&ascsubtag=20261229clid3o6yrytm&tag=lootkabhandar-21",
+      "image": "img/5345.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5345,
+      "posted_at": "2026-12-29T23:03:18+05:30"
+    },
     {
       "title": "Red Tape Men's Dark Blue Solid Skinny Jeans",
       "price": 896,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5307,
       "posted_at": "2026-12-29T16:21:53+05:30"
-    },
-    {
-      "title": "Don't miss out on this amazing deal!Havells Aquas Lite Water Purifier Deal 🔥😍💥 Now only",
-      "price": 5859,
-      "mrp": 13290,
-      "discount_pct": 56.0,
-      "saving": 7431,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0F8Q58VV8?tag=lootkabhandar-21",
-      "image": "img/5306.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5306,
-      "posted_at": "2026-12-29T15:26:30+05:30"
-    },
-    {
-      "title": "Stoa Paris Queen Size Premium Flat Bedsheet with 2 Pillow Covers, 300 TC Satin Bed Set, 90x100 Inch, Easy on Skin & Hair, Aesthetic Home Decor, Wedding Gift for Couples, Date Night - Charming Ivory",
-      "price": 999,
-      "mrp": 2099,
-      "discount_pct": 52.0,
-      "saving": 1100,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CSDV1H6Z?tag=lootkabhandar-21",
-      "image": "img/5305.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 5305,
-      "posted_at": "2026-12-29T15:15:19+05:30"
     },
     {
       "kind": "coupon",
