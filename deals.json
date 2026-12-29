@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T10:50:00+05:30",
+  "updated_at": "2026-12-29T11:02:49+05:30",
   "deals": [
+    {
+      "title": "Set Wet Luxury Perfume Gift Set | 4x18ml",
+      "price": 335,
+      "mrp": 599,
+      "discount_pct": 44.0,
+      "saving": 264,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GQHV7JJM?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5283,
+      "posted_at": "2026-12-29T11:02:49+05:30"
+    },
     {
       "title": "Duracell Ultra AA Battery, Pack of 6",
       "price": 103,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 5243,
       "posted_at": "2026-12-28T17:37:35+05:30"
-    },
-    {
-      "title": "Panasonic 8W Deep Junction Circular LED Downlighter",
-      "price": 111,
-      "mrp": 400,
-      "discount_pct": 72.0,
-      "saving": 289,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HBKBQ98D?tag=lootkabhandar-21",
-      "image": "img/5242.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5242,
-      "posted_at": "2026-12-28T17:20:24+05:30"
     },
     {
       "kind": "coupon",
