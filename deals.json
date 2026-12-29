@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T15:26:30+05:30",
+  "updated_at": "2026-12-29T16:22:10+05:30",
   "deals": [
+    {
+      "title": "2-in-1 Scrub Sponge (Pack of 10)",
+      "price": 80,
+      "mrp": 399,
+      "discount_pct": 80.0,
+      "saving": 319,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FCN9XB4C?tag=lootkabhandar-21",
+      "image": "img/5308.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5308,
+      "posted_at": "2026-12-29T16:22:10+05:30"
+    },
+    {
+      "title": "Binca Qwicket Cricket Card Game - Fast & Fun Indoor Game",
+      "price": 141,
+      "mrp": 299,
+      "discount_pct": 53.0,
+      "saving": 158,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B082LMWFB2?tag=lootkabhandar-21",
+      "image": "img/5307.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5307,
+      "posted_at": "2026-12-29T16:21:53+05:30"
+    },
     {
       "title": "Don't miss out on this amazing deal!Havells Aquas Lite Water Purifier Deal 🔥😍💥 Now only",
       "price": 5859,
@@ -495,32 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5269,
       "posted_at": "2026-12-29T08:11:18+05:30"
-    },
-    {
-      "title": "Tokyo Talkies Women Tops - Pink, Ruffled Design",
-      "price": 199,
-      "mrp": 799,
-      "discount_pct": 75.0,
-      "saving": 600,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FRNNYMNV?tag=lootkabhandar-21",
-      "image": "img/5267.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5267,
-      "posted_at": "2026-12-28T23:54:44+05:30"
-    },
-    {
-      "title": "Wesley Premium Water-resistant Laptop Backpack, Navy Blue, 45L Capacity, 16 Inch Compatible, Modern Minimalist Design with Multiple Compartments, Business Travel Bag",
-      "price": 689,
-      "mrp": 2999,
-      "discount_pct": 77.0,
-      "saving": 2310,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0G1BSZR9D?tag=lootkabhandar-21",
-      "image": "img/5266.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5266,
-      "posted_at": "2026-12-28T23:31:03+05:30"
     },
     {
       "kind": "coupon",
