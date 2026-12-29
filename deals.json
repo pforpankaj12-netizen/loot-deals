@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T15:15:19+05:30",
+  "updated_at": "2026-12-29T15:26:30+05:30",
   "deals": [
+    {
+      "title": "Don't miss out on this amazing deal!Havells Aquas Lite Water Purifier Deal 🔥😍💥 Now only",
+      "price": 5859,
+      "mrp": 13290,
+      "discount_pct": 56.0,
+      "saving": 7431,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0F8Q58VV8?tag=lootkabhandar-21",
+      "image": "img/5306.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5306,
+      "posted_at": "2026-12-29T15:26:30+05:30"
+    },
     {
       "title": "Stoa Paris Queen Size Premium Flat Bedsheet with 2 Pillow Covers, 300 TC Satin Bed Set, 90x100 Inch, Easy on Skin & Hair, Aesthetic Home Decor, Wedding Gift for Couples, Date Night - Charming Ivory",
       "price": 999,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5266,
       "posted_at": "2026-12-28T23:31:03+05:30"
-    },
-    {
-      "title": "Lakme 9to5 Hya Matte, After Hours Liquid Lipstick, for Soft and Supple Lips, with Hyaluronic Acid & Vitamin E, Matte Finish, Smudge-Proof, Long-Lasting, for Women, 5.3 ml,",
-      "price": 329,
-      "mrp": 6207,
-      "discount_pct": 59.0,
-      "saving": 5878,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GG9KD61T?tag=lootkabhandar-21",
-      "image": "img/5265.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5265,
-      "posted_at": "2026-12-28T21:57:24+05:30"
     },
     {
       "kind": "coupon",
