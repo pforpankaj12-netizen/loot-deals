@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T17:33:40+05:30",
+  "updated_at": "2026-12-29T17:49:49+05:30",
   "deals": [
+    {
+      "title": "Hush Puppies Mens Shoes Loafer",
+      "price": 1748,
+      "mrp": 5999,
+      "discount_pct": 71.0,
+      "saving": 4251,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0F1V2FMQP?tag=lootkabhandar-21",
+      "image": "img/5318.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 5318,
+      "posted_at": "2026-12-29T17:49:49+05:30"
+    },
     {
       "title": "Ductless Mini Split Air Conditioner Unit with Remote",
       "price": 206,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5279,
       "posted_at": "2026-12-29T09:12:45+05:30"
-    },
-    {
-      "title": "Allen Solly Men Cotton Calf Length Socks",
-      "price": 215,
-      "mrp": 539,
-      "discount_pct": 60.0,
-      "saving": 324,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B08R8XG62W?tag=lootkabhandar-21",
-      "image": "img/5278.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5278,
-      "posted_at": "2026-12-29T09:12:43+05:30"
     },
     {
       "kind": "coupon",
