@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T19:16:58+05:30",
+  "updated_at": "2026-12-29T19:21:51+05:30",
   "deals": [
+    {
+      "title": "Ant GLOBE15 Wireless Mouse | 2.4GHz, 1200 DPI",
+      "price": 199,
+      "mrp": 799,
+      "discount_pct": 78.0,
+      "saving": 600,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GWDMSPB3?tag=lootkabhandar-21",
+      "image": "img/5324.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5324,
+      "posted_at": "2026-12-29T19:21:51+05:30"
+    },
     {
       "title": "Glass Oil Sprayer and Dispenser Bottle, 500ml Capacity, 2-in-1 Design with Premium Nozzle for Cooking, Black",
       "price": 79,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5285,
       "posted_at": "2026-12-29T11:13:39+05:30"
-    },
-    {
-      "title": "Release Valve Measuring Batter Dispenser Measurement Markings No-Dribble Batter Dispenser Wide Opening Baking Tool, Gentleman Black",
-      "price": 823,
-      "mrp": 2011,
-      "discount_pct": 59.0,
-      "saving": 1188,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HLDL65W3?tag=lootkabhandar-21",
-      "image": "img/5284.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5284,
-      "posted_at": "2026-12-29T11:13:36+05:30"
     },
     {
       "kind": "coupon",
