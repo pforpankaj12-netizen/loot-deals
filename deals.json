@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T11:46:37+05:30",
+  "updated_at": "2026-12-29T12:57:45+05:30",
   "deals": [
+    {
+      "title": "Parachute Coconut Hair Oil 300ml (Effective)Apply 48% couponhttps://www.amazon.in/dp/B0CGM73L7H?tag=lootkabhandar-21",
+      "price": 199,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CGM73L7H?tag=lootkabhandar-21",
+      "image": "img/5288.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5288,
+      "posted_at": "2026-12-29T12:57:45+05:30"
+    },
     {
       "title": "Transform your home workouts today!Lifelong Air Bike Exercise Cycle Deal 🔥😍💥 Now only",
       "price": 7999,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5248,
       "posted_at": "2026-12-28T18:25:31+05:30"
-    },
-    {
-      "title": "Rangriti Womens Kurta Set",
-      "price": 551,
-      "mrp": 1999,
-      "discount_pct": 72.0,
-      "saving": 1448,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DVSW75R5?tag=lootkabhandar-21",
-      "image": "img/5247.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 5247,
-      "posted_at": "2026-12-28T18:08:13+05:30"
     },
     {
       "kind": "coupon",
