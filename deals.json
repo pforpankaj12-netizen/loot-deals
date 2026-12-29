@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T23:20:16+05:30",
+  "updated_at": "2026-12-29T23:51:55+05:30",
   "deals": [
+    {
+      "title": "Wipro Garnet 8W Round Downlight Junction Box | Pink | Glare-Free Design | Recessed Downlighter for False Ceiling | Cutout ∼ 3 inch | Pack of 2",
+      "price": 152,
+      "mrp": 499,
+      "discount_pct": 69.0,
+      "saving": 347,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0C2438Y6H?tag=lootkabhandar-21",
+      "image": "img/5349.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5349,
+      "posted_at": "2026-12-29T23:51:55+05:30"
+    },
     {
       "title": "Orthopedic Memory Foam Back Support Cushion | 2 Year Warranty – Ergonomic Lumbar Pillow with Washable Grey Velvet Cover & Elastic Strap for Office Chair, Car & Home Seating.",
       "price": 139,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5310,
       "posted_at": "2026-12-29T16:56:46+05:30"
-    },
-    {
-      "title": "Clay Craft Simply The Best Sister Rakhi Gift Set",
-      "price": 57,
-      "mrp": 299,
-      "discount_pct": 81.0,
-      "saving": 242,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H5KPWX6C?tag=lootkabhandar-21",
-      "image": "img/5309.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5309,
-      "posted_at": "2026-12-29T16:50:16+05:30"
     },
     {
       "kind": "coupon",
