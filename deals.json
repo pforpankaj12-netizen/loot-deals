@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T13:29:02+05:30",
+  "updated_at": "2026-12-29T13:42:51+05:30",
   "deals": [
+    {
+      "title": "Brighten your space with this stunning find!Eve Hanger White Mamba Ceiling Light Deal 🔥😍💥 Now only",
+      "price": 2892,
+      "mrp": 8995,
+      "discount_pct": 68.0,
+      "saving": 6103,
+      "store": "Flipkart",
+      "link": "https://fktr.in/6KuWMuh",
+      "image": "img/5298.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5298,
+      "posted_at": "2026-12-29T13:42:51+05:30"
+    },
+    {
+      "title": "Grab These Stylish Sneakers While You Can!Shoetopia Women Lace Fastening Sneakers Deal 🔥😍💥 Now only",
+      "price": 620,
+      "mrp": 1999,
+      "discount_pct": 69.0,
+      "saving": 1379,
+      "store": "Ajio",
+      "link": "https://ajiio.in/xMWyaGk",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 5297,
+      "posted_at": "2026-12-29T13:42:46+05:30"
+    },
+    {
+      "title": "Grab this deal before it's gone!Louis Philippe💥",
+      "price": 533,
+      "mrp": 1499,
+      "discount_pct": 64.0,
+      "saving": 966,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0D4VPP2XF?tag=lootkabhandar-21",
+      "image": "img/5296.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5296,
+      "posted_at": "2026-12-29T13:42:44+05:30"
+    },
     {
       "title": "Bio Essence Bio-Age'Luxe Skin Expert Cream 40g",
       "price": 832,
@@ -482,45 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 5258,
       "posted_at": "2026-12-28T20:51:25+05:30"
-    },
-    {
-      "title": "Dell SE2222H 22\" (55.88 cm) FHD Monitor 1920 X 1080 Pixels @60Hz, VA Panel, 5-Year Warranty, Brightn",
-      "price": 2180,
-      "mrp": 20628,
-      "discount_pct": 89.0,
-      "saving": 18448,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BQ1H63VD?tag=lootkabhandar-21",
-      "image": "img/5257.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 5257,
-      "posted_at": "2026-12-28T20:51:23+05:30"
-    },
-    {
-      "title": "Electric Lighter Rechargeable USB Candle Tool",
-      "price": 499,
-      "mrp": 1499,
-      "discount_pct": 67.0,
-      "saving": 1000,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HXDTC9D1?tag=lootkabhandar-21",
-      "image": "img/5256.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5256,
-      "posted_at": "2026-12-28T20:47:57+05:30"
-    },
-    {
-      "title": "Loot : Salt. Oral Care Purple Teeth Color Corrector Serum .https://www.amazon.in/dp/B0CGV5H4RD?tag=lootkabhandar-21PC : Myntra Selling .",
-      "price": 249,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CGV5H4RD?tag=lootkabhandar-21",
-      "image": "img/5255.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5255,
-      "posted_at": "2026-12-28T20:19:29+05:30"
     },
     {
       "kind": "coupon",
