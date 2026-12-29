@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T19:04:08+05:30",
+  "updated_at": "2026-12-29T19:10:26+05:30",
   "deals": [
+    {
+      "title": "MARETTO Mens Genuine Leather Wallet with Card Holder",
+      "price": 159,
+      "mrp": 699,
+      "discount_pct": 77.0,
+      "saving": 540,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GNZV9K7F?tag=lootkabhandar-21",
+      "image": "img/5321.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5321,
+      "posted_at": "2026-12-29T19:10:26+05:30"
+    },
     {
       "title": "Havells Enviro Pro Grid-Tied Inverter 3.3 kW",
       "price": 23580,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5282,
       "posted_at": "2026-12-29T10:50:00+05:30"
-    },
-    {
-      "title": "STRIDERS 2 PCS BTS Set in Gift Box",
-      "price": 117,
-      "mrp": 299,
-      "discount_pct": 60.0,
-      "saving": 182,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FZK9K5BN?tag=lootkabhandar-21",
-      "image": "img/5281.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5281,
-      "posted_at": "2026-12-29T10:19:06+05:30"
     },
     {
       "kind": "coupon",
