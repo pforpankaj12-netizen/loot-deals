@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T20:38:01+05:30",
+  "updated_at": "2026-12-29T21:05:12+05:30",
   "deals": [
+    {
+      "title": "Crompton Energion Hyperboost 1200mm BLDC Ceiling Fan",
+      "price": 2649,
+      "mrp": 6099,
+      "discount_pct": 57.0,
+      "saving": 3450,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H4V1ZV9D?tag=lootkabhandar-21",
+      "image": "img/5333.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 5333,
+      "posted_at": "2026-12-29T21:05:12+05:30"
+    },
     {
       "title": "Don't miss this lighting revolution!Orient Electric 12W CCT Recessed Ceiling Lamp Deal 🔥😍💥 Grab yours for just",
       "price": 6539,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5294,
       "posted_at": "2026-12-29T13:23:02+05:30"
-    },
-    {
-      "title": "Lenovo 110 Keyboard & Mouse Wired Combo| Waterproof Exoskeleton | Splash Proof Keys| 1600 DPI Full Size Mouse | Non-Slip Scroll Wheel| One-touch Co-pilot key| Adjustable Keyboard Stand | 3 Yr Warranty",
-      "price": 444,
-      "mrp": 1390,
-      "discount_pct": 68.0,
-      "saving": 946,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0G7D9DV3M?tag=lootkabhandar-21",
-      "image": "img/5293.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5293,
-      "posted_at": "2026-12-29T13:14:30+05:30"
     },
     {
       "kind": "coupon",
