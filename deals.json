@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T18:53:07+05:30",
+  "updated_at": "2026-12-29T19:04:08+05:30",
   "deals": [
+    {
+      "title": "Havells Enviro Pro Grid-Tied Inverter 3.3 kW",
+      "price": 23580,
+      "mrp": 47109,
+      "discount_pct": 50.0,
+      "saving": 23529,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HFRK119V?tag=lootkabhandar-21",
+      "image": "img/5320.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5320,
+      "posted_at": "2026-12-29T19:04:08+05:30"
+    },
     {
       "title": "Baby Boys Kurta Pajama Set 100% Cotton, 0-9 Months, Full Sleeves",
       "price": 99,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5281,
       "posted_at": "2026-12-29T10:19:06+05:30"
-    },
-    {
-      "title": "KINGSTER M203 Dual-Mode Wireless Mouse, Bluetooth 5.2 + 2.4GHz USB, Silent Click, Rechargeable 500mAh, 800/1200/1600 DPI, USB Type-C Charging, 70g, Desktop Shortcut, Cream",
-      "price": 499,
-      "mrp": 1099,
-      "discount_pct": 55.0,
-      "saving": 600,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GXBNSFR8?tag=lootkabhandar-21",
-      "image": "img/5280.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5280,
-      "posted_at": "2026-12-29T09:12:48+05:30"
     },
     {
       "kind": "coupon",
