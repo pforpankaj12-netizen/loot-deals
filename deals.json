@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T22:29:52+05:30",
+  "updated_at": "2026-12-29T22:35:45+05:30",
   "deals": [
+    {
+      "title": "Teakwood Blue Unisex Backpack 15 inch Laptop Compartment",
+      "price": 146,
+      "mrp": 1125,
+      "discount_pct": 87.0,
+      "saving": 979,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FQP5FJ4P?tag=lootkabhandar-21",
+      "image": "img/5343.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5343,
+      "posted_at": "2026-12-29T22:35:45+05:30"
+    },
     {
       "title": "HRX Icon Cabin Size Red Polypropylene Hard Shell Suitcase",
       "price": 1199,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5304,
       "posted_at": "2026-12-29T15:15:16+05:30"
-    },
-    {
-      "title": "5KG To 60KG Weight Adjustable High Quality Polypropylene Hand Gripper for Men & Women |Hand Grip|Finger Exerciser|Power Gripper|Hand Exerciser Equipment|Hand Strengtheners (BLACK WITH COUNT)",
-      "price": 59,
-      "mrp": 399,
-      "discount_pct": 85.0,
-      "saving": 340,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CQRKP56R?tag=lootkabhandar-21",
-      "image": "img/5303.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5303,
-      "posted_at": "2026-12-29T15:15:14+05:30"
     },
     {
       "kind": "coupon",
