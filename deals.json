@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T19:34:27+05:30",
+  "updated_at": "2026-12-29T19:40:44+05:30",
   "deals": [
+    {
+      "title": "Brighten up your space with this amazing deal!Orient Electric ML 6W LED Panel Light Deal 🔥😍💥 Now only",
+      "price": 884,
+      "mrp": 3000,
+      "discount_pct": 71.0,
+      "saving": 2116,
+      "store": "Flipkart",
+      "link": "https://fktr.in/ifr4J5r",
+      "image": "img/5326.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5326,
+      "posted_at": "2026-12-29T19:40:44+05:30"
+    },
     {
       "title": "Milton Remy 2.0 Sipper Water Bottle 1800 ml",
       "price": 599,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5287,
       "posted_at": "2026-12-29T11:46:37+05:30"
-    },
-    {
-      "title": "ATTRO Royal 18 Gauge Premium Heavy Dinner Set",
-      "price": 522,
-      "mrp": 1299,
-      "discount_pct": 60.0,
-      "saving": 777,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HDPSPQ43?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Kitchen",
-      "telegram_msg_id": 5286,
-      "posted_at": "2026-12-29T11:39:19+05:30"
     },
     {
       "kind": "coupon",
