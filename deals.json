@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T08:32:44+05:30",
+  "updated_at": "2026-12-29T09:02:27+05:30",
   "deals": [
+    {
+      "title": "POND'S Youthful Miracle Hexyl Retinol Cream 50g SPF 15 PA",
+      "price": 330,
+      "mrp": 980,
+      "discount_pct": 66.0,
+      "saving": 650,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B077NDKG7D?tag=lootkabhandar-21",
+      "image": "img/5276.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5276,
+      "posted_at": "2026-12-29T09:02:27+05:30"
+    },
     {
       "title": "PUMA Cliff Sneakers Quarry-White",
       "price": 983,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 5236,
       "posted_at": "2026-12-28T16:03:43+05:30"
-    },
-    {
-      "title": "Kundi Versatile Wooden Triangular Spice Rack - 2-Tier Kitchen Countertop Organizer with Jars & Bottles Holder | Stylish Kitchen Storage & Décor (2 Tier)",
-      "price": 299,
-      "mrp": 1499,
-      "discount_pct": 80.0,
-      "saving": 1200,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DG24S2WB?tag=lootkabhandar-21",
-      "image": "img/5235.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 5235,
-      "posted_at": "2026-12-28T14:48:32+05:30"
     },
     {
       "kind": "coupon",
