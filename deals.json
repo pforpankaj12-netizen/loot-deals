@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T11:13:39+05:30",
+  "updated_at": "2026-12-29T11:39:19+05:30",
   "deals": [
+    {
+      "title": "ATTRO Royal 18 Gauge Premium Heavy Dinner Set",
+      "price": 522,
+      "mrp": 1299,
+      "discount_pct": 60.0,
+      "saving": 777,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HDPSPQ43?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Kitchen",
+      "telegram_msg_id": 5286,
+      "posted_at": "2026-12-29T11:39:19+05:30"
+    },
     {
       "title": "Philips 36W 3-in-1 Colour Changing LED Batten 4 Ft | CCT Mood Lighting (Cool White/Neutral White/Warm White) | Bright & Energy Efficient Tube Light for Bedroom, Hall & Office | Pack of 1",
       "price": 360,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5246,
       "posted_at": "2026-12-28T18:08:07+05:30"
-    },
-    {
-      "title": "Maybelline Superstay Vinyl Ink Liquid Lipstick, Red Hot",
-      "price": 322,
-      "mrp": 849,
-      "discount_pct": 62.0,
-      "saving": 527,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0B9QS4YLN?tag=lootkabhandar-21",
-      "image": "img/5245.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5245,
-      "posted_at": "2026-12-28T17:49:56+05:30"
     },
     {
       "kind": "coupon",
