@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T13:23:02+05:30",
+  "updated_at": "2026-12-29T13:29:02+05:30",
   "deals": [
+    {
+      "title": "Bio Essence Bio-Age'Luxe Skin Expert Cream 40g",
+      "price": 832,
+      "mrp": 1999,
+      "discount_pct": 58.0,
+      "saving": 1167,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B09HSJYK3V?tag=lootkabhandar-21",
+      "image": "img/5295.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5295,
+      "posted_at": "2026-12-29T13:29:02+05:30"
+    },
     {
       "title": "Parachute Advansed Protein Conditioner 170ml",
       "price": 99,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5255,
       "posted_at": "2026-12-28T20:19:29+05:30"
-    },
-    {
-      "title": "Energizer Brand Primary Alkaline Batteries A76 BP2",
-      "price": 40,
-      "mrp": 70,
-      "discount_pct": 43.0,
-      "saving": 30,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B071Z78KWB?tag=lootkabhandar-21",
-      "image": "img/5254.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5254,
-      "posted_at": "2026-12-28T19:50:00+05:30"
     },
     {
       "kind": "coupon",
