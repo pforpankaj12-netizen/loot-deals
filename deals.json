@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T22:35:45+05:30",
+  "updated_at": "2026-12-29T22:52:08+05:30",
   "deals": [
+    {
+      "title": "Red Tape Men's Dark Blue Solid Skinny Jeans",
+      "price": 896,
+      "mrp": 6899,
+      "discount_pct": 87.0,
+      "saving": 6003,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0BSN8J549?tag=lootkabhandar-21",
+      "image": "img/5344.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 5344,
+      "posted_at": "2026-12-29T22:52:08+05:30"
+    },
     {
       "title": "Teakwood Blue Unisex Backpack 15 inch Laptop Compartment",
       "price": 146,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 5305,
       "posted_at": "2026-12-29T15:15:19+05:30"
-    },
-    {
-      "title": "GI-790 Original Ink Compatible with Pixma Suitable for Canon G1000, G1010, G1100, G2000, G2002, G2010, G2012, G2100, G3000, G3010, G3012, G3100, G4000, G4013 Compatible for Canon gi 790",
-      "price": 999,
-      "mrp": 2999,
-      "discount_pct": 67.0,
-      "saving": 2000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HNSJ4RCN?tag=lootkabhandar-21",
-      "image": "img/5304.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5304,
-      "posted_at": "2026-12-29T15:15:16+05:30"
     },
     {
       "kind": "coupon",
