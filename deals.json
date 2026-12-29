@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T10:19:06+05:30",
+  "updated_at": "2026-12-29T10:50:00+05:30",
   "deals": [
+    {
+      "title": "Duracell Ultra AA Battery, Pack of 6",
+      "price": 103,
+      "mrp": 360,
+      "discount_pct": 71.0,
+      "saving": 257,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B012AU6PWY?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5282,
+      "posted_at": "2026-12-29T10:50:00+05:30"
+    },
     {
       "title": "STRIDERS 2 PCS BTS Set in Gift Box",
       "price": 117,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5242,
       "posted_at": "2026-12-28T17:20:24+05:30"
-    },
-    {
-      "title": "Wind Turbine Generator Kit Vertical Axis Wind Turbine For Lab",
-      "price": 6791,
-      "mrp": 10899,
-      "discount_pct": 38.0,
-      "saving": 4108,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HG1HGLDK?tag=lootkabhandar-21",
-      "image": "img/5241.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5241,
-      "posted_at": "2026-12-28T16:49:31+05:30"
     },
     {
       "kind": "coupon",
