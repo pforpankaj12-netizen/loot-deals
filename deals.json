@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T21:05:12+05:30",
+  "updated_at": "2026-12-29T21:17:46+05:30",
   "deals": [
+    {
+      "title": "K&F Concept 67mm Black Diffusion 1/4 Filter Mist Cinematic Effect Filter with 28 Multi-Layer Coatings Waterproof/Scratch Resistant for Video/Vlog/Portrait Photography",
+      "price": 3099,
+      "mrp": 9999,
+      "discount_pct": 69.0,
+      "saving": 6900,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B08T5RRVCV?tag=lootkabhandar-21",
+      "image": "img/5335.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5335,
+      "posted_at": "2026-12-29T21:17:46+05:30"
+    },
+    {
+      "title": "boAt 2026 Launch Aavante Prime X, Truly Wireless, Detachable Satellites, Dolby Atmos, 7.1.4CH 700W, Wireless Subwoofer, Free Installation & Video Demo,Sound bar Home Theatre Soundbar (Premium Black)",
+      "price": 23999,
+      "mrp": 99990,
+      "discount_pct": 76.0,
+      "saving": 75991,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FLQ94DXR?tag=lootkabhandar-21",
+      "image": "img/5334.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5334,
+      "posted_at": "2026-12-29T21:17:44+05:30"
+    },
     {
       "title": "Crompton Energion Hyperboost 1200mm BLDC Ceiling Fan",
       "price": 2649,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5296,
       "posted_at": "2026-12-29T13:42:44+05:30"
-    },
-    {
-      "title": "Bio Essence Bio-Age'Luxe Skin Expert Cream 40g",
-      "price": 832,
-      "mrp": 1999,
-      "discount_pct": 58.0,
-      "saving": 1167,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B09HSJYK3V?tag=lootkabhandar-21",
-      "image": "img/5295.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5295,
-      "posted_at": "2026-12-29T13:29:02+05:30"
-    },
-    {
-      "title": "Parachute Advansed Protein Conditioner 170ml",
-      "price": 99,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GR61FSTP?tag=lootkabhandar-21",
-      "image": "img/5294.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5294,
-      "posted_at": "2026-12-29T13:23:02+05:30"
     },
     {
       "kind": "coupon",
