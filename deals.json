@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T16:56:46+05:30",
+  "updated_at": "2026-12-29T17:07:20+05:30",
   "deals": [
+    {
+      "title": "Lee Cooper Men Thong-Strap Sandals💰 ₹689 ~₹2,299~ · 70% offLee Cooper Men Leather Slip-On Shoes💰 ₹839 ~₹2,799~ · 70% offLee Cooper Men Low-Top Lace-Up Oxfords💰 ₹1,199 ~₹3,999~ · 70% offLee Cooper Men Striped Leather Thong-Strap Sandals💰 ₹689 ~₹2,299~ · 70% off🛒 AJIO🔗",
+      "price": 689,
+      "mrp": 2299,
+      "discount_pct": 70.0,
+      "saving": 1610,
+      "store": "Ajio",
+      "link": "https://ajiio.in/397MPE7",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 5311,
+      "posted_at": "2026-12-29T17:07:20+05:30"
+    },
     {
       "title": "Upto 86% Off On Roadster Sweaters Starts At Rs.262Women :",
       "price": 262,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5272,
       "posted_at": "2026-12-29T08:18:49+05:30"
-    },
-    {
-      "title": "Children's Dental Orthodontic Appliances Kids Tooth Alignment Braces Mouthpieces, Teeth Trainer For Orthodontic Care, Blue",
-      "price": 555,
-      "mrp": 1599,
-      "discount_pct": 65.0,
-      "saving": 1044,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B08QFX6673?tag=lootkabhandar-21",
-      "image": "img/5271.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5271,
-      "posted_at": "2026-12-29T08:11:57+05:30"
     },
     {
       "kind": "coupon",
