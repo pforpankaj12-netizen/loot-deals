@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T17:16:09+05:30",
+  "updated_at": "2026-12-29T17:33:40+05:30",
   "deals": [
+    {
+      "title": "Ductless Mini Split Air Conditioner Unit with Remote",
+      "price": 206,
+      "mrp": 2199,
+      "discount_pct": 91.0,
+      "saving": 1993,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H8XXY6WR?tag=lootkabhandar-21",
+      "image": "img/5317.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 5317,
+      "posted_at": "2026-12-29T17:33:40+05:30"
+    },
     {
       "title": "Original for Oneplus Bluetooth Neckband Earphones Z2 ANC | 12.4mm Bass Drivers | 45dB Active Noise Cancellation | Long 28H Battery Life | Fast Charging Lightweight Flexible Design Booming Black",
       "price": 999,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5278,
       "posted_at": "2026-12-29T09:12:43+05:30"
-    },
-    {
-      "title": "Polypropylene Utility Bucket Thickened Bucket with Pour Spout",
-      "price": 2689,
-      "mrp": 6723,
-      "discount_pct": 60.0,
-      "saving": 4034,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HP16C781?tag=lootkabhandar-21",
-      "image": "img/5277.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5277,
-      "posted_at": "2026-12-29T09:12:41+05:30"
     },
     {
       "kind": "coupon",
