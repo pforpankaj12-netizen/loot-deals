@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T16:50:16+05:30",
+  "updated_at": "2026-12-29T16:56:46+05:30",
   "deals": [
+    {
+      "title": "Upto 86% Off On Roadster Sweaters Starts At Rs.262Women :",
+      "price": 262,
+      "mrp": null,
+      "discount_pct": 86.0,
+      "saving": null,
+      "store": "Myntra",
+      "link": "https://myntr.it/4uCUpnf",
+      "image": "img/5310.png",
+      "category": "Other",
+      "telegram_msg_id": 5310,
+      "posted_at": "2026-12-29T16:56:46+05:30"
+    },
     {
       "title": "Clay Craft Simply The Best Sister Rakhi Gift Set",
       "price": 57,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5271,
       "posted_at": "2026-12-29T08:11:57+05:30"
-    },
-    {
-      "title": "Apollo tyres Tyre 90/90%-19 52P Tramplr Xr Tubeless Bike Tyre,Front...",
-      "price": 2400,
-      "mrp": 240000,
-      "discount_pct": 99.0,
-      "saving": 237600,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BZWCLV57?tag=lootkabhandar-21",
-      "image": "img/5270.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5270,
-      "posted_at": "2026-12-29T08:11:54+05:30"
     },
     {
       "kind": "coupon",
