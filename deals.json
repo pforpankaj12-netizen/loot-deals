@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T16:22:10+05:30",
+  "updated_at": "2026-12-29T16:50:16+05:30",
   "deals": [
+    {
+      "title": "Clay Craft Simply The Best Sister Rakhi Gift Set",
+      "price": 57,
+      "mrp": 299,
+      "discount_pct": 81.0,
+      "saving": 242,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H5KPWX6C?tag=lootkabhandar-21",
+      "image": "img/5309.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5309,
+      "posted_at": "2026-12-29T16:50:16+05:30"
+    },
     {
       "title": "2-in-1 Scrub Sponge (Pack of 10)",
       "price": 80,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5270,
       "posted_at": "2026-12-29T08:11:54+05:30"
-    },
-    {
-      "title": "DailyObjects Zippered Sleeve for MacBook & Laptop 13 Inch | Solid Burgundy PU Leather Sleeves with Inner Lining | Durable Stylish Light Weight Sleek Design with Zip Closure",
-      "price": 699,
-      "mrp": 2199,
-      "discount_pct": 68.0,
-      "saving": 1500,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B082R7F6MK?tag=lootkabhandar-21",
-      "image": "img/5269.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5269,
-      "posted_at": "2026-12-29T08:11:18+05:30"
     },
     {
       "kind": "coupon",
