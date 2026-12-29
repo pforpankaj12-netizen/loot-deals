@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T23:54:44+05:30",
+  "updated_at": "2026-12-29T08:11:57+05:30",
   "deals": [
+    {
+      "title": "Children's Dental Orthodontic Appliances Kids Tooth Alignment Braces Mouthpieces, Teeth Trainer For Orthodontic Care, Blue",
+      "price": 555,
+      "mrp": 1599,
+      "discount_pct": 65.0,
+      "saving": 1044,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B08QFX6673?tag=lootkabhandar-21",
+      "image": "img/5271.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5271,
+      "posted_at": "2026-12-29T08:11:57+05:30"
+    },
+    {
+      "title": "Apollo tyres Tyre 90/90%-19 52P Tramplr Xr Tubeless Bike Tyre,Front...",
+      "price": 2400,
+      "mrp": 240000,
+      "discount_pct": 99.0,
+      "saving": 237600,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0BZWCLV57?tag=lootkabhandar-21",
+      "image": "img/5270.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5270,
+      "posted_at": "2026-12-29T08:11:54+05:30"
+    },
+    {
+      "title": "DailyObjects Zippered Sleeve for MacBook & Laptop 13 Inch | Solid Burgundy PU Leather Sleeves with Inner Lining | Durable Stylish Light Weight Sleek Design with Zip Closure",
+      "price": 699,
+      "mrp": 2199,
+      "discount_pct": 68.0,
+      "saving": 1500,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B082R7F6MK?tag=lootkabhandar-21",
+      "image": "img/5269.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5269,
+      "posted_at": "2026-12-29T08:11:18+05:30"
+    },
     {
       "title": "Tokyo Talkies Women Tops - Pink, Ruffled Design",
       "price": 199,
@@ -482,45 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 5231,
       "posted_at": "2026-12-28T13:47:52+05:30"
-    },
-    {
-      "title": "Amrit Premium | DIY Fliter Replacement | 24 Months Free Flit...Deal Price",
-      "price": 3999,
-      "mrp": 21990,
-      "discount_pct": 81.8,
-      "saving": 17991,
-      "store": "Flipkart",
-      "link": "https://fktr.in/bb5eiKr",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5230,
-      "posted_at": "2026-12-28T13:45:12+05:30"
-    },
-    {
-      "title": "Dollar Pack of 6 Boxers - Myntra🔥 Code - ESSENTIALBIGDEAL",
-      "price": 373,
-      "mrp": null,
-      "discount_pct": 86.0,
-      "saving": null,
-      "store": "Myntra",
-      "link": "https://myntr.it/WnYnXHy",
-      "image": "img/5229.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5229,
-      "posted_at": "2026-12-28T13:39:13+05:30"
-    },
-    {
-      "title": "Grab this before it's gone!PERFORMAX Men Active Lifestyle Regular Fit Tracksuit Deal 🔥😍💥 Now only",
-      "price": 1422,
-      "mrp": 4740,
-      "discount_pct": 70.0,
-      "saving": 3318,
-      "store": "Ajio",
-      "link": "https://ajiio.in/lz6e6qM",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5228,
-      "posted_at": "2026-12-28T13:39:08+05:30"
     },
     {
       "kind": "coupon",
