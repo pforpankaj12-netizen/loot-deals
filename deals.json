@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T23:51:30+05:30",
+  "updated_at": "2026-12-30T23:57:55+05:30",
   "deals": [
+    {
+      "title": "Universal Socket Tool 7mm-19mm",
+      "price": 398,
+      "mrp": 999,
+      "discount_pct": 60.0,
+      "saving": 601,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CL5XL6W2?tag=lootkabhandar-21",
+      "image": "img/5433.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5433,
+      "posted_at": "2026-12-30T23:57:55+05:30"
+    },
     {
       "title": "MILTON Copper Charge Water Bottle 930 ml, Blue",
       "price": 651,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5393,
       "posted_at": "2026-12-30T13:39:30+05:30"
-    },
-    {
-      "title": "Biotique Vitamin C Dark Spot Solution Serum 30ml",
-      "price": 252,
-      "mrp": 840,
-      "discount_pct": 61.0,
-      "saving": 588,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B08JR4Y73V?tag=lootkabhandar-21",
-      "image": "img/5392.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5392,
-      "posted_at": "2026-12-30T13:27:24+05:30"
     },
     {
       "kind": "coupon",
