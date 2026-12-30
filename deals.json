@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T15:21:48+05:30",
+  "updated_at": "2026-12-30T15:51:17+05:30",
   "deals": [
+    {
+      "title": "Shoe Cleaning Wipes (80pcs)",
+      "price": 105,
+      "mrp": 499,
+      "discount_pct": 78.0,
+      "saving": 394,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GXKCC2SF?tag=lootkabhandar-21",
+      "image": "img/5399.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5399,
+      "posted_at": "2026-12-30T15:51:17+05:30"
+    },
     {
       "title": "ZOOMELLA USB 2.0 Sharing Switch 2 Port for Printer Scanner|Other Laptop & Desktop Accs|Computers/Tablets & Networking",
       "price": 287,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5360,
       "posted_at": "2026-12-30T08:41:08+05:30"
-    },
-    {
-      "title": "GOBOULT Y1 Wireless Earbuds 50Hr Playtime, ENC Mic",
-      "price": 699,
-      "mrp": 5499,
-      "discount_pct": 87.0,
-      "saving": 4800,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CQLYZ251?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Electronics",
-      "telegram_msg_id": 5359,
-      "posted_at": "2026-12-30T08:40:40+05:30"
     },
     {
       "kind": "coupon",
