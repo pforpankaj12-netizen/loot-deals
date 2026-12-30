@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T15:13:22+05:30",
+  "updated_at": "2026-12-30T15:21:48+05:30",
   "deals": [
+    {
+      "title": "ZOOMELLA USB 2.0 Sharing Switch 2 Port for Printer Scanner|Other Laptop & Desktop Accs|Computers/Tablets & Networking",
+      "price": 287,
+      "mrp": 602,
+      "discount_pct": 52.0,
+      "saving": 315,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HRZ2YDZW?tag=lootkabhandar-21",
+      "image": "img/5398.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5398,
+      "posted_at": "2026-12-30T15:21:48+05:30"
+    },
     {
       "title": "Wild Stone Edge Face Wash 100ml",
       "price": 92,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5359,
       "posted_at": "2026-12-30T08:40:40+05:30"
-    },
-    {
-      "title": "Vivel Cool Mint Skin Soap, 600g (150g - Pack of 4)",
-      "price": 138,
-      "mrp": 300,
-      "discount_pct": 54.0,
-      "saving": 162,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B086LNGH5C?tag=lootkabhandar-21",
-      "image": "img/5358.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5358,
-      "posted_at": "2026-12-30T08:32:45+05:30"
     },
     {
       "kind": "coupon",
