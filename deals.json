@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T17:22:50+05:30",
+  "updated_at": "2026-12-30T18:06:50+05:30",
   "deals": [
+    {
+      "title": "Red Chief Nubuck Leather Casual Sneaker for Men",
+      "price": 2204,
+      "mrp": 5599,
+      "discount_pct": 61.0,
+      "saving": 3395,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0751KSLMZ?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5403,
+      "posted_at": "2026-12-30T18:06:50+05:30"
+    },
     {
       "title": "2 Pcs Butter Squishy - 2026 New Upgraded Slow Rising Squishy Butter Squeeze Toy,Realistic Bread Style Sensory Fidget for Desk, Anxiety Relief Fun Gift for Adults (Yellow)",
       "price": 155,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5364,
       "posted_at": "2026-12-30T09:19:08+05:30"
-    },
-    {
-      "title": "14 Inch Manual All Metal Frame Cold Roll Laminator Mount Laminating Machine Vinyl Photo Film Mounting Laminator",
-      "price": 12599,
-      "mrp": 18999,
-      "discount_pct": 34.0,
-      "saving": 6400,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H2CC51XJ?tag=lootkabhandar-21",
-      "image": "img/5363.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5363,
-      "posted_at": "2026-12-30T09:19:06+05:30"
     },
     {
       "kind": "coupon",
