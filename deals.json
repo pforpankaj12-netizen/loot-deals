@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T08:18:28+05:30",
+  "updated_at": "2026-12-30T08:26:44+05:30",
   "deals": [
+    {
+      "title": "Head & Shoulders 2-In-1 Shampoo + Conditioner",
+      "price": 517,
+      "mrp": null,
+      "discount_pct": 59.0,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09N6VT7V6?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5357,
+      "posted_at": "2026-12-30T08:26:44+05:30"
+    },
+    {
+      "title": "Clovia Women Cotton Sweatshirt– Winterwear",
+      "price": 380,
+      "mrp": 1299,
+      "discount_pct": 71.0,
+      "saving": 919,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0G1T3L4FL?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 5356,
+      "posted_at": "2026-12-30T08:26:08+05:30"
+    },
+    {
+      "title": "Squatty Potty Toilet Stool",
+      "price": 199,
+      "mrp": 499,
+      "discount_pct": 60.0,
+      "saving": 300,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HX9V3GVN?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5355,
+      "posted_at": "2026-12-30T08:26:04+05:30"
+    },
     {
       "title": "OZiva Daily Protein Activ for Women, Whey Protein, Chocolate, 300g",
       "price": 399,
@@ -482,45 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 5316,
       "posted_at": "2026-12-29T17:16:09+05:30"
-    },
-    {
-      "title": "Oppo Reno16 5G (Stellar Purple, 8GB, 256GB) | 50MP 3.5X Telephoto Camera | 4K 60fps HDR Video | AI Remix Collage | Snapdragon 7 Gen 4 | 6700mAh 80W SUPERVOOC | ColorOS 16 | IP69K",
-      "price": 56899,
-      "mrp": 89999,
-      "discount_pct": 37.0,
-      "saving": 33100,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H5C4B652?tag=lootkabhandar-21",
-      "image": "img/5315.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 5315,
-      "posted_at": "2026-12-29T17:16:05+05:30"
-    },
-    {
-      "title": "Mamaearth Onion Conditioner For Men & Women | Hair Fall Control & Fast Hair Growth | Works For Dry & Frizzy Hair | Toxin-Free | 400 ml",
-      "price": 300,
-      "mrp": 559,
-      "discount_pct": 46.0,
-      "saving": 259,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0828NP2KQ?tag=lootkabhandar-21",
-      "image": "img/5314.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5314,
-      "posted_at": "2026-12-29T17:16:02+05:30"
-    },
-    {
-      "title": "Boldfit Posture Corrector Belt for Men & Women, Adjustable Back Brace for Upper Back & Shoulder Support, Breathable Back Straightener Belt with Soft Pads for Neck & Back Pain",
-      "price": 299,
-      "mrp": 1199,
-      "discount_pct": 75.0,
-      "saving": 900,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GHX848PP?tag=lootkabhandar-21",
-      "image": "img/5313.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5313,
-      "posted_at": "2026-12-29T17:16:00+05:30"
     },
     {
       "kind": "coupon",
