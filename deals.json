@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T21:24:35+05:30",
+  "updated_at": "2026-12-30T21:38:20+05:30",
   "deals": [
+    {
+      "title": "Unbelievable price drop!boAt Gadget Deal 🔥😍💥 Now only",
+      "price": 2699,
+      "mrp": 7999,
+      "discount_pct": 66.0,
+      "saving": 5300,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H1J1ZDVW?tag=lootkabhandar-21",
+      "image": "img/5425.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5425,
+      "posted_at": "2026-12-30T21:38:20+05:30"
+    },
     {
       "title": "PW CBSE Class 10 Science Chapter-wise, Topic-wise & Typewise 10 Years Solved PYQs (2026-2016) with 5 Multiple Sets of 2026 For 2027 Board Exams | Concept Maps, Competency Tagging, NCERT References",
       "price": 195,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 5386,
       "posted_at": "2026-12-30T13:20:52+05:30"
-    },
-    {
-      "title": "Lotus Botanicals LuminaFresh Underarm Spray Serum",
-      "price": 126,
-      "mrp": 299,
-      "discount_pct": 58.0,
-      "saving": 173,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DY4S3HLX?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5385,
-      "posted_at": "2026-12-30T13:15:23+05:30"
     },
     {
       "kind": "coupon",
