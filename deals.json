@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T20:24:18+05:30",
+  "updated_at": "2026-12-30T20:30:56+05:30",
   "deals": [
+    {
+      "title": "5-in-1 Dissolvable Magic Laundry Detergent Capsules | Tough ...✅ DEAL PRICE : ❌ REGLUR Price",
+      "price": 99,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GNBWWW46?tag=lootkabhandar-21",
+      "image": "img/5419.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5419,
+      "posted_at": "2026-12-30T20:30:56+05:30"
+    },
     {
       "title": "WINGS 2 FLY Boys Cotton Track Pants",
       "price": 99,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5380,
       "posted_at": "2026-12-30T11:37:44+05:30"
-    },
-    {
-      "title": "Intex Inflatable Rainbow Ring Water Play Centre, Multi Color",
-      "price": 3593,
-      "mrp": 12300,
-      "discount_pct": 71.0,
-      "saving": 8707,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B000KI111Y?tag=lootkabhandar-21",
-      "image": "img/5379.jpg",
-      "category": "Jewellery",
-      "telegram_msg_id": 5379,
-      "posted_at": "2026-12-30T11:20:10+05:30"
     },
     {
       "kind": "coupon",
