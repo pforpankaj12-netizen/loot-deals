@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T14:46:31+05:30",
+  "updated_at": "2026-12-30T15:13:22+05:30",
   "deals": [
+    {
+      "title": "Wild Stone Edge Face Wash 100ml",
+      "price": 92,
+      "mrp": 92,
+      "discount_pct": 50.0,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B07KSPKVGL?tag=lootkabhandar-21",
+      "image": "img/5397.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5397,
+      "posted_at": "2026-12-30T15:13:22+05:30"
+    },
     {
       "title": "Aristocrat Airpro Set of 3 Trolley Bags, Jet Black",
       "price": 6329,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 5358,
       "posted_at": "2026-12-30T08:32:45+05:30"
-    },
-    {
-      "title": "Head & Shoulders 2-In-1 Shampoo + Conditioner",
-      "price": 517,
-      "mrp": null,
-      "discount_pct": 59.0,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B09N6VT7V6?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5357,
-      "posted_at": "2026-12-30T08:26:44+05:30"
     },
     {
       "kind": "coupon",
