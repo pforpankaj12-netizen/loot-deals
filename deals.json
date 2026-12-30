@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T19:50:22+05:30",
+  "updated_at": "2026-12-30T20:06:15+05:30",
   "deals": [
+    {
+      "title": "Treo By Milton Tiffin Set Of 8 at .",
+      "price": 660,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FXVMPCS8?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5416,
+      "posted_at": "2026-12-30T20:06:15+05:30"
+    },
+    {
+      "title": "Milton Pro Cook Kitchen Pride Plus Granito Set",
+      "price": 1574,
+      "mrp": 4875,
+      "discount_pct": 68.0,
+      "saving": 3301,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DXQ1V29L?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Kitchen",
+      "telegram_msg_id": 5415,
+      "posted_at": "2026-12-30T20:05:19+05:30"
+    },
     {
       "title": "Treo By Milton All Weather Borosilicate Tiffin Set",
       "price": 475,
@@ -495,32 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 5377,
       "posted_at": "2026-12-30T11:20:05+05:30"
-    },
-    {
-      "title": "Colored Paper Napkins Pack of 6 | Multicolor Tissue Paper Napkins | 20 Sheets Per Pack | Premium Disposable Paper Napkins | Soft & Absorbent Colored Tissue Paper | Table Tissue Napkins",
-      "price": 20,
-      "mrp": 299,
-      "discount_pct": 93.0,
-      "saving": 279,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H7XBG3GJ?tag=lootkabhandar-21",
-      "image": "img/5376.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5376,
-      "posted_at": "2026-12-30T11:20:02+05:30"
-    },
-    {
-      "title": "Acer MSC100 MicroSD Card 64GB UHS-I U3 V30 A1, Up to 100MB/s Read Speed, 4K Video Recording, Compatible with Smartphones Cameras Tablets Drones | 5-Year Limited Warranty",
-      "price": 999,
-      "mrp": 2500,
-      "discount_pct": 60.0,
-      "saving": 1501,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GPW74CV3?tag=lootkabhandar-21",
-      "image": "img/5375.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 5375,
-      "posted_at": "2026-12-30T11:19:53+05:30"
     },
     {
       "kind": "coupon",
