@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T08:16:20+05:30",
+  "updated_at": "2026-12-30T08:18:28+05:30",
   "deals": [
+    {
+      "title": "OZiva Daily Protein Activ for Women, Whey Protein, Chocolate, 300g",
+      "price": 399,
+      "mrp": 799,
+      "discount_pct": 50.0,
+      "saving": 400,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09RQWB53G?tag=lootkabhandar-21",
+      "image": "img/5354.jpg",
+      "category": "Grocery & Food",
+      "telegram_msg_id": 5354,
+      "posted_at": "2026-12-30T08:18:28+05:30"
+    },
     {
       "title": "Barbie 5 pcs Stationery SetSchool Supplies Kit Multicolor Return Gift for Kids Age 3 Years +",
       "price": 91,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5313,
       "posted_at": "2026-12-29T17:16:00+05:30"
-    },
-    {
-      "title": "Udyogi UD 91 | EN Certified Lightest Safety Eyewear | Black Lens | Soft Rubber Temple Tips | Hard Coated for Anti-scratch | UV Protection | Frameless Goggles | Pack of 12 pcs",
-      "price": 299,
-      "mrp": 991,
-      "discount_pct": 70.0,
-      "saving": 692,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FJG7VB5B?tag=lootkabhandar-21",
-      "image": "img/5312.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5312,
-      "posted_at": "2026-12-29T17:15:57+05:30"
     },
     {
       "kind": "coupon",
