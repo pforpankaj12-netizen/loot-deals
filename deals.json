@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T22:03:05+05:30",
+  "updated_at": "2026-12-30T22:48:23+05:30",
   "deals": [
+    {
+      "title": "Get your kitchen ready for action!atomberg Zenova BLDC Mixer Grinder Deal 🔥😍💥 Now only",
+      "price": 7399,
+      "mrp": 13499,
+      "discount_pct": 45.0,
+      "saving": 6100,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CS6NXS2Z?tag=lootkabhandar-21",
+      "image": "img/5428.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 5428,
+      "posted_at": "2026-12-30T22:48:23+05:30"
+    },
     {
       "title": "Aristo Storewell203 Plastic Storage Container 1950 ML (3 pc)",
       "price": 197,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 5389,
       "posted_at": "2026-12-30T13:21:00+05:30"
-    },
-    {
-      "title": "Mario Mini Yellow 7mm Hot Melt Glue Sticks for 20W Glue Gun (25 Pcs) | Strong Adhesive for DIY, Art & Craft, Repairs | Mini Glue Gun Sticks",
-      "price": 155,
-      "mrp": 449,
-      "discount_pct": 65.0,
-      "saving": 294,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H7MTCZPL?tag=lootkabhandar-21",
-      "image": "img/5388.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5388,
-      "posted_at": "2026-12-30T13:20:57+05:30"
     },
     {
       "kind": "coupon",
