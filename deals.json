@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T14:18:38+05:30",
+  "updated_at": "2026-12-30T14:46:31+05:30",
   "deals": [
+    {
+      "title": "Aristocrat Airpro Set of 3 Trolley Bags, Jet Black",
+      "price": 6329,
+      "mrp": 18620,
+      "discount_pct": 66.0,
+      "saving": 12291,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0C5DM6GMH?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5396,
+      "posted_at": "2026-12-30T14:46:31+05:30"
+    },
     {
       "title": "Lotus Botanicals Cocoa Butter & Murumuru Butter HydraMelt Body Cream",
       "price": 200,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 5357,
       "posted_at": "2026-12-30T08:26:44+05:30"
-    },
-    {
-      "title": "Clovia Women Cotton Sweatshirt– Winterwear",
-      "price": 380,
-      "mrp": 1299,
-      "discount_pct": 71.0,
-      "saving": 919,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0G1T3L4FL?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 5356,
-      "posted_at": "2026-12-30T08:26:08+05:30"
     },
     {
       "kind": "coupon",
