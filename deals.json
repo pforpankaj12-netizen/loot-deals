@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T09:31:00+05:30",
+  "updated_at": "2026-12-30T09:48:38+05:30",
   "deals": [
+    {
+      "title": "Royaloak Seattle American Braided Rope Sofa Set",
+      "price": 34990,
+      "mrp": 59990,
+      "discount_pct": 42.0,
+      "saving": 25000,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FWD5CHC1?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5368,
+      "posted_at": "2026-12-30T09:48:38+05:30"
+    },
     {
       "title": "Kenstar Aqualia Vogue 10L Water Heater",
       "price": 5599,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 5327,
       "posted_at": "2026-12-29T19:51:26+05:30"
-    },
-    {
-      "title": "Brighten up your space with this amazing deal!Orient Electric ML 6W LED Panel Light Deal 🔥😍💥 Now only",
-      "price": 884,
-      "mrp": 3000,
-      "discount_pct": 71.0,
-      "saving": 2116,
-      "store": "Flipkart",
-      "link": "https://fktr.in/ifr4J5r",
-      "image": "img/5326.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5326,
-      "posted_at": "2026-12-29T19:40:44+05:30"
     },
     {
       "kind": "coupon",
