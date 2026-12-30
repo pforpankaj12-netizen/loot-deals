@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T20:18:12+05:30",
+  "updated_at": "2026-12-30T20:24:18+05:30",
   "deals": [
+    {
+      "title": "WINGS 2 FLY Boys Cotton Track Pants",
+      "price": 99,
+      "mrp": 699,
+      "discount_pct": 86.0,
+      "saving": 600,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HY2Y3PY4?tag=lootkabhandar-21",
+      "image": "img/5418.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5418,
+      "posted_at": "2026-12-30T20:24:18+05:30"
+    },
     {
       "title": "L3 MODZ Wall-Mountable Helmet Holder Sturdy Metal",
       "price": 79,
@@ -508,19 +521,6 @@
       "category": "Jewellery",
       "telegram_msg_id": 5379,
       "posted_at": "2026-12-30T11:20:10+05:30"
-    },
-    {
-      "title": "SignoraWare BPA Free Plastic Square Dinner Set | Microwave Safe | Unbreakable & Lightweight | Odor-Free | Great for Parties & Gatherings | Ideal for Regular Home Meals (Set of 23 pcs | LemonYellow)",
-      "price": 712,
-      "mrp": 2489,
-      "discount_pct": 71.0,
-      "saving": 1777,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B00JJH0P1O?tag=lootkabhandar-21",
-      "image": "img/5378.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 5378,
-      "posted_at": "2026-12-30T11:20:07+05:30"
     },
     {
       "kind": "coupon",
