@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T10:43:59+05:30",
+  "updated_at": "2026-12-30T10:50:14+05:30",
   "deals": [
+    {
+      "title": "MAHARAJA Durable Plastic Table & Chair Set",
+      "price": 3593,
+      "mrp": 15999,
+      "discount_pct": 78.0,
+      "saving": 12406,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FBRMBWLC?tag=lootkabhandar-21",
+      "image": "img/5371.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5371,
+      "posted_at": "2026-12-30T10:50:14+05:30"
+    },
     {
       "title": "Bagrry's Choco+ Moons & Stars 1.2 kg",
       "price": 216,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5330,
       "posted_at": "2026-12-29T20:31:04+05:30"
-    },
-    {
-      "title": "GRAB Self Adhesive Wall Hooks, Pack Of 20",
-      "price": 299,
-      "mrp": 599,
-      "discount_pct": 50.0,
-      "saving": 300,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GPQJP7V2?tag=lootkabhandar-21",
-      "image": "img/5329.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5329,
-      "posted_at": "2026-12-29T20:03:32+05:30"
     },
     {
       "kind": "coupon",
