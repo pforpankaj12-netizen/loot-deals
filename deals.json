@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T18:21:35+05:30",
+  "updated_at": "2026-12-30T18:23:27+05:30",
   "deals": [
+    {
+      "title": "MEEDEN Ceramic Paint Palette, 2 Well Rectangle Brush Wash Bowl, Deep Watercolor Painting Dish for Watercolors, Gouache, Acrylic, Oil Painting",
+      "price": 749,
+      "mrp": 74900,
+      "discount_pct": 99.0,
+      "saving": 74151,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B091KVLJ39?tag=lootkabhandar-21",
+      "image": "img/5406.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5406,
+      "posted_at": "2026-12-30T18:23:27+05:30"
+    },
     {
       "title": "realme Buds Wireless 5 Lite Bluetooth Neckband",
       "price": 999,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 5367,
       "posted_at": "2026-12-30T09:31:00+05:30"
-    },
-    {
-      "title": "Home Centre Helios Alton NXT Single Bed",
-      "price": 5313,
-      "mrp": 10749,
-      "discount_pct": 51.0,
-      "saving": 5436,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HC3PDJCY?tag=lootkabhandar-21",
-      "image": "img/5366.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5366,
-      "posted_at": "2026-12-30T09:24:50+05:30"
     },
     {
       "kind": "coupon",
