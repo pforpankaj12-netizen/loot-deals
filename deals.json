@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T19:23:59+05:30",
+  "updated_at": "2026-12-30T19:42:34+05:30",
   "deals": [
+    {
+      "title": "pTron Studio Wireless Over-Ear Headphones, 60Hrs Playtime",
+      "price": 599,
+      "mrp": 2599,
+      "discount_pct": 77.0,
+      "saving": 2000,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FQJNJPPV?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Electronics",
+      "telegram_msg_id": 5412,
+      "posted_at": "2026-12-30T19:42:34+05:30"
+    },
     {
       "title": "Purewatt 2000W Immersion Water Heater Rod | 100% Water Proof | 100% Shock Proof Body | Heavy Element with Copper Coated | Instant Fast Heating | ISI Certified | 2 Years Replacement Warranty",
       "price": 253,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 5373,
       "posted_at": "2026-12-30T11:04:21+05:30"
-    },
-    {
-      "title": "Lifelong Rechargeable Electric Toothbrush LLDC144",
-      "price": 419,
-      "mrp": 999,
-      "discount_pct": 58.0,
-      "saving": 580,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0D7CHTG6D?tag=lootkabhandar-21",
-      "image": "img/5372.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5372,
-      "posted_at": "2026-12-30T11:03:52+05:30"
     },
     {
       "kind": "coupon",
