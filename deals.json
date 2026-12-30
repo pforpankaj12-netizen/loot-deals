@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T18:06:50+05:30",
+  "updated_at": "2026-12-30T18:21:35+05:30",
   "deals": [
+    {
+      "title": "realme Buds Wireless 5 Lite Bluetooth Neckband",
+      "price": 999,
+      "mrp": 1999,
+      "discount_pct": 50.0,
+      "saving": 1000,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FC1SFX45?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 5405,
+      "posted_at": "2026-12-30T18:21:35+05:30"
+    },
+    {
+      "title": "Neeman's Colourblocked Sneakers for Men",
+      "price": 999,
+      "mrp": 2499,
+      "discount_pct": 60.0,
+      "saving": 1500,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CWTZRXQC?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 5404,
+      "posted_at": "2026-12-30T18:21:06+05:30"
+    },
     {
       "title": "Red Chief Nubuck Leather Casual Sneaker for Men",
       "price": 2204,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5366,
       "posted_at": "2026-12-30T09:24:50+05:30"
-    },
-    {
-      "title": "2PCS 3D Printed Toys, Stress Ball Gear Toy for Hand Movement Practice, Desk Gadgets with Rotating Design, Portable Focus Accessory for Office Table, Study Session, Travel Break for Women and Men",
-      "price": 129,
-      "mrp": 559,
-      "discount_pct": 77.0,
-      "saving": 430,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H35QQFKZ?tag=lootkabhandar-21",
-      "image": "img/5365.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5365,
-      "posted_at": "2026-12-30T09:19:10+05:30"
-    },
-    {
-      "title": "The Rape of the Mind: The Psychology of Thought Control, Menticide, and Brainwashing",
-      "price": 984,
-      "mrp": 1968,
-      "discount_pct": 50.0,
-      "saving": 984,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/1614277877?tag=lootkabhandar-21",
-      "image": "img/5364.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5364,
-      "posted_at": "2026-12-30T09:19:08+05:30"
     },
     {
       "kind": "coupon",
