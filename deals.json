@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T08:08:20+05:30",
+  "updated_at": "2026-12-30T08:16:20+05:30",
   "deals": [
+    {
+      "title": "Barbie 5 pcs Stationery SetSchool Supplies Kit Multicolor Return Gift for Kids Age 3 Years +",
+      "price": 91,
+      "mrp": 199,
+      "discount_pct": 54.0,
+      "saving": 108,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GKV99XKR?tag=lootkabhandar-21",
+      "image": "img/5353.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5353,
+      "posted_at": "2026-12-30T08:16:20+05:30"
+    },
     {
       "title": "Wood Mauri 2-Door Shoe Cabinet 4000₹ Off",
       "price": 8024,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5312,
       "posted_at": "2026-12-29T17:15:57+05:30"
-    },
-    {
-      "title": "Lee Cooper Men Thong-Strap Sandals💰 ₹689 ~₹2,299~ · 70% offLee Cooper Men Leather Slip-On Shoes💰 ₹839 ~₹2,799~ · 70% offLee Cooper Men Low-Top Lace-Up Oxfords💰 ₹1,199 ~₹3,999~ · 70% offLee Cooper Men Striped Leather Thong-Strap Sandals💰 ₹689 ~₹2,299~ · 70% off🛒 AJIO🔗",
-      "price": 689,
-      "mrp": 2299,
-      "discount_pct": 70.0,
-      "saving": 1610,
-      "store": "Ajio",
-      "link": "https://ajiio.in/397MPE7",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 5311,
-      "posted_at": "2026-12-29T17:07:20+05:30"
     },
     {
       "kind": "coupon",
