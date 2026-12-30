@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T08:32:45+05:30",
+  "updated_at": "2026-12-30T08:41:36+05:30",
   "deals": [
+    {
+      "title": "Cello Opalware Dazzle Series Red Rose Fantasy Dinner Set, 57Pcs",
+      "price": 2750,
+      "mrp": 6299,
+      "discount_pct": 56.0,
+      "saving": 3549,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0C74JSF37?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Kitchen",
+      "telegram_msg_id": 5361,
+      "posted_at": "2026-12-30T08:41:36+05:30"
+    },
+    {
+      "title": "Lakme Rouge Bloom Matte Lip Liquid Iconic Iris 3.5ml",
+      "price": 411,
+      "mrp": 1199,
+      "discount_pct": 66.0,
+      "saving": 788,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DFVP9SQ6?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5360,
+      "posted_at": "2026-12-30T08:41:08+05:30"
+    },
+    {
+      "title": "GOBOULT Y1 Wireless Earbuds 50Hr Playtime, ENC Mic",
+      "price": 699,
+      "mrp": 5499,
+      "discount_pct": 87.0,
+      "saving": 4800,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CQLYZ251?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Electronics",
+      "telegram_msg_id": 5359,
+      "posted_at": "2026-12-30T08:40:40+05:30"
+    },
     {
       "title": "Vivel Cool Mint Skin Soap, 600g (150g - Pack of 4)",
       "price": 138,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5320,
       "posted_at": "2026-12-29T19:04:08+05:30"
-    },
-    {
-      "title": "Baby Boys Kurta Pajama Set 100% Cotton, 0-9 Months, Full Sleeves",
-      "price": 99,
-      "mrp": 999,
-      "discount_pct": 90.0,
-      "saving": 900,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HK3JRW7Q?tag=lootkabhandar-21",
-      "image": "img/5319.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 5319,
-      "posted_at": "2026-12-29T18:53:07+05:30"
-    },
-    {
-      "title": "Hush Puppies Mens Shoes Loafer",
-      "price": 1748,
-      "mrp": 5999,
-      "discount_pct": 71.0,
-      "saving": 4251,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0F1V2FMQP?tag=lootkabhandar-21",
-      "image": "img/5318.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 5318,
-      "posted_at": "2026-12-29T17:49:49+05:30"
-    },
-    {
-      "title": "Ductless Mini Split Air Conditioner Unit with Remote",
-      "price": 206,
-      "mrp": 2199,
-      "discount_pct": 91.0,
-      "saving": 1993,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H8XXY6WR?tag=lootkabhandar-21",
-      "image": "img/5317.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 5317,
-      "posted_at": "2026-12-29T17:33:40+05:30"
     },
     {
       "kind": "coupon",
