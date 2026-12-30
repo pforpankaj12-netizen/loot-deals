@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T12:44:14+05:30",
+  "updated_at": "2026-12-30T12:51:26+05:30",
   "deals": [
+    {
+      "title": "Halonix B22 0.5-Watt LED Night Bulb (Pack of 10, RED)",
+      "price": 180,
+      "mrp": 590,
+      "discount_pct": 69.0,
+      "saving": 410,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CXXWNQSM?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5383,
+      "posted_at": "2026-12-30T12:51:26+05:30"
+    },
     {
       "title": "Lotus Botanicals GlycoBoost Radiant Skin Super Serum 30ml",
       "price": 220,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5342,
       "posted_at": "2026-12-29T22:29:52+05:30"
-    },
-    {
-      "title": "CELLO Alba Glass Lunch Box with Bag 2 x 320ml + 2 x 240ml",
-      "price": 880,
-      "mrp": 2199,
-      "discount_pct": 60.0,
-      "saving": 1319,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H5R6NDDM?tag=lootkabhandar-21",
-      "image": "img/5341.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 5341,
-      "posted_at": "2026-12-29T22:23:37+05:30"
     },
     {
       "kind": "coupon",
