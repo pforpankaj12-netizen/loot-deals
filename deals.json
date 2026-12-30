@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T21:57:28+05:30",
+  "updated_at": "2026-12-30T22:03:05+05:30",
   "deals": [
+    {
+      "title": "Aristo Storewell203 Plastic Storage Container 1950 ML (3 pc)",
+      "price": 197,
+      "mrp": 499,
+      "discount_pct": 60.0,
+      "saving": 302,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GL7WSS1Y?tag=lootkabhandar-21",
+      "image": "img/5427.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5427,
+      "posted_at": "2026-12-30T22:03:05+05:30"
+    },
     {
       "title": "BoroPlus Moisturising Cream 300 ml",
       "price": 42,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5388,
       "posted_at": "2026-12-30T13:20:57+05:30"
-    },
-    {
-      "title": "Desidiya Warm White LED Rice String Lights 12M, 8mm LED Bulbs Diwali Decor, Pack of 1 LED String for Balcony, mandir, Main gate & Wedding Decor Indoor-Outdoor use",
-      "price": 452,
-      "mrp": 1599,
-      "discount_pct": 72.0,
-      "saving": 1147,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HP6QGZ2M?tag=lootkabhandar-21",
-      "image": "img/5387.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 5387,
-      "posted_at": "2026-12-30T13:20:55+05:30"
     },
     {
       "kind": "coupon",
