@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T19:21:55+05:30",
+  "updated_at": "2026-12-30T19:23:59+05:30",
   "deals": [
+    {
+      "title": "Purewatt 2000W Immersion Water Heater Rod | 100% Water Proof | 100% Shock Proof Body | Heavy Element with Copper Coated | Instant Fast Heating | ISI Certified | 2 Years Replacement Warranty",
+      "price": 253,
+      "mrp": 1199,
+      "discount_pct": 79.0,
+      "saving": 946,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GCFFRP72?tag=lootkabhandar-21",
+      "image": "img/5411.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 5411,
+      "posted_at": "2026-12-30T19:23:59+05:30"
+    },
+    {
+      "title": "MagicRaven Portable Monitor, 15.6&#34; 1920 * 1080P IPS Laptop Screen, 60Hz Lightweight and Slim Travel Monitor with Full-Featured USB C HDMI Port, Gaming Display for PC Switch Xbox PS3/4/5",
+      "price": 5999,
+      "mrp": 16500,
+      "discount_pct": 64.0,
+      "saving": 10501,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0D841Z2XP?tag=lootkabhandar-21",
+      "image": "img/5410.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5410,
+      "posted_at": "2026-12-30T19:23:56+05:30"
+    },
     {
       "title": "PCI Experto 1200 mAh Rechargeable Anti-Mosquito Racquet",
       "price": 449,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5372,
       "posted_at": "2026-12-30T11:03:52+05:30"
-    },
-    {
-      "title": "MAHARAJA Durable Plastic Table & Chair Set",
-      "price": 3593,
-      "mrp": 15999,
-      "discount_pct": 78.0,
-      "saving": 12406,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FBRMBWLC?tag=lootkabhandar-21",
-      "image": "img/5371.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5371,
-      "posted_at": "2026-12-30T10:50:14+05:30"
-    },
-    {
-      "title": "Bagrry's Choco+ Moons & Stars 1.2 kg",
-      "price": 216,
-      "mrp": null,
-      "discount_pct": 69.0,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FL7ZJDDB?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5370,
-      "posted_at": "2026-12-30T10:43:59+05:30"
     },
     {
       "kind": "coupon",
