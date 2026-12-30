@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T11:04:21+05:30",
+  "updated_at": "2026-12-30T11:16:16+05:30",
   "deals": [
+    {
+      "title": "Borosil 2pc 300ml Drinking Glass Set with Color Bottom for Water & Juice",
+      "price": 573,
+      "mrp": 1199,
+      "discount_pct": 52.0,
+      "saving": 626,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H1CVG84W?tag=lootkabhandar-21",
+      "image": "img/5374.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5374,
+      "posted_at": "2026-12-30T11:16:16+05:30"
+    },
     {
       "title": "SignoraWare Plastic Square Dinner Set, 21 Pcs",
       "price": 693,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 5333,
       "posted_at": "2026-12-29T21:05:12+05:30"
-    },
-    {
-      "title": "Don't miss this lighting revolution!Orient Electric 12W CCT Recessed Ceiling Lamp Deal 🔥😍💥 Grab yours for just",
-      "price": 6539,
-      "mrp": 22000,
-      "discount_pct": 70.0,
-      "saving": 15461,
-      "store": "Flipkart",
-      "link": "https://fktr.in/bnb5Fwh",
-      "image": "img/5332.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5332,
-      "posted_at": "2026-12-29T20:38:01+05:30"
     },
     {
       "kind": "coupon",
