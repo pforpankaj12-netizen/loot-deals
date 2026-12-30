@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T20:30:56+05:30",
+  "updated_at": "2026-12-30T21:13:07+05:30",
   "deals": [
+    {
+      "title": "Don't miss out on this lighting upgrade!Orient Electric 12W CCT Recessed Panel Light Deal 🔥😍💥 Now only",
+      "price": 7058,
+      "mrp": 22000,
+      "discount_pct": 68.0,
+      "saving": 14942,
+      "store": "Flipkart",
+      "link": "https://fktr.in/bnb5Fwh",
+      "image": "img/5422.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5422,
+      "posted_at": "2026-12-30T21:13:07+05:30"
+    },
+    {
+      "title": "Parachute Anti-Dandruff Shampoo 650ml at .",
+      "price": 18,
+      "mrp": 117,
+      "discount_pct": 77.0,
+      "saving": 99,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GQVC8MPD?tag=lootkabhandar-21",
+      "image": "img/5421.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5421,
+      "posted_at": "2026-12-30T21:12:59+05:30"
+    },
+    {
+      "title": "Room Darkening Velvet Curtain 5Ft Window Set of 2",
+      "price": 499,
+      "mrp": 1499,
+      "discount_pct": 67.0,
+      "saving": 1000,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GHSKRZN2?tag=lootkabhandar-21",
+      "image": "img/5420.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5420,
+      "posted_at": "2026-12-30T21:12:27+05:30"
+    },
     {
       "title": "5-in-1 Dissolvable Magic Laundry Detergent Capsules | Tough ...✅ DEAL PRICE : ❌ REGLUR Price",
       "price": 99,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5383,
       "posted_at": "2026-12-30T12:51:26+05:30"
-    },
-    {
-      "title": "Lotus Botanicals GlycoBoost Radiant Skin Super Serum 30ml",
-      "price": 220,
-      "mrp": 745,
-      "discount_pct": 70.0,
-      "saving": 525,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CP2Q8NQV?tag=lootkabhandar-21",
-      "image": "img/5382.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5382,
-      "posted_at": "2026-12-30T12:44:14+05:30"
-    },
-    {
-      "title": "Lotus Botanicals 100% Pure Avocado & Olive Butter",
-      "price": 200,
-      "mrp": 675,
-      "discount_pct": 70.0,
-      "saving": 475,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DPFRM792?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5381,
-      "posted_at": "2026-12-30T12:32:13+05:30"
-    },
-    {
-      "title": "Basics ABS 2-in-1 Laptop and Mobile Stand",
-      "price": 239,
-      "mrp": 699,
-      "discount_pct": 66.0,
-      "saving": 460,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0BTNT8X6K?tag=lootkabhandar-21",
-      "image": "img/5380.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5380,
-      "posted_at": "2026-12-30T11:37:44+05:30"
     },
     {
       "kind": "coupon",
