@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T08:26:44+05:30",
+  "updated_at": "2026-12-30T08:32:45+05:30",
   "deals": [
+    {
+      "title": "Vivel Cool Mint Skin Soap, 600g (150g - Pack of 4)",
+      "price": 138,
+      "mrp": 300,
+      "discount_pct": 54.0,
+      "saving": 162,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B086LNGH5C?tag=lootkabhandar-21",
+      "image": "img/5358.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5358,
+      "posted_at": "2026-12-30T08:32:45+05:30"
+    },
     {
       "title": "Head & Shoulders 2-In-1 Shampoo + Conditioner",
       "price": 517,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 5317,
       "posted_at": "2026-12-29T17:33:40+05:30"
-    },
-    {
-      "title": "Original for Oneplus Bluetooth Neckband Earphones Z2 ANC | 12.4mm Bass Drivers | 45dB Active Noise Cancellation | Long 28H Battery Life | Fast Charging Lightweight Flexible Design Booming Black",
-      "price": 999,
-      "mrp": 99900,
-      "discount_pct": 99.0,
-      "saving": 98901,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HMFQLVR5?tag=lootkabhandar-21",
-      "image": "img/5316.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 5316,
-      "posted_at": "2026-12-29T17:16:09+05:30"
     },
     {
       "kind": "coupon",
