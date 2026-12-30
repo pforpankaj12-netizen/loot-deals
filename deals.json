@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T13:03:39+05:30",
+  "updated_at": "2026-12-30T13:15:23+05:30",
   "deals": [
+    {
+      "title": "Lotus Botanicals LuminaFresh Underarm Spray Serum",
+      "price": 126,
+      "mrp": 299,
+      "discount_pct": 58.0,
+      "saving": 173,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DY4S3HLX?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5385,
+      "posted_at": "2026-12-30T13:15:23+05:30"
+    },
     {
       "title": "AquaUltra Grand++ RO+UV Water Purifier",
       "price": 4999,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 5344,
       "posted_at": "2026-12-29T22:52:08+05:30"
-    },
-    {
-      "title": "Teakwood Blue Unisex Backpack 15 inch Laptop Compartment",
-      "price": 146,
-      "mrp": 1125,
-      "discount_pct": 87.0,
-      "saving": 979,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FQP5FJ4P?tag=lootkabhandar-21",
-      "image": "img/5343.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5343,
-      "posted_at": "2026-12-29T22:35:45+05:30"
     },
     {
       "kind": "coupon",
