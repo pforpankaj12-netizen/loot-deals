@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T13:27:24+05:30",
+  "updated_at": "2026-12-30T13:39:48+05:30",
   "deals": [
+    {
+      "title": "Women's Nightsuit at ₹585◾",
+      "price": 585,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Myntra",
+      "link": "https://myntr.it/czsDzqF",
+      "image": "img/5394.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5394,
+      "posted_at": "2026-12-30T13:39:48+05:30"
+    },
+    {
+      "title": "Aristo 201 Airtight Breeza Square Container Set",
+      "price": 145,
+      "mrp": 299,
+      "discount_pct": 51.0,
+      "saving": 154,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GL7QXR6V?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5393,
+      "posted_at": "2026-12-30T13:39:30+05:30"
+    },
     {
       "title": "Biotique Vitamin C Dark Spot Solution Serum 30ml",
       "price": 252,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5355,
       "posted_at": "2026-12-30T08:26:04+05:30"
-    },
-    {
-      "title": "OZiva Daily Protein Activ for Women, Whey Protein, Chocolate, 300g",
-      "price": 399,
-      "mrp": 799,
-      "discount_pct": 50.0,
-      "saving": 400,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B09RQWB53G?tag=lootkabhandar-21",
-      "image": "img/5354.jpg",
-      "category": "Grocery & Food",
-      "telegram_msg_id": 5354,
-      "posted_at": "2026-12-30T08:18:28+05:30"
-    },
-    {
-      "title": "Barbie 5 pcs Stationery SetSchool Supplies Kit Multicolor Return Gift for Kids Age 3 Years +",
-      "price": 91,
-      "mrp": 199,
-      "discount_pct": 54.0,
-      "saving": 108,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GKV99XKR?tag=lootkabhandar-21",
-      "image": "img/5353.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5353,
-      "posted_at": "2026-12-30T08:16:20+05:30"
     },
     {
       "kind": "coupon",
