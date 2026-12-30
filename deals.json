@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T11:37:44+05:30",
+  "updated_at": "2026-12-30T12:32:13+05:30",
   "deals": [
+    {
+      "title": "Lotus Botanicals 100% Pure Avocado & Olive Butter",
+      "price": 200,
+      "mrp": 675,
+      "discount_pct": 70.0,
+      "saving": 475,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DPFRM792?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5381,
+      "posted_at": "2026-12-30T12:32:13+05:30"
+    },
     {
       "title": "Basics ABS 2-in-1 Laptop and Mobile Stand",
       "price": 239,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5340,
       "posted_at": "2026-12-29T22:12:32+05:30"
-    },
-    {
-      "title": "Garnier Bright Complete Vitamin C Duo Wash 100g",
-      "price": 123,
-      "mrp": 225,
-      "discount_pct": 45.0,
-      "saving": 102,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B015PWDFKY?tag=lootkabhandar-21",
-      "image": "img/5339.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5339,
-      "posted_at": "2026-12-29T22:06:14+05:30"
     },
     {
       "kind": "coupon",
