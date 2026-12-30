@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T23:51:55+05:30",
+  "updated_at": "2026-12-30T08:08:20+05:30",
   "deals": [
+    {
+      "title": "Wood Mauri 2-Door Shoe Cabinet 4000₹ Off",
+      "price": 8024,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B07FT2N6BV?tag=lootkabhandar-21",
+      "image": "img/5352.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5352,
+      "posted_at": "2026-12-30T08:08:20+05:30"
+    },
     {
       "title": "Wipro Garnet 8W Round Downlight Junction Box | Pink | Glare-Free Design | Recessed Downlighter for False Ceiling | Cutout ∼ 3 inch | Pack of 2",
       "price": 152,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 5311,
       "posted_at": "2026-12-29T17:07:20+05:30"
-    },
-    {
-      "title": "Upto 86% Off On Roadster Sweaters Starts At Rs.262Women :",
-      "price": 262,
-      "mrp": null,
-      "discount_pct": 86.0,
-      "saving": null,
-      "store": "Myntra",
-      "link": "https://myntr.it/4uCUpnf",
-      "image": "img/5310.png",
-      "category": "Other",
-      "telegram_msg_id": 5310,
-      "posted_at": "2026-12-29T16:56:46+05:30"
     },
     {
       "kind": "coupon",
