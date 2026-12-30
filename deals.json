@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T16:50:06+05:30",
+  "updated_at": "2026-12-30T17:22:50+05:30",
   "deals": [
+    {
+      "title": "2 Pcs Butter Squishy - 2026 New Upgraded Slow Rising Squishy Butter Squeeze Toy,Realistic Bread Style Sensory Fidget for Desk, Anxiety Relief Fun Gift for Adults (Yellow)",
+      "price": 155,
+      "mrp": 999,
+      "discount_pct": 84.0,
+      "saving": 844,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GWLTRPPS?tag=lootkabhandar-21",
+      "image": "img/5402.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5402,
+      "posted_at": "2026-12-30T17:22:50+05:30"
+    },
+    {
+      "title": "Arihant NCERT Exemplar Science, Math 10th Latest Rationalized Edition (Set of 2)| Problems & Solutions with Exclusive Elements | Thinking Process, Concept Insight, Mistake Alert | For Exam 2026-27",
+      "price": 230,
+      "mrp": 500,
+      "discount_pct": 54.0,
+      "saving": 270,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/936840884X?tag=lootkabhandar-21",
+      "image": "img/5401.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5401,
+      "posted_at": "2026-12-30T17:22:47+05:30"
+    },
     {
       "title": "Halonix Astron Plus B22 7-Watt LED Bulb (Pack of 4)",
       "price": 117,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5363,
       "posted_at": "2026-12-30T09:19:06+05:30"
-    },
-    {
-      "title": "MAXXOX Mobile Phone Charging Stand",
-      "price": 49,
-      "mrp": 599,
-      "discount_pct": 92.0,
-      "saving": 550,
-      "store": "Amazon",
-      "link": "https://amazon.in/clp/B0DF5WMX57?lv=shuf&btn_type=ss&btn_ref=srctok-6fbaf0cf84c4eaff&channelId=704&ascsubtag=20261230cl92a6e6e78o&tag=lootkabhandar-21",
-      "image": "img/5362.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 5362,
-      "posted_at": "2026-12-30T09:19:00+05:30"
-    },
-    {
-      "title": "Cello Opalware Dazzle Series Red Rose Fantasy Dinner Set, 57Pcs",
-      "price": 2750,
-      "mrp": 6299,
-      "discount_pct": 56.0,
-      "saving": 3549,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0C74JSF37?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Kitchen",
-      "telegram_msg_id": 5361,
-      "posted_at": "2026-12-30T08:41:36+05:30"
     },
     {
       "kind": "coupon",
