@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T13:21:05+05:30",
+  "updated_at": "2026-12-30T13:27:24+05:30",
   "deals": [
+    {
+      "title": "Biotique Vitamin C Dark Spot Solution Serum 30ml",
+      "price": 252,
+      "mrp": 840,
+      "discount_pct": 61.0,
+      "saving": 588,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B08JR4Y73V?tag=lootkabhandar-21",
+      "image": "img/5392.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5392,
+      "posted_at": "2026-12-30T13:27:24+05:30"
+    },
     {
       "title": "CASA-NEST Linen Embroidery Cushion Cover, Size -16x16 inch, Pack of 2 pc, Decorative Sofa Cushion (Beige, 2)",
       "price": 239,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5353,
       "posted_at": "2026-12-30T08:16:20+05:30"
-    },
-    {
-      "title": "Wood Mauri 2-Door Shoe Cabinet 4000₹ Off",
-      "price": 8024,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B07FT2N6BV?tag=lootkabhandar-21",
-      "image": "img/5352.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5352,
-      "posted_at": "2026-12-30T08:08:20+05:30"
     },
     {
       "kind": "coupon",
