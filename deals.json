@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T15:51:17+05:30",
+  "updated_at": "2026-12-30T16:50:06+05:30",
   "deals": [
+    {
+      "title": "Halonix Astron Plus B22 7-Watt LED Bulb (Pack of 4)",
+      "price": 117,
+      "mrp": 299,
+      "discount_pct": 61.0,
+      "saving": 182,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B07VRDYKLT?tag=lootkabhandar-21",
+      "image": "img/5400.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5400,
+      "posted_at": "2026-12-30T16:50:06+05:30"
+    },
     {
       "title": "Shoe Cleaning Wipes (80pcs)",
       "price": 105,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 5361,
       "posted_at": "2026-12-30T08:41:36+05:30"
-    },
-    {
-      "title": "Lakme Rouge Bloom Matte Lip Liquid Iconic Iris 3.5ml",
-      "price": 411,
-      "mrp": 1199,
-      "discount_pct": 66.0,
-      "saving": 788,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DFVP9SQ6?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5360,
-      "posted_at": "2026-12-30T08:41:08+05:30"
     },
     {
       "kind": "coupon",
