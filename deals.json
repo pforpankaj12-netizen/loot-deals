@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T19:42:34+05:30",
+  "updated_at": "2026-12-30T19:50:22+05:30",
   "deals": [
+    {
+      "title": "Treo By Milton All Weather Borosilicate Tiffin Set",
+      "price": 475,
+      "mrp": 1845,
+      "discount_pct": 74.0,
+      "saving": 1370,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GF8HVWFN?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5414,
+      "posted_at": "2026-12-30T19:50:22+05:30"
+    },
+    {
+      "title": "Active White Citrus Floor & Surface Cleaner - 5L Mega Pack",
+      "price": 259,
+      "mrp": 450,
+      "discount_pct": 42.0,
+      "saving": 191,
+      "store": "Amazon",
+      "link": "https://amazon.in/s?hidden-keywords=B0HRZQ4GZV%7CB0HSJHH3M6%7CB0HSJ3M1QK&ascsubtag=20261230clh13yaijvht&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5413,
+      "posted_at": "2026-12-30T19:49:54+05:30"
+    },
     {
       "title": "pTron Studio Wireless Over-Ear Headphones, 60Hrs Playtime",
       "price": 599,
@@ -495,32 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 5375,
       "posted_at": "2026-12-30T11:19:53+05:30"
-    },
-    {
-      "title": "Borosil 2pc 300ml Drinking Glass Set with Color Bottom for Water & Juice",
-      "price": 573,
-      "mrp": 1199,
-      "discount_pct": 52.0,
-      "saving": 626,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H1CVG84W?tag=lootkabhandar-21",
-      "image": "img/5374.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5374,
-      "posted_at": "2026-12-30T11:16:16+05:30"
-    },
-    {
-      "title": "SignoraWare Plastic Square Dinner Set, 21 Pcs",
-      "price": 693,
-      "mrp": 2489,
-      "discount_pct": 72.0,
-      "saving": 1796,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B00JJH0M12?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Kitchen",
-      "telegram_msg_id": 5373,
-      "posted_at": "2026-12-30T11:04:21+05:30"
     },
     {
       "kind": "coupon",
