@@ -1,7 +1,20 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T09:00:41+05:30",
+ "updated_at": "2026-12-30T12:00:42+05:30",
  "shorts": [
+  {
+   "number": null,
+   "dir": "single-20261230-1-redtape-jeans",
+   "series": "single-deal",
+   "title": "₹6,899 Wali Red Tape Jeans ₹896 Mein? 87% OFF! 👖",
+   "top_deal": "",
+   "discount_pct": 87.0,
+   "price": 6,
+   "mrp": null,
+   "video_id": "Kg1gFdxFrB4",
+   "youtube_url": "https://www.youtube.com/shorts/Kg1gFdxFrB4",
+   "posted_at": "2026-12-30T09:12:24.826870+05:30"
+  },
   {
    "number": null,
    "dir": "single-20261229-3-symbol-trousers",
@@ -40,19 +53,6 @@
    "video_id": "sepYWxzuTII",
    "youtube_url": "https://www.youtube.com/shorts/sepYWxzuTII",
    "posted_at": "2026-12-29T09:12:29.570566+05:30"
-  },
-  {
-   "number": null,
-   "dir": "single-20261228-3-alby-basket",
-   "series": "single-deal",
-   "title": "Big Storage Basket ₹299 Mein? 90% OFF! 🧺",
-   "top_deal": "Big Storage Basket ₹299 Mein? 90% OFF! 🧺",
-   "discount_pct": 90.0,
-   "price": null,
-   "mrp": null,
-   "video_id": "IwYah2VqLso",
-   "youtube_url": "https://www.youtube.com/shorts/IwYah2VqLso",
-   "posted_at": "2026-12-28T21:00:58.547103+05:30"
   }
  ],
  "reels": [
