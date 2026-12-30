@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T10:50:14+05:30",
+  "updated_at": "2026-12-30T11:04:21+05:30",
   "deals": [
+    {
+      "title": "SignoraWare Plastic Square Dinner Set, 21 Pcs",
+      "price": 693,
+      "mrp": 2489,
+      "discount_pct": 72.0,
+      "saving": 1796,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B00JJH0M12?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Kitchen",
+      "telegram_msg_id": 5373,
+      "posted_at": "2026-12-30T11:04:21+05:30"
+    },
+    {
+      "title": "Lifelong Rechargeable Electric Toothbrush LLDC144",
+      "price": 419,
+      "mrp": 999,
+      "discount_pct": 58.0,
+      "saving": 580,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0D7CHTG6D?tag=lootkabhandar-21",
+      "image": "img/5372.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5372,
+      "posted_at": "2026-12-30T11:03:52+05:30"
+    },
     {
       "title": "MAHARAJA Durable Plastic Table & Chair Set",
       "price": 3593,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5332,
       "posted_at": "2026-12-29T20:38:01+05:30"
-    },
-    {
-      "title": "HP Envy 500 Wireless Rechargeable Mouse",
-      "price": 394,
-      "mrp": 999,
-      "discount_pct": 60.0,
-      "saving": 605,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B07CGJ7V3M?tag=lootkabhandar-21",
-      "image": "img/5331.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5331,
-      "posted_at": "2026-12-29T20:37:19+05:30"
-    },
-    {
-      "title": "BEYSIC Car Scratch Removal Wax 300ml",
-      "price": 999,
-      "mrp": 2499,
-      "discount_pct": 60.0,
-      "saving": 1500,
-      "store": "Amazon",
-      "link": "https://amazon.in/stores/page/5A43522D-413A-4C7B-842E-C71CE92B0BDF?channel=Best+Sellers&ascsubtag=20261229cl9amrzg5v3w&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5330,
-      "posted_at": "2026-12-29T20:31:04+05:30"
     },
     {
       "kind": "coupon",
