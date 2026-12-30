@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T21:13:07+05:30",
+  "updated_at": "2026-12-30T21:24:35+05:30",
   "deals": [
+    {
+      "title": "PW CBSE Class 10 Science Chapter-wise, Topic-wise & Typewise 10 Years Solved PYQs (2026-2016) with 5 Multiple Sets of 2026 For 2027 Board Exams | Concept Maps, Competency Tagging, NCERT References",
+      "price": 195,
+      "mrp": 399,
+      "discount_pct": 51.0,
+      "saving": 204,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/9378186823?tag=lootkabhandar-21",
+      "image": "img/5424.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5424,
+      "posted_at": "2026-12-30T21:24:35+05:30"
+    },
+    {
+      "title": "Flurys Organic Peppermint Tea | Pure Herbal Tea | Caffeine-Free Mint Infusion for Digestion & Relaxation | 20 Tea Bags (30g)",
+      "price": 103,
+      "mrp": 250,
+      "discount_pct": 59.0,
+      "saving": 147,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DW8PJSWB?tag=lootkabhandar-21",
+      "image": "img/5423.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5423,
+      "posted_at": "2026-12-30T21:24:32+05:30"
+    },
     {
       "title": "Don't miss out on this lighting upgrade!Orient Electric 12W CCT Recessed Panel Light Deal 🔥😍💥 Now only",
       "price": 7058,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5385,
       "posted_at": "2026-12-30T13:15:23+05:30"
-    },
-    {
-      "title": "AquaUltra Grand++ RO+UV Water Purifier",
-      "price": 4999,
-      "mrp": 12999,
-      "discount_pct": 62.0,
-      "saving": 8000,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HY6W8ZTV?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5384,
-      "posted_at": "2026-12-30T13:03:39+05:30"
-    },
-    {
-      "title": "Halonix B22 0.5-Watt LED Night Bulb (Pack of 10, RED)",
-      "price": 180,
-      "mrp": 590,
-      "discount_pct": 69.0,
-      "saving": 410,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CXXWNQSM?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5383,
-      "posted_at": "2026-12-30T12:51:26+05:30"
     },
     {
       "kind": "coupon",
