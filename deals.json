@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T20:06:15+05:30",
+  "updated_at": "2026-12-30T20:18:12+05:30",
   "deals": [
+    {
+      "title": "L3 MODZ Wall-Mountable Helmet Holder Sturdy Metal",
+      "price": 79,
+      "mrp": 199,
+      "discount_pct": 60.0,
+      "saving": 120,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H4RX4DDX?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5417,
+      "posted_at": "2026-12-30T20:18:12+05:30"
+    },
     {
       "title": "Treo By Milton Tiffin Set Of 8 at .",
       "price": 660,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 5378,
       "posted_at": "2026-12-30T11:20:07+05:30"
-    },
-    {
-      "title": "Amazon Brand - Solimo Ceramic 16 Piece Polka Dot Dinner Set | 4 Dinner Plates, 4 Quarter Plates, 4 Mugs & 4 Small Bowls | Black Dotted Design",
-      "price": 1442,
-      "mrp": 5099,
-      "discount_pct": 72.0,
-      "saving": 3657,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0B7S5R36N?tag=lootkabhandar-21",
-      "image": "img/5377.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 5377,
-      "posted_at": "2026-12-30T11:20:05+05:30"
     },
     {
       "kind": "coupon",
