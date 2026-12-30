@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T11:20:10+05:30",
+  "updated_at": "2026-12-30T11:37:44+05:30",
   "deals": [
+    {
+      "title": "Basics ABS 2-in-1 Laptop and Mobile Stand",
+      "price": 239,
+      "mrp": 699,
+      "discount_pct": 66.0,
+      "saving": 460,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0BTNT8X6K?tag=lootkabhandar-21",
+      "image": "img/5380.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5380,
+      "posted_at": "2026-12-30T11:37:44+05:30"
+    },
     {
       "title": "Intex Inflatable Rainbow Ring Water Play Centre, Multi Color",
       "price": 3593,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5339,
       "posted_at": "2026-12-29T22:06:14+05:30"
-    },
-    {
-      "title": "Shea Protect Body Lotion with Ceramides For 48Hr Nourishment...Deal Price",
-      "price": 283,
-      "mrp": 1198,
-      "discount_pct": 76.4,
-      "saving": 915,
-      "store": "Flipkart",
-      "link": "https://fktr.in/bb5eiKr",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5338,
-      "posted_at": "2026-12-29T21:44:43+05:30"
     },
     {
       "kind": "coupon",
