@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T18:48:18+05:30",
+  "updated_at": "2026-12-30T19:01:38+05:30",
   "deals": [
+    {
+      "title": "Pepsodent Sensitive Care Toothpaste 150g (75g x 2)",
+      "price": 152,
+      "mrp": 280,
+      "discount_pct": 46.0,
+      "saving": 128,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GL22X6XD?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5408,
+      "posted_at": "2026-12-30T19:01:38+05:30"
+    },
     {
       "title": "Multipurpose Shoe Bags (6, Grey)",
       "price": 98,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 5369,
       "posted_at": "2026-12-30T10:43:19+05:30"
-    },
-    {
-      "title": "Royaloak Seattle American Braided Rope Sofa Set",
-      "price": 34990,
-      "mrp": 59990,
-      "discount_pct": 42.0,
-      "saving": 25000,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FWD5CHC1?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5368,
-      "posted_at": "2026-12-30T09:48:38+05:30"
     },
     {
       "kind": "coupon",
