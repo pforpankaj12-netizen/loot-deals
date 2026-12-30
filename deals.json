@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T23:23:00+05:30",
+  "updated_at": "2026-12-30T23:51:30+05:30",
   "deals": [
+    {
+      "title": "MILTON Copper Charge Water Bottle 930 ml, Blue",
+      "price": 651,
+      "mrp": 1625,
+      "discount_pct": 60.0,
+      "saving": 974,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CGD6CG88?tag=lootkabhandar-21",
+      "image": "img/5431.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5431,
+      "posted_at": "2026-12-30T23:51:30+05:30"
+    },
     {
       "title": "atomberg Razon 1200mm BLDC Ceiling Fan with Remote | World’s Smallest Motor Powered by BMC | Advance Air+ Technology | BEE 5 star Rated | Low Noise | Sleek Design | 3 Year Warranty (URBAN CHROME)",
       "price": 4149,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5392,
       "posted_at": "2026-12-30T13:27:24+05:30"
-    },
-    {
-      "title": "CASA-NEST Linen Embroidery Cushion Cover, Size -16x16 inch, Pack of 2 pc, Decorative Sofa Cushion (Beige, 2)",
-      "price": 239,
-      "mrp": 1499,
-      "discount_pct": 84.0,
-      "saving": 1260,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0D1N7JQC4?tag=lootkabhandar-21",
-      "image": "img/5391.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 5391,
-      "posted_at": "2026-12-30T13:21:05+05:30"
     },
     {
       "kind": "coupon",
