@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T09:19:10+05:30",
+  "updated_at": "2026-12-30T09:24:50+05:30",
   "deals": [
+    {
+      "title": "Home Centre Helios Alton NXT Single Bed",
+      "price": 5313,
+      "mrp": 10749,
+      "discount_pct": 51.0,
+      "saving": 5436,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HC3PDJCY?tag=lootkabhandar-21",
+      "image": "img/5366.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5366,
+      "posted_at": "2026-12-30T09:24:50+05:30"
+    },
     {
       "title": "2PCS 3D Printed Toys, Stress Ball Gear Toy for Hand Movement Practice, Desk Gadgets with Rotating Design, Portable Focus Accessory for Office Table, Study Session, Travel Break for Women and Men",
       "price": 129,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5325,
       "posted_at": "2026-12-29T19:34:27+05:30"
-    },
-    {
-      "title": "Ant GLOBE15 Wireless Mouse | 2.4GHz, 1200 DPI",
-      "price": 199,
-      "mrp": 799,
-      "discount_pct": 78.0,
-      "saving": 600,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GWDMSPB3?tag=lootkabhandar-21",
-      "image": "img/5324.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5324,
-      "posted_at": "2026-12-29T19:21:51+05:30"
     },
     {
       "kind": "coupon",
