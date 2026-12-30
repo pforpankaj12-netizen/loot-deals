@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T22:48:23+05:30",
+  "updated_at": "2026-12-30T23:05:09+05:30",
   "deals": [
+    {
+      "title": "French Connection Aveline Quartz Watch for Women",
+      "price": 908,
+      "mrp": 2999,
+      "discount_pct": 70.0,
+      "saving": 2091,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HPK8NZHD?tag=lootkabhandar-21",
+      "image": "img/5429.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 5429,
+      "posted_at": "2026-12-30T23:05:09+05:30"
+    },
     {
       "title": "Get your kitchen ready for action!atomberg Zenova BLDC Mixer Grinder Deal 🔥😍💥 Now only",
       "price": 7399,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 5390,
       "posted_at": "2026-12-30T13:21:02+05:30"
-    },
-    {
-      "title": "Roff Cera Tile Cleaner, Floor Tile and Ceramic Cleaner, Concentrated Liquid for Tough Stains,Multi-surface Floor and Tile Cleaner 500 ml-(Roff 32628)",
-      "price": 115,
-      "mrp": 230,
-      "discount_pct": 50.0,
-      "saving": 115,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0B4HMFW81?tag=lootkabhandar-21",
-      "image": "img/5389.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5389,
-      "posted_at": "2026-12-30T13:21:00+05:30"
     },
     {
       "kind": "coupon",
