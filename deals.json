@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T09:24:50+05:30",
+  "updated_at": "2026-12-30T09:31:00+05:30",
   "deals": [
+    {
+      "title": "Kenstar Aqualia Vogue 10L Water Heater",
+      "price": 5599,
+      "mrp": 10990,
+      "discount_pct": 49.0,
+      "saving": 5391,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HGDVS1BJ?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Home & Appliances",
+      "telegram_msg_id": 5367,
+      "posted_at": "2026-12-30T09:31:00+05:30"
+    },
     {
       "title": "Home Centre Helios Alton NXT Single Bed",
       "price": 5313,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5326,
       "posted_at": "2026-12-29T19:40:44+05:30"
-    },
-    {
-      "title": "Milton Remy 2.0 Sipper Water Bottle 1800 ml",
-      "price": 599,
-      "mrp": 1199,
-      "discount_pct": 50.0,
-      "saving": 600,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0G1MT1H5K?tag=lootkabhandar-21",
-      "image": "img/5325.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5325,
-      "posted_at": "2026-12-29T19:34:27+05:30"
     },
     {
       "kind": "coupon",
