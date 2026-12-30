@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T23:05:09+05:30",
+  "updated_at": "2026-12-30T23:23:00+05:30",
   "deals": [
+    {
+      "title": "atomberg Razon 1200mm BLDC Ceiling Fan with Remote | World’s Smallest Motor Powered by BMC | Advance Air+ Technology | BEE 5 star Rated | Low Noise | Sleek Design | 3 Year Warranty (URBAN CHROME)",
+      "price": 4149,
+      "mrp": 7300,
+      "discount_pct": 43.0,
+      "saving": 3151,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GRWF7YF5?tag=lootkabhandar-21",
+      "image": "img/5430.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 5430,
+      "posted_at": "2026-12-30T23:23:00+05:30"
+    },
     {
       "title": "French Connection Aveline Quartz Watch for Women",
       "price": 908,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 5391,
       "posted_at": "2026-12-30T13:21:05+05:30"
-    },
-    {
-      "title": "Lotus Botanicals Vitamin C Skin Brightening Face Scrub | Gently Exfoliates Dead Skin | 100x Vitamin C | Sulphate, Silicon & Chemical Free | All Skin Types | For Women and Men | 100g",
-      "price": 118,
-      "mrp": 395,
-      "discount_pct": 70.0,
-      "saving": 277,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B08WB75HVX?tag=lootkabhandar-21",
-      "image": "img/5390.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5390,
-      "posted_at": "2026-12-30T13:21:02+05:30"
     },
     {
       "kind": "coupon",
