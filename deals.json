@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T19:01:38+05:30",
+  "updated_at": "2026-12-30T19:21:55+05:30",
   "deals": [
+    {
+      "title": "PCI Experto 1200 mAh Rechargeable Anti-Mosquito Racquet",
+      "price": 449,
+      "mrp": 999,
+      "discount_pct": 55.0,
+      "saving": 550,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DNZMVCF1?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5409,
+      "posted_at": "2026-12-30T19:21:55+05:30"
+    },
     {
       "title": "Pepsodent Sensitive Care Toothpaste 150g (75g x 2)",
       "price": 152,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5370,
       "posted_at": "2026-12-30T10:43:59+05:30"
-    },
-    {
-      "title": "L'Oreal Paris Liquid Lipstick 635 & Hair Serum 30ml",
-      "price": 519,
-      "mrp": 1298,
-      "discount_pct": 60.0,
-      "saving": 779,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FT3MWBYN?tag=lootkabhandar-21",
-      "image": "img/5369.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5369,
-      "posted_at": "2026-12-30T10:43:19+05:30"
     },
     {
       "kind": "coupon",
