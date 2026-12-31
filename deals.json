@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T08:33:12+05:30",
+  "updated_at": "2026-12-31T08:56:25+05:30",
   "deals": [
+    {
+      "title": "PUMA Womens Lightstorm WNS Sneaker",
+      "price": 1090,
+      "mrp": 4499,
+      "discount_pct": 76.0,
+      "saving": 3409,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CYGWT5H8?tag=lootkabhandar-21",
+      "image": "img/5442.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5442,
+      "posted_at": "2026-12-31T08:56:25+05:30"
+    },
     {
       "title": "Pigeon Amaze Plus Electric Kettle 1.5 L, 1300 Watt, Stainless Steel Body with Auto Shut-off Feature Used for Boiling Water - (Silver)",
       "price": 449,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5401,
       "posted_at": "2026-12-30T17:22:47+05:30"
-    },
-    {
-      "title": "Halonix Astron Plus B22 7-Watt LED Bulb (Pack of 4)",
-      "price": 117,
-      "mrp": 299,
-      "discount_pct": 61.0,
-      "saving": 182,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B07VRDYKLT?tag=lootkabhandar-21",
-      "image": "img/5400.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5400,
-      "posted_at": "2026-12-30T16:50:06+05:30"
     },
     {
       "kind": "coupon",
