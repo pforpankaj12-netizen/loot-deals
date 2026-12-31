@@ -1,7 +1,20 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T15:02:49+05:30",
+ "updated_at": "2026-12-31T18:00:41+05:30",
  "shorts": [
+  {
+   "number": null,
+   "dir": "single-20261231-2-puma-sneaker",
+   "series": "single-deal",
+   "title": "₹4,499 Wale PUMA Sneakers ₹1,090 Mein? 76% OFF! 👟",
+   "top_deal": "",
+   "discount_pct": 76.0,
+   "price": 4,
+   "mrp": null,
+   "video_id": "KYI6yoaxp3w",
+   "youtube_url": "https://www.youtube.com/shorts/KYI6yoaxp3w",
+   "posted_at": "2026-12-31T15:12:02.433577+05:30"
+  },
   {
    "number": null,
    "dir": "single-20261231-1-milton-stacko",
@@ -40,19 +53,6 @@
    "video_id": "3fB7G3nWv8M",
    "youtube_url": "https://www.youtube.com/shorts/3fB7G3nWv8M",
    "posted_at": "2026-12-30T15:12:01.445483+05:30"
-  },
-  {
-   "number": null,
-   "dir": "single-20261230-1-redtape-jeans",
-   "series": "single-deal",
-   "title": "₹6,899 Wali Red Tape Jeans ₹896 Mein? 87% OFF! 👖",
-   "top_deal": "",
-   "discount_pct": 87.0,
-   "price": 6,
-   "mrp": null,
-   "video_id": "Kg1gFdxFrB4",
-   "youtube_url": "https://www.youtube.com/shorts/Kg1gFdxFrB4",
-   "posted_at": "2026-12-30T09:12:24.826870+05:30"
   }
  ],
  "reels": [
