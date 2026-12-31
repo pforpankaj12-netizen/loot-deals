@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T09:21:18+05:30",
+  "updated_at": "2026-12-31T09:25:41+05:30",
   "deals": [
+    {
+      "title": "Electric Hot Water Bag MODTHRU™, Heating Gel Pack for Pain relief, Menstrual Cramps, Period Pain, Backache & Muscle Relaxation, Reusable Electric Heat Pad for Men & Women with Charging Cord (Assorted Colour) | Multicolor#1(Multicolor#1)",
+      "price": 169,
+      "mrp": 799,
+      "discount_pct": 79.0,
+      "saving": 630,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HS4RYJ47?tag=lootkabhandar-21",
+      "image": "img/5444.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5444,
+      "posted_at": "2026-12-31T09:25:41+05:30"
+    },
     {
       "title": "Maybelline New York Sunkisser Highlighter + Blush 4.7g",
       "price": 272,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5403,
       "posted_at": "2026-12-30T18:06:50+05:30"
-    },
-    {
-      "title": "2 Pcs Butter Squishy - 2026 New Upgraded Slow Rising Squishy Butter Squeeze Toy,Realistic Bread Style Sensory Fidget for Desk, Anxiety Relief Fun Gift for Adults (Yellow)",
-      "price": 155,
-      "mrp": 999,
-      "discount_pct": 84.0,
-      "saving": 844,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GWLTRPPS?tag=lootkabhandar-21",
-      "image": "img/5402.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5402,
-      "posted_at": "2026-12-30T17:22:50+05:30"
     },
     {
       "kind": "coupon",
