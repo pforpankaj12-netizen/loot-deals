@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T21:58:21+05:30",
+  "updated_at": "2026-12-31T22:04:36+05:30",
   "deals": [
+    {
+      "title": "BISONBERG Portable Tent for Camping",
+      "price": 999,
+      "mrp": 1999,
+      "discount_pct": 50.0,
+      "saving": 1000,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CTTH3KL7?tag=lootkabhandar-21",
+      "image": "img/5500.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5500,
+      "posted_at": "2026-12-31T22:04:36+05:30"
+    },
     {
       "title": "Casual Pintex Trousers for Men | Relaxed Fit",
       "price": 256,
@@ -508,19 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 5461,
       "posted_at": "2026-12-31T13:59:43+05:30"
-    },
-    {
-      "title": "TOSAA Triply Tasla with Glass Lid 22 cm (2000 ml) | Stainles...Deal Price",
-      "price": 596,
-      "mrp": 1965,
-      "discount_pct": 69.7,
-      "saving": 1369,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H7XHVQZ9?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5460,
-      "posted_at": "2026-12-31T13:53:12+05:30"
     },
     {
       "kind": "coupon",
