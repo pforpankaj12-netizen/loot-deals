@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T17:03:12+05:30",
+  "updated_at": "2026-12-31T17:33:59+05:30",
   "deals": [
+    {
+      "title": "Flomaster Towelmate Seat Cover for Maruti Alto (Set of 3, Grey) (WV0013592)",
+      "price": 559,
+      "mrp": 1199,
+      "discount_pct": 53.0,
+      "saving": 640,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B00V0AO2US?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5480,
+      "posted_at": "2026-12-31T17:33:59+05:30"
+    },
     {
       "title": "Lifelong 5-Piece Bar Set | Stainless Steel Cocktail Set",
       "price": 866,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 5441,
       "posted_at": "2026-12-31T08:33:12+05:30"
-    },
-    {
-      "title": "Drumstone【𝐏𝐑𝐄𝐌𝐈𝐔𝐌 𝟐𝟎-𝐘𝐄𝐀𝐑 𝐖𝐀𝐑𝐑𝐀𝐍𝐓𝐘 】1L Mini Instant Water Geyser | Portable Electric Water Heater with Compact Fast Heating Design for Kitchen, Bathroom, Office & Restaurant",
-      "price": 999,
-      "mrp": 1999,
-      "discount_pct": 50.0,
-      "saving": 1000,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HHFC3923?tag=lootkabhandar-21",
-      "image": "img/5440.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 5440,
-      "posted_at": "2026-12-31T08:25:10+05:30"
     },
     {
       "kind": "coupon",
