@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T08:22:05+05:30",
+  "updated_at": "2026-12-31T08:25:10+05:30",
   "deals": [
+    {
+      "title": "Drumstone【𝐏𝐑𝐄𝐌𝐈𝐔𝐌 𝟐𝟎-𝐘𝐄𝐀𝐑 𝐖𝐀𝐑𝐑𝐀𝐍𝐓𝐘 】1L Mini Instant Water Geyser | Portable Electric Water Heater with Compact Fast Heating Design for Kitchen, Bathroom, Office & Restaurant",
+      "price": 999,
+      "mrp": 1999,
+      "discount_pct": 50.0,
+      "saving": 1000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HHFC3923?tag=lootkabhandar-21",
+      "image": "img/5440.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 5440,
+      "posted_at": "2026-12-31T08:25:10+05:30"
+    },
     {
       "title": "MILTON Stacko Square 360° Air Tight Modular Container Set",
       "price": 750,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5399,
       "posted_at": "2026-12-30T15:51:17+05:30"
-    },
-    {
-      "title": "ZOOMELLA USB 2.0 Sharing Switch 2 Port for Printer Scanner|Other Laptop & Desktop Accs|Computers/Tablets & Networking",
-      "price": 287,
-      "mrp": 602,
-      "discount_pct": 52.0,
-      "saving": 315,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HRZ2YDZW?tag=lootkabhandar-21",
-      "image": "img/5398.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5398,
-      "posted_at": "2026-12-30T15:21:48+05:30"
     },
     {
       "kind": "coupon",
