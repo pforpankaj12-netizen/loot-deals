@@ -1,7 +1,20 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T21:03:23+05:30",
+ "updated_at": "2027-01-01T00:00:44+05:30",
  "shorts": [
+  {
+   "number": null,
+   "dir": "single-20261231-3-kenneth-cole-watch",
+   "series": "single-deal",
+   "title": "₹8,950 Wali Kenneth Cole Watch ₹2,148 Mein? 76% OFF! ⌚",
+   "top_deal": "",
+   "discount_pct": 76.0,
+   "price": 8,
+   "mrp": null,
+   "video_id": "waJuilC8raI",
+   "youtube_url": "https://www.youtube.com/shorts/waJuilC8raI",
+   "posted_at": "2026-12-31T21:01:13.971298+05:30"
+  },
   {
    "number": null,
    "dir": "single-20261231-2-puma-sneaker",
@@ -40,19 +53,6 @@
    "video_id": "qkr_pQOW0Lo",
    "youtube_url": "https://www.youtube.com/shorts/qkr_pQOW0Lo",
    "posted_at": "2026-12-30T20:46:01.647349+05:30"
-  },
-  {
-   "number": null,
-   "dir": "single-20261230-2-maharaja-table-chair",
-   "series": "single-deal",
-   "title": "₹15,999 Wala Table-Chair Set ₹3,593 Mein? 78% OFF! 🪑",
-   "top_deal": "",
-   "discount_pct": 78.0,
-   "price": 15,
-   "mrp": 15999,
-   "video_id": "3fB7G3nWv8M",
-   "youtube_url": "https://www.youtube.com/shorts/3fB7G3nWv8M",
-   "posted_at": "2026-12-30T15:12:01.445483+05:30"
   }
  ],
  "reels": [
