@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T13:06:33+05:30",
+  "updated_at": "2026-12-31T13:29:37+05:30",
   "deals": [
+    {
+      "title": "Pocket Kitchen Calbee Prawn Crackers - Grilled Squid & Seaweed flavor | Japan&#39;s No.1 Snack Brand | Ready to Eat I Crispy & crunchy Shrimp Chips, Best seafood snack I 60gm (Pack of 3)",
+      "price": 225,
+      "mrp": 450,
+      "discount_pct": 50.0,
+      "saving": 225,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H5D4R7CY?tag=lootkabhandar-21",
+      "image": "img/5456.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 5456,
+      "posted_at": "2026-12-31T13:29:37+05:30"
+    },
+    {
+      "title": "VRB Dec Car Hanging Sunflower Crochet - 1 Pcs, 4pcs Flower, 5.9x2inch, Plastic, Hanging Ornament, Craft, Crochet, Car Dashboard Decoration, Car Mirror Hanging Accessories",
+      "price": 199,
+      "mrp": 1249,
+      "discount_pct": 84.0,
+      "saving": 1050,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FP91Y9JN?tag=lootkabhandar-21",
+      "image": "img/5455.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5455,
+      "posted_at": "2026-12-31T13:29:33+05:30"
+    },
     {
       "title": "Interio by Godrej Slimline 2-Door Steel Almirah",
       "price": 18190,
@@ -495,32 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 5415,
       "posted_at": "2026-12-30T20:05:19+05:30"
-    },
-    {
-      "title": "Treo By Milton All Weather Borosilicate Tiffin Set",
-      "price": 475,
-      "mrp": 1845,
-      "discount_pct": 74.0,
-      "saving": 1370,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GF8HVWFN?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5414,
-      "posted_at": "2026-12-30T19:50:22+05:30"
-    },
-    {
-      "title": "Active White Citrus Floor & Surface Cleaner - 5L Mega Pack",
-      "price": 259,
-      "mrp": 450,
-      "discount_pct": 42.0,
-      "saving": 191,
-      "store": "Amazon",
-      "link": "https://amazon.in/s?hidden-keywords=B0HRZQ4GZV%7CB0HSJHH3M6%7CB0HSJ3M1QK&ascsubtag=20261230clh13yaijvht&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5413,
-      "posted_at": "2026-12-30T19:49:54+05:30"
     },
     {
       "kind": "coupon",
