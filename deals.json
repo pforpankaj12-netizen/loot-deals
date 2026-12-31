@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T15:33:31+05:30",
+  "updated_at": "2026-12-31T16:09:30+05:30",
   "deals": [
+    {
+      "title": "Sony ZX Series MDR-ZX310AP Wired Headband Stereo On Ear Headset -Black",
+      "price": 899,
+      "mrp": 2190,
+      "discount_pct": 59.0,
+      "saving": 1291,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0784BMDRW?tag=lootkabhandar-21",
+      "image": "img/5474.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5474,
+      "posted_at": "2026-12-31T16:09:30+05:30"
+    },
     {
       "title": "iFFALCON (75 Inches) 4K UHD Smart LED Google TV / With HDFC/ With Axis CCTCL (40 inches) Smart QLED Google TV + With Axis/ HDFC CC",
       "price": 53374,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5435,
       "posted_at": "2026-12-31T08:01:49+05:30"
-    },
-    {
-      "title": "Universal Socket Tool 7mm-19mm",
-      "price": 398,
-      "mrp": 999,
-      "discount_pct": 60.0,
-      "saving": 601,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CL5XL6W2?tag=lootkabhandar-21",
-      "image": "img/5433.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5433,
-      "posted_at": "2026-12-30T23:57:55+05:30"
     },
     {
       "kind": "coupon",
