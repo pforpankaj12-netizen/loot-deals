@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T23:20:55+05:30",
+  "updated_at": "2026-12-31T23:49:55+05:30",
   "deals": [
+    {
+      "title": "Skechers Rosencrans Canada Red Watch SR6359",
+      "price": 793,
+      "mrp": 1999,
+      "discount_pct": 60.0,
+      "saving": 1206,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FX5ZBVLC?tag=lootkabhandar-21",
+      "image": "img/5505.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 5505,
+      "posted_at": "2026-12-31T23:49:55+05:30"
+    },
     {
       "title": "Milton Pro Cook Kitchen Pride Set of 3 Non Stick Cookware",
       "price": 825,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 5466,
       "posted_at": "2026-12-31T14:51:18+05:30"
-    },
-    {
-      "title": "HomeWiz Borosilicate Glass Lunch Box Set of 3",
-      "price": 499,
-      "mrp": 1199,
-      "discount_pct": 58.0,
-      "saving": 700,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H8ZQTH59?tag=lootkabhandar-21",
-      "image": "img/5465.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 5465,
-      "posted_at": "2026-12-31T14:43:19+05:30"
     },
     {
       "kind": "coupon",
