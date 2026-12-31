@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T09:57:01+05:30",
+  "updated_at": "2026-12-31T10:21:46+05:30",
   "deals": [
+    {
+      "title": "Cello Nexon Insulated Flask 550ml",
+      "price": 409,
+      "mrp": 1122,
+      "discount_pct": 63.0,
+      "saving": 713,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B08WJ2GXC9?tag=lootkabhandar-21",
+      "image": "img/5446.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5446,
+      "posted_at": "2026-12-31T10:21:46+05:30"
+    },
     {
       "title": "Saffola Millet Muesli with Crunchy Flavour Pops & High Fibre | 650g | Fruit Crunch | 81% Fruits, Seeds & More | Power of Millet | Goodness of 5: Protein, Fibre, Vitamins, Iron & Jowar",
       "price": 225,
@@ -508,19 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 5405,
       "posted_at": "2026-12-30T18:21:35+05:30"
-    },
-    {
-      "title": "Neeman's Colourblocked Sneakers for Men",
-      "price": 999,
-      "mrp": 2499,
-      "discount_pct": 60.0,
-      "saving": 1500,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CWTZRXQC?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 5404,
-      "posted_at": "2026-12-30T18:21:06+05:30"
     },
     {
       "kind": "coupon",
