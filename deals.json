@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T10:53:20+05:30",
+  "updated_at": "2026-12-31T11:07:06+05:30",
   "deals": [
+    {
+      "title": "Solimo Stainless Steel Cubix Water Bottles Set of 3",
+      "price": 459,
+      "mrp": 1199,
+      "discount_pct": 62.0,
+      "saving": 740,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0C7BVXB7N?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5449,
+      "posted_at": "2026-12-31T11:07:06+05:30"
+    },
     {
       "title": "Portronics Toad 35 Wireless Mouse",
       "price": 280,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 5408,
       "posted_at": "2026-12-30T19:01:38+05:30"
-    },
-    {
-      "title": "Multipurpose Shoe Bags (6, Grey)",
-      "price": 98,
-      "mrp": 499,
-      "discount_pct": 80.0,
-      "saving": 401,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H7FSZNJW?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5407,
-      "posted_at": "2026-12-30T18:48:18+05:30"
     },
     {
       "kind": "coupon",
