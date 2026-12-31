@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T13:35:53+05:30",
+  "updated_at": "2026-12-31T13:45:46+05:30",
   "deals": [
+    {
+      "title": "Prima Mega 1 Plastic Cabinet for Storage (Medium) | Space Or...✅ DEAL PRICE : ❌ REGLUR Price",
+      "price": 3036,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0C3J3W29W?tag=lootkabhandar-21",
+      "image": "img/5458.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5458,
+      "posted_at": "2026-12-31T13:45:46+05:30"
+    },
     {
       "title": "Allen Cooper Men Slim Fit Shirt with Patch Pocket💰 ₹886 ₹2,999 · 70% offAllen Cooper Men Slim Fit Cotton Shirt💰 ₹886 ₹2,999 · 70% off🛒 AJIO🔗",
       "price": 886,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5417,
       "posted_at": "2026-12-30T20:18:12+05:30"
-    },
-    {
-      "title": "Treo By Milton Tiffin Set Of 8 at .",
-      "price": 660,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FXVMPCS8?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5416,
-      "posted_at": "2026-12-30T20:06:15+05:30"
     },
     {
       "kind": "coupon",
