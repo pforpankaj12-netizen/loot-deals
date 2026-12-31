@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T20:33:55+05:30",
+  "updated_at": "2026-12-31T20:36:57+05:30",
   "deals": [
+    {
+      "title": "Incredible deal on Campus shoes!Campus Shoes Deal 🔥😍💥 Now just",
+      "price": 899,
+      "mrp": 2999,
+      "discount_pct": 70.0,
+      "saving": 2100,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0G651M5DS?tag=lootkabhandar-21",
+      "image": "img/5495.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 5495,
+      "posted_at": "2026-12-31T20:36:57+05:30"
+    },
+    {
+      "title": "Ant Esports AEC6103 Cat6 Ethernet Cable 550MHZ",
+      "price": 99,
+      "mrp": 499,
+      "discount_pct": 80.0,
+      "saving": 400,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DTYY9G4Z?tag=lootkabhandar-21",
+      "image": "img/5494.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5494,
+      "posted_at": "2026-12-31T20:36:10+05:30"
+    },
     {
       "title": "A TATA Product - Organic India Tulsi Peppermint Refresh, 25 Infusion Bags",
       "price": 115,
@@ -495,32 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 5456,
       "posted_at": "2026-12-31T13:29:37+05:30"
-    },
-    {
-      "title": "VRB Dec Car Hanging Sunflower Crochet - 1 Pcs, 4pcs Flower, 5.9x2inch, Plastic, Hanging Ornament, Craft, Crochet, Car Dashboard Decoration, Car Mirror Hanging Accessories",
-      "price": 199,
-      "mrp": 1249,
-      "discount_pct": 84.0,
-      "saving": 1050,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FP91Y9JN?tag=lootkabhandar-21",
-      "image": "img/5455.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5455,
-      "posted_at": "2026-12-31T13:29:33+05:30"
-    },
-    {
-      "title": "Interio by Godrej Slimline 2-Door Steel Almirah",
-      "price": 18190,
-      "mrp": 32102,
-      "discount_pct": 43.0,
-      "saving": 13912,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B07HH5JPW2?tag=lootkabhandar-21",
-      "image": "img/5454.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5454,
-      "posted_at": "2026-12-31T13:06:33+05:30"
     },
     {
       "kind": "coupon",
