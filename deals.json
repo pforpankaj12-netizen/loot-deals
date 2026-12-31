@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T23:08:03+05:30",
+  "updated_at": "2026-12-31T23:20:55+05:30",
   "deals": [
+    {
+      "title": "Milton Pro Cook Kitchen Pride Set of 3 Non Stick Cookware",
+      "price": 825,
+      "mrp": 1999,
+      "discount_pct": 59.0,
+      "saving": 1174,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CSZ18V8C?tag=lootkabhandar-21",
+      "image": "img/5504.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 5504,
+      "posted_at": "2026-12-31T23:20:55+05:30"
+    },
     {
       "title": "Milton Floret Lunch Box with Insulated Fabric Jacket",
       "price": 350,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 5465,
       "posted_at": "2026-12-31T14:43:19+05:30"
-    },
-    {
-      "title": "MILTON Copper Charge Water Bottle, 930 ml, Green | Lacquer Coating, Curved Bottle | Diwali | Festive | Gifting | Yoga | Home | Kitchen | Vedic",
-      "price": 651,
-      "mrp": 1625,
-      "discount_pct": 60.0,
-      "saving": 974,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CGD7QD1R?tag=lootkabhandar-21",
-      "image": "img/5464.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 5464,
-      "posted_at": "2026-12-31T14:34:41+05:30"
     },
     {
       "kind": "coupon",
