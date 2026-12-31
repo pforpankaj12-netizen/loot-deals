@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T14:05:54+05:30",
+  "updated_at": "2026-12-31T14:34:41+05:30",
   "deals": [
+    {
+      "title": "MILTON Copper Charge Water Bottle, 930 ml, Green | Lacquer Coating, Curved Bottle | Diwali | Festive | Gifting | Yoga | Home | Kitchen | Vedic",
+      "price": 651,
+      "mrp": 1625,
+      "discount_pct": 60.0,
+      "saving": 974,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CGD7QD1R?tag=lootkabhandar-21",
+      "image": "img/5464.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 5464,
+      "posted_at": "2026-12-31T14:34:41+05:30"
+    },
     {
       "title": "United Colors of Benetton Water Bottle Set 3-in-1",
       "price": 399,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5423,
       "posted_at": "2026-12-30T21:24:32+05:30"
-    },
-    {
-      "title": "Don't miss out on this lighting upgrade!Orient Electric 12W CCT Recessed Panel Light Deal 🔥😍💥 Now only",
-      "price": 7058,
-      "mrp": 22000,
-      "discount_pct": 68.0,
-      "saving": 14942,
-      "store": "Flipkart",
-      "link": "https://fktr.in/bnb5Fwh",
-      "image": "img/5422.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5422,
-      "posted_at": "2026-12-30T21:13:07+05:30"
     },
     {
       "kind": "coupon",
