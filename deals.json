@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T08:10:55+05:30",
+  "updated_at": "2026-12-31T08:22:05+05:30",
   "deals": [
+    {
+      "title": "MILTON Stacko Square 360° Air Tight Modular Container Set",
+      "price": 750,
+      "mrp": 2790,
+      "discount_pct": 73.0,
+      "saving": 2040,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GM1XWW4W?tag=lootkabhandar-21",
+      "image": "img/5439.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5439,
+      "posted_at": "2026-12-31T08:22:05+05:30"
+    },
+    {
+      "title": "Btag Hand Gripper with Counter – Adjustable Grip Strengthener, 100 KG Capacity for Forearm, Wrist & Finger Workout Men & Women (Black)",
+      "price": 224,
+      "mrp": 499,
+      "discount_pct": 55.0,
+      "saving": 275,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GF8JCMR9?tag=lootkabhandar-21",
+      "image": "img/5438.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5438,
+      "posted_at": "2026-12-31T08:21:59+05:30"
+    },
     {
       "title": "Fiama Shower Gel, 750ml .Buy Max Qty",
       "price": 212,
@@ -495,32 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5398,
       "posted_at": "2026-12-30T15:21:48+05:30"
-    },
-    {
-      "title": "Wild Stone Edge Face Wash 100ml",
-      "price": 92,
-      "mrp": 92,
-      "discount_pct": 50.0,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B07KSPKVGL?tag=lootkabhandar-21",
-      "image": "img/5397.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5397,
-      "posted_at": "2026-12-30T15:13:22+05:30"
-    },
-    {
-      "title": "Aristocrat Airpro Set of 3 Trolley Bags, Jet Black",
-      "price": 6329,
-      "mrp": 18620,
-      "discount_pct": 66.0,
-      "saving": 12291,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0C5DM6GMH?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5396,
-      "posted_at": "2026-12-30T14:46:31+05:30"
     },
     {
       "kind": "coupon",
