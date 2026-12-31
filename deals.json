@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T11:07:06+05:30",
+  "updated_at": "2026-12-31T11:26:26+05:30",
   "deals": [
+    {
+      "title": "Google Pixel 10 5G (Obsidian, 12GB RAM, 256GB Storage)",
+      "price": 58897,
+      "mrp": 79999,
+      "discount_pct": 26.0,
+      "saving": 21102,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FNPNL2D8?tag=lootkabhandar-21",
+      "image": "img/5452.jpg",
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 5452,
+      "posted_at": "2026-12-31T11:26:26+05:30"
+    },
+    {
+      "title": "Milton Orchid 1000 Inner Stainless Steel Serving Casserole with Lid, PU Insulated Kitchen Hot Pot, Keeps Food hot & Fresh for Roti, Biryani, 790 ml, Pink",
+      "price": 173,
+      "mrp": 430,
+      "discount_pct": 60.0,
+      "saving": 257,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B07Z3MRM3Q?tag=lootkabhandar-21",
+      "image": "img/5451.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 5451,
+      "posted_at": "2026-12-31T11:26:24+05:30"
+    },
+    {
+      "title": "Stickers Book 1000+Stickers, Cartoon Theme Sticker for Girls for Project, Japanese Style Decorative Sticker DIY Crafts & Gifts-Cute Girls Travel-Themed Paper Stickers.(20 Sheet Book)",
+      "price": 119,
+      "mrp": 799,
+      "discount_pct": 85.0,
+      "saving": 680,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GW2GLHSP?tag=lootkabhandar-21",
+      "image": "img/5450.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5450,
+      "posted_at": "2026-12-31T11:26:21+05:30"
+    },
     {
       "title": "Solimo Stainless Steel Cubix Water Bottles Set of 3",
       "price": 459,
@@ -482,45 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 5411,
       "posted_at": "2026-12-30T19:23:59+05:30"
-    },
-    {
-      "title": "MagicRaven Portable Monitor, 15.6&#34; 1920 * 1080P IPS Laptop Screen, 60Hz Lightweight and Slim Travel Monitor with Full-Featured USB C HDMI Port, Gaming Display for PC Switch Xbox PS3/4/5",
-      "price": 5999,
-      "mrp": 16500,
-      "discount_pct": 64.0,
-      "saving": 10501,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0D841Z2XP?tag=lootkabhandar-21",
-      "image": "img/5410.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5410,
-      "posted_at": "2026-12-30T19:23:56+05:30"
-    },
-    {
-      "title": "PCI Experto 1200 mAh Rechargeable Anti-Mosquito Racquet",
-      "price": 449,
-      "mrp": 999,
-      "discount_pct": 55.0,
-      "saving": 550,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DNZMVCF1?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5409,
-      "posted_at": "2026-12-30T19:21:55+05:30"
-    },
-    {
-      "title": "Pepsodent Sensitive Care Toothpaste 150g (75g x 2)",
-      "price": 152,
-      "mrp": 280,
-      "discount_pct": 46.0,
-      "saving": 128,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GL22X6XD?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5408,
-      "posted_at": "2026-12-30T19:01:38+05:30"
     },
     {
       "kind": "coupon",
