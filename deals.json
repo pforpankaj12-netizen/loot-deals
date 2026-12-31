@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T10:21:46+05:30",
+  "updated_at": "2026-12-31T10:53:20+05:30",
   "deals": [
+    {
+      "title": "Portronics Toad 35 Wireless Mouse",
+      "price": 280,
+      "mrp": 699,
+      "discount_pct": 60.0,
+      "saving": 419,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DGGXJYLV?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Electronics",
+      "telegram_msg_id": 5448,
+      "posted_at": "2026-12-31T10:53:20+05:30"
+    },
+    {
+      "title": "Ambrane 2 in 1 OTG Adapter Micro USB + USB Type C",
+      "price": 171,
+      "mrp": 499,
+      "discount_pct": 66.0,
+      "saving": 328,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CBJYX31X?tag=lootkabhandar-21",
+      "image": "img/5447.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5447,
+      "posted_at": "2026-12-31T10:52:24+05:30"
+    },
     {
       "title": "Cello Nexon Insulated Flask 550ml",
       "price": 409,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5407,
       "posted_at": "2026-12-30T18:48:18+05:30"
-    },
-    {
-      "title": "MEEDEN Ceramic Paint Palette, 2 Well Rectangle Brush Wash Bowl, Deep Watercolor Painting Dish for Watercolors, Gouache, Acrylic, Oil Painting",
-      "price": 749,
-      "mrp": 74900,
-      "discount_pct": 99.0,
-      "saving": 74151,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B091KVLJ39?tag=lootkabhandar-21",
-      "image": "img/5406.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5406,
-      "posted_at": "2026-12-30T18:23:27+05:30"
-    },
-    {
-      "title": "realme Buds Wireless 5 Lite Bluetooth Neckband",
-      "price": 999,
-      "mrp": 1999,
-      "discount_pct": 50.0,
-      "saving": 1000,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FC1SFX45?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 5405,
-      "posted_at": "2026-12-30T18:21:35+05:30"
     },
     {
       "kind": "coupon",
