@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T12:24:14+05:30",
+  "updated_at": "2026-12-31T13:06:33+05:30",
   "deals": [
+    {
+      "title": "Interio by Godrej Slimline 2-Door Steel Almirah",
+      "price": 18190,
+      "mrp": 32102,
+      "discount_pct": 43.0,
+      "saving": 13912,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B07HH5JPW2?tag=lootkabhandar-21",
+      "image": "img/5454.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5454,
+      "posted_at": "2026-12-31T13:06:33+05:30"
+    },
     {
       "title": "KB TEAM SPIRIT Boys Striped Tailored Fit T-Shirt💰 ₹178 ₹349 · 49% offKB TEAM SPIRIT Boys All-Over Mickey Mouse Print Shirt💰 ₹186 ₹599 · 69% off🛒 AJIO🔗",
       "price": 178,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 5413,
       "posted_at": "2026-12-30T19:49:54+05:30"
-    },
-    {
-      "title": "pTron Studio Wireless Over-Ear Headphones, 60Hrs Playtime",
-      "price": 599,
-      "mrp": 2599,
-      "discount_pct": 77.0,
-      "saving": 2000,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FQJNJPPV?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Electronics",
-      "telegram_msg_id": 5412,
-      "posted_at": "2026-12-30T19:42:34+05:30"
     },
     {
       "kind": "coupon",
