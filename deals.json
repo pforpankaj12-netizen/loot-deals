@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T14:43:19+05:30",
+  "updated_at": "2026-12-31T14:51:42+05:30",
   "deals": [
+    {
+      "title": "RR Signature Vento Air 100 MM High Speed Exhaust Fan, Bird G...Deal Price",
+      "price": 549,
+      "mrp": 1640,
+      "discount_pct": 66.5,
+      "saving": 1091,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0C81Y3Y5W?tag=lootkabhandar-21",
+      "image": "img/5468.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5468,
+      "posted_at": "2026-12-31T14:51:42+05:30"
+    },
+    {
+      "title": "Kitchen Themed Preschool Toy with Mummy Pig, Unisex Aged 3+ ...Deal Price",
+      "price": 205,
+      "mrp": 1390,
+      "discount_pct": 85.3,
+      "saving": 1185,
+      "store": "Flipkart",
+      "link": "https://fktr.in/bb5eiKr",
+      "image": null,
+      "category": "Kitchen",
+      "telegram_msg_id": 5467,
+      "posted_at": "2026-12-31T14:51:35+05:30"
+    },
+    {
+      "title": "Clazkit Thermo 1000 Stainless Steel Vacuum Insulated Flask",
+      "price": 334,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HRKG1CX2?tag=lootkabhandar-21",
+      "image": "img/5466.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 5466,
+      "posted_at": "2026-12-31T14:51:18+05:30"
+    },
     {
       "title": "HomeWiz Borosilicate Glass Lunch Box Set of 3",
       "price": 499,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5427,
       "posted_at": "2026-12-30T22:03:05+05:30"
-    },
-    {
-      "title": "BoroPlus Moisturising Cream 300 ml",
-      "price": 42,
-      "mrp": 128,
-      "discount_pct": 74.0,
-      "saving": 85,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0B8QC4TXG?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5426,
-      "posted_at": "2026-12-30T21:57:28+05:30"
-    },
-    {
-      "title": "Unbelievable price drop!boAt Gadget Deal 🔥😍💥 Now only",
-      "price": 2699,
-      "mrp": 7999,
-      "discount_pct": 66.0,
-      "saving": 5300,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H1J1ZDVW?tag=lootkabhandar-21",
-      "image": "img/5425.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5425,
-      "posted_at": "2026-12-30T21:38:20+05:30"
-    },
-    {
-      "title": "PW CBSE Class 10 Science Chapter-wise, Topic-wise & Typewise 10 Years Solved PYQs (2026-2016) with 5 Multiple Sets of 2026 For 2027 Board Exams | Concept Maps, Competency Tagging, NCERT References",
-      "price": 195,
-      "mrp": 399,
-      "discount_pct": 51.0,
-      "saving": 204,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/9378186823?tag=lootkabhandar-21",
-      "image": "img/5424.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5424,
-      "posted_at": "2026-12-30T21:24:35+05:30"
     },
     {
       "kind": "coupon",
