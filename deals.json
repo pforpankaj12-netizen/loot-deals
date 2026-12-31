@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T11:26:26+05:30",
+  "updated_at": "2026-12-31T12:24:14+05:30",
   "deals": [
+    {
+      "title": "KB TEAM SPIRIT Boys Striped Tailored Fit T-Shirt💰 ₹178 ₹349 · 49% offKB TEAM SPIRIT Boys All-Over Mickey Mouse Print Shirt💰 ₹186 ₹599 · 69% off🛒 AJIO🔗",
+      "price": 178,
+      "mrp": 349,
+      "discount_pct": 49.0,
+      "saving": 171,
+      "store": "Ajio",
+      "link": "https://ajiio.in/F7FTz62",
+      "image": null,
+      "category": "Electronics",
+      "telegram_msg_id": 5453,
+      "posted_at": "2026-12-31T12:24:14+05:30"
+    },
     {
       "title": "Google Pixel 10 5G (Obsidian, 12GB RAM, 256GB Storage)",
       "price": 58897,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5412,
       "posted_at": "2026-12-30T19:42:34+05:30"
-    },
-    {
-      "title": "Purewatt 2000W Immersion Water Heater Rod | 100% Water Proof | 100% Shock Proof Body | Heavy Element with Copper Coated | Instant Fast Heating | ISI Certified | 2 Years Replacement Warranty",
-      "price": 253,
-      "mrp": 1199,
-      "discount_pct": 79.0,
-      "saving": 946,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GCFFRP72?tag=lootkabhandar-21",
-      "image": "img/5411.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 5411,
-      "posted_at": "2026-12-30T19:23:59+05:30"
     },
     {
       "kind": "coupon",
