@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T08:01:49+05:30",
+  "updated_at": "2026-12-31T08:10:55+05:30",
   "deals": [
+    {
+      "title": "Fiama Shower Gel, 750ml .Buy Max Qty",
+      "price": 212,
+      "mrp": null,
+      "discount_pct": 72.0,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B098LR2L3K?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5437,
+      "posted_at": "2026-12-31T08:10:55+05:30"
+    },
+    {
+      "title": "Dunlop Graphite Cv 3.0 Tennis Racquet (Unstrung)",
+      "price": 4867,
+      "mrp": 15999,
+      "discount_pct": 70.0,
+      "saving": 11132,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B084TPGX58?tag=lootkabhandar-21",
+      "image": "img/5436.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5436,
+      "posted_at": "2026-12-31T08:10:25+05:30"
+    },
     {
       "title": "Panasonic 3W Hybrid LED Downlight for Ceiling",
       "price": 183,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5396,
       "posted_at": "2026-12-30T14:46:31+05:30"
-    },
-    {
-      "title": "Lotus Botanicals Cocoa Butter & Murumuru Butter HydraMelt Body Cream",
-      "price": 200,
-      "mrp": 400,
-      "discount_pct": 50.0,
-      "saving": 200,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DP9C73LL?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5395,
-      "posted_at": "2026-12-30T14:18:38+05:30"
-    },
-    {
-      "title": "Women's Nightsuit at ₹585◾",
-      "price": 585,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Myntra",
-      "link": "https://myntr.it/czsDzqF",
-      "image": "img/5394.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5394,
-      "posted_at": "2026-12-30T13:39:48+05:30"
     },
     {
       "kind": "coupon",
