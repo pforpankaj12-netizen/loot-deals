@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T14:34:41+05:30",
+  "updated_at": "2026-12-31T14:43:19+05:30",
   "deals": [
+    {
+      "title": "HomeWiz Borosilicate Glass Lunch Box Set of 3",
+      "price": 499,
+      "mrp": 1199,
+      "discount_pct": 58.0,
+      "saving": 700,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H8ZQTH59?tag=lootkabhandar-21",
+      "image": "img/5465.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 5465,
+      "posted_at": "2026-12-31T14:43:19+05:30"
+    },
     {
       "title": "MILTON Copper Charge Water Bottle, 930 ml, Green | Lacquer Coating, Curved Bottle | Diwali | Festive | Gifting | Yoga | Home | Kitchen | Vedic",
       "price": 651,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5424,
       "posted_at": "2026-12-30T21:24:35+05:30"
-    },
-    {
-      "title": "Flurys Organic Peppermint Tea | Pure Herbal Tea | Caffeine-Free Mint Infusion for Digestion & Relaxation | 20 Tea Bags (30g)",
-      "price": 103,
-      "mrp": 250,
-      "discount_pct": 59.0,
-      "saving": 147,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DW8PJSWB?tag=lootkabhandar-21",
-      "image": "img/5423.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5423,
-      "posted_at": "2026-12-30T21:24:32+05:30"
     },
     {
       "kind": "coupon",
