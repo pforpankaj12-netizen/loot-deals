@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T15:21:12+05:30",
+  "updated_at": "2026-12-31T15:31:35+05:30",
   "deals": [
+    {
+      "title": "Blue Heaven Blush & Juicy Lip & Cheek Tint Infused with Pomegranate & Strawberry Extract | Multipurpose 3 in 1 Lip Tint | Long Lasting, Water Proof & Hydrating Liquid Blush, Berry Juice, 9ml",
+      "price": 131,
+      "mrp": 349,
+      "discount_pct": 62.0,
+      "saving": 218,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DKTB7R8P?tag=lootkabhandar-21",
+      "image": "img/5472.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5472,
+      "posted_at": "2026-12-31T15:31:35+05:30"
+    },
+    {
+      "title": "Sweat Slim Belt Weight Loss for Women and Men Belly Fat Neoprene Fat Burning Sauna Waist Trimmer Healthy Sweat Hot Slimming Belt Lower Back Support Free Size Multicolour",
+      "price": 59,
+      "mrp": 5900,
+      "discount_pct": 99.0,
+      "saving": 5841,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H2RRX8T1?tag=lootkabhandar-21",
+      "image": "img/5471.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5471,
+      "posted_at": "2026-12-31T15:31:07+05:30"
+    },
     {
       "title": "Brand - Symbol Women Cotton Button Down Shirt",
       "price": 299,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5431,
       "posted_at": "2026-12-30T23:51:30+05:30"
-    },
-    {
-      "title": "atomberg Razon 1200mm BLDC Ceiling Fan with Remote | World’s Smallest Motor Powered by BMC | Advance Air+ Technology | BEE 5 star Rated | Low Noise | Sleek Design | 3 Year Warranty (URBAN CHROME)",
-      "price": 4149,
-      "mrp": 7300,
-      "discount_pct": 43.0,
-      "saving": 3151,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GRWF7YF5?tag=lootkabhandar-21",
-      "image": "img/5430.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 5430,
-      "posted_at": "2026-12-30T23:23:00+05:30"
-    },
-    {
-      "title": "French Connection Aveline Quartz Watch for Women",
-      "price": 908,
-      "mrp": 2999,
-      "discount_pct": 70.0,
-      "saving": 2091,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HPK8NZHD?tag=lootkabhandar-21",
-      "image": "img/5429.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 5429,
-      "posted_at": "2026-12-30T23:05:09+05:30"
     },
     {
       "kind": "coupon",
