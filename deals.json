@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T13:29:37+05:30",
+  "updated_at": "2026-12-31T13:35:53+05:30",
   "deals": [
+    {
+      "title": "Allen Cooper Men Slim Fit Shirt with Patch Pocket💰 ₹886 ₹2,999 · 70% offAllen Cooper Men Slim Fit Cotton Shirt💰 ₹886 ₹2,999 · 70% off🛒 AJIO🔗",
+      "price": 886,
+      "mrp": 2999,
+      "discount_pct": 70.0,
+      "saving": 2113,
+      "store": "Ajio",
+      "link": "https://ajiio.in/9zfP0G8",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 5457,
+      "posted_at": "2026-12-31T13:35:53+05:30"
+    },
     {
       "title": "Pocket Kitchen Calbee Prawn Crackers - Grilled Squid & Seaweed flavor | Japan&#39;s No.1 Snack Brand | Ready to Eat I Crispy & crunchy Shrimp Chips, Best seafood snack I 60gm (Pack of 3)",
       "price": 225,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5416,
       "posted_at": "2026-12-30T20:06:15+05:30"
-    },
-    {
-      "title": "Milton Pro Cook Kitchen Pride Plus Granito Set",
-      "price": 1574,
-      "mrp": 4875,
-      "discount_pct": 68.0,
-      "saving": 3301,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DXQ1V29L?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Kitchen",
-      "telegram_msg_id": 5415,
-      "posted_at": "2026-12-30T20:05:19+05:30"
     },
     {
       "kind": "coupon",
