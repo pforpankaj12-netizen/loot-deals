@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T22:04:36+05:30",
+  "updated_at": "2026-12-31T23:08:03+05:30",
   "deals": [
+    {
+      "title": "Milton Floret Lunch Box with Insulated Fabric Jacket",
+      "price": 350,
+      "mrp": 1199,
+      "discount_pct": 71.0,
+      "saving": 849,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0C9JNB19Z?tag=lootkabhandar-21",
+      "image": "img/5503.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 5503,
+      "posted_at": "2026-12-31T23:08:03+05:30"
+    },
+    {
+      "title": "Jack & Jones Men Regular Fit Polo T-Shirt💰 ₹560 ₹2,799 · 80% off🛒 AJIO🔗",
+      "price": 560,
+      "mrp": null,
+      "discount_pct": 80.0,
+      "saving": null,
+      "store": "Ajio",
+      "link": "https://ajiio.in/aKRm5do",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 5502,
+      "posted_at": "2026-12-31T23:07:46+05:30"
+    },
+    {
+      "title": "Treo by Milton Opalware Aurelia Stria Dinner Set of 6",
+      "price": 463,
+      "mrp": 1199,
+      "discount_pct": 61.0,
+      "saving": 736,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0G813XR4L?tag=lootkabhandar-21",
+      "image": "img/5501.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 5501,
+      "posted_at": "2026-12-31T23:07:43+05:30"
+    },
     {
       "title": "BISONBERG Portable Tent for Camping",
       "price": 999,
@@ -482,45 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 5464,
       "posted_at": "2026-12-31T14:34:41+05:30"
-    },
-    {
-      "title": "United Colors of Benetton Water Bottle Set 3-in-1",
-      "price": 399,
-      "mrp": 1899,
-      "discount_pct": 79.0,
-      "saving": 1500,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0G4N6LDKX?tag=lootkabhandar-21",
-      "image": "img/5463.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 5463,
-      "posted_at": "2026-12-31T14:05:54+05:30"
-    },
-    {
-      "title": "Shoe Cleaning Wipes (80 PCS) Instant Sneaker Cleaner Wipes ...Deal Price",
-      "price": 88,
-      "mrp": 569,
-      "discount_pct": 84.5,
-      "saving": 481,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HWG56WW5?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5462,
-      "posted_at": "2026-12-31T14:00:12+05:30"
-    },
-    {
-      "title": "MOTOROLA G10 Power (64 GB) (4 GB RAM) (Breeze Blue)Deal Price",
-      "price": 9999,
-      "mrp": 16999,
-      "discount_pct": 41.2,
-      "saving": 7000,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B08ZDLVX9Q?tag=lootkabhandar-21",
-      "image": "img/5461.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 5461,
-      "posted_at": "2026-12-31T13:59:43+05:30"
     },
     {
       "kind": "coupon",
