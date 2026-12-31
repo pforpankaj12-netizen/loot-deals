@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T09:25:41+05:30",
+  "updated_at": "2026-12-31T09:57:01+05:30",
   "deals": [
+    {
+      "title": "Saffola Millet Muesli with Crunchy Flavour Pops & High Fibre | 650g | Fruit Crunch | 81% Fruits, Seeds & More | Power of Millet | Goodness of 5: Protein, Fibre, Vitamins, Iron & Jowar",
+      "price": 225,
+      "mrp": 470,
+      "discount_pct": 52.0,
+      "saving": 245,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H1JMCXHF?tag=lootkabhandar-21",
+      "image": "img/5445.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5445,
+      "posted_at": "2026-12-31T09:57:01+05:30"
+    },
     {
       "title": "Electric Hot Water Bag MODTHRU™, Heating Gel Pack for Pain relief, Menstrual Cramps, Period Pain, Backache & Muscle Relaxation, Reusable Electric Heat Pad for Men & Women with Charging Cord (Assorted Colour) | Multicolor#1(Multicolor#1)",
       "price": 169,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 5404,
       "posted_at": "2026-12-30T18:21:06+05:30"
-    },
-    {
-      "title": "Red Chief Nubuck Leather Casual Sneaker for Men",
-      "price": 2204,
-      "mrp": 5599,
-      "discount_pct": 61.0,
-      "saving": 3395,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0751KSLMZ?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5403,
-      "posted_at": "2026-12-30T18:06:50+05:30"
     },
     {
       "kind": "coupon",
