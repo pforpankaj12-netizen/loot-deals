@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T19:19:25+05:30",
+  "updated_at": "2026-12-31T19:37:18+05:30",
   "deals": [
+    {
+      "title": "MILTON Aspire 1500 Serving Casserole, 1180ml",
+      "price": 199,
+      "mrp": 490,
+      "discount_pct": 59.0,
+      "saving": 291,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CQTLNRC6?tag=lootkabhandar-21",
+      "image": "img/5489.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5489,
+      "posted_at": "2026-12-31T19:37:18+05:30"
+    },
     {
       "title": "Livon Hyaluron Shampoo 1L",
       "price": 449,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5450,
       "posted_at": "2026-12-31T11:26:21+05:30"
-    },
-    {
-      "title": "Solimo Stainless Steel Cubix Water Bottles Set of 3",
-      "price": 459,
-      "mrp": 1199,
-      "discount_pct": 62.0,
-      "saving": 740,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0C7BVXB7N?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5449,
-      "posted_at": "2026-12-31T11:07:06+05:30"
     },
     {
       "kind": "coupon",
