@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T13:45:46+05:30",
+  "updated_at": "2026-12-31T13:53:12+05:30",
   "deals": [
+    {
+      "title": "TOSAA Triply Tasla with Glass Lid 22 cm (2000 ml) | Stainles...Deal Price",
+      "price": 596,
+      "mrp": 1965,
+      "discount_pct": 69.7,
+      "saving": 1369,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H7XHVQZ9?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5460,
+      "posted_at": "2026-12-31T13:53:12+05:30"
+    },
+    {
+      "title": "Parachute Advansed Protein Shampoo 650ml",
+      "price": 250,
+      "mrp": 500,
+      "discount_pct": 50.0,
+      "saving": 250,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GQV6ZD9S?tag=lootkabhandar-21",
+      "image": "img/5459.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5459,
+      "posted_at": "2026-12-31T13:51:29+05:30"
+    },
     {
       "title": "Prima Mega 1 Plastic Cabinet for Storage (Medium) | Space Or...✅ DEAL PRICE : ❌ REGLUR Price",
       "price": 3036,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5419,
       "posted_at": "2026-12-30T20:30:56+05:30"
-    },
-    {
-      "title": "WINGS 2 FLY Boys Cotton Track Pants",
-      "price": 99,
-      "mrp": 699,
-      "discount_pct": 86.0,
-      "saving": 600,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HY2Y3PY4?tag=lootkabhandar-21",
-      "image": "img/5418.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5418,
-      "posted_at": "2026-12-30T20:24:18+05:30"
-    },
-    {
-      "title": "L3 MODZ Wall-Mountable Helmet Holder Sturdy Metal",
-      "price": 79,
-      "mrp": 199,
-      "discount_pct": 60.0,
-      "saving": 120,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H4RX4DDX?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5417,
-      "posted_at": "2026-12-30T20:18:12+05:30"
     },
     {
       "kind": "coupon",
