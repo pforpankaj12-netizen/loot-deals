@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T18:03:42+05:30",
+  "updated_at": "2026-12-31T18:33:09+05:30",
   "deals": [
+    {
+      "title": "Nothing Phone 4a (8GB 256GB White)",
+      "price": 34915,
+      "mrp": 62999,
+      "discount_pct": 45.0,
+      "saving": 28084,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GRD84RLF?tag=lootkabhandar-21",
+      "image": "img/5484.jpg",
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 5484,
+      "posted_at": "2026-12-31T18:33:09+05:30"
+    },
+    {
+      "title": "Bnf® Cordless Car Vacuum Cleaner Wet Dry Duster Low Noise Portable for Auto",
+      "price": 845,
+      "mrp": 1943,
+      "discount_pct": 57.0,
+      "saving": 1098,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HWKYG9NQ?tag=lootkabhandar-21",
+      "image": "img/5483.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 5483,
+      "posted_at": "2026-12-31T18:33:07+05:30"
+    },
     {
       "title": "Kitchen Foam Cleaner Spray 500ml - Luxe Haven",
       "price": 199,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5445,
       "posted_at": "2026-12-31T09:57:01+05:30"
-    },
-    {
-      "title": "Electric Hot Water Bag MODTHRU™, Heating Gel Pack for Pain relief, Menstrual Cramps, Period Pain, Backache & Muscle Relaxation, Reusable Electric Heat Pad for Men & Women with Charging Cord (Assorted Colour) | Multicolor#1(Multicolor#1)",
-      "price": 169,
-      "mrp": 799,
-      "discount_pct": 79.0,
-      "saving": 630,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HS4RYJ47?tag=lootkabhandar-21",
-      "image": "img/5444.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5444,
-      "posted_at": "2026-12-31T09:25:41+05:30"
-    },
-    {
-      "title": "Maybelline New York Sunkisser Highlighter + Blush 4.7g",
-      "price": 272,
-      "mrp": null,
-      "discount_pct": 61.0,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CWRZ74S7?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5443,
-      "posted_at": "2026-12-31T09:21:18+05:30"
     },
     {
       "kind": "coupon",
