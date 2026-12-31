@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T15:31:35+05:30",
+  "updated_at": "2026-12-31T15:33:31+05:30",
   "deals": [
+    {
+      "title": "iFFALCON (75 Inches) 4K UHD Smart LED Google TV / With HDFC/ With Axis CCTCL (40 inches) Smart QLED Google TV + With Axis/ HDFC CC",
+      "price": 53374,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GYD6YC2N?tag=lootkabhandar-21",
+      "image": "img/5473.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5473,
+      "posted_at": "2026-12-31T15:33:31+05:30"
+    },
     {
       "title": "Blue Heaven Blush & Juicy Lip & Cheek Tint Infused with Pomegranate & Strawberry Extract | Multipurpose 3 in 1 Lip Tint | Long Lasting, Water Proof & Hydrating Liquid Blush, Berry Juice, 9ml",
       "price": 131,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5433,
       "posted_at": "2026-12-30T23:57:55+05:30"
-    },
-    {
-      "title": "MILTON Copper Charge Water Bottle 930 ml, Blue",
-      "price": 651,
-      "mrp": 1625,
-      "discount_pct": 60.0,
-      "saving": 974,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CGD6CG88?tag=lootkabhandar-21",
-      "image": "img/5431.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5431,
-      "posted_at": "2026-12-30T23:51:30+05:30"
     },
     {
       "kind": "coupon",
