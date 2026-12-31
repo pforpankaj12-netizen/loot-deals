@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T18:33:09+05:30",
+  "updated_at": "2026-12-31T18:34:02+05:30",
   "deals": [
+    {
+      "title": "FLIPKART WOMEN'S PINK BABYDOLL @ ! 🔥💕👗 Cute Pink Striped Babydoll✨ Beautiful White Lace Detailing MRP : 💥 😍 Perfect for a comfy & stylish nightwear look!🛍 Grab Now",
+      "price": 320,
+      "mrp": 1999,
+      "discount_pct": 84.0,
+      "saving": 1679,
+      "store": "Flipkart",
+      "link": "https://fktr.in/cfjrLz1",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5486,
+      "posted_at": "2026-12-31T18:34:02+05:30"
+    },
+    {
+      "title": "Vicks ZzzQuil Natura Sleep Gummies 30 Gummies",
+      "price": 531,
+      "mrp": 1199,
+      "discount_pct": 56.0,
+      "saving": 668,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FV8XGTQG?tag=lootkabhandar-21",
+      "image": "img/5485.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5485,
+      "posted_at": "2026-12-31T18:33:17+05:30"
+    },
     {
       "title": "Nothing Phone 4a (8GB 256GB White)",
       "price": 34915,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5447,
       "posted_at": "2026-12-31T10:52:24+05:30"
-    },
-    {
-      "title": "Cello Nexon Insulated Flask 550ml",
-      "price": 409,
-      "mrp": 1122,
-      "discount_pct": 63.0,
-      "saving": 713,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B08WJ2GXC9?tag=lootkabhandar-21",
-      "image": "img/5446.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5446,
-      "posted_at": "2026-12-31T10:21:46+05:30"
-    },
-    {
-      "title": "Saffola Millet Muesli with Crunchy Flavour Pops & High Fibre | 650g | Fruit Crunch | 81% Fruits, Seeds & More | Power of Millet | Goodness of 5: Protein, Fibre, Vitamins, Iron & Jowar",
-      "price": 225,
-      "mrp": 470,
-      "discount_pct": 52.0,
-      "saving": 245,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H1JMCXHF?tag=lootkabhandar-21",
-      "image": "img/5445.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5445,
-      "posted_at": "2026-12-31T09:57:01+05:30"
     },
     {
       "kind": "coupon",
