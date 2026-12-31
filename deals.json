@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T19:37:18+05:30",
+  "updated_at": "2026-12-31T19:49:42+05:30",
   "deals": [
+    {
+      "title": "Don't miss out on this amazing deal!ARISTOCRAT Unisex Solana Set of 3 Trolley Bags Deal 🔥😍💥 Now only",
+      "price": 9498,
+      "mrp": 29345,
+      "discount_pct": 68.0,
+      "saving": 19846,
+      "store": "Ajio",
+      "link": "https://ajiio.in/8NeY8jQ",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5490,
+      "posted_at": "2026-12-31T19:49:42+05:30"
+    },
     {
       "title": "MILTON Aspire 1500 Serving Casserole, 1180ml",
       "price": 199,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 5451,
       "posted_at": "2026-12-31T11:26:24+05:30"
-    },
-    {
-      "title": "Stickers Book 1000+Stickers, Cartoon Theme Sticker for Girls for Project, Japanese Style Decorative Sticker DIY Crafts & Gifts-Cute Girls Travel-Themed Paper Stickers.(20 Sheet Book)",
-      "price": 119,
-      "mrp": 799,
-      "discount_pct": 85.0,
-      "saving": 680,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GW2GLHSP?tag=lootkabhandar-21",
-      "image": "img/5450.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5450,
-      "posted_at": "2026-12-31T11:26:21+05:30"
     },
     {
       "kind": "coupon",
