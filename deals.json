@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T15:03:14+05:30",
+  "updated_at": "2026-12-31T15:21:12+05:30",
   "deals": [
+    {
+      "title": "Brand - Symbol Women Cotton Button Down Shirt",
+      "price": 299,
+      "mrp": 1199,
+      "discount_pct": 75.0,
+      "saving": 900,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GGYNF7M7?tag=lootkabhandar-21",
+      "image": "img/5470.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 5470,
+      "posted_at": "2026-12-31T15:21:12+05:30"
+    },
     {
       "title": "Bumper Baby Reusable Cloth Diaper with Insert Pad | Leak-Proof, Super Absorbent & Ultra Soft | Adjustable & Washable Cloth Diaper | Prevent Rashes | Freesize 5-17Kg | (3M-3Y), Pack of 4, Pink",
       "price": 649,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 5429,
       "posted_at": "2026-12-30T23:05:09+05:30"
-    },
-    {
-      "title": "Get your kitchen ready for action!atomberg Zenova BLDC Mixer Grinder Deal 🔥😍💥 Now only",
-      "price": 7399,
-      "mrp": 13499,
-      "discount_pct": 45.0,
-      "saving": 6100,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CS6NXS2Z?tag=lootkabhandar-21",
-      "image": "img/5428.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 5428,
-      "posted_at": "2026-12-30T22:48:23+05:30"
     },
     {
       "kind": "coupon",
