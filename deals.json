@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T06:04:36+05:30",
+  "updated_at": "2026-12-31T08:01:49+05:30",
   "deals": [
+    {
+      "title": "Panasonic 3W Hybrid LED Downlight for Ceiling",
+      "price": 183,
+      "mrp": 499,
+      "discount_pct": 63.0,
+      "saving": 316,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HBKFCF3N?tag=lootkabhandar-21",
+      "image": "img/5435.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5435,
+      "posted_at": "2026-12-31T08:01:49+05:30"
+    },
     {
       "title": "Universal Socket Tool 7mm-19mm",
       "price": 398,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5394,
       "posted_at": "2026-12-30T13:39:48+05:30"
-    },
-    {
-      "title": "Aristo 201 Airtight Breeza Square Container Set",
-      "price": 145,
-      "mrp": 299,
-      "discount_pct": 51.0,
-      "saving": 154,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GL7QXR6V?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5393,
-      "posted_at": "2026-12-30T13:39:30+05:30"
     },
     {
       "kind": "coupon",
