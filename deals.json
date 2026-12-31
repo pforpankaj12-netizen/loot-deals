@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T08:56:25+05:30",
+  "updated_at": "2026-12-31T09:21:18+05:30",
   "deals": [
+    {
+      "title": "Maybelline New York Sunkisser Highlighter + Blush 4.7g",
+      "price": 272,
+      "mrp": null,
+      "discount_pct": 61.0,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CWRZ74S7?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5443,
+      "posted_at": "2026-12-31T09:21:18+05:30"
+    },
     {
       "title": "PUMA Womens Lightstorm WNS Sneaker",
       "price": 1090,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5402,
       "posted_at": "2026-12-30T17:22:50+05:30"
-    },
-    {
-      "title": "Arihant NCERT Exemplar Science, Math 10th Latest Rationalized Edition (Set of 2)| Problems & Solutions with Exclusive Elements | Thinking Process, Concept Insight, Mistake Alert | For Exam 2026-27",
-      "price": 230,
-      "mrp": 500,
-      "discount_pct": 54.0,
-      "saving": 270,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/936840884X?tag=lootkabhandar-21",
-      "image": "img/5401.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5401,
-      "posted_at": "2026-12-30T17:22:47+05:30"
     },
     {
       "kind": "coupon",
