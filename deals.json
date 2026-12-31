@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T16:09:30+05:30",
+  "updated_at": "2026-12-31T16:21:50+05:30",
   "deals": [
+    {
+      "title": "Galaxy Home Decor Premium Blackout Curtain 4 Feet",
+      "price": 99,
+      "mrp": 299,
+      "discount_pct": 67.0,
+      "saving": 200,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FQ5L2F67?tag=lootkabhandar-21",
+      "image": "img/5475.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5475,
+      "posted_at": "2026-12-31T16:21:50+05:30"
+    },
     {
       "title": "Sony ZX Series MDR-ZX310AP Wired Headband Stereo On Ear Headset -Black",
       "price": 899,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5436,
       "posted_at": "2026-12-31T08:10:25+05:30"
-    },
-    {
-      "title": "Panasonic 3W Hybrid LED Downlight for Ceiling",
-      "price": 183,
-      "mrp": 499,
-      "discount_pct": 63.0,
-      "saving": 316,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HBKFCF3N?tag=lootkabhandar-21",
-      "image": "img/5435.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5435,
-      "posted_at": "2026-12-31T08:01:49+05:30"
     },
     {
       "kind": "coupon",
