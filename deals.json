@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T21:34:32+05:30",
+  "updated_at": "2026-12-31T21:51:40+05:30",
   "deals": [
+    {
+      "title": "Lee Cooper Multifunction Silver Round Dial Men's Watch",
+      "price": 4799,
+      "mrp": 21850,
+      "discount_pct": 78.0,
+      "saving": 17051,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0D8QBQ6LT?tag=lootkabhandar-21",
+      "image": "img/5498.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 5498,
+      "posted_at": "2026-12-31T21:51:40+05:30"
+    },
     {
       "title": "Grab this deal before it's gone!HP Chromebook 14 Laptop Deal 🔥😍💥 Now only",
       "price": 23490,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 5459,
       "posted_at": "2026-12-31T13:51:29+05:30"
-    },
-    {
-      "title": "Prima Mega 1 Plastic Cabinet for Storage (Medium) | Space Or...✅ DEAL PRICE : ❌ REGLUR Price",
-      "price": 3036,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0C3J3W29W?tag=lootkabhandar-21",
-      "image": "img/5458.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5458,
-      "posted_at": "2026-12-31T13:45:46+05:30"
     },
     {
       "kind": "coupon",
