@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T08:25:10+05:30",
+  "updated_at": "2026-12-31T08:33:12+05:30",
   "deals": [
+    {
+      "title": "Pigeon Amaze Plus Electric Kettle 1.5 L, 1300 Watt, Stainless Steel Body with Auto Shut-off Feature Used for Boiling Water - (Silver)",
+      "price": 449,
+      "mrp": 1101,
+      "discount_pct": 59.0,
+      "saving": 652,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B07WMS7TWB?tag=lootkabhandar-21",
+      "image": "img/5441.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 5441,
+      "posted_at": "2026-12-31T08:33:12+05:30"
+    },
     {
       "title": "Drumstone【𝐏𝐑𝐄𝐌𝐈𝐔𝐌 𝟐𝟎-𝐘𝐄𝐀𝐑 𝐖𝐀𝐑𝐑𝐀𝐍𝐓𝐘 】1L Mini Instant Water Geyser | Portable Electric Water Heater with Compact Fast Heating Design for Kitchen, Bathroom, Office & Restaurant",
       "price": 999,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5400,
       "posted_at": "2026-12-30T16:50:06+05:30"
-    },
-    {
-      "title": "Shoe Cleaning Wipes (80pcs)",
-      "price": 105,
-      "mrp": 499,
-      "discount_pct": 78.0,
-      "saving": 394,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GXKCC2SF?tag=lootkabhandar-21",
-      "image": "img/5399.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5399,
-      "posted_at": "2026-12-30T15:51:17+05:30"
     },
     {
       "kind": "coupon",
