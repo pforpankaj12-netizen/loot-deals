@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T18:34:02+05:30",
+  "updated_at": "2026-12-31T19:12:24+05:30",
   "deals": [
+    {
+      "title": "boAt Type C to C 65W Fast Charging Cable",
+      "price": 171,
+      "mrp": 799,
+      "discount_pct": 79.0,
+      "saving": 628,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FMRKSLJY?tag=lootkabhandar-21",
+      "image": "img/5487.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5487,
+      "posted_at": "2026-12-31T19:12:24+05:30"
+    },
     {
       "title": "FLIPKART WOMEN'S PINK BABYDOLL @ ! 🔥💕👗 Cute Pink Striped Babydoll✨ Beautiful White Lace Detailing MRP : 💥 😍 Perfect for a comfy & stylish nightwear look!🛍 Grab Now",
       "price": 320,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5448,
       "posted_at": "2026-12-31T10:53:20+05:30"
-    },
-    {
-      "title": "Ambrane 2 in 1 OTG Adapter Micro USB + USB Type C",
-      "price": 171,
-      "mrp": 499,
-      "discount_pct": 66.0,
-      "saving": 328,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CBJYX31X?tag=lootkabhandar-21",
-      "image": "img/5447.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5447,
-      "posted_at": "2026-12-31T10:52:24+05:30"
     },
     {
       "kind": "coupon",
