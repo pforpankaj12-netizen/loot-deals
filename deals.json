@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T19:49:42+05:30",
+  "updated_at": "2026-12-31T20:07:02+05:30",
   "deals": [
+    {
+      "title": "Kenneth Cole Reaction ANA-DIGI Green Dial Men's Watch - KRWGP0069104",
+      "price": 2148,
+      "mrp": 8950,
+      "discount_pct": 76.0,
+      "saving": 6802,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DQPXRC1H?tag=lootkabhandar-21",
+      "image": "img/5491.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 5491,
+      "posted_at": "2026-12-31T20:07:02+05:30"
+    },
     {
       "title": "Don't miss out on this amazing deal!ARISTOCRAT Unisex Solana Set of 3 Trolley Bags Deal 🔥😍💥 Now only",
       "price": 9498,
@@ -508,19 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 5452,
       "posted_at": "2026-12-31T11:26:26+05:30"
-    },
-    {
-      "title": "Milton Orchid 1000 Inner Stainless Steel Serving Casserole with Lid, PU Insulated Kitchen Hot Pot, Keeps Food hot & Fresh for Roti, Biryani, 790 ml, Pink",
-      "price": 173,
-      "mrp": 430,
-      "discount_pct": 60.0,
-      "saving": 257,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B07Z3MRM3Q?tag=lootkabhandar-21",
-      "image": "img/5451.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 5451,
-      "posted_at": "2026-12-31T11:26:24+05:30"
     },
     {
       "kind": "coupon",
