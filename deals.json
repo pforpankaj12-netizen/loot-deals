@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T16:21:50+05:30",
+  "updated_at": "2026-12-31T16:32:25+05:30",
   "deals": [
+    {
+      "title": "Office Partition, Desk Divider and Desk Privacy Panel, Green Single Panel for Cubicle Privacy, Noise Isolation Office Separator, Simple Space Separating Accessory",
+      "price": 288,
+      "mrp": 28899,
+      "discount_pct": 99.0,
+      "saving": 28611,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H2F7LRJ2?tag=lootkabhandar-21",
+      "image": "img/5478.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5478,
+      "posted_at": "2026-12-31T16:32:25+05:30"
+    },
+    {
+      "title": "THE GIFT STUDIO.COM | Midnight Stash Premium Snack Gift Hamper | Smoked Almonds, Roasted & Salted Cashews, Cashew Brittle, Chocolate Gift Box | Gourmet Gift, Dry Fruit Gift, Corporate Diwali Gifting, Diwali Gift Hamper for Friends & Family",
+      "price": 699,
+      "mrp": 1499,
+      "discount_pct": 53.0,
+      "saving": 800,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FC32QCMK?tag=lootkabhandar-21",
+      "image": "img/5477.jpg",
+      "category": "Grocery & Food",
+      "telegram_msg_id": 5477,
+      "posted_at": "2026-12-31T16:32:15+05:30"
+    },
+    {
+      "title": "LCD Display 3.5&#39;&#39; 1920x1080 Touch Screen Monitor HDMI Module Raspberry Pi",
+      "price": 1322,
+      "mrp": 7870,
+      "discount_pct": 83.0,
+      "saving": 6548,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DW43K3CC?tag=lootkabhandar-21",
+      "image": "img/5476.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5476,
+      "posted_at": "2026-12-31T16:32:13+05:30"
+    },
     {
       "title": "Galaxy Home Decor Premium Blackout Curtain 4 Feet",
       "price": 99,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5439,
       "posted_at": "2026-12-31T08:22:05+05:30"
-    },
-    {
-      "title": "Btag Hand Gripper with Counter – Adjustable Grip Strengthener, 100 KG Capacity for Forearm, Wrist & Finger Workout Men & Women (Black)",
-      "price": 224,
-      "mrp": 499,
-      "discount_pct": 55.0,
-      "saving": 275,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GF8JCMR9?tag=lootkabhandar-21",
-      "image": "img/5438.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5438,
-      "posted_at": "2026-12-31T08:21:59+05:30"
-    },
-    {
-      "title": "Fiama Shower Gel, 750ml .Buy Max Qty",
-      "price": 212,
-      "mrp": null,
-      "discount_pct": 72.0,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B098LR2L3K?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5437,
-      "posted_at": "2026-12-31T08:10:55+05:30"
-    },
-    {
-      "title": "Dunlop Graphite Cv 3.0 Tennis Racquet (Unstrung)",
-      "price": 4867,
-      "mrp": 15999,
-      "discount_pct": 70.0,
-      "saving": 11132,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B084TPGX58?tag=lootkabhandar-21",
-      "image": "img/5436.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5436,
-      "posted_at": "2026-12-31T08:10:25+05:30"
     },
     {
       "kind": "coupon",
