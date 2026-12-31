@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T20:36:57+05:30",
+  "updated_at": "2026-12-31T21:34:32+05:30",
   "deals": [
+    {
+      "title": "Grab this deal before it's gone!HP Chromebook 14 Laptop Deal 🔥😍💥 Now only",
+      "price": 23490,
+      "mrp": 60075,
+      "discount_pct": 61.0,
+      "saving": 36585,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GY82SJWT?tag=lootkabhandar-21",
+      "image": "img/5497.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5497,
+      "posted_at": "2026-12-31T21:34:32+05:30"
+    },
+    {
+      "title": "Whisper Choice Nights, 40 XXL Pads, Gives Up to 100% worry-free protection all night** with 4x back coverage",
+      "price": 237,
+      "mrp": 399,
+      "discount_pct": 41.0,
+      "saving": 162,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0D3QYP2V1?tag=lootkabhandar-21",
+      "image": "img/5496.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5496,
+      "posted_at": "2026-12-31T21:33:38+05:30"
+    },
     {
       "title": "Incredible deal on Campus shoes!Campus Shoes Deal 🔥😍💥 Now just",
       "price": 899,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5458,
       "posted_at": "2026-12-31T13:45:46+05:30"
-    },
-    {
-      "title": "Allen Cooper Men Slim Fit Shirt with Patch Pocket💰 ₹886 ₹2,999 · 70% offAllen Cooper Men Slim Fit Cotton Shirt💰 ₹886 ₹2,999 · 70% off🛒 AJIO🔗",
-      "price": 886,
-      "mrp": 2999,
-      "discount_pct": 70.0,
-      "saving": 2113,
-      "store": "Ajio",
-      "link": "https://ajiio.in/9zfP0G8",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 5457,
-      "posted_at": "2026-12-31T13:35:53+05:30"
-    },
-    {
-      "title": "Pocket Kitchen Calbee Prawn Crackers - Grilled Squid & Seaweed flavor | Japan&#39;s No.1 Snack Brand | Ready to Eat I Crispy & crunchy Shrimp Chips, Best seafood snack I 60gm (Pack of 3)",
-      "price": 225,
-      "mrp": 450,
-      "discount_pct": 50.0,
-      "saving": 225,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H5D4R7CY?tag=lootkabhandar-21",
-      "image": "img/5456.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 5456,
-      "posted_at": "2026-12-31T13:29:37+05:30"
     },
     {
       "kind": "coupon",
