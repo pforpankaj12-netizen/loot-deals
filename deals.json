@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T23:49:55+05:30",
+  "updated_at": "2026-12-31T23:56:21+05:30",
   "deals": [
+    {
+      "title": "Safewash Top Load Matic Liquid Detergent 1.8L",
+      "price": 199,
+      "mrp": 399,
+      "discount_pct": 50.0,
+      "saving": 200,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B07VQYDWWF?tag=lootkabhandar-21",
+      "image": "img/5508.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5508,
+      "posted_at": "2026-12-31T23:56:21+05:30"
+    },
     {
       "title": "Skechers Rosencrans Canada Red Watch SR6359",
       "price": 793,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 5467,
       "posted_at": "2026-12-31T14:51:35+05:30"
-    },
-    {
-      "title": "Clazkit Thermo 1000 Stainless Steel Vacuum Insulated Flask",
-      "price": 334,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HRKG1CX2?tag=lootkabhandar-21",
-      "image": "img/5466.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 5466,
-      "posted_at": "2026-12-31T14:51:18+05:30"
     },
     {
       "kind": "coupon",
