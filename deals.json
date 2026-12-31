@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T17:41:22+05:30",
+  "updated_at": "2026-12-31T18:03:42+05:30",
   "deals": [
+    {
+      "title": "Kitchen Foam Cleaner Spray 500ml - Luxe Haven",
+      "price": 199,
+      "mrp": 699,
+      "discount_pct": 72.0,
+      "saving": 500,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HX9QS5KL?tag=lootkabhandar-21",
+      "image": "img/5482.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 5482,
+      "posted_at": "2026-12-31T18:03:42+05:30"
+    },
     {
       "title": "Milton Water Jug 1900 ml . https://www.amazon.in/dp/B0GC5WHGBG?tag=lootkabhandar-21",
       "price": 233,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5443,
       "posted_at": "2026-12-31T09:21:18+05:30"
-    },
-    {
-      "title": "PUMA Womens Lightstorm WNS Sneaker",
-      "price": 1090,
-      "mrp": 4499,
-      "discount_pct": 76.0,
-      "saving": 3409,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CYGWT5H8?tag=lootkabhandar-21",
-      "image": "img/5442.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5442,
-      "posted_at": "2026-12-31T08:56:25+05:30"
     },
     {
       "kind": "coupon",
