@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T19:12:24+05:30",
+  "updated_at": "2026-12-31T19:19:25+05:30",
   "deals": [
+    {
+      "title": "Livon Hyaluron Shampoo 1L",
+      "price": 449,
+      "mrp": 1199,
+      "discount_pct": 63.0,
+      "saving": 750,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HFKKRLX1?tag=lootkabhandar-21",
+      "image": "img/5488.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5488,
+      "posted_at": "2026-12-31T19:19:25+05:30"
+    },
     {
       "title": "boAt Type C to C 65W Fast Charging Cable",
       "price": 171,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5449,
       "posted_at": "2026-12-31T11:07:06+05:30"
-    },
-    {
-      "title": "Portronics Toad 35 Wireless Mouse",
-      "price": 280,
-      "mrp": 699,
-      "discount_pct": 60.0,
-      "saving": 419,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DGGXJYLV?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Electronics",
-      "telegram_msg_id": 5448,
-      "posted_at": "2026-12-31T10:53:20+05:30"
     },
     {
       "kind": "coupon",
