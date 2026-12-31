@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T17:33:59+05:30",
+  "updated_at": "2026-12-31T17:41:22+05:30",
   "deals": [
+    {
+      "title": "Milton Water Jug 1900 ml . https://www.amazon.in/dp/B0GC5WHGBG?tag=lootkabhandar-21",
+      "price": 233,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GC5WHGBG?tag=lootkabhandar-21",
+      "image": "img/5481.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5481,
+      "posted_at": "2026-12-31T17:41:22+05:30"
+    },
     {
       "title": "Flomaster Towelmate Seat Cover for Maruti Alto (Set of 3, Grey) (WV0013592)",
       "price": 559,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5442,
       "posted_at": "2026-12-31T08:56:25+05:30"
-    },
-    {
-      "title": "Pigeon Amaze Plus Electric Kettle 1.5 L, 1300 Watt, Stainless Steel Body with Auto Shut-off Feature Used for Boiling Water - (Silver)",
-      "price": 449,
-      "mrp": 1101,
-      "discount_pct": 59.0,
-      "saving": 652,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B07WMS7TWB?tag=lootkabhandar-21",
-      "image": "img/5441.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 5441,
-      "posted_at": "2026-12-31T08:33:12+05:30"
     },
     {
       "kind": "coupon",
