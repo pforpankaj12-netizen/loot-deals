@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T14:51:42+05:30",
+  "updated_at": "2026-12-31T15:03:14+05:30",
   "deals": [
+    {
+      "title": "Bumper Baby Reusable Cloth Diaper with Insert Pad | Leak-Proof, Super Absorbent & Ultra Soft | Adjustable & Washable Cloth Diaper | Prevent Rashes | Freesize 5-17Kg | (3M-3Y), Pack of 4, Pink",
+      "price": 649,
+      "mrp": 1299,
+      "discount_pct": 50.0,
+      "saving": 650,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FLXJ1WSF?tag=lootkabhandar-21",
+      "image": "img/5469.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5469,
+      "posted_at": "2026-12-31T15:03:14+05:30"
+    },
     {
       "title": "RR Signature Vento Air 100 MM High Speed Exhaust Fan, Bird G...Deal Price",
       "price": 549,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 5428,
       "posted_at": "2026-12-30T22:48:23+05:30"
-    },
-    {
-      "title": "Aristo Storewell203 Plastic Storage Container 1950 ML (3 pc)",
-      "price": 197,
-      "mrp": 499,
-      "discount_pct": 60.0,
-      "saving": 302,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GL7WSS1Y?tag=lootkabhandar-21",
-      "image": "img/5427.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5427,
-      "posted_at": "2026-12-30T22:03:05+05:30"
     },
     {
       "kind": "coupon",
