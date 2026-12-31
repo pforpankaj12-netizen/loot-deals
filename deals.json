@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T13:53:12+05:30",
+  "updated_at": "2026-12-31T14:00:12+05:30",
   "deals": [
+    {
+      "title": "Shoe Cleaning Wipes (80 PCS) Instant Sneaker Cleaner Wipes ...Deal Price",
+      "price": 88,
+      "mrp": 569,
+      "discount_pct": 84.5,
+      "saving": 481,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HWG56WW5?tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5462,
+      "posted_at": "2026-12-31T14:00:12+05:30"
+    },
+    {
+      "title": "MOTOROLA G10 Power (64 GB) (4 GB RAM) (Breeze Blue)Deal Price",
+      "price": 9999,
+      "mrp": 16999,
+      "discount_pct": 41.2,
+      "saving": 7000,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B08ZDLVX9Q?tag=lootkabhandar-21",
+      "image": "img/5461.jpg",
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 5461,
+      "posted_at": "2026-12-31T13:59:43+05:30"
+    },
     {
       "title": "TOSAA Triply Tasla with Glass Lid 22 cm (2000 ml) | Stainles...Deal Price",
       "price": 596,
@@ -495,32 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 5421,
       "posted_at": "2026-12-30T21:12:59+05:30"
-    },
-    {
-      "title": "Room Darkening Velvet Curtain 5Ft Window Set of 2",
-      "price": 499,
-      "mrp": 1499,
-      "discount_pct": 67.0,
-      "saving": 1000,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GHSKRZN2?tag=lootkabhandar-21",
-      "image": "img/5420.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5420,
-      "posted_at": "2026-12-30T21:12:27+05:30"
-    },
-    {
-      "title": "5-in-1 Dissolvable Magic Laundry Detergent Capsules | Tough ...✅ DEAL PRICE : ❌ REGLUR Price",
-      "price": 99,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GNBWWW46?tag=lootkabhandar-21",
-      "image": "img/5419.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5419,
-      "posted_at": "2026-12-30T20:30:56+05:30"
     },
     {
       "kind": "coupon",
