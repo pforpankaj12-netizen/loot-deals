@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T11:48:52+05:30",
+  "updated_at": "2027-01-01T12:20:43+05:30",
   "deals": [
+    {
+      "title": "Spykar Women Checked Shirt",
+      "price": 349,
+      "mrp": 1299,
+      "discount_pct": 73.0,
+      "saving": 950,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CX1678PR?tag=lootkabhandar-21",
+      "image": "img/5547.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 5547,
+      "posted_at": "2027-01-01T12:20:43+05:30"
+    },
+    {
+      "title": "Vaseline Lip Care Rosy Lips Balm Stick 4.8g",
+      "price": 119,
+      "mrp": 299,
+      "discount_pct": 60.0,
+      "saving": 180,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B08HN3N28W?tag=lootkabhandar-21",
+      "image": "img/5546.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5546,
+      "posted_at": "2027-01-01T12:20:25+05:30"
+    },
     {
       "title": "Redgear A-10 Wired Gaming Mouse, RGB LED, 2400 DPI",
       "price": 272,
@@ -495,32 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 5503,
       "posted_at": "2026-12-31T23:08:03+05:30"
-    },
-    {
-      "title": "Jack & Jones Men Regular Fit Polo T-Shirt💰 ₹560 ₹2,799 · 80% off🛒 AJIO🔗",
-      "price": 560,
-      "mrp": null,
-      "discount_pct": 80.0,
-      "saving": null,
-      "store": "Ajio",
-      "link": "https://ajiio.in/aKRm5do",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 5502,
-      "posted_at": "2026-12-31T23:07:46+05:30"
-    },
-    {
-      "title": "Treo by Milton Opalware Aurelia Stria Dinner Set of 6",
-      "price": 463,
-      "mrp": 1199,
-      "discount_pct": 61.0,
-      "saving": 736,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0G813XR4L?tag=lootkabhandar-21",
-      "image": "img/5501.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 5501,
-      "posted_at": "2026-12-31T23:07:43+05:30"
     },
     {
       "kind": "coupon",
