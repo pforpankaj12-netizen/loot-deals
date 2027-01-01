@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T08:34:43+05:30",
+  "updated_at": "2027-01-01T08:51:28+05:30",
   "deals": [
+    {
+      "title": "Puma Men Faster Sneaker",
+      "price": 1350,
+      "mrp": 4499,
+      "discount_pct": 70.0,
+      "saving": 3149,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0B8DK7CJX?tag=lootkabhandar-21",
+      "image": "img/5524.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5524,
+      "posted_at": "2027-01-01T08:51:28+05:30"
+    },
     {
       "title": "Drumstone [15 𝒀𝒆𝒂𝒓𝒔 𝑾𝒂𝒓𝒓𝒂𝒏𝒕𝒚] Electric Citrus Juicer – USB Rechargeable, Portable Orange & Lemon Squeezer, Compact and Efficient for Kitchen and Travel Use",
       "price": 959,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5481,
       "posted_at": "2026-12-31T17:41:22+05:30"
-    },
-    {
-      "title": "Flomaster Towelmate Seat Cover for Maruti Alto (Set of 3, Grey) (WV0013592)",
-      "price": 559,
-      "mrp": 1199,
-      "discount_pct": 53.0,
-      "saving": 640,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B00V0AO2US?tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5480,
-      "posted_at": "2026-12-31T17:33:59+05:30"
     },
     {
       "kind": "coupon",
