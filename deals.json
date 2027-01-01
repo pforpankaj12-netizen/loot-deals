@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T22:20:59+05:30",
+  "updated_at": "2027-01-01T22:37:28+05:30",
   "deals": [
+    {
+      "title": "L'Oréal Paris Hyaluron Moisture Shampoo Refill 500ml",
+      "price": 275,
+      "mrp": 575,
+      "discount_pct": 52.0,
+      "saving": 300,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0FV8LB7JS?tag=lootkabhandar-21",
+      "image": "img/5593.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5593,
+      "posted_at": "2027-01-01T22:37:28+05:30"
+    },
+    {
+      "title": "HIGH Star Men's Regular Fit Mid Rise Jeans",
+      "price": 299,
+      "mrp": 1199,
+      "discount_pct": 75.0,
+      "saving": 900,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0C77J8J4V?tag=lootkabhandar-21",
+      "image": "img/5592.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 5592,
+      "posted_at": "2027-01-01T22:37:22+05:30"
+    },
     {
       "title": "Larah by BOROSIL 140ml Opalware Coffee & Tea 12 Pcs Set of 6",
       "price": 400,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5554,
       "posted_at": "2027-01-01T13:48:10+05:30"
-    },
-    {
-      "title": "Flipkart Minutes Loot 😍NAKODA Gulab Jamun 1 kg for ₹29",
-      "price": 29,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Flipkart",
-      "link": "https://fktr.in/jfs4H5t",
-      "image": null,
-      "category": "Grocery & Food",
-      "telegram_msg_id": 5553,
-      "posted_at": "2027-01-01T13:35:42+05:30"
-    },
-    {
-      "title": "Bajaj Frore Turbo 1200 MM BLDC Ceiling Fan",
-      "price": 2077,
-      "mrp": 5250,
-      "discount_pct": 60.0,
-      "saving": 3173,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CZR7MT44?tag=lootkabhandar-21",
-      "image": "img/5552.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 5552,
-      "posted_at": "2027-01-01T13:27:57+05:30"
     },
     {
       "kind": "coupon",
