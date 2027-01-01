@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T14:37:26+05:30",
+  "updated_at": "2027-01-01T15:08:10+05:30",
   "deals": [
+    {
+      "title": "Treo by Milton Tide Whiskey Glass Set of 6",
+      "price": 237,
+      "mrp": 1199,
+      "discount_pct": 80.0,
+      "saving": 962,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0F6YHY7LF?tag=lootkabhandar-21",
+      "image": "img/5560.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5560,
+      "posted_at": "2027-01-01T15:08:10+05:30"
+    },
     {
       "title": "AGEasy (Max Group) Under Sheets | Premium Underpads | (90 x 60cm) | Layered Leak Proof Technology, Protects Surfaces from Incontinence I Super Soft Polymer Sheets for Bed, Sofa, Chairs (Pack of 10)",
       "price": 249,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5520,
       "posted_at": "2027-01-01T08:10:39+05:30"
-    },
-    {
-      "title": "Milton Renova 750 Water Jug, PU Insulated Inner Stainless St...Deal Price",
-      "price": 192,
-      "mrp": 480,
-      "discount_pct": 60.0,
-      "saving": 288,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DYDVHPGX?tag=lootkabhandar-21",
-      "image": "img/5519.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5519,
-      "posted_at": "2027-01-01T08:10:21+05:30"
     },
     {
       "kind": "coupon",
