@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T22:37:28+05:30",
+  "updated_at": "2027-01-01T22:43:47+05:30",
   "deals": [
+    {
+      "title": "Don't miss out on this amazing sound experience!boAt Aavante Bar 490 Soundbar Deal 🔥😍💥 Now only",
+      "price": 999,
+      "mrp": 3490,
+      "discount_pct": 71.0,
+      "saving": 2491,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CH3G9VR2?tag=lootkabhandar-21",
+      "image": "img/5594.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5594,
+      "posted_at": "2027-01-01T22:43:47+05:30"
+    },
     {
       "title": "L'Oréal Paris Hyaluron Moisture Shampoo Refill 500ml",
       "price": 275,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 5555,
       "posted_at": "2027-01-01T14:31:13+05:30"
-    },
-    {
-      "title": "Grab this stylish deal now!MISS Solid Dungaree Co-Ord Set Deal 🔥😍💥 Now only",
-      "price": 1319,
-      "mrp": 5995,
-      "discount_pct": 78.0,
-      "saving": 4676,
-      "store": "Ajio",
-      "link": "https://ajiio.in/iMSwVSo",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5554,
-      "posted_at": "2027-01-01T13:48:10+05:30"
     },
     {
       "kind": "coupon",
