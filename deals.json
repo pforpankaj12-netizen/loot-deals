@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T18:39:26+05:30",
+  "updated_at": "2027-01-01T18:52:20+05:30",
   "deals": [
+    {
+      "title": "ANT G30 Gaming Mouse, Wired, RGB Backlit, Adjustable DPI",
+      "price": 399,
+      "mrp": 1199,
+      "discount_pct": 67.0,
+      "saving": 800,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DV92LTHN?tag=lootkabhandar-21",
+      "image": "img/5573.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5573,
+      "posted_at": "2027-01-01T18:52:20+05:30"
+    },
     {
       "title": "HAMMER Super Soft Silicone Cable, 1.2m Type-C to Type-C 60W, iPhone/Samsung/Laptops, Fast 480Mbps data transfer, Pure Copper, Durable/Tangle free, Supports CarPlay/Android Auto, 1 yr warranty, black.",
       "price": 213,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5533,
       "posted_at": "2027-01-01T10:19:43+05:30"
-    },
-    {
-      "title": "La French Party Girl Perfume 85ML",
-      "price": 273,
-      "mrp": 650,
-      "discount_pct": 58.0,
-      "saving": 377,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B093XBRRH2?tag=lootkabhandar-21",
-      "image": "img/5532.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5532,
-      "posted_at": "2027-01-01T10:07:33+05:30"
     },
     {
       "kind": "coupon",
