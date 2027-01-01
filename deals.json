@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T23:56:21+05:30",
+  "updated_at": "2027-01-01T06:04:22+05:30",
   "deals": [
     {
       "title": "Safewash Top Load Matic Liquid Detergent 1.8L",
@@ -621,46 +621,6 @@
       "dedup_key": "13701:coupons:VCOM5",
       "valid_till": "",
       "campaign_id": 13701
-    },
-    {
-      "kind": "coupon",
-      "title": "Tenxyou — Flat 18% off up to ₹600",
-      "discount_text": "Flat 18% off up to ₹600",
-      "coupon_code": "VC18",
-      "store": "Tenxyou",
-      "link": "https://track.vcommission.com/click?campaign_id=13667&pub_id=133699",
-      "price": null,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "image": null,
-      "category": "Coupons",
-      "telegram_msg_id": null,
-      "marked_over": false,
-      "posted_at": "2026-11-18T17:33:38Z",
-      "dedup_key": "13667:coupons:VC18",
-      "valid_till": "2027-01-01T00:00:00.000Z",
-      "campaign_id": 13667
-    },
-    {
-      "kind": "coupon",
-      "title": "Tenxyou — Flat 15% off up to ₹500",
-      "discount_text": "Flat 15% off up to ₹500",
-      "coupon_code": "VC15",
-      "store": "Tenxyou",
-      "link": "https://track.vcommission.com/click?campaign_id=13667&pub_id=133699",
-      "price": null,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "image": null,
-      "category": "Coupons",
-      "telegram_msg_id": null,
-      "marked_over": false,
-      "posted_at": "2026-11-18T17:33:38Z",
-      "dedup_key": "13667:coupons:VC15",
-      "valid_till": "2027-01-01T00:00:00.000Z",
-      "campaign_id": 13667
     },
     {
       "kind": "coupon",
