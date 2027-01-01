@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T10:19:43+05:30",
+  "updated_at": "2027-01-01T10:32:40+05:30",
   "deals": [
+    {
+      "title": "Samsung Galaxy 45W Travel Adaptor (Without Cable), Black",
+      "price": 584,
+      "mrp": 3499,
+      "discount_pct": 83.0,
+      "saving": 2915,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DSFTRX77?tag=lootkabhandar-21",
+      "image": "img/5534.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5534,
+      "posted_at": "2027-01-01T10:32:40+05:30"
+    },
     {
       "title": "FRONTECH High-Speed HDMI 2.0 Cable 3.0m, 4K UHD, 18Gbps",
       "price": 126,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 5491,
       "posted_at": "2026-12-31T20:07:02+05:30"
-    },
-    {
-      "title": "Don't miss out on this amazing deal!ARISTOCRAT Unisex Solana Set of 3 Trolley Bags Deal 🔥😍💥 Now only",
-      "price": 9498,
-      "mrp": 29345,
-      "discount_pct": 68.0,
-      "saving": 19846,
-      "store": "Ajio",
-      "link": "https://ajiio.in/8NeY8jQ",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5490,
-      "posted_at": "2026-12-31T19:49:42+05:30"
     },
     {
       "kind": "coupon",
