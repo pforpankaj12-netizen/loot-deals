@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T10:51:22+05:30",
+  "updated_at": "2027-01-01T10:58:21+05:30",
   "deals": [
+    {
+      "title": "Apple 2026 MacBook Air 15″ with M5 chip 1 TB @1,44, 990 Using Cardhttps://www.amazon.in/dp/B0GR1JMV23?tag=lootkabhandar-21",
+      "price": 159990,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GR1JMV23?tag=lootkabhandar-21",
+      "image": "img/5541.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5541,
+      "posted_at": "2027-01-01T10:58:21+05:30"
+    },
     {
       "title": "Minop 60 P Fingerprint & Face Recognition System",
       "price": 18000,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 5498,
       "posted_at": "2026-12-31T21:51:40+05:30"
-    },
-    {
-      "title": "Grab this deal before it's gone!HP Chromebook 14 Laptop Deal 🔥😍💥 Now only",
-      "price": 23490,
-      "mrp": 60075,
-      "discount_pct": 61.0,
-      "saving": 36585,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GY82SJWT?tag=lootkabhandar-21",
-      "image": "img/5497.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5497,
-      "posted_at": "2026-12-31T21:34:32+05:30"
     },
     {
       "kind": "coupon",
