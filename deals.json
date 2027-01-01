@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T15:32:58+05:30",
+  "updated_at": "2027-01-01T16:07:17+05:30",
   "deals": [
+    {
+      "title": "Casual Pintex Trousers for Men",
+      "price": 282,
+      "mrp": 999,
+      "discount_pct": 72.0,
+      "saving": 717,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GYJJV2N2?tag=lootkabhandar-21",
+      "image": "img/5563.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 5563,
+      "posted_at": "2027-01-01T16:07:17+05:30"
+    },
     {
       "title": "Globus Women Tunic",
       "price": 278,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 5523,
       "posted_at": "2027-01-01T08:34:43+05:30"
-    },
-    {
-      "title": "Christmas Ornaments – Stars, Bells & Drums | Tree Decorations | Propcon",
-      "price": 79,
-      "mrp": 249,
-      "discount_pct": 68.0,
-      "saving": 170,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HS16Y88T?tag=lootkabhandar-21",
-      "image": "img/5522.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5522,
-      "posted_at": "2027-01-01T08:34:41+05:30"
     },
     {
       "kind": "coupon",
