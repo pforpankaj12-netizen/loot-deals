@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T20:42:22+05:30",
+  "updated_at": "2027-01-01T20:48:15+05:30",
   "deals": [
+    {
+      "title": "HOMEKART 2.5 Kg Premium Mink Blanket Single Bed",
+      "price": 899,
+      "mrp": 2999,
+      "discount_pct": 70.0,
+      "saving": 2100,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HFK5KYQK?tag=lootkabhandar-21",
+      "image": "img/5588.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5588,
+      "posted_at": "2027-01-01T20:48:15+05:30"
+    },
     {
       "title": "Myntra : Roadster Sweaters Starts at ₹250Women :",
       "price": 250,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5549,
       "posted_at": "2027-01-01T12:36:28+05:30"
-    },
-    {
-      "title": "NOVITA 360° Spin Mop Bucket Set with Big Wheels | Premium Steel Jali Smart Wringer & Easy Rinse System | Telescopic Microfiber Mop, Soap Dispenser, 1+1 Refill | Floor Cleaning Mop for Home | Pocha",
-      "price": 604,
-      "mrp": 2699,
-      "discount_pct": 78.0,
-      "saving": 2095,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H45JZ424?tag=lootkabhandar-21",
-      "image": "img/5548.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 5548,
-      "posted_at": "2027-01-01T12:36:25+05:30"
     },
     {
       "kind": "coupon",
