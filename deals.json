@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T16:38:21+05:30",
+  "updated_at": "2027-01-01T16:55:10+05:30",
   "deals": [
+    {
+      "title": "Unbeatable style alert!PUMA Sneakers Deal 🔥😍💥 Now only",
+      "price": 4319,
+      "mrp": 8999,
+      "discount_pct": 52.0,
+      "saving": 4680,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HF7GN9YV?tag=lootkabhandar-21",
+      "image": "img/5567.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 5567,
+      "posted_at": "2027-01-01T16:55:10+05:30"
+    },
+    {
+      "title": "LAttitude Cabin Suitcase 55cm 20 inch (Midnight Black) · LAttitude Cabin Suitcase 55cm 20 inch (Ghost Grey)",
+      "price": 999,
+      "mrp": 2999,
+      "discount_pct": 67.0,
+      "saving": 2000,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H4267PNT?tag=lootkabhandar-21",
+      "image": "img/5566.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5566,
+      "posted_at": "2027-01-01T16:54:33+05:30"
+    },
     {
       "title": "Milton Stack IT 750 Plastic Storage Jar, Set of 2, 630 ml Each, Brown | Air Tight | Storage Jar | Kitchen Organiser | BPA Free | Stackable | Modular | Food Grade | Multipurpose Jar",
       "price": 145,
@@ -495,32 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 5527,
       "posted_at": "2027-01-01T09:35:13+05:30"
-    },
-    {
-      "title": "boAt Stone 350 Plus, 12W Signature Sound, Up to 8Hrs of Playtime, Type-C Charging, TWS Mode, Built-in Mic, Voice Assistant & BT v6.0, Portable Bluetooth Speaker(Titanium Black)",
-      "price": 799,
-      "mrp": 3990,
-      "discount_pct": 80.0,
-      "saving": 3191,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H367SSG2?tag=lootkabhandar-21",
-      "image": "img/5526.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5526,
-      "posted_at": "2027-01-01T09:21:44+05:30"
-    },
-    {
-      "title": "Revlon ColorStay Flex Wear Full Cover Concealer",
-      "price": 328,
-      "mrp": 1050,
-      "discount_pct": 69.0,
-      "saving": 722,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DK7FXNMN?tag=lootkabhandar-21",
-      "image": "img/5525.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5525,
-      "posted_at": "2027-01-01T09:03:45+05:30"
     },
     {
       "kind": "coupon",
