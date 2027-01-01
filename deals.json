@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T21:20:49+05:30",
+  "updated_at": "2027-01-01T22:04:13+05:30",
   "deals": [
+    {
+      "title": "Samsung 24\" (59.8cm) G3 Curved Gaming Monitor | FHD (1920 x 1080) | 144 Hz Refresh Rate",
+      "price": 9999,
+      "mrp": 16900,
+      "discount_pct": 41.0,
+      "saving": 6901,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HJCCJSJ8?tag=lootkabhandar-21",
+      "image": "img/5590.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5590,
+      "posted_at": "2027-01-01T22:04:13+05:30"
+    },
     {
       "title": "The Indian Garage Co Men Comfort Straight Fit Blazer",
       "price": 1160,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 5551,
       "posted_at": "2027-01-01T12:51:46+05:30"
-    },
-    {
-      "title": "PW JEE Main 8 Years (2019 - 2026) PYQs Physics Chapterwise and Topicwise | All 162 Sets Previous Years Solved Papers For JEE Main 2027 Exams | Concentrate on Relevance",
-      "price": 383,
-      "mrp": 899,
-      "discount_pct": 57.0,
-      "saving": 516,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/9378186122?tag=lootkabhandar-21",
-      "image": "img/5550.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5550,
-      "posted_at": "2027-01-01T12:36:30+05:30"
     },
     {
       "kind": "coupon",
