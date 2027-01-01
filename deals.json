@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T20:15:19+05:30",
+  "updated_at": "2027-01-01T20:21:36+05:30",
   "deals": [
+    {
+      "title": "Wiz Cleen Rose Floor & Surface Cleaner 1L Refill (Pack of 2)",
+      "price": 102,
+      "mrp": 200,
+      "discount_pct": 49.0,
+      "saving": 98,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DTPK531C?tag=lootkabhandar-21",
+      "image": "img/5580.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5580,
+      "posted_at": "2027-01-01T20:21:36+05:30"
+    },
     {
       "title": "BeastLife Performance Yeast Protein Powder 500g | 25g Protei...Deal Price",
       "price": 699,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 5540,
       "posted_at": "2027-01-01T10:51:22+05:30"
-    },
-    {
-      "title": "Clazkit Flexible Silicone Honeycomb Ice Cube Tray",
-      "price": 89,
-      "mrp": 249,
-      "discount_pct": 64.0,
-      "saving": 160,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0BVQJGGY1?tag=lootkabhandar-21",
-      "image": "img/5539.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5539,
-      "posted_at": "2027-01-01T10:51:05+05:30"
     },
     {
       "kind": "coupon",
