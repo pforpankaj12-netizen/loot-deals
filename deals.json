@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T09:48:19+05:30",
+  "updated_at": "2027-01-01T10:07:33+05:30",
   "deals": [
+    {
+      "title": "La French Party Girl Perfume 85ML",
+      "price": 273,
+      "mrp": 650,
+      "discount_pct": 58.0,
+      "saving": 377,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B093XBRRH2?tag=lootkabhandar-21",
+      "image": "img/5532.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5532,
+      "posted_at": "2027-01-01T10:07:33+05:30"
+    },
+    {
+      "title": "Remote Holder Wall Mount | Self-Adhesive No Drilling AC, TV & DTH Remote Stand | Space-Saving Home Organizer",
+      "price": 175,
+      "mrp": 350,
+      "discount_pct": 50.0,
+      "saving": 175,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B08L7Q722L?tag=lootkabhandar-21",
+      "image": "img/5531.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5531,
+      "posted_at": "2027-01-01T10:07:28+05:30"
+    },
     {
       "title": "Basics 18W LED Bulb B22 Base Cool White",
       "price": 166,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5489,
       "posted_at": "2026-12-31T19:37:18+05:30"
-    },
-    {
-      "title": "Livon Hyaluron Shampoo 1L",
-      "price": 449,
-      "mrp": 1199,
-      "discount_pct": 63.0,
-      "saving": 750,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HFKKRLX1?tag=lootkabhandar-21",
-      "image": "img/5488.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5488,
-      "posted_at": "2026-12-31T19:19:25+05:30"
-    },
-    {
-      "title": "boAt Type C to C 65W Fast Charging Cable",
-      "price": 171,
-      "mrp": 799,
-      "discount_pct": 79.0,
-      "saving": 628,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FMRKSLJY?tag=lootkabhandar-21",
-      "image": "img/5487.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5487,
-      "posted_at": "2026-12-31T19:12:24+05:30"
     },
     {
       "kind": "coupon",
