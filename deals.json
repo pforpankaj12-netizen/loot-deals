@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T11:36:18+05:30",
+  "updated_at": "2027-01-01T11:48:52+05:30",
   "deals": [
+    {
+      "title": "Redgear A-10 Wired Gaming Mouse, RGB LED, 2400 DPI",
+      "price": 272,
+      "mrp": 699,
+      "discount_pct": 61.0,
+      "saving": 427,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B08372ZPVS?tag=lootkabhandar-21",
+      "image": "img/5544.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5544,
+      "posted_at": "2027-01-01T11:48:52+05:30"
+    },
     {
       "title": "Fire-Boltt Fire-Lens F1 AI Camera Smart Glasses, 8MP",
       "price": 5999,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 5501,
       "posted_at": "2026-12-31T23:07:43+05:30"
-    },
-    {
-      "title": "BISONBERG Portable Tent for Camping",
-      "price": 999,
-      "mrp": 1999,
-      "discount_pct": 50.0,
-      "saving": 1000,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CTTH3KL7?tag=lootkabhandar-21",
-      "image": "img/5500.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5500,
-      "posted_at": "2026-12-31T22:04:36+05:30"
     },
     {
       "kind": "coupon",
