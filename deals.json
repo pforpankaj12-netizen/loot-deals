@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T12:51:46+05:30",
+  "updated_at": "2027-01-01T13:27:57+05:30",
   "deals": [
+    {
+      "title": "Bajaj Frore Turbo 1200 MM BLDC Ceiling Fan",
+      "price": 2077,
+      "mrp": 5250,
+      "discount_pct": 60.0,
+      "saving": 3173,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CZR7MT44?tag=lootkabhandar-21",
+      "image": "img/5552.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 5552,
+      "posted_at": "2027-01-01T13:27:57+05:30"
+    },
     {
       "title": "Sumeet Thermo1000 Stainless Steel Vacuum Flask 1000ml, Silver",
       "price": 579,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5512,
       "posted_at": "2027-01-01T08:06:09+05:30"
-    },
-    {
-      "title": "Parachute Advansed Honey Soft Body Lotion 400ml",
-      "price": 125,
-      "mrp": 425,
-      "discount_pct": 71.0,
-      "saving": 300,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B00CBRJ1SM?tag=lootkabhandar-21",
-      "image": "img/5511.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5511,
-      "posted_at": "2027-01-01T08:05:51+05:30"
     },
     {
       "kind": "coupon",
