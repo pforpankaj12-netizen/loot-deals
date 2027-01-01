@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T10:07:33+05:30",
+  "updated_at": "2027-01-01T10:19:43+05:30",
   "deals": [
+    {
+      "title": "FRONTECH High-Speed HDMI 2.0 Cable 3.0m, 4K UHD, 18Gbps",
+      "price": 126,
+      "mrp": 1250,
+      "discount_pct": 90.0,
+      "saving": 1124,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H5R5M6P2?tag=lootkabhandar-21",
+      "image": "img/5533.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5533,
+      "posted_at": "2027-01-01T10:19:43+05:30"
+    },
     {
       "title": "La French Party Girl Perfume 85ML",
       "price": 273,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5490,
       "posted_at": "2026-12-31T19:49:42+05:30"
-    },
-    {
-      "title": "MILTON Aspire 1500 Serving Casserole, 1180ml",
-      "price": 199,
-      "mrp": 490,
-      "discount_pct": 59.0,
-      "saving": 291,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CQTLNRC6?tag=lootkabhandar-21",
-      "image": "img/5489.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5489,
-      "posted_at": "2026-12-31T19:37:18+05:30"
     },
     {
       "kind": "coupon",
