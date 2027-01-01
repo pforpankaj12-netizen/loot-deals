@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T23:33:47+05:30",
+  "updated_at": "2027-01-01T23:39:59+05:30",
   "deals": [
+    {
+      "title": "Get ready for your next adventure!Wesley Premium Water-resistant Laptop Backpack Deal 🔥😍💥 Now only",
+      "price": 679,
+      "mrp": null,
+      "discount_pct": 77.0,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0G1BSZR9D?tag=lootkabhandar-21",
+      "image": "img/5599.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5599,
+      "posted_at": "2027-01-01T23:39:59+05:30"
+    },
     {
       "title": "Signoraware BPA Free Plastic Big Spice Shaker 140ml",
       "price": 72,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5560,
       "posted_at": "2027-01-01T15:08:10+05:30"
-    },
-    {
-      "title": "AGEasy (Max Group) Under Sheets | Premium Underpads | (90 x 60cm) | Layered Leak Proof Technology, Protects Surfaces from Incontinence I Super Soft Polymer Sheets for Bed, Sofa, Chairs (Pack of 10)",
-      "price": 249,
-      "mrp": 468,
-      "discount_pct": 47.0,
-      "saving": 219,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CTQX96CT?tag=lootkabhandar-21",
-      "image": "img/5559.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5559,
-      "posted_at": "2027-01-01T14:37:26+05:30"
     },
     {
       "kind": "coupon",
