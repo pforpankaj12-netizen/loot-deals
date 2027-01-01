@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T22:43:47+05:30",
+  "updated_at": "2027-01-01T23:22:28+05:30",
   "deals": [
+    {
+      "title": "Zivame Double Layered Wirefree No Sag Bra - Navy Peony💰 ₹130 ~₹449~ · 71% offZivame Layering Tights - Black💰 ₹109 ~₹545~ · 80% offZivame Padded Non Wired 3/4th Coverage T-Shirt Bra - Whisper White💰 ₹348 ~₹899~ · 61% offZivame Padded Wired 3/4th Coverage T-Shirt Bra - Raspberry Radiance💰 ₹329 ~₹1,199~ · 73% off🛒 Amazon🔗 https://amazon.in/s?k=Zivame&i=apparel&rh=n%3A1571271031%2Cp_123%3A432958%2Cp_6%3AA1WYWER0W24N8S%2Cp_n_pct-off-with-tax%3A27060456031&qid=1798824177&rnid=2665398031&ds=v1%3AsiUWsn8MUx2AcGHb%2FakMBtk4bvSGI6CabbGbJkQ2Cus&ascsubtag=20270101clt77q1b9ujj&tag=lootkabhandar-21🔗 https://amazon.in/s?k=clovia&rh=p_123%3A87273%2Cp_6%3AA1WYWER0W24N8S%2Cp_n_pct-off-with-tax%3A27060457031&qid=1797954853&rnid=2665398031&ds=v1%3A8Ps8gjok1dictbim0c3uWk1oGKW%2Fx8oynMwU3eXy3ik&ascsubtag=20270101cl2yy595p9p4&tag=lootkabhandar-21",
+      "price": 130,
+      "mrp": 449,
+      "discount_pct": 71.0,
+      "saving": 319,
+      "store": "Amazon",
+      "link": "https://amazon.in/s?k=Zivame&i=apparel&rh=n%3A1571271031%2Cp_123%3A432958%2Cp_6%3AA1WYWER0W24N8S%2Cp_n_pct-off-with-tax%3A27060456031&qid=1798824177&rnid=2665398031&ds=v1%3AsiUWsn8MUx2AcGHb%2FakMBtk4bvSGI6CabbGbJkQ2Cus&ascsubtag=20270101clt77q1b9ujj&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 5597,
+      "posted_at": "2027-01-01T23:22:28+05:30"
+    },
+    {
+      "title": "Jmax Stainless Steel Water Bottle 1000ML",
+      "price": 149,
+      "mrp": 249,
+      "discount_pct": 40.0,
+      "saving": 100,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GPJN612Y?tag=lootkabhandar-21",
+      "image": "img/5596.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5596,
+      "posted_at": "2027-01-01T23:22:24+05:30"
+    },
+    {
+      "title": "Park Avenue Voyage Signature Collection 120Ml",
+      "price": 143,
+      "mrp": 299,
+      "discount_pct": 57.0,
+      "saving": 156,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B084V46KGT?tag=lootkabhandar-21",
+      "image": "img/5595.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5595,
+      "posted_at": "2027-01-01T23:22:18+05:30"
+    },
     {
       "title": "Don't miss out on this amazing sound experience!boAt Aavante Bar 490 Soundbar Deal 🔥😍💥 Now only",
       "price": 999,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5558,
       "posted_at": "2027-01-01T14:37:24+05:30"
-    },
-    {
-      "title": "Kärcher Robo VC3 Robot Vacuum and Mop Combo,15,000 Pa Ultra-Strong Suction, LiDAR Navigation &Smart Mapping, Wi-Fi Control, Anti-Tangle Brush, 2-in-1 Water & Dust Tank for Hard Floor & Low-Pile Carpet",
-      "price": 16401,
-      "mrp": 46499,
-      "discount_pct": 65.0,
-      "saving": 30098,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0G58HRZLN?tag=lootkabhandar-21",
-      "image": "img/5557.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 5557,
-      "posted_at": "2027-01-01T14:37:21+05:30"
-    },
-    {
-      "title": "Luxe Car Perfume 125g - Navy Noir",
-      "price": 117,
-      "mrp": 399,
-      "discount_pct": 71.0,
-      "saving": 282,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H514KP2T?tag=lootkabhandar-21",
-      "image": "img/5556.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5556,
-      "posted_at": "2027-01-01T14:37:19+05:30"
-    },
-    {
-      "title": "115L Desert Air Cooler . Delhi, Mumbai Available",
-      "price": 6819,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GKH4HQBY?tag=lootkabhandar-21",
-      "image": "img/5555.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 5555,
-      "posted_at": "2027-01-01T14:31:13+05:30"
     },
     {
       "kind": "coupon",
