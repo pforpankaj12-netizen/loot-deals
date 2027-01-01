@@ -1,7 +1,20 @@
 {
  "version": 1,
- "updated_at": "2027-01-01T09:00:41+05:30",
+ "updated_at": "2027-01-01T12:00:41+05:30",
  "shorts": [
+  {
+   "number": null,
+   "dir": "single-20270101-1-amazon-basics-stove",
+   "series": "single-deal",
+   "title": "₹7,999 Wala 3 Burner Gas Stove ₹1,688 Mein? 79% OFF! 🔥",
+   "top_deal": "",
+   "discount_pct": 79.0,
+   "price": 7,
+   "mrp": 7999,
+   "video_id": "2YfK_m9CgBM",
+   "youtube_url": "https://www.youtube.com/shorts/2YfK_m9CgBM",
+   "posted_at": "2027-01-01T09:12:15.726632+05:30"
+  },
   {
    "number": null,
    "dir": "single-20261231-3-kenneth-cole-watch",
@@ -40,19 +53,6 @@
    "video_id": "lwtdxIFWYfY",
    "youtube_url": "https://www.youtube.com/shorts/lwtdxIFWYfY",
    "posted_at": "2026-12-31T09:12:13.960892+05:30"
-  },
-  {
-   "number": null,
-   "dir": "single-20261230-3-wings-track-pants",
-   "series": "single-deal",
-   "title": "₹699 Wala Boys Track Pant ₹99 Mein? 86% OFF! 👖",
-   "top_deal": "₹699 Wala Boys Track Pant ₹99 Mein? 86% OFF! 👖",
-   "discount_pct": 86.0,
-   "price": null,
-   "mrp": 699,
-   "video_id": "qkr_pQOW0Lo",
-   "youtube_url": "https://www.youtube.com/shorts/qkr_pQOW0Lo",
-   "posted_at": "2026-12-30T20:46:01.647349+05:30"
   }
  ],
  "reels": [
