@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T23:22:28+05:30",
+  "updated_at": "2027-01-01T23:33:47+05:30",
   "deals": [
+    {
+      "title": "Signoraware BPA Free Plastic Big Spice Shaker 140ml",
+      "price": 72,
+      "mrp": 150,
+      "discount_pct": 52.0,
+      "saving": 78,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0D15GKBP5?tag=lootkabhandar-21",
+      "image": "img/5598.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5598,
+      "posted_at": "2027-01-01T23:33:47+05:30"
+    },
     {
       "title": "Zivame Double Layered Wirefree No Sag Bra - Navy Peony💰 ₹130 ~₹449~ · 71% offZivame Layering Tights - Black💰 ₹109 ~₹545~ · 80% offZivame Padded Non Wired 3/4th Coverage T-Shirt Bra - Whisper White💰 ₹348 ~₹899~ · 61% offZivame Padded Wired 3/4th Coverage T-Shirt Bra - Raspberry Radiance💰 ₹329 ~₹1,199~ · 73% off🛒 Amazon🔗 https://amazon.in/s?k=Zivame&i=apparel&rh=n%3A1571271031%2Cp_123%3A432958%2Cp_6%3AA1WYWER0W24N8S%2Cp_n_pct-off-with-tax%3A27060456031&qid=1798824177&rnid=2665398031&ds=v1%3AsiUWsn8MUx2AcGHb%2FakMBtk4bvSGI6CabbGbJkQ2Cus&ascsubtag=20270101clt77q1b9ujj&tag=lootkabhandar-21🔗 https://amazon.in/s?k=clovia&rh=p_123%3A87273%2Cp_6%3AA1WYWER0W24N8S%2Cp_n_pct-off-with-tax%3A27060457031&qid=1797954853&rnid=2665398031&ds=v1%3A8Ps8gjok1dictbim0c3uWk1oGKW%2Fx8oynMwU3eXy3ik&ascsubtag=20270101cl2yy595p9p4&tag=lootkabhandar-21",
       "price": 130,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 5559,
       "posted_at": "2027-01-01T14:37:26+05:30"
-    },
-    {
-      "title": "Rivet Nut Zinc Plated Flat Head Metric Threaded Rivetnut, Insert Nut, insert Rivet Nut (Pack of 100) (M5)",
-      "price": 189,
-      "mrp": 1299,
-      "discount_pct": 85.0,
-      "saving": 1110,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0DG6NTMTT?tag=lootkabhandar-21",
-      "image": "img/5558.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5558,
-      "posted_at": "2027-01-01T14:37:24+05:30"
     },
     {
       "kind": "coupon",
