@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T16:07:17+05:30",
+  "updated_at": "2027-01-01T16:38:21+05:30",
   "deals": [
+    {
+      "title": "Milton Stack IT 750 Plastic Storage Jar, Set of 2, 630 ml Each, Brown | Air Tight | Storage Jar | Kitchen Organiser | BPA Free | Stackable | Modular | Food Grade | Multipurpose Jar",
+      "price": 145,
+      "mrp": 290,
+      "discount_pct": 50.0,
+      "saving": 145,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09J3MP7YW?tag=lootkabhandar-21",
+      "image": "img/5565.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 5565,
+      "posted_at": "2027-01-01T16:38:21+05:30"
+    },
+    {
+      "title": "Utkarsh Plant Food Sticks Combo - Root, Foliage & Bloom- Pack of 15 Sticks (5 each) | Natural & Organic Nutrition for All Indoor & Outdoor Home Garden Plants | Multi-Purpose Plant Growth Booster",
+      "price": 125,
+      "mrp": 599,
+      "discount_pct": 79.0,
+      "saving": 474,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FTMCRB9Y?tag=lootkabhandar-21",
+      "image": "img/5564.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5564,
+      "posted_at": "2027-01-01T16:38:19+05:30"
+    },
     {
       "title": "Casual Pintex Trousers for Men",
       "price": 282,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5525,
       "posted_at": "2027-01-01T09:03:45+05:30"
-    },
-    {
-      "title": "Puma Men Faster Sneaker",
-      "price": 1350,
-      "mrp": 4499,
-      "discount_pct": 70.0,
-      "saving": 3149,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0B8DK7CJX?tag=lootkabhandar-21",
-      "image": "img/5524.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5524,
-      "posted_at": "2027-01-01T08:51:28+05:30"
-    },
-    {
-      "title": "Drumstone [15 𝒀𝒆𝒂𝒓𝒔 𝑾𝒂𝒓𝒓𝒂𝒏𝒕𝒚] Electric Citrus Juicer – USB Rechargeable, Portable Orange & Lemon Squeezer, Compact and Efficient for Kitchen and Travel Use",
-      "price": 959,
-      "mrp": 3999,
-      "discount_pct": 76.0,
-      "saving": 3040,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CY7VP4X8?tag=lootkabhandar-21",
-      "image": "img/5523.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 5523,
-      "posted_at": "2027-01-01T08:34:43+05:30"
     },
     {
       "kind": "coupon",
