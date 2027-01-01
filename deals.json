@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T08:51:28+05:30",
+  "updated_at": "2027-01-01T09:03:45+05:30",
   "deals": [
+    {
+      "title": "Revlon ColorStay Flex Wear Full Cover Concealer",
+      "price": 328,
+      "mrp": 1050,
+      "discount_pct": 69.0,
+      "saving": 722,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DK7FXNMN?tag=lootkabhandar-21",
+      "image": "img/5525.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5525,
+      "posted_at": "2027-01-01T09:03:45+05:30"
+    },
     {
       "title": "Puma Men Faster Sneaker",
       "price": 1350,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 5482,
       "posted_at": "2026-12-31T18:03:42+05:30"
-    },
-    {
-      "title": "Milton Water Jug 1900 ml . https://www.amazon.in/dp/B0GC5WHGBG?tag=lootkabhandar-21",
-      "price": 233,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GC5WHGBG?tag=lootkabhandar-21",
-      "image": "img/5481.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5481,
-      "posted_at": "2026-12-31T17:41:22+05:30"
     },
     {
       "kind": "coupon",
