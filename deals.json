@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T08:10:39+05:30",
+  "updated_at": "2027-01-01T08:34:43+05:30",
   "deals": [
+    {
+      "title": "Drumstone [15 𝒀𝒆𝒂𝒓𝒔 𝑾𝒂𝒓𝒓𝒂𝒏𝒕𝒚] Electric Citrus Juicer – USB Rechargeable, Portable Orange & Lemon Squeezer, Compact and Efficient for Kitchen and Travel Use",
+      "price": 959,
+      "mrp": 3999,
+      "discount_pct": 76.0,
+      "saving": 3040,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CY7VP4X8?tag=lootkabhandar-21",
+      "image": "img/5523.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 5523,
+      "posted_at": "2027-01-01T08:34:43+05:30"
+    },
+    {
+      "title": "Christmas Ornaments – Stars, Bells & Drums | Tree Decorations | Propcon",
+      "price": 79,
+      "mrp": 249,
+      "discount_pct": 68.0,
+      "saving": 170,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HS16Y88T?tag=lootkabhandar-21",
+      "image": "img/5522.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5522,
+      "posted_at": "2027-01-01T08:34:41+05:30"
+    },
+    {
+      "title": "DesiDiya Artificial Christmas Tree Xmas Pine Tree with Solid Metal Legs Perfect for Indoor and Outdoor Christmas Decoration 2 Ft (Pack of 1 - Green)",
+      "price": 163,
+      "mrp": 699,
+      "discount_pct": 77.0,
+      "saving": 536,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0BMJM7CFT?tag=lootkabhandar-21",
+      "image": "img/5521.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5521,
+      "posted_at": "2027-01-01T08:34:39+05:30"
+    },
     {
       "title": "Don't miss out on this stylish smartwatch!Noise ColorFit Pulse Air Smartwatch Deal 🔥😍💥 Now only",
       "price": 1099,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5480,
       "posted_at": "2026-12-31T17:33:59+05:30"
-    },
-    {
-      "title": "Lifelong 5-Piece Bar Set | Stainless Steel Cocktail Set",
-      "price": 866,
-      "mrp": 1999,
-      "discount_pct": 57.0,
-      "saving": 1133,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DSJFDN8D?tag=lootkabhandar-21",
-      "image": "img/5479.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5479,
-      "posted_at": "2026-12-31T17:03:12+05:30"
-    },
-    {
-      "title": "Office Partition, Desk Divider and Desk Privacy Panel, Green Single Panel for Cubicle Privacy, Noise Isolation Office Separator, Simple Space Separating Accessory",
-      "price": 288,
-      "mrp": 28899,
-      "discount_pct": 99.0,
-      "saving": 28611,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H2F7LRJ2?tag=lootkabhandar-21",
-      "image": "img/5478.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5478,
-      "posted_at": "2026-12-31T16:32:25+05:30"
-    },
-    {
-      "title": "THE GIFT STUDIO.COM | Midnight Stash Premium Snack Gift Hamper | Smoked Almonds, Roasted & Salted Cashews, Cashew Brittle, Chocolate Gift Box | Gourmet Gift, Dry Fruit Gift, Corporate Diwali Gifting, Diwali Gift Hamper for Friends & Family",
-      "price": 699,
-      "mrp": 1499,
-      "discount_pct": 53.0,
-      "saving": 800,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FC32QCMK?tag=lootkabhandar-21",
-      "image": "img/5477.jpg",
-      "category": "Grocery & Food",
-      "telegram_msg_id": 5477,
-      "posted_at": "2026-12-31T16:32:15+05:30"
     },
     {
       "kind": "coupon",
