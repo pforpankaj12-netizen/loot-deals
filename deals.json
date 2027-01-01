@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T12:20:43+05:30",
+  "updated_at": "2027-01-01T12:36:30+05:30",
   "deals": [
+    {
+      "title": "PW JEE Main 8 Years (2019 - 2026) PYQs Physics Chapterwise and Topicwise | All 162 Sets Previous Years Solved Papers For JEE Main 2027 Exams | Concentrate on Relevance",
+      "price": 383,
+      "mrp": 899,
+      "discount_pct": 57.0,
+      "saving": 516,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/9378186122?tag=lootkabhandar-21",
+      "image": "img/5550.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5550,
+      "posted_at": "2027-01-01T12:36:30+05:30"
+    },
+    {
+      "title": "Boldfit Skipping Rope for Men and Women Jumping Rope With Adjustable Height Speed Skipping Rope for Exercise, Gym, Sports Fitness Adjustable Jump Rope Army Green Light-Dark Green",
+      "price": 99,
+      "mrp": 299,
+      "discount_pct": 67.0,
+      "saving": 200,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0BC483W7N?tag=lootkabhandar-21",
+      "image": "img/5549.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5549,
+      "posted_at": "2027-01-01T12:36:28+05:30"
+    },
+    {
+      "title": "NOVITA 360° Spin Mop Bucket Set with Big Wheels | Premium Steel Jali Smart Wringer & Easy Rinse System | Telescopic Microfiber Mop, Soap Dispenser, 1+1 Refill | Floor Cleaning Mop for Home | Pocha",
+      "price": 604,
+      "mrp": 2699,
+      "discount_pct": 78.0,
+      "saving": 2095,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H45JZ424?tag=lootkabhandar-21",
+      "image": "img/5548.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 5548,
+      "posted_at": "2027-01-01T12:36:25+05:30"
+    },
     {
       "title": "Spykar Women Checked Shirt",
       "price": 349,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5508,
       "posted_at": "2026-12-31T23:56:21+05:30"
-    },
-    {
-      "title": "Skechers Rosencrans Canada Red Watch SR6359",
-      "price": 793,
-      "mrp": 1999,
-      "discount_pct": 60.0,
-      "saving": 1206,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FX5ZBVLC?tag=lootkabhandar-21",
-      "image": "img/5505.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 5505,
-      "posted_at": "2026-12-31T23:49:55+05:30"
-    },
-    {
-      "title": "Milton Pro Cook Kitchen Pride Set of 3 Non Stick Cookware",
-      "price": 825,
-      "mrp": 1999,
-      "discount_pct": 59.0,
-      "saving": 1174,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0CSZ18V8C?tag=lootkabhandar-21",
-      "image": "img/5504.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 5504,
-      "posted_at": "2026-12-31T23:20:55+05:30"
-    },
-    {
-      "title": "Milton Floret Lunch Box with Insulated Fabric Jacket",
-      "price": 350,
-      "mrp": 1199,
-      "discount_pct": 71.0,
-      "saving": 849,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0C9JNB19Z?tag=lootkabhandar-21",
-      "image": "img/5503.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 5503,
-      "posted_at": "2026-12-31T23:08:03+05:30"
     },
     {
       "kind": "coupon",
