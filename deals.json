@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T18:34:30+05:30",
+  "updated_at": "2027-01-01T18:39:26+05:30",
   "deals": [
+    {
+      "title": "HAMMER Super Soft Silicone Cable, 1.2m Type-C to Type-C 60W, iPhone/Samsung/Laptops, Fast 480Mbps data transfer, Pure Copper, Durable/Tangle free, Supports CarPlay/Android Auto, 1 yr warranty, black.",
+      "price": 213,
+      "mrp": 1499,
+      "discount_pct": 86.0,
+      "saving": 1286,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FWJXWFGL?tag=lootkabhandar-21",
+      "image": "img/5572.jpg",
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 5572,
+      "posted_at": "2027-01-01T18:39:26+05:30"
+    },
+    {
+      "title": "Esteem King Heavy Marriage Door Set/Pachar/Dahej Bartans/Marriage Darwaja/Dwarchar/Dwarchar Bartan/Darwaza Sets/dwarchar steel bartan set (Rust Free) (14 Psc)",
+      "price": 12250,
+      "mrp": 25000,
+      "discount_pct": 51.0,
+      "saving": 12750,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GZ4FM3W9?tag=lootkabhandar-21",
+      "image": "img/5571.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5571,
+      "posted_at": "2027-01-01T18:39:23+05:30"
+    },
     {
       "title": "Grab this stylish watch before it's gone!Adidas Unisex Analogue Watch Deal 🔥😍💥 Now just",
       "price": 5139,
@@ -495,32 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 5532,
       "posted_at": "2027-01-01T10:07:33+05:30"
-    },
-    {
-      "title": "Remote Holder Wall Mount | Self-Adhesive No Drilling AC, TV & DTH Remote Stand | Space-Saving Home Organizer",
-      "price": 175,
-      "mrp": 350,
-      "discount_pct": 50.0,
-      "saving": 175,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B08L7Q722L?tag=lootkabhandar-21",
-      "image": "img/5531.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5531,
-      "posted_at": "2027-01-01T10:07:28+05:30"
-    },
-    {
-      "title": "Basics 18W LED Bulb B22 Base Cool White",
-      "price": 166,
-      "mrp": 833,
-      "discount_pct": 80.0,
-      "saving": 667,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0D8WGFTXH?tag=lootkabhandar-21",
-      "image": "img/5530.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5530,
-      "posted_at": "2027-01-01T09:48:19+05:30"
     },
     {
       "kind": "coupon",
