@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T19:39:47+05:30",
+  "updated_at": "2027-01-01T19:51:22+05:30",
   "deals": [
+    {
+      "title": "Bajaj 9W Smart LED Bulb |Bluetooth enabled B22D |16 million colors | Energy Efficient | Long Life & 240 Volts | 1 Year - Warranty (Pack Of 1 & Multicolour)",
+      "price": 350,
+      "mrp": 1000,
+      "discount_pct": 65.0,
+      "saving": 650,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0F9PNXDZV?tag=lootkabhandar-21",
+      "image": "img/5578.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5578,
+      "posted_at": "2027-01-01T19:51:22+05:30"
+    },
     {
       "title": "Grab these stylish leggings before they’re gone!Athlisis Women Sports Leggings Deal 🔥😍💥 Now only",
       "price": 720,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 5538,
       "posted_at": "2027-01-01T10:35:36+05:30"
-    },
-    {
-      "title": "JETech Magnetic Matte Cover Case for iPhone 18 Pro Max, Burgundy",
-      "price": 999,
-      "mrp": 2199,
-      "discount_pct": 55.0,
-      "saving": 1200,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HN1SHWZL?tag=lootkabhandar-21",
-      "image": "img/5537.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 5537,
-      "posted_at": "2027-01-01T10:35:33+05:30"
     },
     {
       "kind": "coupon",
