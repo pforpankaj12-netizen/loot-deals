@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T18:52:20+05:30",
+  "updated_at": "2027-01-01T19:04:22+05:30",
   "deals": [
+    {
+      "title": "Goodies Dog Treats Long Lasting Dental Bar 6 x 85g",
+      "price": 780,
+      "mrp": 2223,
+      "discount_pct": 65.0,
+      "saving": 1443,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B08SM7JH9T?tag=lootkabhandar-21",
+      "image": "img/5574.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5574,
+      "posted_at": "2027-01-01T19:04:22+05:30"
+    },
     {
       "title": "ANT G30 Gaming Mouse, Wired, RGB Backlit, Adjustable DPI",
       "price": 399,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5534,
       "posted_at": "2027-01-01T10:32:40+05:30"
-    },
-    {
-      "title": "FRONTECH High-Speed HDMI 2.0 Cable 3.0m, 4K UHD, 18Gbps",
-      "price": 126,
-      "mrp": 1250,
-      "discount_pct": 90.0,
-      "saving": 1124,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0H5R5M6P2?tag=lootkabhandar-21",
-      "image": "img/5533.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5533,
-      "posted_at": "2027-01-01T10:19:43+05:30"
     },
     {
       "kind": "coupon",
