@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T13:35:42+05:30",
+  "updated_at": "2027-01-01T13:48:10+05:30",
   "deals": [
+    {
+      "title": "Grab this stylish deal now!MISS Solid Dungaree Co-Ord Set Deal 🔥😍💥 Now only",
+      "price": 1319,
+      "mrp": 5995,
+      "discount_pct": 78.0,
+      "saving": 4676,
+      "store": "Ajio",
+      "link": "https://ajiio.in/iMSwVSo",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5554,
+      "posted_at": "2027-01-01T13:48:10+05:30"
+    },
     {
       "title": "Flipkart Minutes Loot 😍NAKODA Gulab Jamun 1 kg for ₹29",
       "price": 29,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5514,
       "posted_at": "2027-01-01T08:06:43+05:30"
-    },
-    {
-      "title": "Presto! Lotus Liquid Handwash 5L",
-      "price": 286,
-      "mrp": 1400,
-      "discount_pct": 80.0,
-      "saving": 1114,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GWN5JMTZ?tag=lootkabhandar-21",
-      "image": "img/5513.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5513,
-      "posted_at": "2027-01-01T08:06:25+05:30"
     },
     {
       "kind": "coupon",
