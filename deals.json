@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T09:03:45+05:30",
+  "updated_at": "2027-01-01T09:21:44+05:30",
   "deals": [
+    {
+      "title": "boAt Stone 350 Plus, 12W Signature Sound, Up to 8Hrs of Playtime, Type-C Charging, TWS Mode, Built-in Mic, Voice Assistant & BT v6.0, Portable Bluetooth Speaker(Titanium Black)",
+      "price": 799,
+      "mrp": 3990,
+      "discount_pct": 80.0,
+      "saving": 3191,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H367SSG2?tag=lootkabhandar-21",
+      "image": "img/5526.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5526,
+      "posted_at": "2027-01-01T09:21:44+05:30"
+    },
     {
       "title": "Revlon ColorStay Flex Wear Full Cover Concealer",
       "price": 328,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 5483,
       "posted_at": "2026-12-31T18:33:07+05:30"
-    },
-    {
-      "title": "Kitchen Foam Cleaner Spray 500ml - Luxe Haven",
-      "price": 199,
-      "mrp": 699,
-      "discount_pct": 72.0,
-      "saving": 500,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HX9QS5KL?tag=lootkabhandar-21",
-      "image": "img/5482.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 5482,
-      "posted_at": "2026-12-31T18:03:42+05:30"
     },
     {
       "kind": "coupon",
