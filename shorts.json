@@ -1,7 +1,20 @@
 {
  "version": 1,
- "updated_at": "2027-01-01T18:00:43+05:30",
+ "updated_at": "2027-01-01T21:01:42+05:30",
  "shorts": [
+  {
+   "number": null,
+   "dir": "single-20270101-3-hammer-cable",
+   "series": "single-deal",
+   "title": "₹1,499 Wali 60W Type-C Cable ₹213 Mein? 86% OFF! ⚡",
+   "top_deal": "",
+   "discount_pct": 86.0,
+   "price": 1,
+   "mrp": null,
+   "video_id": "o1BR0ao9NX0",
+   "youtube_url": "https://www.youtube.com/shorts/o1BR0ao9NX0",
+   "posted_at": "2027-01-01T20:46:01.329257+05:30"
+  },
   {
    "number": null,
    "dir": "single-20270101-2-noise-pulse-air",
@@ -40,19 +53,6 @@
    "video_id": "waJuilC8raI",
    "youtube_url": "https://www.youtube.com/shorts/waJuilC8raI",
    "posted_at": "2026-12-31T21:01:13.971298+05:30"
-  },
-  {
-   "number": null,
-   "dir": "single-20261231-2-puma-sneaker",
-   "series": "single-deal",
-   "title": "₹4,499 Wale PUMA Sneakers ₹1,090 Mein? 76% OFF! 👟",
-   "top_deal": "",
-   "discount_pct": 76.0,
-   "price": 4,
-   "mrp": null,
-   "video_id": "KYI6yoaxp3w",
-   "youtube_url": "https://www.youtube.com/shorts/KYI6yoaxp3w",
-   "posted_at": "2026-12-31T15:12:02.433577+05:30"
   }
  ],
  "reels": [
@@ -64,6 +64,16 @@
    "instagram_url": "https://www.instagram.com/reel/DhpWcu2MeVN/",
    "facebook_url": "https://www.facebook.com/reel/1209906138392173/",
    "shop_url": "https://www.meesho.com/af_invite/24203536:instagram_stories:16666776?p_id=519394890&ext_id=8l8fnu&utm_source=instagram_stories",
+   "date": "2027-01-01"
+  },
+  {
+   "product": "Watch This ₹667 Leza Colorblocked Sweater Before the Price Changes",
+   "price_text": "",
+   "youtube_id": "eklkfBpHZUU",
+   "youtube_url": "https://www.youtube.com/shorts/eklkfBpHZUU",
+   "instagram_url": "",
+   "facebook_url": "https://www.facebook.com/reel/1180498148222610/",
+   "shop_url": "https://www.meesho.com/af_invite/24203536:instagram_stories:16655407?p_id=355827113&ext_id=5vulyh&utm_source=instagram_stories",
    "date": "2027-01-01"
   },
   {
@@ -85,16 +95,6 @@
    "facebook_url": "https://www.facebook.com/reel/2182175162664845/",
    "shop_url": "https://www.meesho.com/af_invite/24203536:instagram_stories:16659972?p_id=429458784&ext_id=73osio&utm_source=instagram_stories",
    "date": "2026-12-31"
-  },
-  {
-   "product": "The ₹550 Light Pink Embroidered Lehenga That Started on Meesho",
-   "price_text": "",
-   "youtube_id": "DpJ11EbqHKw",
-   "youtube_url": "https://www.youtube.com/shorts/DpJ11EbqHKw",
-   "instagram_url": "https://www.instagram.com/reel/DhkCiEWBQ7P/",
-   "facebook_url": "https://www.facebook.com/reel/1839597830649351/",
-   "shop_url": "https://www.meesho.com/af_invite/24203536:instagram_stories:16656738?p_id=380558064&ext_id=6akohc&utm_source=instagram_stories",
-   "date": "2026-12-30"
   }
  ]
 }
