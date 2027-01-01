@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T20:28:55+05:30",
+  "updated_at": "2027-01-01T20:35:35+05:30",
   "deals": [
+    {
+      "title": "Bata Women's Slip-on Slipper",
+      "price": 134,
+      "mrp": 449,
+      "discount_pct": 70.0,
+      "saving": 315,
+      "store": "Amazon",
+      "link": "https://amazon.in/s?k=Bata&i=shoes&rh=n%3A1571283031%2Cn%3A1983396031%2Cn%3A1983578031%2Cp_123%3A5730760%257C627141%2Cp_6%3AA1WYWER0W24N8S%257CAWRHVFFS77KOB%2Cp_n_pct-off-with-tax%3A40-&s=price-asc-rank&ds=v1%3AVqqMCVr4gXd7jDKpqMFj7E04ca1KcyGZXouZqvJh938&btn_ref=srctok-0ea199b4e7bec2df&btn_type=ss&qid=1792208942&rnid=1983396031&ascsubtag=20270101clzsx3ed5ges&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 5584,
+      "posted_at": "2027-01-01T20:35:35+05:30"
+    },
+    {
+      "title": "Bodyband Hand Grip Strengthener",
+      "price": 79,
+      "mrp": 399,
+      "discount_pct": 80.0,
+      "saving": 320,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0C37CLF25?tag=lootkabhandar-21",
+      "image": "img/5583.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5583,
+      "posted_at": "2027-01-01T20:35:05+05:30"
+    },
+    {
+      "title": "Hasitam Pure Kashmiri Kesar Saffron Powder 5g",
+      "price": 399,
+      "mrp": 2499,
+      "discount_pct": 84.0,
+      "saving": 2100,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HR8LPXKH?tag=lootkabhandar-21",
+      "image": "img/5582.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5582,
+      "posted_at": "2027-01-01T20:34:48+05:30"
+    },
     {
       "title": "Grab this deal before it's gone!Lenovo V15 G4 Laptop🔥💥 Now just",
       "price": 44999,
@@ -482,45 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5544,
       "posted_at": "2027-01-01T11:48:52+05:30"
-    },
-    {
-      "title": "Fire-Boltt Fire-Lens F1 AI Camera Smart Glasses, 8MP",
-      "price": 5999,
-      "mrp": 9999,
-      "discount_pct": 40.0,
-      "saving": 4000,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FWRRML32?tag=lootkabhandar-21",
-      "image": "img/5543.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5543,
-      "posted_at": "2027-01-01T11:36:18+05:30"
-    },
-    {
-      "title": "Mivi DuoPods Marathon Earbuds Wireless",
-      "price": 799,
-      "mrp": 3499,
-      "discount_pct": 77.0,
-      "saving": 2700,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FTFGJ495?tag=lootkabhandar-21",
-      "image": "img/5542.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5542,
-      "posted_at": "2027-01-01T11:05:32+05:30"
-    },
-    {
-      "title": "Apple 2026 MacBook Air 15″ with M5 chip 1 TB @1,44, 990 Using Cardhttps://www.amazon.in/dp/B0GR1JMV23?tag=lootkabhandar-21",
-      "price": 159990,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GR1JMV23?tag=lootkabhandar-21",
-      "image": "img/5541.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5541,
-      "posted_at": "2027-01-01T10:58:21+05:30"
     },
     {
       "kind": "coupon",
