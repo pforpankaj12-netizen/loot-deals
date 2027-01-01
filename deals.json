@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T19:51:22+05:30",
+  "updated_at": "2027-01-01T20:15:19+05:30",
   "deals": [
+    {
+      "title": "BeastLife Performance Yeast Protein Powder 500g | 25g Protei...Deal Price",
+      "price": 699,
+      "mrp": 1599,
+      "discount_pct": 56.3,
+      "saving": 900,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HS42D3KL?tag=lootkabhandar-21",
+      "image": "img/5579.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5579,
+      "posted_at": "2027-01-01T20:15:19+05:30"
+    },
     {
       "title": "Bajaj 9W Smart LED Bulb |Bluetooth enabled B22D |16 million colors | Energy Efficient | Long Life & 240 Volts | 1 Year - Warranty (Pack Of 1 & Multicolour)",
       "price": 350,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5539,
       "posted_at": "2027-01-01T10:51:05+05:30"
-    },
-    {
-      "title": "Black liger Replacement Atta Kneader Attachment Compatible with Preethi Zodiac Mixer Grinder's MasterChef Plus jar",
-      "price": 195,
-      "mrp": 295,
-      "discount_pct": 34.0,
-      "saving": 100,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B09Y3GV5ZD?tag=lootkabhandar-21",
-      "image": "img/5538.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 5538,
-      "posted_at": "2027-01-01T10:35:36+05:30"
     },
     {
       "kind": "coupon",
