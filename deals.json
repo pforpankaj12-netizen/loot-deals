@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T12:36:30+05:30",
+  "updated_at": "2027-01-01T12:51:46+05:30",
   "deals": [
+    {
+      "title": "Sumeet Thermo1000 Stainless Steel Vacuum Flask 1000ml, Silver",
+      "price": 579,
+      "mrp": 1199,
+      "discount_pct": 52.0,
+      "saving": 620,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0913GX9PW?tag=lootkabhandar-21",
+      "image": "img/5551.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 5551,
+      "posted_at": "2027-01-01T12:51:46+05:30"
+    },
     {
       "title": "PW JEE Main 8 Years (2019 - 2026) PYQs Physics Chapterwise and Topicwise | All 162 Sets Previous Years Solved Papers For JEE Main 2027 Exams | Concentrate on Relevance",
       "price": 383,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5511,
       "posted_at": "2027-01-01T08:05:51+05:30"
-    },
-    {
-      "title": "Safewash Top Load Matic Liquid Detergent 1.8L",
-      "price": 199,
-      "mrp": 399,
-      "discount_pct": 50.0,
-      "saving": 200,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B07VQYDWWF?tag=lootkabhandar-21",
-      "image": "img/5508.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5508,
-      "posted_at": "2026-12-31T23:56:21+05:30"
     },
     {
       "kind": "coupon",
