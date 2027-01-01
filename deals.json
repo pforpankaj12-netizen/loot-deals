@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T20:21:36+05:30",
+  "updated_at": "2027-01-01T20:28:55+05:30",
   "deals": [
+    {
+      "title": "Grab this deal before it's gone!Lenovo V15 G4 Laptop🔥💥 Now just",
+      "price": 44999,
+      "mrp": 99000,
+      "discount_pct": 55.0,
+      "saving": 54001,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0CL7CMTXS?tag=lootkabhandar-21",
+      "image": "img/5581.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5581,
+      "posted_at": "2027-01-01T20:28:55+05:30"
+    },
     {
       "title": "Wiz Cleen Rose Floor & Surface Cleaner 1L Refill (Pack of 2)",
       "price": 102,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5541,
       "posted_at": "2027-01-01T10:58:21+05:30"
-    },
-    {
-      "title": "Minop 60 P Fingerprint & Face Recognition System",
-      "price": 18000,
-      "mrp": 36000,
-      "discount_pct": 50.0,
-      "saving": 18000,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GTLQY4MQ?tag=lootkabhandar-21",
-      "image": "img/5540.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5540,
-      "posted_at": "2027-01-01T10:51:22+05:30"
     },
     {
       "kind": "coupon",
