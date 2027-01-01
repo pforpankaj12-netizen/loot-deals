@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T20:35:35+05:30",
+  "updated_at": "2027-01-01T20:40:13+05:30",
   "deals": [
+    {
+      "title": "Wild Stone Edge Edp Premium Luxury Perfume For Men (30ml)",
+      "price": 124,
+      "mrp": 249,
+      "discount_pct": 50.0,
+      "saving": 125,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B08TGQQD9R?tag=lootkabhandar-21",
+      "image": "img/5586.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5586,
+      "posted_at": "2027-01-01T20:40:13+05:30"
+    },
+    {
+      "title": "CASEMANIA Premium Gorilla Tempered Glass for Samsung Galaxy S24 5G / S 25 5G - Edge-to-Edge Bubble-Free Anti Scratch Screen Protector With Installation Kit (Black Border)",
+      "price": 149,
+      "mrp": 999,
+      "discount_pct": 85.0,
+      "saving": 850,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HTP4TNPN?tag=lootkabhandar-21",
+      "image": "img/5585.jpg",
+      "category": "Smartphone & Mobile",
+      "telegram_msg_id": 5585,
+      "posted_at": "2027-01-01T20:40:11+05:30"
+    },
     {
       "title": "Bata Women's Slip-on Slipper",
       "price": 134,
@@ -495,32 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 5547,
       "posted_at": "2027-01-01T12:20:43+05:30"
-    },
-    {
-      "title": "Vaseline Lip Care Rosy Lips Balm Stick 4.8g",
-      "price": 119,
-      "mrp": 299,
-      "discount_pct": 60.0,
-      "saving": 180,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B08HN3N28W?tag=lootkabhandar-21",
-      "image": "img/5546.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5546,
-      "posted_at": "2027-01-01T12:20:25+05:30"
-    },
-    {
-      "title": "Redgear A-10 Wired Gaming Mouse, RGB LED, 2400 DPI",
-      "price": 272,
-      "mrp": 699,
-      "discount_pct": 61.0,
-      "saving": 427,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B08372ZPVS?tag=lootkabhandar-21",
-      "image": "img/5544.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5544,
-      "posted_at": "2027-01-01T11:48:52+05:30"
     },
     {
       "kind": "coupon",
