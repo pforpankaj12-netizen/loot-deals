@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T17:18:24+05:30",
+  "updated_at": "2027-01-01T18:04:01+05:30",
   "deals": [
+    {
+      "title": "Zebronics Rechargeable Wireless Mouse, Dual Mode, 2400 DPI",
+      "price": 549,
+      "mrp": 1299,
+      "discount_pct": 58.0,
+      "saving": 750,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GN34LC1H?tag=lootkabhandar-21",
+      "image": "img/5569.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5569,
+      "posted_at": "2027-01-01T18:04:01+05:30"
+    },
     {
       "title": "LAttitude By Provogue Core Cabin Suitcase 55cm",
       "price": 999,
@@ -508,19 +521,6 @@
       "category": "Grocery & Food",
       "telegram_msg_id": 5529,
       "posted_at": "2027-01-01T09:48:03+05:30"
-    },
-    {
-      "title": "Revlon Super Lustrous The Gloss, Non-Sticky, High Shine",
-      "price": 318,
-      "mrp": 1299,
-      "discount_pct": 75.0,
-      "saving": 981,
-      "store": "Amazon",
-      "link": "https://amazon.in/s?rh=p_123%3A240439&ascsubtag=20270101clroq2loykhg&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5528,
-      "posted_at": "2027-01-01T09:35:42+05:30"
     },
     {
       "kind": "coupon",
