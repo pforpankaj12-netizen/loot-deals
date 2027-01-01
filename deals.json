@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T20:48:15+05:30",
+  "updated_at": "2027-01-01T21:20:49+05:30",
   "deals": [
+    {
+      "title": "The Indian Garage Co Men Comfort Straight Fit Blazer",
+      "price": 1160,
+      "mrp": 4299,
+      "discount_pct": 73.0,
+      "saving": 3139,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0DBQ9R2GS?tag=lootkabhandar-21",
+      "image": "img/5589.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 5589,
+      "posted_at": "2027-01-01T21:20:49+05:30"
+    },
     {
       "title": "HOMEKART 2.5 Kg Premium Mink Blanket Single Bed",
       "price": 899,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5550,
       "posted_at": "2027-01-01T12:36:30+05:30"
-    },
-    {
-      "title": "Boldfit Skipping Rope for Men and Women Jumping Rope With Adjustable Height Speed Skipping Rope for Exercise, Gym, Sports Fitness Adjustable Jump Rope Army Green Light-Dark Green",
-      "price": 99,
-      "mrp": 299,
-      "discount_pct": 67.0,
-      "saving": 200,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BC483W7N?tag=lootkabhandar-21",
-      "image": "img/5549.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5549,
-      "posted_at": "2027-01-01T12:36:28+05:30"
     },
     {
       "kind": "coupon",
