@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T15:08:10+05:30",
+  "updated_at": "2027-01-01T15:32:58+05:30",
   "deals": [
+    {
+      "title": "Globus Women Tunic",
+      "price": 278,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DRYMYF17?tag=lootkabhandar-21",
+      "image": "img/5562.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5562,
+      "posted_at": "2027-01-01T15:32:58+05:30"
+    },
+    {
+      "title": "Streax Shampoo Hair Colour Dark Brown, 160 ml",
+      "price": 140,
+      "mrp": 225,
+      "discount_pct": 55.0,
+      "saving": 84,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0H33KZKK4?tag=lootkabhandar-21",
+      "image": "img/5561.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5561,
+      "posted_at": "2027-01-01T15:32:12+05:30"
+    },
     {
       "title": "Treo by Milton Tide Whiskey Glass Set of 6",
       "price": 237,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5522,
       "posted_at": "2027-01-01T08:34:41+05:30"
-    },
-    {
-      "title": "DesiDiya Artificial Christmas Tree Xmas Pine Tree with Solid Metal Legs Perfect for Indoor and Outdoor Christmas Decoration 2 Ft (Pack of 1 - Green)",
-      "price": 163,
-      "mrp": 699,
-      "discount_pct": 77.0,
-      "saving": 536,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BMJM7CFT?tag=lootkabhandar-21",
-      "image": "img/5521.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5521,
-      "posted_at": "2027-01-01T08:34:39+05:30"
-    },
-    {
-      "title": "Don't miss out on this stylish smartwatch!Noise ColorFit Pulse Air Smartwatch Deal 🔥😍💥 Now only",
-      "price": 1099,
-      "mrp": 4999,
-      "discount_pct": 78.0,
-      "saving": 3900,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0H39XC9XC?tag=lootkabhandar-21",
-      "image": "img/5520.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5520,
-      "posted_at": "2027-01-01T08:10:39+05:30"
     },
     {
       "kind": "coupon",
