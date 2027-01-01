@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T13:27:57+05:30",
+  "updated_at": "2027-01-01T13:35:42+05:30",
   "deals": [
+    {
+      "title": "Flipkart Minutes Loot 😍NAKODA Gulab Jamun 1 kg for ₹29",
+      "price": 29,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Flipkart",
+      "link": "https://fktr.in/jfs4H5t",
+      "image": null,
+      "category": "Grocery & Food",
+      "telegram_msg_id": 5553,
+      "posted_at": "2027-01-01T13:35:42+05:30"
+    },
     {
       "title": "Bajaj Frore Turbo 1200 MM BLDC Ceiling Fan",
       "price": 2077,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5513,
       "posted_at": "2027-01-01T08:06:25+05:30"
-    },
-    {
-      "title": "Basics 2-Tier Multipurpose Metal Countertop Organizer",
-      "price": 279,
-      "mrp": 1999,
-      "discount_pct": 86.0,
-      "saving": 1720,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0FC2RLH6Z?tag=lootkabhandar-21",
-      "image": "img/5512.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5512,
-      "posted_at": "2027-01-01T08:06:09+05:30"
     },
     {
       "kind": "coupon",
