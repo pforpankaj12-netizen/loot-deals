@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T13:48:10+05:30",
+  "updated_at": "2027-01-01T14:31:13+05:30",
   "deals": [
+    {
+      "title": "115L Desert Air Cooler . Delhi, Mumbai Available",
+      "price": 6819,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GKH4HQBY?tag=lootkabhandar-21",
+      "image": "img/5555.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 5555,
+      "posted_at": "2027-01-01T14:31:13+05:30"
+    },
     {
       "title": "Grab this stylish deal now!MISS Solid Dungaree Co-Ord Set Deal 🔥😍💥 Now only",
       "price": 1319,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5515,
       "posted_at": "2027-01-01T08:06:59+05:30"
-    },
-    {
-      "title": "MILTON Plastic Kool Musafir 5000 Insulated Water Jug (Blue, 4.8 L)",
-      "price": 287,
-      "mrp": 500,
-      "discount_pct": 43.0,
-      "saving": 213,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B08L5BQ9KN?tag=lootkabhandar-21",
-      "image": "img/5514.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5514,
-      "posted_at": "2027-01-01T08:06:43+05:30"
     },
     {
       "kind": "coupon",
