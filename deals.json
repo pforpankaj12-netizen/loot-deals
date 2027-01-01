@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T18:04:01+05:30",
+  "updated_at": "2027-01-01T18:34:30+05:30",
   "deals": [
+    {
+      "title": "Grab this stylish watch before it's gone!Adidas Unisex Analogue Watch Deal 🔥😍💥 Now just",
+      "price": 5139,
+      "mrp": 8995,
+      "discount_pct": 43.0,
+      "saving": 3856,
+      "store": "Ajio",
+      "link": "https://ajiio.in/6V5rLcI",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 5570,
+      "posted_at": "2027-01-01T18:34:30+05:30"
+    },
     {
       "title": "Zebronics Rechargeable Wireless Mouse, Dual Mode, 2400 DPI",
       "price": 549,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5530,
       "posted_at": "2027-01-01T09:48:19+05:30"
-    },
-    {
-      "title": "Happilo Chocolate Nuts Hazelnut 45g",
-      "price": 89,
-      "mrp": 149,
-      "discount_pct": 40.0,
-      "saving": 60,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GHYCQDK8?tag=lootkabhandar-21",
-      "image": "img/5529.jpg",
-      "category": "Grocery & Food",
-      "telegram_msg_id": 5529,
-      "posted_at": "2027-01-01T09:48:03+05:30"
     },
     {
       "kind": "coupon",
