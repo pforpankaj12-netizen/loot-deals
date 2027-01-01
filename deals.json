@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T22:04:13+05:30",
+  "updated_at": "2027-01-01T22:20:59+05:30",
   "deals": [
+    {
+      "title": "Larah by BOROSIL 140ml Opalware Coffee & Tea 12 Pcs Set of 6",
+      "price": 400,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0C89GJJ65?tag=lootkabhandar-21",
+      "image": "img/5591.jpg",
+      "category": "Grocery & Food",
+      "telegram_msg_id": 5591,
+      "posted_at": "2027-01-01T22:20:59+05:30"
+    },
     {
       "title": "Samsung 24\" (59.8cm) G3 Curved Gaming Monitor | FHD (1920 x 1080) | 144 Hz Refresh Rate",
       "price": 9999,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 5552,
       "posted_at": "2027-01-01T13:27:57+05:30"
-    },
-    {
-      "title": "Sumeet Thermo1000 Stainless Steel Vacuum Flask 1000ml, Silver",
-      "price": 579,
-      "mrp": 1199,
-      "discount_pct": 52.0,
-      "saving": 620,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0913GX9PW?tag=lootkabhandar-21",
-      "image": "img/5551.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 5551,
-      "posted_at": "2027-01-01T12:51:46+05:30"
     },
     {
       "kind": "coupon",
