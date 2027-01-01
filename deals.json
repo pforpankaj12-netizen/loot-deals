@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T10:35:36+05:30",
+  "updated_at": "2027-01-01T10:51:22+05:30",
   "deals": [
+    {
+      "title": "Minop 60 P Fingerprint & Face Recognition System",
+      "price": 18000,
+      "mrp": 36000,
+      "discount_pct": 50.0,
+      "saving": 18000,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GTLQY4MQ?tag=lootkabhandar-21",
+      "image": "img/5540.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5540,
+      "posted_at": "2027-01-01T10:51:22+05:30"
+    },
+    {
+      "title": "Clazkit Flexible Silicone Honeycomb Ice Cube Tray",
+      "price": 89,
+      "mrp": 249,
+      "discount_pct": 64.0,
+      "saving": 160,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0BVQJGGY1?tag=lootkabhandar-21",
+      "image": "img/5539.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5539,
+      "posted_at": "2027-01-01T10:51:05+05:30"
+    },
     {
       "title": "Black liger Replacement Atta Kneader Attachment Compatible with Preethi Zodiac Mixer Grinder's MasterChef Plus jar",
       "price": 195,
@@ -495,32 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5497,
       "posted_at": "2026-12-31T21:34:32+05:30"
-    },
-    {
-      "title": "Whisper Choice Nights, 40 XXL Pads, Gives Up to 100% worry-free protection all night** with 4x back coverage",
-      "price": 237,
-      "mrp": 399,
-      "discount_pct": 41.0,
-      "saving": 162,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0D3QYP2V1?tag=lootkabhandar-21",
-      "image": "img/5496.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5496,
-      "posted_at": "2026-12-31T21:33:38+05:30"
-    },
-    {
-      "title": "Incredible deal on Campus shoes!Campus Shoes Deal 🔥😍💥 Now just",
-      "price": 899,
-      "mrp": 2999,
-      "discount_pct": 70.0,
-      "saving": 2100,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0G651M5DS?tag=lootkabhandar-21",
-      "image": "img/5495.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 5495,
-      "posted_at": "2026-12-31T20:36:57+05:30"
     },
     {
       "kind": "coupon",
