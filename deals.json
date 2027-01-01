@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T16:55:10+05:30",
+  "updated_at": "2027-01-01T17:18:24+05:30",
   "deals": [
+    {
+      "title": "LAttitude By Provogue Core Cabin Suitcase 55cm",
+      "price": 999,
+      "mrp": 8999,
+      "discount_pct": 89.0,
+      "saving": 8000,
+      "store": "Amazon",
+      "link": "https://amazon.in/stores/page/preview?isPreview=1&isSlp=1&asins=B0H4267PNT%2CB0H4256W41%2CB0H423QPNR&ascsubtag=20270101clggtznfz2da&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5568,
+      "posted_at": "2027-01-01T17:18:24+05:30"
+    },
     {
       "title": "Unbeatable style alert!PUMA Sneakers Deal 🔥😍💥 Now only",
       "price": 4319,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5528,
       "posted_at": "2027-01-01T09:35:42+05:30"
-    },
-    {
-      "title": "AXE Sport Blast 3-in-1 Body, Face & Hair Wash Combo 3",
-      "price": 295,
-      "mrp": 717,
-      "discount_pct": 59.0,
-      "saving": 422,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0F7H7W1FJ?tag=lootkabhandar-21",
-      "image": "img/5527.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5527,
-      "posted_at": "2027-01-01T09:35:13+05:30"
     },
     {
       "kind": "coupon",
