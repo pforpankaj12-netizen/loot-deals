@@ -1,7 +1,20 @@
 {
  "version": 1,
- "updated_at": "2027-01-01T15:03:05+05:30",
+ "updated_at": "2027-01-01T18:00:43+05:30",
  "shorts": [
+  {
+   "number": null,
+   "dir": "single-20270101-2-noise-pulse-air",
+   "series": "single-deal",
+   "title": "₹4,999 Wali Noise Smartwatch ₹1,099 Mein? 78% OFF! ⌚",
+   "top_deal": "",
+   "discount_pct": 78.0,
+   "price": 4,
+   "mrp": null,
+   "video_id": "mv5SrQZm3FM",
+   "youtube_url": "https://www.youtube.com/shorts/mv5SrQZm3FM",
+   "posted_at": "2027-01-01T15:12:32.193617+05:30"
+  },
   {
    "number": null,
    "dir": "single-20270101-1-amazon-basics-stove",
@@ -40,19 +53,6 @@
    "video_id": "KYI6yoaxp3w",
    "youtube_url": "https://www.youtube.com/shorts/KYI6yoaxp3w",
    "posted_at": "2026-12-31T15:12:02.433577+05:30"
-  },
-  {
-   "number": null,
-   "dir": "single-20261231-1-milton-stacko",
-   "series": "single-deal",
-   "title": "₹2,790 Wala Milton Container Set ₹750 Mein? 73% OFF! 🫙",
-   "top_deal": "",
-   "discount_pct": 73.0,
-   "price": 2,
-   "mrp": 2790,
-   "video_id": "lwtdxIFWYfY",
-   "youtube_url": "https://www.youtube.com/shorts/lwtdxIFWYfY",
-   "posted_at": "2026-12-31T09:12:13.960892+05:30"
   }
  ],
  "reels": [
