@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T17:13:14+05:30",
+  "updated_at": "2027-01-02T17:24:29+05:30",
   "deals": [
+    {
+      "title": "Loot : IFB 197L 5 Star Advanced Inverter Refrigerator • Code at Checkout ➡ IFBREFDC1500",
+      "price": 12240,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GW2YHFCX?tag=lootkabhandar-21",
+      "image": "img/5652.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 5652,
+      "posted_at": "2027-01-02T17:24:29+05:30"
+    },
     {
       "title": "Flipkart TFV Solid Babydoll @ Just ! 😍👗 Stylish Red Lace Babydoll ❤ MRP : Deal Price : 🎉 ✨ Grab this gorgeous deal at an amazing price!🛍 Shop Now",
       "price": 300,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5612,
       "posted_at": "2027-01-02T08:41:09+05:30"
-    },
-    {
-      "title": "HIFFIN COB-250P Professional 250W RGB Continuous Video Light with Remote Control, 2800K-6800K CCT, Built-in Cooling Fan, 23000lx@1m, 95+ CRI, Bowens Mount, AC Powered, Studio Light for Video Shooting",
-      "price": 8299,
-      "mrp": 13999,
-      "discount_pct": 41.0,
-      "saving": 5700,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FQPDFSY4?tag=lootkabhandar-21",
-      "image": "img/5611.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5611,
-      "posted_at": "2027-01-02T08:41:04+05:30"
     },
     {
       "kind": "coupon",
