@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T16:32:37+05:30",
+  "updated_at": "2027-01-02T16:44:43+05:30",
   "deals": [
+    {
+      "title": "Agrion Natural Peanut Butter, 20 Single-Serve Sachets, 640g",
+      "price": 299,
+      "mrp": 499,
+      "discount_pct": 40.0,
+      "saving": 200,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HS81C6T6?tag=lootkabhandar-21",
+      "image": "img/5647.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5647,
+      "posted_at": "2027-01-02T16:44:43+05:30"
+    },
+    {
+      "title": "NCERT Class 9th Social Science Textbook Part 2 Understanding Society - India and Beyond (Latest 2026-2027)",
+      "price": 63,
+      "mrp": 130,
+      "discount_pct": 52.0,
+      "saving": 67,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HMX1PKZM?tag=lootkabhandar-21",
+      "image": "img/5646.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5646,
+      "posted_at": "2027-01-02T16:44:40+05:30"
+    },
+    {
+      "title": "Nerds Big Chewy Candy Theatre Box, 120g",
+      "price": 99,
+      "mrp": 9900,
+      "discount_pct": 99.0,
+      "saving": 9801,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B09ZL7LYTY?tag=lootkabhandar-21",
+      "image": "img/5645.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5645,
+      "posted_at": "2027-01-02T16:44:37+05:30"
+    },
     {
       "title": "DiSano Classic Peanut Butter Crunchy, 924g, 25g Protein, Roasted Peanuts,Trans Fat Free, Gluten Free, Ideal for Pre & Post-Workout, Healthy Spread for Breakfast & Snacking",
       "price": 200,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5607,
       "posted_at": "2027-01-02T08:19:02+05:30"
-    },
-    {
-      "title": "Unmissable deal for your wardrobe!Campus Shoes Deal 🔥😍💥 Now only",
-      "price": 899,
-      "mrp": 2999,
-      "discount_pct": 70.0,
-      "saving": 2100,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0G64V4FKR?tag=lootkabhandar-21",
-      "image": "img/5606.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 5606,
-      "posted_at": "2027-01-02T08:07:54+05:30"
-    },
-    {
-      "title": "SIGNORA WARE Stylish Stainless Steel Lunch Box Set",
-      "price": 486,
-      "mrp": 1200,
-      "discount_pct": 59.0,
-      "saving": 714,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B07TJB4D61?tag=lootkabhandar-21",
-      "image": "img/5605.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 5605,
-      "posted_at": "2027-01-02T08:06:59+05:30"
-    },
-    {
-      "title": "Amazon Brand - Solimo Stainless Steel Insulated Cola Bottle (1000ml) | Superior Durability | 100% Food-Safe | Leak Proof | BPA-Free Cap (Steel Finish)",
-      "price": 489,
-      "mrp": 1199,
-      "discount_pct": 59.0,
-      "saving": 710,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DCG5GBYV?tag=lootkabhandar-21",
-      "image": "img/5604.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5604,
-      "posted_at": "2027-01-02T08:06:54+05:30"
     },
     {
       "kind": "coupon",
