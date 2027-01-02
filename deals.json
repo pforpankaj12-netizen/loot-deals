@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T12:50:31+05:30",
+  "updated_at": "2027-01-02T12:56:57+05:30",
   "deals": [
+    {
+      "title": "Kitchen Themed Preschool Toy with Mummy Pig, Unisex Aged 3+ ...Deal Price",
+      "price": 205,
+      "mrp": 1390,
+      "discount_pct": 85.3,
+      "saving": 1185,
+      "store": "Flipkart",
+      "link": "https://fktr.in/bb5eiKr",
+      "image": null,
+      "category": "Kitchen",
+      "telegram_msg_id": 5627,
+      "posted_at": "2027-01-02T12:56:57+05:30"
+    },
     {
       "title": "Clazki Stainless Steel Vacuum Insulated Flask 1L",
       "price": 699,
@@ -508,19 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 5585,
       "posted_at": "2027-01-01T20:40:11+05:30"
-    },
-    {
-      "title": "Bata Women's Slip-on Slipper",
-      "price": 134,
-      "mrp": 449,
-      "discount_pct": 70.0,
-      "saving": 315,
-      "store": "Amazon",
-      "link": "https://amazon.in/s?k=Bata&i=shoes&rh=n%3A1571283031%2Cn%3A1983396031%2Cn%3A1983578031%2Cp_123%3A5730760%257C627141%2Cp_6%3AA1WYWER0W24N8S%257CAWRHVFFS77KOB%2Cp_n_pct-off-with-tax%3A40-&s=price-asc-rank&ds=v1%3AVqqMCVr4gXd7jDKpqMFj7E04ca1KcyGZXouZqvJh938&btn_ref=srctok-0ea199b4e7bec2df&btn_type=ss&qid=1792208942&rnid=1983396031&ascsubtag=20270101clzsx3ed5ges&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 5584,
-      "posted_at": "2027-01-01T20:35:35+05:30"
     },
     {
       "kind": "coupon",
