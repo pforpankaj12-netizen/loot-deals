@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T13:48:13+05:30",
+  "updated_at": "2027-01-02T13:59:38+05:30",
   "deals": [
+    {
+      "title": "Loot : IFB 187L 5 Star Advanced Inverter Refrigerator • • Code at Checkout ➡ IFBREFDC1500",
+      "price": 13140,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GW2JYSDR?tag=lootkabhandar-21",
+      "image": "img/5637.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 5637,
+      "posted_at": "2027-01-02T13:59:38+05:30"
+    },
     {
       "title": "94% Off -Lotus Herbals White Glow 3-in-1 50 g At Rs.10",
       "price": 10,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5595,
       "posted_at": "2027-01-01T23:22:18+05:30"
-    },
-    {
-      "title": "Don't miss out on this amazing sound experience!boAt Aavante Bar 490 Soundbar Deal 🔥😍💥 Now only",
-      "price": 999,
-      "mrp": 3490,
-      "discount_pct": 71.0,
-      "saving": 2491,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CH3G9VR2?tag=lootkabhandar-21",
-      "image": "img/5594.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5594,
-      "posted_at": "2027-01-01T22:43:47+05:30"
     },
     {
       "kind": "coupon",
