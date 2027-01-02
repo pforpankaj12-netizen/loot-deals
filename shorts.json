@@ -1,7 +1,20 @@
 {
  "version": 1,
- "updated_at": "2027-01-02T15:02:22+05:30",
+ "updated_at": "2027-01-02T18:00:42+05:30",
  "shorts": [
+  {
+   "number": null,
+   "dir": "single-20270102-2-puma-smash-sneakers",
+   "series": "single-deal",
+   "title": "₹6,499 Wale PUMA Smash V2 Sneakers ₹2,499 Mein? 62% OFF! 👟",
+   "top_deal": "",
+   "discount_pct": 62.0,
+   "price": 6,
+   "mrp": null,
+   "video_id": "iP2tKkaMhgE",
+   "youtube_url": "https://www.youtube.com/shorts/iP2tKkaMhgE",
+   "posted_at": "2027-01-02T15:12:14.583189+05:30"
+  },
   {
    "number": null,
    "dir": "single-20270102-1-hasitam-kesar",
@@ -40,19 +53,6 @@
    "video_id": "mv5SrQZm3FM",
    "youtube_url": "https://www.youtube.com/shorts/mv5SrQZm3FM",
    "posted_at": "2027-01-01T15:12:32.193617+05:30"
-  },
-  {
-   "number": null,
-   "dir": "single-20270101-1-amazon-basics-stove",
-   "series": "single-deal",
-   "title": "₹7,999 Wala 3 Burner Gas Stove ₹1,688 Mein? 79% OFF! 🔥",
-   "top_deal": "",
-   "discount_pct": 79.0,
-   "price": 7,
-   "mrp": 7999,
-   "video_id": "2YfK_m9CgBM",
-   "youtube_url": "https://www.youtube.com/shorts/2YfK_m9CgBM",
-   "posted_at": "2027-01-01T09:12:15.726632+05:30"
   }
  ],
  "reels": [
