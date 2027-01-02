@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T10:56:51+05:30",
+  "updated_at": "2027-01-02T11:07:59+05:30",
   "deals": [
+    {
+      "title": "Dabur Gulabari Shower Gel 250ml | 99% Pure Glycerine",
+      "price": 89,
+      "mrp": 199,
+      "discount_pct": 55.0,
+      "saving": 110,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0CJLY8XS3?tag=lootkabhandar-21",
+      "image": "img/5619.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5619,
+      "posted_at": "2027-01-02T11:07:59+05:30"
+    },
     {
       "title": "IFB 241L 10 in 1 Convertible, Double Door Refrigerator • Code at Checkout ➡ IFBREF1500",
       "price": 22740,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5578,
       "posted_at": "2027-01-01T19:51:22+05:30"
-    },
-    {
-      "title": "Grab these stylish leggings before they’re gone!Athlisis Women Sports Leggings Deal 🔥😍💥 Now only",
-      "price": 720,
-      "mrp": 2499,
-      "discount_pct": 71.0,
-      "saving": 1779,
-      "store": "Ajio",
-      "link": "https://ajiio.in/Tk1WCkj",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5577,
-      "posted_at": "2027-01-01T19:39:47+05:30"
     },
     {
       "kind": "coupon",
