@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T08:41:04+05:30",
+  "updated_at": "2027-01-02T08:41:09+05:30",
   "deals": [
+    {
+      "title": "Don't miss out on this deal!Noise Deal 🔥😍💥 Now only",
+      "price": 1299,
+      "mrp": 5999,
+      "discount_pct": 78.0,
+      "saving": 4700,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0B6BQ711Q?tag=lootkabhandar-21",
+      "image": "img/5612.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5612,
+      "posted_at": "2027-01-02T08:41:09+05:30"
+    },
     {
       "title": "HIFFIN COB-250P Professional 250W RGB Continuous Video Light with Remote Control, 2800K-6800K CCT, Built-in Cooling Fan, 23000lx@1m, 95+ CRI, Bowens Mount, AC Powered, Studio Light for Video Shooting",
       "price": 8299,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5571,
       "posted_at": "2027-01-01T18:39:23+05:30"
-    },
-    {
-      "title": "Grab this stylish watch before it's gone!Adidas Unisex Analogue Watch Deal 🔥😍💥 Now just",
-      "price": 5139,
-      "mrp": 8995,
-      "discount_pct": 43.0,
-      "saving": 3856,
-      "store": "Ajio",
-      "link": "https://ajiio.in/6V5rLcI",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 5570,
-      "posted_at": "2027-01-01T18:34:30+05:30"
     },
     {
       "kind": "coupon",
