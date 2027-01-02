@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T20:42:27+05:30",
+  "updated_at": "2027-01-02T21:05:57+05:30",
   "deals": [
+    {
+      "title": "BENAVJI Traditional Prayer Mat for Puja Soft Velvet Aasan Pooja | Mandir | Yoga | Sitting | Meditation | Multipurpose Carpet Rug Square Shape Size 24 X 24 Inches Dark Brown Pack of 4",
+      "price": 85,
+      "mrp": 418,
+      "discount_pct": 79.7,
+      "saving": 333,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H419RFZZ?tag=lootkabhandar-21",
+      "image": "img/5669.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5669,
+      "posted_at": "2027-01-02T21:05:57+05:30"
+    },
     {
       "title": "Loot At 190 Carpet",
       "price": 190,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 5630,
       "posted_at": "2027-01-02T13:14:34+05:30"
-    },
-    {
-      "title": "BoroPlus Aloe Neem Body Lotion 400ml | 24-Hours Moisturisation with Cooling & Refreshing Care, Enriched with Aloe Vera, Neem & Vitamin E for Soft, Smooth Skin, Lightweight & Non-Sticky",
-      "price": 230,
-      "mrp": 525,
-      "discount_pct": 56.2,
-      "saving": 295,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BVVSGS6S?tag=lootkabhandar-21",
-      "image": "img/5629.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5629,
-      "posted_at": "2027-01-02T13:08:40+05:30"
     },
     {
       "kind": "coupon",
