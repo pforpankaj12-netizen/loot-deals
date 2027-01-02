@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T19:42:20+05:30",
+  "updated_at": "2027-01-02T19:46:22+05:30",
   "deals": [
+    {
+      "title": "5 Litre Insulated Water Jug with Tap | Keeps Water Cold for Hours | BPA-Free, Leak-Proof, Wide Mouth | Sturdy Handle | Travel, Picnic, Office & Home (Multicolor_Size 32.5x16x16)",
+      "price": 549,
+      "mrp": 1599,
+      "discount_pct": 66.0,
+      "saving": 1050,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H3FDJTXB?tag=lootkabhandar-21",
+      "image": "img/5665.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5665,
+      "posted_at": "2027-01-02T19:46:22+05:30"
+    },
+    {
+      "title": "okos Men's Jewellery 3D Cuboid Vertical Bar/Stick Stainless Steel Locket Pendant Necklace for Boys and Men PD1000871",
+      "price": 39,
+      "mrp": 999,
+      "discount_pct": 96.0,
+      "saving": 960,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0B46669GL?tag=lootkabhandar-21",
+      "image": "img/5664.jpg",
+      "category": "Jewellery",
+      "telegram_msg_id": 5664,
+      "posted_at": "2027-01-02T19:46:20+05:30"
+    },
     {
       "title": "Get ready for summer vibes!MISCHIEF Men Striped Regular Fit Mid-Rise Bermuda Shorts 🔥😍💥 Now only",
       "price": 514,
@@ -495,32 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 5626,
       "posted_at": "2027-01-02T12:50:31+05:30"
-    },
-    {
-      "title": "Marshmallow Printed Premium Mink Blanket for Double Bed, 1.5Kg | Super Soft,100% Polyester Blanket for Winters, Cold Weather & Nights | Soft Cozy Warm & Breathable |213x185 cm (6.9x6.1 Ft) | Assorted3",
-      "price": 313,
-      "mrp": 1499,
-      "discount_pct": 79.0,
-      "saving": 1186,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HFX93DSD?tag=lootkabhandar-21",
-      "image": "img/5625.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5625,
-      "posted_at": "2027-01-02T12:42:48+05:30"
-    },
-    {
-      "title": "True Elements Rolled Oats 2kg - Pure Wholegrain, High Fibre, High Protein Oats",
-      "price": 321,
-      "mrp": 800,
-      "discount_pct": 60.0,
-      "saving": 479,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B07SBMKVRV?tag=lootkabhandar-21",
-      "image": "img/5624.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5624,
-      "posted_at": "2027-01-02T12:42:45+05:30"
     },
     {
       "kind": "coupon",
