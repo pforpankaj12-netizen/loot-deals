@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T10:17:43+05:30",
+  "updated_at": "2027-01-02T10:29:16+05:30",
   "deals": [
+    {
+      "title": "Livon Keratin Shampoo",
+      "price": 277,
+      "mrp": null,
+      "discount_pct": 65.0,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FNN4954M?tag=lootkabhandar-21",
+      "image": "img/5614.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5614,
+      "posted_at": "2027-01-02T10:29:16+05:30"
+    },
     {
       "title": "ANGLE GOLD A2 Gir Cow Ghee 1L",
       "price": 999,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5573,
       "posted_at": "2027-01-01T18:52:20+05:30"
-    },
-    {
-      "title": "HAMMER Super Soft Silicone Cable, 1.2m Type-C to Type-C 60W, iPhone/Samsung/Laptops, Fast 480Mbps data transfer, Pure Copper, Durable/Tangle free, Supports CarPlay/Android Auto, 1 yr warranty, black.",
-      "price": 213,
-      "mrp": 1499,
-      "discount_pct": 86.0,
-      "saving": 1286,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FWJXWFGL?tag=lootkabhandar-21",
-      "image": "img/5572.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 5572,
-      "posted_at": "2027-01-01T18:39:26+05:30"
     },
     {
       "kind": "coupon",
