@@ -1,7 +1,20 @@
 {
  "version": 1,
- "updated_at": "2027-01-02T09:00:39+05:30",
+ "updated_at": "2027-01-02T12:00:37+05:30",
  "shorts": [
+  {
+   "number": null,
+   "dir": "single-20270102-1-hasitam-kesar",
+   "series": "single-deal",
+   "title": "₹2,499 Wala Kashmiri Kesar Powder ₹399 Mein? 84% OFF! ✨",
+   "top_deal": "",
+   "discount_pct": 84.0,
+   "price": 2,
+   "mrp": 2499,
+   "video_id": "LPqvOjlrELk",
+   "youtube_url": "https://www.youtube.com/shorts/LPqvOjlrELk",
+   "posted_at": "2027-01-02T09:12:10.071049+05:30"
+  },
   {
    "number": null,
    "dir": "single-20270101-3-hammer-cable",
@@ -40,19 +53,6 @@
    "video_id": "2YfK_m9CgBM",
    "youtube_url": "https://www.youtube.com/shorts/2YfK_m9CgBM",
    "posted_at": "2027-01-01T09:12:15.726632+05:30"
-  },
-  {
-   "number": null,
-   "dir": "single-20261231-3-kenneth-cole-watch",
-   "series": "single-deal",
-   "title": "₹8,950 Wali Kenneth Cole Watch ₹2,148 Mein? 76% OFF! ⌚",
-   "top_deal": "",
-   "discount_pct": 76.0,
-   "price": 8,
-   "mrp": null,
-   "video_id": "waJuilC8raI",
-   "youtube_url": "https://www.youtube.com/shorts/waJuilC8raI",
-   "posted_at": "2026-12-31T21:01:13.971298+05:30"
   }
  ],
  "reels": [
