@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T08:41:09+05:30",
+  "updated_at": "2027-01-02T10:17:43+05:30",
   "deals": [
+    {
+      "title": "ANGLE GOLD A2 Gir Cow Ghee 1L",
+      "price": 999,
+      "mrp": 3900,
+      "discount_pct": 74.0,
+      "saving": 2901,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HWKZMH3Q?tag=lootkabhandar-21",
+      "image": "img/5613.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5613,
+      "posted_at": "2027-01-02T10:17:43+05:30"
+    },
     {
       "title": "Don't miss out on this deal!Noise Deal 🔥😍💥 Now only",
       "price": 1299,
@@ -508,19 +521,6 @@
       "category": "Smartphone & Mobile",
       "telegram_msg_id": 5572,
       "posted_at": "2027-01-01T18:39:26+05:30"
-    },
-    {
-      "title": "Esteem King Heavy Marriage Door Set/Pachar/Dahej Bartans/Marriage Darwaja/Dwarchar/Dwarchar Bartan/Darwaza Sets/dwarchar steel bartan set (Rust Free) (14 Psc)",
-      "price": 12250,
-      "mrp": 25000,
-      "discount_pct": 51.0,
-      "saving": 12750,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GZ4FM3W9?tag=lootkabhandar-21",
-      "image": "img/5571.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5571,
-      "posted_at": "2027-01-01T18:39:23+05:30"
     },
     {
       "kind": "coupon",
