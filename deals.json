@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T17:24:29+05:30",
+  "updated_at": "2027-01-02T17:45:29+05:30",
   "deals": [
+    {
+      "title": "Havells 11 Fin Oil Filled Room Heater (OFR) | India's No 1 Oil Heater Brand | 40% Faster Heating | 45% Longer Heat Retention | Advanced New U-Tech Fast Heating Fins with 10-Year Warranty | Black",
+      "price": 8999,
+      "mrp": 18025,
+      "discount_pct": 50.0,
+      "saving": 9026,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0DC46KFK1?tag=lootkabhandar-21",
+      "image": "img/5655.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 5655,
+      "posted_at": "2027-01-02T17:45:29+05:30"
+    },
+    {
+      "title": "Xtrim Adjustable 4-Wheel Inline Skates for Kids, 8-14 yrs with RGB LED Wheels on Front Wheel, Triple Lock Safety, ABEC-7 Bearings, Breathable, Size 38–41, Skating Shoes",
+      "price": 999,
+      "mrp": 1999,
+      "discount_pct": 50.0,
+      "saving": 1000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H4QRF4GX?tag=lootkabhandar-21",
+      "image": "img/5654.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 5654,
+      "posted_at": "2027-01-02T17:45:26+05:30"
+    },
+    {
+      "title": "Panasonic CR-1620 Lithium Coin Battery 3v - Pack of 5 Provide Long Lasting Power in a Variety of Devices,from keyless-Entry fobs to Toys",
+      "price": 133,
+      "mrp": 400,
+      "discount_pct": 67.0,
+      "saving": 267,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B00FV03OWA?tag=lootkabhandar-21",
+      "image": "img/5653.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5653,
+      "posted_at": "2027-01-02T17:45:23+05:30"
+    },
     {
       "title": "Loot : IFB 197L 5 Star Advanced Inverter Refrigerator • Code at Checkout ➡ IFBREFDC1500",
       "price": 12240,
@@ -482,45 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 5615,
       "posted_at": "2027-01-02T10:41:55+05:30"
-    },
-    {
-      "title": "Livon Keratin Shampoo",
-      "price": 277,
-      "mrp": null,
-      "discount_pct": 65.0,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FNN4954M?tag=lootkabhandar-21",
-      "image": "img/5614.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5614,
-      "posted_at": "2027-01-02T10:29:16+05:30"
-    },
-    {
-      "title": "ANGLE GOLD A2 Gir Cow Ghee 1L",
-      "price": 999,
-      "mrp": 3900,
-      "discount_pct": 74.0,
-      "saving": 2901,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HWKZMH3Q?tag=lootkabhandar-21",
-      "image": "img/5613.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5613,
-      "posted_at": "2027-01-02T10:17:43+05:30"
-    },
-    {
-      "title": "Don't miss out on this deal!Noise Deal 🔥😍💥 Now only",
-      "price": 1299,
-      "mrp": 5999,
-      "discount_pct": 78.0,
-      "saving": 4700,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0B6BQ711Q?tag=lootkabhandar-21",
-      "image": "img/5612.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5612,
-      "posted_at": "2027-01-02T08:41:09+05:30"
     },
     {
       "kind": "coupon",
