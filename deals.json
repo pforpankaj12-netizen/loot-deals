@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T08:19:20+05:30",
+  "updated_at": "2027-01-02T08:41:04+05:30",
   "deals": [
+    {
+      "title": "HIFFIN COB-250P Professional 250W RGB Continuous Video Light with Remote Control, 2800K-6800K CCT, Built-in Cooling Fan, 23000lx@1m, 95+ CRI, Bowens Mount, AC Powered, Studio Light for Video Shooting",
+      "price": 8299,
+      "mrp": 13999,
+      "discount_pct": 41.0,
+      "saving": 5700,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FQPDFSY4?tag=lootkabhandar-21",
+      "image": "img/5611.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5611,
+      "posted_at": "2027-01-02T08:41:04+05:30"
+    },
+    {
+      "title": "S P Heavy Duty 25 watt Soldering Iron",
+      "price": 65,
+      "mrp": 499,
+      "discount_pct": 87.0,
+      "saving": 434,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0BDRDNXYD?tag=lootkabhandar-21",
+      "image": "img/5610.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5610,
+      "posted_at": "2027-01-02T08:41:02+05:30"
+    },
+    {
+      "title": "Sink Dish Washer Lightweight Mini Dishwasher for Trip College Room Household Blue",
+      "price": 3881,
+      "mrp": 9607,
+      "discount_pct": 60.0,
+      "saving": 5726,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HT2SM4Z4?tag=lootkabhandar-21",
+      "image": "img/5609.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5609,
+      "posted_at": "2027-01-02T08:41:00+05:30"
+    },
     {
       "title": "Lavie Bags & Backpacks – Up to , from",
       "price": 399,
@@ -482,45 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 5570,
       "posted_at": "2027-01-01T18:34:30+05:30"
-    },
-    {
-      "title": "Zebronics Rechargeable Wireless Mouse, Dual Mode, 2400 DPI",
-      "price": 549,
-      "mrp": 1299,
-      "discount_pct": 58.0,
-      "saving": 750,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GN34LC1H?tag=lootkabhandar-21",
-      "image": "img/5569.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5569,
-      "posted_at": "2027-01-01T18:04:01+05:30"
-    },
-    {
-      "title": "LAttitude By Provogue Core Cabin Suitcase 55cm",
-      "price": 999,
-      "mrp": 8999,
-      "discount_pct": 89.0,
-      "saving": 8000,
-      "store": "Amazon",
-      "link": "https://amazon.in/stores/page/preview?isPreview=1&isSlp=1&asins=B0H4267PNT%2CB0H4256W41%2CB0H423QPNR&ascsubtag=20270101clggtznfz2da&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5568,
-      "posted_at": "2027-01-01T17:18:24+05:30"
-    },
-    {
-      "title": "Unbeatable style alert!PUMA Sneakers Deal 🔥😍💥 Now only",
-      "price": 4319,
-      "mrp": 8999,
-      "discount_pct": 52.0,
-      "saving": 4680,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HF7GN9YV?tag=lootkabhandar-21",
-      "image": "img/5567.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 5567,
-      "posted_at": "2027-01-01T16:55:10+05:30"
     },
     {
       "kind": "coupon",
