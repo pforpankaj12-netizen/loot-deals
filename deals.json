@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T14:49:03+05:30",
+  "updated_at": "2027-01-02T15:21:45+05:30",
   "deals": [
+    {
+      "title": "SHAHI NUTS Anjeer Dried Figs 1kg",
+      "price": 599,
+      "mrp": 1200,
+      "discount_pct": 50.0,
+      "saving": 601,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HTDZFMCX?tag=lootkabhandar-21",
+      "image": "img/5642.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5642,
+      "posted_at": "2027-01-02T15:21:45+05:30"
+    },
     {
       "title": "Crompton Quartz Heater 800 Watt Room Heater",
       "price": 849,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 5602,
       "posted_at": "2027-01-02T08:06:41+05:30"
-    },
-    {
-      "title": "Get ready for your next adventure!Wesley Premium Water-resistant Laptop Backpack Deal 🔥😍💥 Now only",
-      "price": 679,
-      "mrp": null,
-      "discount_pct": 77.0,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0G1BSZR9D?tag=lootkabhandar-21",
-      "image": "img/5599.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5599,
-      "posted_at": "2027-01-01T23:39:59+05:30"
     },
     {
       "kind": "coupon",
