@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T13:59:38+05:30",
+  "updated_at": "2027-01-02T14:43:41+05:30",
   "deals": [
+    {
+      "title": "Vim Dishwash Lemon Bar, 200g Each, Pack of 7, Power of 100 Lemons",
+      "price": 193,
+      "mrp": 27571,
+      "discount_pct": 99.0,
+      "saving": 27378,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0H58MT2D7?tag=lootkabhandar-21",
+      "image": "img/5640.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5640,
+      "posted_at": "2027-01-02T14:43:41+05:30"
+    },
+    {
+      "title": "Shan Chapli Kabab Mixed Masala 100g (Pack of 2)",
+      "price": 121,
+      "mrp": 198,
+      "discount_pct": 39.0,
+      "saving": 77,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GMQXKQM6?tag=lootkabhandar-21",
+      "image": "img/5639.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5639,
+      "posted_at": "2027-01-02T14:43:36+05:30"
+    },
+    {
+      "title": "Creative's Practice Maths at Home Multiplication, Learning Board Game, Educational Maths Game for Kids, Children Activity, Reinforce Math Skills for Kids, Ages 5 & Up",
+      "price": 176,
+      "mrp": 399,
+      "discount_pct": 56.0,
+      "saving": 223,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B00N2FOU4C?tag=lootkabhandar-21",
+      "image": "img/5638.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5638,
+      "posted_at": "2027-01-02T14:43:34+05:30"
+    },
     {
       "title": "Loot : IFB 187L 5 Star Advanced Inverter Refrigerator • • Code at Checkout ➡ IFBREFDC1500",
       "price": 13140,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5598,
       "posted_at": "2027-01-01T23:33:47+05:30"
-    },
-    {
-      "title": "Zivame Double Layered Wirefree No Sag Bra - Navy Peony💰 ₹130 ~₹449~ · 71% offZivame Layering Tights - Black💰 ₹109 ~₹545~ · 80% offZivame Padded Non Wired 3/4th Coverage T-Shirt Bra - Whisper White💰 ₹348 ~₹899~ · 61% offZivame Padded Wired 3/4th Coverage T-Shirt Bra - Raspberry Radiance💰 ₹329 ~₹1,199~ · 73% off🛒 Amazon🔗 https://amazon.in/s?k=Zivame&i=apparel&rh=n%3A1571271031%2Cp_123%3A432958%2Cp_6%3AA1WYWER0W24N8S%2Cp_n_pct-off-with-tax%3A27060456031&qid=1798824177&rnid=2665398031&ds=v1%3AsiUWsn8MUx2AcGHb%2FakMBtk4bvSGI6CabbGbJkQ2Cus&ascsubtag=20270101clt77q1b9ujj&tag=lootkabhandar-21🔗 https://amazon.in/s?k=clovia&rh=p_123%3A87273%2Cp_6%3AA1WYWER0W24N8S%2Cp_n_pct-off-with-tax%3A27060457031&qid=1797954853&rnid=2665398031&ds=v1%3A8Ps8gjok1dictbim0c3uWk1oGKW%2Fx8oynMwU3eXy3ik&ascsubtag=20270101cl2yy595p9p4&tag=lootkabhandar-21",
-      "price": 130,
-      "mrp": 449,
-      "discount_pct": 71.0,
-      "saving": 319,
-      "store": "Amazon",
-      "link": "https://amazon.in/s?k=Zivame&i=apparel&rh=n%3A1571271031%2Cp_123%3A432958%2Cp_6%3AA1WYWER0W24N8S%2Cp_n_pct-off-with-tax%3A27060456031&qid=1798824177&rnid=2665398031&ds=v1%3AsiUWsn8MUx2AcGHb%2FakMBtk4bvSGI6CabbGbJkQ2Cus&ascsubtag=20270101clt77q1b9ujj&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 5597,
-      "posted_at": "2027-01-01T23:22:28+05:30"
-    },
-    {
-      "title": "Jmax Stainless Steel Water Bottle 1000ML",
-      "price": 149,
-      "mrp": 249,
-      "discount_pct": 40.0,
-      "saving": 100,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0GPJN612Y?tag=lootkabhandar-21",
-      "image": "img/5596.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5596,
-      "posted_at": "2027-01-01T23:22:24+05:30"
-    },
-    {
-      "title": "Park Avenue Voyage Signature Collection 120Ml",
-      "price": 143,
-      "mrp": 299,
-      "discount_pct": 57.0,
-      "saving": 156,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B084V46KGT?tag=lootkabhandar-21",
-      "image": "img/5595.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5595,
-      "posted_at": "2027-01-01T23:22:18+05:30"
     },
     {
       "kind": "coupon",
