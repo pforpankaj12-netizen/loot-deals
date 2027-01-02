@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T16:44:43+05:30",
+  "updated_at": "2027-01-02T17:06:54+05:30",
   "deals": [
+    {
+      "title": "Milton Stacko 360 Air Tight Food Grade Modular Plastic Conta...✅ DEAL PRICE : ❌ REGLUR Price",
+      "price": 330,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GLZWKCNT?tag=lootkabhandar-21",
+      "image": "img/5650.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5650,
+      "posted_at": "2027-01-02T17:06:54+05:30"
+    },
+    {
+      "title": "MILTON Oscar Pack of 6 Water Bottles, 1 Litre each",
+      "price": 139,
+      "mrp": 540,
+      "discount_pct": 74.0,
+      "saving": 401,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0784SZJGB?tag=lootkabhandar-21",
+      "image": "img/5649.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5649,
+      "posted_at": "2027-01-02T17:06:02+05:30"
+    },
+    {
+      "title": "Samsung Original 65W Tri Port Charger",
+      "price": 900,
+      "mrp": 4499,
+      "discount_pct": 80.0,
+      "saving": 3599,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0BG4JX79W?tag=lootkabhandar-21",
+      "image": "img/5648.jpg",
+      "category": "Electronics",
+      "telegram_msg_id": 5648,
+      "posted_at": "2027-01-02T17:05:43+05:30"
+    },
     {
       "title": "Agrion Natural Peanut Butter, 20 Single-Serve Sachets, 640g",
       "price": 299,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5610,
       "posted_at": "2027-01-02T08:41:02+05:30"
-    },
-    {
-      "title": "Sink Dish Washer Lightweight Mini Dishwasher for Trip College Room Household Blue",
-      "price": 3881,
-      "mrp": 9607,
-      "discount_pct": 60.0,
-      "saving": 5726,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HT2SM4Z4?tag=lootkabhandar-21",
-      "image": "img/5609.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5609,
-      "posted_at": "2027-01-02T08:41:00+05:30"
-    },
-    {
-      "title": "Lavie Bags & Backpacks – Up to , from",
-      "price": 399,
-      "mrp": 899,
-      "discount_pct": 88.0,
-      "saving": 500,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/s?k=Lavie+Sport&i=luggage&rh=n%3A2917431031%2Cp_89%3ALavie_Sport%2Cp_n_pct-off-with-tax%3A27060457031&s=price-asc-rank&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5608,
-      "posted_at": "2027-01-02T08:19:20+05:30"
-    },
-    {
-      "title": "Fresh Meat",
-      "price": 300,
-      "mrp": 600,
-      "discount_pct": 50.0,
-      "saving": 300,
-      "store": "Amazon",
-      "link": "https://amazon.in/fmc/learn-more?ascsubtag=20270102cl2ud8y5vtza&tag=lootkabhandar-21",
-      "image": null,
-      "category": "Other",
-      "telegram_msg_id": 5607,
-      "posted_at": "2027-01-02T08:19:02+05:30"
     },
     {
       "kind": "coupon",
