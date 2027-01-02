@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T13:20:15+05:30",
+  "updated_at": "2027-01-02T13:37:06+05:30",
   "deals": [
+    {
+      "title": "Grab these stylish kicks before they’re gone!PUMA Unisex Adult Smash V2 L Perf Sneakers Deal 🔥😍💥 Now only",
+      "price": 2499,
+      "mrp": 6499,
+      "discount_pct": 62.0,
+      "saving": 4000,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B077MDTK2P?tag=lootkabhandar-21",
+      "image": "img/5632.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 5632,
+      "posted_at": "2027-01-02T13:37:06+05:30"
+    },
     {
       "title": "MILTON Hydrameal Combo Set Lunch Box",
       "price": 210,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5590,
       "posted_at": "2027-01-01T22:04:13+05:30"
-    },
-    {
-      "title": "The Indian Garage Co Men Comfort Straight Fit Blazer",
-      "price": 1160,
-      "mrp": 4299,
-      "discount_pct": 73.0,
-      "saving": 3139,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DBQ9R2GS?tag=lootkabhandar-21",
-      "image": "img/5589.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 5589,
-      "posted_at": "2027-01-01T21:20:49+05:30"
     },
     {
       "kind": "coupon",
