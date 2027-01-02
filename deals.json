@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T15:21:45+05:30",
+  "updated_at": "2027-01-02T15:43:47+05:30",
   "deals": [
+    {
+      "title": "IFB 206L 5 Star Advanced Inverter Direct-Cool Single Door Refrigerator with 30 Hrs Cooling Retention, Big Vegetable Box, 4 Year Super Warranty & Base Stand (2026, IFBDC-232EYOSED, Onyx Grey)",
+      "price": 14740,
+      "mrp": 20990,
+      "discount_pct": 29.8,
+      "saving": 6250,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GW345QCM?tag=lootkabhandar-21",
+      "image": "img/5643.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 5643,
+      "posted_at": "2027-01-02T15:43:47+05:30"
+    },
     {
       "title": "SHAHI NUTS Anjeer Dried Figs 1kg",
       "price": 599,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5603,
       "posted_at": "2027-01-02T08:06:49+05:30"
-    },
-    {
-      "title": "MILTON Graze Lunch Box, 2 Round Containers 320ml",
-      "price": 232,
-      "mrp": 605,
-      "discount_pct": 66.0,
-      "saving": 373,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DHCRCC3M?tag=lootkabhandar-21",
-      "image": "img/5602.jpg",
-      "category": "Kitchen",
-      "telegram_msg_id": 5602,
-      "posted_at": "2027-01-02T08:06:41+05:30"
     },
     {
       "kind": "coupon",
