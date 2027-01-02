@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T14:43:41+05:30",
+  "updated_at": "2027-01-02T14:49:03+05:30",
   "deals": [
+    {
+      "title": "Crompton Quartz Heater 800 Watt Room Heater",
+      "price": 849,
+      "mrp": 1999,
+      "discount_pct": 57.0,
+      "saving": 1150,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HQ6TL4WQ?tag=lootkabhandar-21",
+      "image": "img/5641.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 5641,
+      "posted_at": "2027-01-02T14:49:03+05:30"
+    },
     {
       "title": "Vim Dishwash Lemon Bar, 200g Each, Pack of 7, Power of 100 Lemons",
       "price": 193,
@@ -508,19 +521,6 @@
       "category": "Electronics",
       "telegram_msg_id": 5599,
       "posted_at": "2027-01-01T23:39:59+05:30"
-    },
-    {
-      "title": "Signoraware BPA Free Plastic Big Spice Shaker 140ml",
-      "price": 72,
-      "mrp": 150,
-      "discount_pct": 52.0,
-      "saving": 78,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0D15GKBP5?tag=lootkabhandar-21",
-      "image": "img/5598.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5598,
-      "posted_at": "2027-01-01T23:33:47+05:30"
     },
     {
       "kind": "coupon",
