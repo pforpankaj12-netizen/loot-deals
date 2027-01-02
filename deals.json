@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T18:20:17+05:30",
+  "updated_at": "2027-01-02T18:47:56+05:30",
   "deals": [
+    {
+      "title": "Haldiram's Nagpur Soya Sticks (Pack Of 4 X 200 Gram)",
+      "price": 100,
+      "mrp": 168,
+      "discount_pct": 40.0,
+      "saving": 68,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B07XMM1RVF?tag=lootkabhandar-21",
+      "image": "img/5659.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5659,
+      "posted_at": "2027-01-02T18:47:56+05:30"
+    },
     {
       "title": "Homica 5-in-1 Laundry Detergent Capsules 16-Capsules",
       "price": 99,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 5619,
       "posted_at": "2027-01-02T11:07:59+05:30"
-    },
-    {
-      "title": "IFB 241L 10 in 1 Convertible, Double Door Refrigerator • Code at Checkout ➡ IFBREF1500",
-      "price": 22740,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0GXJWFR48?tag=lootkabhandar-21",
-      "image": "img/5618.jpg",
-      "category": "Home & Appliances",
-      "telegram_msg_id": 5618,
-      "posted_at": "2027-01-02T10:56:51+05:30"
     },
     {
       "kind": "coupon",
