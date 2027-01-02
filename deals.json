@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T17:52:06+05:30",
+  "updated_at": "2027-01-02T18:03:23+05:30",
   "deals": [
+    {
+      "title": "VAS COLLECTIONS Premium Double Bedsheet with 2 Pillow Covers",
+      "price": 219,
+      "mrp": 399,
+      "discount_pct": 45.0,
+      "saving": 180,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HFJNQPP7?tag=lootkabhandar-21",
+      "image": "img/5657.jpg",
+      "category": "Home & Appliances",
+      "telegram_msg_id": 5657,
+      "posted_at": "2027-01-02T18:03:23+05:30"
+    },
     {
       "title": "BOROPLUS FromMaa Gentle Baby Shampoo 400 ml",
       "price": 175,
@@ -508,19 +521,6 @@
       "category": "Fashion",
       "telegram_msg_id": 5617,
       "posted_at": "2027-01-02T10:50:55+05:30"
-    },
-    {
-      "title": "Tramontina Softta Heat‑Safe Whisk – Stainless Steel Whisk with Grey Rubber Grip – 210 °C Safe – Perfect for Mixing, Whipping, Blending",
-      "price": 199,
-      "mrp": 295,
-      "discount_pct": 33.0,
-      "saving": 96,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0FCG2PXQY?tag=lootkabhandar-21",
-      "image": "img/5616.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5616,
-      "posted_at": "2027-01-02T10:41:57+05:30"
     },
     {
       "kind": "coupon",
