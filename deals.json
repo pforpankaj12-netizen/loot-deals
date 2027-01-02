@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T20:04:15+05:30",
+  "updated_at": "2027-01-02T20:21:03+05:30",
   "deals": [
+    {
+      "title": "Men's Printed Sweatshirt for Winter | Cotton Fleece",
+      "price": 689,
+      "mrp": 4999,
+      "discount_pct": 86.0,
+      "saving": 4310,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HPBC46RD?tag=lootkabhandar-21",
+      "image": "img/5667.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 5667,
+      "posted_at": "2027-01-02T20:21:03+05:30"
+    },
     {
       "title": "Praylady Stainless Steel Strainer Pot (3L) · Praylady Iron Dosa Tawa & Griddle (30cm)",
       "price": 1555,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5628,
       "posted_at": "2027-01-02T13:02:30+05:30"
-    },
-    {
-      "title": "Kitchen Themed Preschool Toy with Mummy Pig, Unisex Aged 3+ ...Deal Price",
-      "price": 205,
-      "mrp": 1390,
-      "discount_pct": 85.3,
-      "saving": 1185,
-      "store": "Flipkart",
-      "link": "https://fktr.in/bb5eiKr",
-      "image": null,
-      "category": "Kitchen",
-      "telegram_msg_id": 5627,
-      "posted_at": "2027-01-02T12:56:57+05:30"
     },
     {
       "kind": "coupon",
