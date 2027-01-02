@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T20:21:03+05:30",
+  "updated_at": "2027-01-02T20:42:27+05:30",
   "deals": [
+    {
+      "title": "Loot At 190 Carpet",
+      "price": 190,
+      "mrp": 345,
+      "discount_pct": 45.0,
+      "saving": 155,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0HBB4B6MY?tag=lootkabhandar-21",
+      "image": "img/5668.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5668,
+      "posted_at": "2027-01-02T20:42:27+05:30"
+    },
     {
       "title": "Men's Printed Sweatshirt for Winter | Cotton Fleece",
       "price": 689,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5629,
       "posted_at": "2027-01-02T13:08:40+05:30"
-    },
-    {
-      "title": "Biotique Bio Pearl White Facial Kit 65g",
-      "price": 162,
-      "mrp": 450,
-      "discount_pct": 64.0,
-      "saving": 288,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B07KCYQW3Z?tag=lootkabhandar-21",
-      "image": "img/5628.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5628,
-      "posted_at": "2027-01-02T13:02:30+05:30"
     },
     {
       "kind": "coupon",
