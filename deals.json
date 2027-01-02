@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T15:43:47+05:30",
+  "updated_at": "2027-01-02T16:32:37+05:30",
   "deals": [
+    {
+      "title": "DiSano Classic Peanut Butter Crunchy, 924g, 25g Protein, Roasted Peanuts,Trans Fat Free, Gluten Free, Ideal for Pre & Post-Workout, Healthy Spread for Breakfast & Snacking",
+      "price": 200,
+      "mrp": 499,
+      "discount_pct": 60.0,
+      "saving": 299,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0BFDJNDBT?tag=lootkabhandar-21",
+      "image": "img/5644.jpg",
+      "category": "Grocery & Food",
+      "telegram_msg_id": 5644,
+      "posted_at": "2027-01-02T16:32:37+05:30"
+    },
     {
       "title": "IFB 206L 5 Star Advanced Inverter Direct-Cool Single Door Refrigerator with 30 Hrs Cooling Retention, Big Vegetable Box, 4 Year Super Warranty & Base Stand (2026, IFBDC-232EYOSED, Onyx Grey)",
       "price": 14740,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5604,
       "posted_at": "2027-01-02T08:06:54+05:30"
-    },
-    {
-      "title": "DABUR Fem Fruity Squash Soft & Safe Handwash - 1500Ml | Germ Protection | Enriched With Goodness Of Coconut Milk & Vitamin E | Long Lasting Fragrance",
-      "price": 106,
-      "mrp": 199,
-      "discount_pct": 47.0,
-      "saving": 93,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0D314FYDY?tag=lootkabhandar-21",
-      "image": "img/5603.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5603,
-      "posted_at": "2027-01-02T08:06:49+05:30"
     },
     {
       "kind": "coupon",
