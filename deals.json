@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T17:06:54+05:30",
+  "updated_at": "2027-01-02T17:13:14+05:30",
   "deals": [
+    {
+      "title": "Flipkart TFV Solid Babydoll @ Just ! 😍👗 Stylish Red Lace Babydoll ❤ MRP : Deal Price : 🎉 ✨ Grab this gorgeous deal at an amazing price!🛍 Shop Now",
+      "price": 300,
+      "mrp": 1999,
+      "discount_pct": 85.0,
+      "saving": 1699,
+      "store": "Flipkart",
+      "link": "https://fktr.in/cfjrLz1",
+      "image": "img/5651.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5651,
+      "posted_at": "2027-01-02T17:13:14+05:30"
+    },
     {
       "title": "Milton Stacko 360 Air Tight Food Grade Modular Plastic Conta...✅ DEAL PRICE : ❌ REGLUR Price",
       "price": 330,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5611,
       "posted_at": "2027-01-02T08:41:04+05:30"
-    },
-    {
-      "title": "S P Heavy Duty 25 watt Soldering Iron",
-      "price": 65,
-      "mrp": 499,
-      "discount_pct": 87.0,
-      "saving": 434,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BDRDNXYD?tag=lootkabhandar-21",
-      "image": "img/5610.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5610,
-      "posted_at": "2027-01-02T08:41:02+05:30"
     },
     {
       "kind": "coupon",
