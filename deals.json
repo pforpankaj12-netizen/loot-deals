@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T18:03:23+05:30",
+  "updated_at": "2027-01-02T18:20:17+05:30",
   "deals": [
+    {
+      "title": "Homica 5-in-1 Laundry Detergent Capsules 16-Capsules",
+      "price": 99,
+      "mrp": 499,
+      "discount_pct": 80.0,
+      "saving": 400,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B0GNBWWW46?tag=lootkabhandar-21",
+      "image": "img/5658.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5658,
+      "posted_at": "2027-01-02T18:20:17+05:30"
+    },
     {
       "title": "VAS COLLECTIONS Premium Double Bedsheet with 2 Pillow Covers",
       "price": 219,
@@ -508,19 +521,6 @@
       "category": "Home & Appliances",
       "telegram_msg_id": 5618,
       "posted_at": "2027-01-02T10:56:51+05:30"
-    },
-    {
-      "title": "The Indian Garage Co Printed Shirt with Curved Hemline💰 ₹304 ₹1599 · 81% offThe Indian Garage Co Men Slim Fit Tropical Print Shirt💰 ₹313 ₹1649 · 81% off🛒 AJIO🔗",
-      "price": 304,
-      "mrp": 1599,
-      "discount_pct": 81.0,
-      "saving": 1295,
-      "store": "Ajio",
-      "link": "https://ajiio.in/xp3ge4b",
-      "image": null,
-      "category": "Fashion",
-      "telegram_msg_id": 5617,
-      "posted_at": "2027-01-02T10:50:55+05:30"
     },
     {
       "kind": "coupon",
