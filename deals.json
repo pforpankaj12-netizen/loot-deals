@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T10:29:16+05:30",
+  "updated_at": "2027-01-02T10:41:57+05:30",
   "deals": [
+    {
+      "title": "Tramontina Softta Heat‑Safe Whisk – Stainless Steel Whisk with Grey Rubber Grip – 210 °C Safe – Perfect for Mixing, Whipping, Blending",
+      "price": 199,
+      "mrp": 295,
+      "discount_pct": 33.0,
+      "saving": 96,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0FCG2PXQY?tag=lootkabhandar-21",
+      "image": "img/5616.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5616,
+      "posted_at": "2027-01-02T10:41:57+05:30"
+    },
+    {
+      "title": "KELO-COTE Scar Gel for Scars 6g",
+      "price": 1599,
+      "mrp": 26650,
+      "discount_pct": 94.0,
+      "saving": 25051,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B004Q1VP1C?tag=lootkabhandar-21",
+      "image": "img/5615.jpg",
+      "category": "Beauty & Personal Care",
+      "telegram_msg_id": 5615,
+      "posted_at": "2027-01-02T10:41:55+05:30"
+    },
     {
       "title": "Livon Keratin Shampoo",
       "price": 277,
@@ -495,32 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5575,
       "posted_at": "2027-01-01T19:26:33+05:30"
-    },
-    {
-      "title": "Goodies Dog Treats Long Lasting Dental Bar 6 x 85g",
-      "price": 780,
-      "mrp": 2223,
-      "discount_pct": 65.0,
-      "saving": 1443,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B08SM7JH9T?tag=lootkabhandar-21",
-      "image": "img/5574.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5574,
-      "posted_at": "2027-01-01T19:04:22+05:30"
-    },
-    {
-      "title": "ANT G30 Gaming Mouse, Wired, RGB Backlit, Adjustable DPI",
-      "price": 399,
-      "mrp": 1199,
-      "discount_pct": 67.0,
-      "saving": 800,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DV92LTHN?tag=lootkabhandar-21",
-      "image": "img/5573.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5573,
-      "posted_at": "2027-01-01T18:52:20+05:30"
     },
     {
       "kind": "coupon",
