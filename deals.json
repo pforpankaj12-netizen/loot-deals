@@ -1,7 +1,46 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T11:31:45+05:30",
+  "updated_at": "2027-01-02T12:42:48+05:30",
   "deals": [
+    {
+      "title": "Marshmallow Printed Premium Mink Blanket for Double Bed, 1.5Kg | Super Soft,100% Polyester Blanket for Winters, Cold Weather & Nights | Soft Cozy Warm & Breathable |213x185 cm (6.9x6.1 Ft) | Assorted3",
+      "price": 313,
+      "mrp": 1499,
+      "discount_pct": 79.0,
+      "saving": 1186,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0HFX93DSD?tag=lootkabhandar-21",
+      "image": "img/5625.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5625,
+      "posted_at": "2027-01-02T12:42:48+05:30"
+    },
+    {
+      "title": "True Elements Rolled Oats 2kg - Pure Wholegrain, High Fibre, High Protein Oats",
+      "price": 321,
+      "mrp": 800,
+      "discount_pct": 60.0,
+      "saving": 479,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B07SBMKVRV?tag=lootkabhandar-21",
+      "image": "img/5624.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5624,
+      "posted_at": "2027-01-02T12:42:45+05:30"
+    },
+    {
+      "title": "2Pcs Coffee Dosing Cup,Coffee Measuring Cup for Coffee Beans and Espresso Cup, Multi-Purpose Kitchen Measuring Tool with Dosing for Home Use,White",
+      "price": 349,
+      "mrp": 649,
+      "discount_pct": 46.0,
+      "saving": 300,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0GV3T7S1L?tag=lootkabhandar-21",
+      "image": "img/5623.jpg",
+      "category": "Kitchen",
+      "telegram_msg_id": 5623,
+      "posted_at": "2027-01-02T12:42:43+05:30"
+    },
     {
       "title": "Toybharat Kids Toys Starts",
       "price": 99,
@@ -482,45 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5583,
       "posted_at": "2027-01-01T20:35:05+05:30"
-    },
-    {
-      "title": "Hasitam Pure Kashmiri Kesar Saffron Powder 5g",
-      "price": 399,
-      "mrp": 2499,
-      "discount_pct": 84.0,
-      "saving": 2100,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0HR8LPXKH?tag=lootkabhandar-21",
-      "image": "img/5582.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5582,
-      "posted_at": "2027-01-01T20:34:48+05:30"
-    },
-    {
-      "title": "Grab this deal before it's gone!Lenovo V15 G4 Laptop🔥💥 Now just",
-      "price": 44999,
-      "mrp": 99000,
-      "discount_pct": 55.0,
-      "saving": 54001,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0CL7CMTXS?tag=lootkabhandar-21",
-      "image": "img/5581.jpg",
-      "category": "Electronics",
-      "telegram_msg_id": 5581,
-      "posted_at": "2027-01-01T20:28:55+05:30"
-    },
-    {
-      "title": "Wiz Cleen Rose Floor & Surface Cleaner 1L Refill (Pack of 2)",
-      "price": 102,
-      "mrp": 200,
-      "discount_pct": 49.0,
-      "saving": 98,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0DTPK531C?tag=lootkabhandar-21",
-      "image": "img/5580.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5580,
-      "posted_at": "2027-01-01T20:21:36+05:30"
     },
     {
       "kind": "coupon",
