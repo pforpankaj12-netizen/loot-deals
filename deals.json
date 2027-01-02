@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T21:05:57+05:30",
+  "updated_at": "2027-01-02T21:13:03+05:30",
   "deals": [
+    {
+      "title": "₹3,000 off with ICICI Credit Card▪️Lenovo IdeaPad Slim 3 AMD Ryzen 5 (16 GB/512 GB SSD) Laptop @61,740",
+      "price": 61740,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Flipkart",
+      "link": "https://fktr.in/SmNxkxb",
+      "image": null,
+      "category": "Electronics",
+      "telegram_msg_id": 5670,
+      "posted_at": "2027-01-02T21:13:03+05:30"
+    },
     {
       "title": "BENAVJI Traditional Prayer Mat for Puja Soft Velvet Aasan Pooja | Mandir | Yoga | Sitting | Meditation | Multipurpose Carpet Rug Square Shape Size 24 X 24 Inches Dark Brown Pack of 4",
       "price": 85,
@@ -508,19 +521,6 @@
       "category": "Kitchen",
       "telegram_msg_id": 5631,
       "posted_at": "2027-01-02T13:20:15+05:30"
-    },
-    {
-      "title": "adidas Fabric Analog Green Dial & Band Unisex's Watch-Aosy22...✅ DEAL PRICE : ❌ REGLUR Price",
-      "price": 3082,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0BZWSB63M?tag=lootkabhandar-21",
-      "image": "img/5630.jpg",
-      "category": "Fashion",
-      "telegram_msg_id": 5630,
-      "posted_at": "2027-01-02T13:14:34+05:30"
     },
     {
       "kind": "coupon",
