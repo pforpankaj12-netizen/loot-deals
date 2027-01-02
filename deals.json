@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T11:07:59+05:30",
+  "updated_at": "2027-01-02T11:19:40+05:30",
   "deals": [
+    {
+      "title": "Treo by Milton All Fresh Round Glass Tiffin Box",
+      "price": 330,
+      "mrp": 1045,
+      "discount_pct": 68.0,
+      "saving": 715,
+      "store": "Amazon",
+      "link": "https://amazon.in/s?k=Treo+Milton&rh=p_123%3A1489119%2Cp_6%3AA3UVJB0FRWYAMC%2Cp_n_pct-off-with-tax%3A27060456031&ds=v1%3AsyGNdgwz2l2ClWQ4q9L268awIbNpVKpq1NeZydnh9q0&qid=1798739883&rnid=2665398031&btn_type=ss&btn_ref=srctok-051d739d6373ccce&ascsubtag=20270102cl6hbhovqlwy&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5620,
+      "posted_at": "2027-01-02T11:19:40+05:30"
+    },
     {
       "title": "Dabur Gulabari Shower Gel 250ml | 99% Pure Glycerine",
       "price": 89,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5579,
       "posted_at": "2027-01-01T20:15:19+05:30"
-    },
-    {
-      "title": "Bajaj 9W Smart LED Bulb |Bluetooth enabled B22D |16 million colors | Energy Efficient | Long Life & 240 Volts | 1 Year - Warranty (Pack Of 1 & Multicolour)",
-      "price": 350,
-      "mrp": 1000,
-      "discount_pct": 65.0,
-      "saving": 650,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B0F9PNXDZV?tag=lootkabhandar-21",
-      "image": "img/5578.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5578,
-      "posted_at": "2027-01-01T19:51:22+05:30"
     },
     {
       "kind": "coupon",
