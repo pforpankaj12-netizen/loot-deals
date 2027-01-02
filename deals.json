@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T13:02:30+05:30",
+  "updated_at": "2027-01-02T13:08:40+05:30",
   "deals": [
+    {
+      "title": "BoroPlus Aloe Neem Body Lotion 400ml | 24-Hours Moisturisation with Cooling & Refreshing Care, Enriched with Aloe Vera, Neem & Vitamin E for Soft, Smooth Skin, Lightweight & Non-Sticky",
+      "price": 230,
+      "mrp": 525,
+      "discount_pct": 56.2,
+      "saving": 295,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0BVVSGS6S?tag=lootkabhandar-21",
+      "image": "img/5629.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5629,
+      "posted_at": "2027-01-02T13:08:40+05:30"
+    },
     {
       "title": "Biotique Bio Pearl White Facial Kit 65g",
       "price": 162,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5587,
       "posted_at": "2027-01-01T20:42:22+05:30"
-    },
-    {
-      "title": "Wild Stone Edge Edp Premium Luxury Perfume For Men (30ml)",
-      "price": 124,
-      "mrp": 249,
-      "discount_pct": 50.0,
-      "saving": 125,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B08TGQQD9R?tag=lootkabhandar-21",
-      "image": "img/5586.jpg",
-      "category": "Beauty & Personal Care",
-      "telegram_msg_id": 5586,
-      "posted_at": "2027-01-01T20:40:13+05:30"
     },
     {
       "kind": "coupon",
