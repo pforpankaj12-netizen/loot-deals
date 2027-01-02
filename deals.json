@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T10:41:57+05:30",
+  "updated_at": "2027-01-02T10:50:55+05:30",
   "deals": [
+    {
+      "title": "The Indian Garage Co Printed Shirt with Curved Hemline💰 ₹304 ₹1599 · 81% offThe Indian Garage Co Men Slim Fit Tropical Print Shirt💰 ₹313 ₹1649 · 81% off🛒 AJIO🔗",
+      "price": 304,
+      "mrp": 1599,
+      "discount_pct": 81.0,
+      "saving": 1295,
+      "store": "Ajio",
+      "link": "https://ajiio.in/xp3ge4b",
+      "image": null,
+      "category": "Fashion",
+      "telegram_msg_id": 5617,
+      "posted_at": "2027-01-02T10:50:55+05:30"
+    },
     {
       "title": "Tramontina Softta Heat‑Safe Whisk – Stainless Steel Whisk with Grey Rubber Grip – 210 °C Safe – Perfect for Mixing, Whipping, Blending",
       "price": 199,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 5576,
       "posted_at": "2027-01-01T19:39:40+05:30"
-    },
-    {
-      "title": "Halonix 10W B22 LED Cool Day Light Bulb, Pack of 10",
-      "price": 429,
-      "mrp": 1990,
-      "discount_pct": 78.0,
-      "saving": 1561,
-      "store": "Amazon",
-      "link": "https://amazon.in/dp/B083KJ4MQ7?tag=lootkabhandar-21",
-      "image": "img/5575.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5575,
-      "posted_at": "2027-01-01T19:26:33+05:30"
     },
     {
       "kind": "coupon",
