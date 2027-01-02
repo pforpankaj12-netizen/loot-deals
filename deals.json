@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T12:56:57+05:30",
+  "updated_at": "2027-01-02T13:02:30+05:30",
   "deals": [
+    {
+      "title": "Biotique Bio Pearl White Facial Kit 65g",
+      "price": 162,
+      "mrp": 450,
+      "discount_pct": 64.0,
+      "saving": 288,
+      "store": "Amazon",
+      "link": "https://amazon.in/dp/B07KCYQW3Z?tag=lootkabhandar-21",
+      "image": "img/5628.jpg",
+      "category": "Other",
+      "telegram_msg_id": 5628,
+      "posted_at": "2027-01-02T13:02:30+05:30"
+    },
     {
       "title": "Kitchen Themed Preschool Toy with Mummy Pig, Unisex Aged 3+ ...Deal Price",
       "price": 205,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 5586,
       "posted_at": "2027-01-01T20:40:13+05:30"
-    },
-    {
-      "title": "CASEMANIA Premium Gorilla Tempered Glass for Samsung Galaxy S24 5G / S 25 5G - Edge-to-Edge Bubble-Free Anti Scratch Screen Protector With Installation Kit (Black Border)",
-      "price": 149,
-      "mrp": 999,
-      "discount_pct": 85.0,
-      "saving": 850,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HTP4TNPN?tag=lootkabhandar-21",
-      "image": "img/5585.jpg",
-      "category": "Smartphone & Mobile",
-      "telegram_msg_id": 5585,
-      "posted_at": "2027-01-01T20:40:11+05:30"
     },
     {
       "kind": "coupon",
