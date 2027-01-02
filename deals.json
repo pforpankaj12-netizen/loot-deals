@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T11:19:40+05:30",
+  "updated_at": "2027-01-02T11:31:45+05:30",
   "deals": [
+    {
+      "title": "Toybharat Kids Toys Starts",
+      "price": 99,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/s?k=toybharat&i=toys&rh=n%3A1350380031%2Cp_6%3AA2GTG1HPYW8M2P%2Cp_n_pct-off-with-tax%3A27060456031&dc=&ds=v1%3A7cqpAq5lie4Ovu3IxmIZOcT%2BfpzBKpZC4wAbTOqSiD4&crid=29Y022QNMTBEN&qid=1798867947&rnid=2665398031&sprefix=toybha%2Ctoys%2C284&xpid=5SaymtXVBzJc5&btn_type=ss&btn_ref=srctok-0d95705f56dcd2cf&tag=lootkabhandar-21",
+      "image": null,
+      "category": "Other",
+      "telegram_msg_id": 5621,
+      "posted_at": "2027-01-02T11:31:45+05:30"
+    },
     {
       "title": "Treo by Milton All Fresh Round Glass Tiffin Box",
       "price": 330,
@@ -508,19 +521,6 @@
       "category": "Beauty & Personal Care",
       "telegram_msg_id": 5580,
       "posted_at": "2027-01-01T20:21:36+05:30"
-    },
-    {
-      "title": "BeastLife Performance Yeast Protein Powder 500g | 25g Protei...Deal Price",
-      "price": 699,
-      "mrp": 1599,
-      "discount_pct": 56.3,
-      "saving": 900,
-      "store": "Amazon",
-      "link": "https://www.amazon.in/dp/B0HS42D3KL?tag=lootkabhandar-21",
-      "image": "img/5579.jpg",
-      "category": "Other",
-      "telegram_msg_id": 5579,
-      "posted_at": "2027-01-01T20:15:19+05:30"
     },
     {
       "kind": "coupon",
