@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T13:08:40+05:30",
+  "updated_at": "2027-01-02T13:14:34+05:30",
   "deals": [
+    {
+      "title": "adidas Fabric Analog Green Dial & Band Unisex's Watch-Aosy22...✅ DEAL PRICE : ❌ REGLUR Price",
+      "price": 3082,
+      "mrp": null,
+      "discount_pct": null,
+      "saving": null,
+      "store": "Amazon",
+      "link": "https://www.amazon.in/dp/B0BZWSB63M?tag=lootkabhandar-21",
+      "image": "img/5630.jpg",
+      "category": "Fashion",
+      "telegram_msg_id": 5630,
+      "posted_at": "2027-01-02T13:14:34+05:30"
+    },
     {
       "title": "BoroPlus Aloe Neem Body Lotion 400ml | 24-Hours Moisturisation with Cooling & Refreshing Care, Enriched with Aloe Vera, Neem & Vitamin E for Soft, Smooth Skin, Lightweight & Non-Sticky",
       "price": 230,
@@ -508,19 +521,6 @@
       "category": "Other",
       "telegram_msg_id": 5588,
       "posted_at": "2027-01-01T20:48:15+05:30"
-    },
-    {
-      "title": "Myntra : Roadster Sweaters Starts at ₹250Women :",
-      "price": 250,
-      "mrp": null,
-      "discount_pct": null,
-      "saving": null,
-      "store": "Myntra",
-      "link": "https://myntr.it/4uCUpnf",
-      "image": "img/5587.png",
-      "category": "Other",
-      "telegram_msg_id": 5587,
-      "posted_at": "2027-01-01T20:42:22+05:30"
     },
     {
       "kind": "coupon",
